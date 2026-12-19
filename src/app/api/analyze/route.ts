@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getArticleIntelligence, searchWikipedia } from "@/lib/editorial/wikipedia";
-import { createCacheKey, getCachedAnalysis, setCachedAnalysis } from "@/lib/editorial/cache";
+import { CACHE_VERSION, createCacheKey, getCachedAnalysis, setCachedAnalysis } from "@/lib/editorial/cache";
 import { processKnowledgeDAG } from "@/lib/knowledge/dag";
 import { curateRelatedExploration } from "@/lib/editorial/related";
 
@@ -110,10 +110,16 @@ export async function POST(request: Request) {
     // reports/releases/V18_PHASE1_IMPLEMENTATION_PLAN.md.
     const hidden = new Set(artifact.qualityAssessment.modulesHidden);
     const isFail = artifact.qualityAssessment.status === "FAIL";
+    // Bibliography years and lead snippets from the legacy recovery path
+    // are unsuitable as dated events or curated facts, even on a cache hit.
+    if (!artifact.stageDiagnostics?.some(d => d.stage === "compiler" && d.requestSucceeded && !d.fallbackContentUsed)) {
+      hidden.add("timeline");
+      hidden.add("didYouKnow");
+    }
 
     // 3. Process compatibility mapping for VisualSnapshot.tsx rendering
     const ontologyName = artifact.ontology.name;
-    const mappedStructuredFacts: any = {
+    const mappedStructuredFacts: Record<string,unknown> = {
       title: artifact.structuredFacts.title,
       subtitle: artifact.structuredFacts.subtitle,
       leadParagraph: artifact.structuredFacts.leadParagraph,
@@ -148,7 +154,7 @@ export async function POST(request: Request) {
     }
 
     // 4. Related journeys mapping
-    const topicKnowledgeCompat: any = {
+    const topicKnowledgeCompat = {
       entityType: artifact.ontology.labels[0],
       ontologyLabels: artifact.ontology.labels,
       common: {
@@ -205,7 +211,7 @@ export async function POST(request: Request) {
       structuredFacts: mappedStructuredFacts,
       relatedList: hidden.has("relatedTopics") ? [] : artifact.relatedTopics,
       generatedAt: new Date().toISOString(),
-      cacheVersion: "results-v19-editorial-brief",
+      cacheVersion: CACHE_VERSION,
       // Minimal, always-present status field — safe to expose in
       // production. Full diagnostics (per-stage LLM/fallback breakdown)
       // are developer-facing only, per requirement 8.
@@ -216,7 +222,7 @@ export async function POST(request: Request) {
     };
 
     // Cache the resolved API response payload in Redis
-    await setCachedAnalysis(topicKey, responseData);
+    if (!isFail && !includeDiagnostics) await setCachedAnalysis(topicKey, responseData);
 
     return NextResponse.json({
       ...responseData,

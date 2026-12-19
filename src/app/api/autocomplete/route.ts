@@ -1,21 +1,18 @@
-import { NextResponse } from "next/server";
-import { getAutocompleteSuggestions } from "@/lib/search/autocomplete";
-import { rankSuggestions } from "@/lib/search/ranking";
-
+import { suggest } from "@/field/wiki";
 export async function GET(request: Request) {
-  const { searchParams } = new URL(request.url);
-  const query = searchParams.get("q")?.trim() || "";
-
-  if (!query) {
-    return NextResponse.json([]);
-  }
-
+  const q = new URL(request.url).searchParams.get("q")?.trim();
+  if (!q || q.length > 125) return Response.json([]);
   try {
-    const rawSuggestions = await getAutocompleteSuggestions(query);
-    const ranked = rankSuggestions(rawSuggestions, query);
-    return NextResponse.json(ranked);
-  } catch (error) {
-    console.error("Autocomplete endpoint failed:", error);
-    return NextResponse.json([]);
+    return Response.json(
+      (await suggest(q)).map((p) => ({
+        title: p.title,
+        description: p.description ?? "",
+        category: "Wikipedia",
+        thumbnail: null,
+      })),
+      { headers: { "Cache-Control": "public, max-age=300, s-maxage=3600" } },
+    );
+  } catch {
+    return Response.json([], { headers: { "Cache-Control": "no-store" } });
   }
 }

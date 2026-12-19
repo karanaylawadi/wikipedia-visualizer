@@ -1,10 +1,10 @@
 {
   "name": "Visualizer.wiki",
   "short_name": "Visualizer",
-  "description": "Explore Wikipedia visually through summaries, timelines and images.",
+  "description": "Short Wikipedia lookups and interactive science guides.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#fffcf4",
+  "theme_color": "#fffcf4",
   "icons": []
 }

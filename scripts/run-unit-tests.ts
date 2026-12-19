@@ -441,7 +441,7 @@ console.log("\n=== V19 Results-Page Render Contract (source scans) ===");
 // fails loudly if someone re-introduces the removed modules or drops a
 // conditional gate.
 
-const resultsPageSource = fs.readFileSync(path.join(process.cwd(), "src/app/results/page.tsx"), "utf-8");
+const resultsPageSource = fs.readFileSync(path.join(process.cwd(), "src/field/More.tsx"), "utf-8");
 const knowledgeJourneySource = fs.readFileSync(path.join(process.cwd(), "src/components/KnowledgeJourney.tsx"), "utf-8");
 
 test("EditorialCarousel is absent from the V19 results render tree", () => {

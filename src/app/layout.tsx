@@ -1,85 +1,58 @@
-import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
-import { Space_Grotesk } from "next/font/google";
+import Link from "next/link";
+import { Surprise } from "@/field/Search";
+import { origin } from "@/field/guides";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-display",
-  display: "swap",
-});
-
-export const metadata: Metadata = {
-  metadataBase: new URL("https://www.visualizer.wiki"),
-
-  title: "Visualizer.wiki",
+export const metadata = {
+  metadataBase: new URL(origin),
+  title: {
+    default: "Visualizer.wiki — Wikipedia search and visual guides",
+    template: "%s | Visualizer.wiki",
+  },
   description:
-    "Explore Wikipedia visually through summaries, timelines and images.",
-  applicationName: "Visualizer.wiki",
-
-  keywords: [
-    "Wikipedia",
-    "visualizer",
-    "timeline",
-    "knowledge",
-    "AI summaries",
-  ],
-
-  verification: {
-    google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE",
-  },
-
+    "Explore a topic in a few lines or try an interactive explanation of the natural world.",
+  verification: { google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE" },
   manifest: "/manifest.json",
-
-  icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-icon.png",
-  },
-
-  alternates: {
-    canonical: "/",
-  },
-
-  openGraph: {
-    title: "Visualizer.wiki",
-    description:
-      "Explore Wikipedia visually through summaries, timelines and images.",
-    url: "https://www.visualizer.wiki",
-    siteName: "Visualizer.wiki",
-    type: "website",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "Visualizer.wiki",
-    description:
-      "Explore Wikipedia visually through summaries, timelines and images.",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-  },
 };
-
-export const viewport: Viewport = {
-  themeColor: "#000000",
-};
-
+export const viewport = { themeColor: "#fffcf4" };
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className={spaceGrotesk.variable}>
+    <html lang="en">
       <body>
-        <Suspense fallback={null}>
+        <Suspense>
           <GoogleAnalytics />
         </Suspense>
+        <header>
+          <nav>
+            <Link href="/" className="brand">
+              <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden>
+                <path
+                  d="M2 9Q11 9 19 16V36Q11 29 2 29ZM38 9Q29 9 21 16V36Q29 29 38 29Z"
+                  fill="#2153d6"
+                />
+                <circle cx="20" cy="6" r="5" fill="#fd7035" />
+              </svg>
+              Visualizer<span>.wiki</span>
+            </Link>
+            <Link href="/featured">Guides</Link>
+            <Link className="wide" href="/about">
+              About
+            </Link>
+            <Surprise />
+          </nav>
+        </header>
         {children}
+        <footer>
+          <Link href="/">Visualizer.wiki</Link>
+          <Link href="/featured">All guides</Link>
+          <Link href="/about">About & sources</Link>
+          <Link href="/privacy">Privacy</Link>
+        </footer>
       </body>
     </html>
   );

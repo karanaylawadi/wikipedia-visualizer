@@ -1,18 +1,10 @@
-import type { MetadataRoute } from "next";
-
-export default function sitemap(): MetadataRoute.Sitemap {
+import { origin, guides } from "@/field/guides";
+export default function sitemap() {
   return [
-    {
-      url: "https://www.visualizer.wiki",
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: "https://www.visualizer.wiki/featured",
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-  ];
+    "",
+    "/featured",
+    "/about",
+    "/privacy",
+    ...guides.map((g) => "/guide/" + g.slug),
+  ].map((path) => ({ url: origin + path }));
 }
