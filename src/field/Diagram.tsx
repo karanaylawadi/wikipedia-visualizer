@@ -14,7 +14,7 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
   const sun = <circle cx="65" cy="102" r="36" fill="#ffae32" />;
   const earth = <circle cx="352" cy="102" r="32" fill="#438bd6" />;
   return (
-    <figure>
+    <figure className="diagram-card">
       <svg
         viewBox="0 0 430 204"
         role="img"
@@ -141,9 +141,14 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
           </>
         )}
       </svg>
-      <div className="switch">
+      <div className="switch" role="group" aria-label="Diagram state controls">
         {g.controls.map((v, i) => (
-          <button key={v} aria-pressed={n === i} onClick={() => set(i)}>
+          <button
+            key={v}
+            type="button"
+            aria-pressed={n === i}
+            onClick={() => set(i)}
+          >
             {v}
           </button>
         ))}

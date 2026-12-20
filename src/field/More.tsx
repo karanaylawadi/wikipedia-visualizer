@@ -8,6 +8,7 @@ import type {
 import { destination } from "./guides";
 import Link from "next/link";
 import { containsPlaceholder } from "@/lib/knowledge/placeholderDetector";
+
 interface Analysis {
   qualityStatus: string;
   article: { title: string; thumbnail?: string };
@@ -17,13 +18,16 @@ interface Analysis {
   knowledgeGraph: GraphTriple[];
   exploredTopics: { title: string }[];
 }
+
 const valid = (s: string) =>
   s?.trim() &&
   !containsPlaceholder(s) &&
   !/(==|\[Fact |\b(?:isbn|doi|retrieved|bibliography|citations)\b)/i.test(s);
+
 export default function More({ title }: { title: string }) {
   const [data, set] = useState<Analysis | null>(null);
   const [state, status] = useState("idle");
+
   async function load() {
     status("pending");
     try {
@@ -38,8 +42,9 @@ export default function More({ title }: { title: string }) {
       if (
         d.qualityStatus === "FAIL" ||
         d.article.title.toLowerCase() !== title.toLowerCase()
-      )
+      ) {
         throw Error();
+      }
       d.timeline = (d.timeline ?? []).filter(
         (e) =>
           valid(e.headline) &&
@@ -51,17 +56,24 @@ export default function More({ title }: { title: string }) {
         .filter((x) => valid(x.fact))
         .slice(0, 5);
       if (!valid(d.editorialBrief)) d.editorialBrief = "";
-      if (!d.editorialBrief && !d.didYouKnow.length && !d.timeline.length)
+      if (!d.editorialBrief && !d.didYouKnow.length && !d.timeline.length) {
         throw Error();
+      }
       set(d);
     } catch {
       status("error");
     }
   }
-  if (!data)
+
+  if (!data) {
     return (
       <div className="more">
-        <button className="go" disabled={state === "pending"} onClick={load}>
+        <button
+          type="button"
+          className="go"
+          disabled={state === "pending"}
+          onClick={load}
+        >
           {state === "pending"
             ? "Preparing extra details…"
             : "Explore with AI →"}
@@ -73,13 +85,16 @@ export default function More({ title }: { title: string }) {
         </small>
       </div>
     );
+  }
+
   return (
-    <section>
+    <section aria-label="Additional details">
       {data.article.thumbnail && (
         <a href={"https://en.wikipedia.org/wiki/" + encodeURIComponent(title)}>
           {/* The optional remote thumbnail has no fixed dimensions or image proxy. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
+            className="wiki-thumb"
             src={data.article.thumbnail}
             loading="lazy"
             alt={title + " on Wikipedia"}
@@ -96,23 +111,25 @@ export default function More({ title }: { title: string }) {
         </>
       )}
       {data.didYouKnow && data.didYouKnow.length > 0 && (
-        <>
-          <h2>Did you know?</h2>
+        <section className="facts-panel" aria-labelledby="ai-dyk-heading">
+          <h2 id="ai-dyk-heading">Did you know?</h2>
           <ul>
             {data.didYouKnow.map((f) => (
               <li key={f.fact}>{f.fact}</li>
             ))}
           </ul>
-        </>
+        </section>
       )}
       {data.timeline && data.timeline.length > 0 && (
         <>
           <h2>Timeline</h2>
-          {data.timeline.map((e) => (
-            <p key={e.year + e.headline}>
-              <strong>{e.year}</strong> · {e.headline}
-            </p>
-          ))}
+          <div className="timeline-list">
+            {data.timeline.map((e) => (
+              <p key={e.year + e.headline} className="timeline-item">
+                <strong>{e.year}</strong> · {e.headline}
+              </p>
+            ))}
+          </div>
         </>
       )}
       {data.knowledgeGraph && data.knowledgeGraph.length > 0 && (
