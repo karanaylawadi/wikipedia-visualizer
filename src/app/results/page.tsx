@@ -1,4 +1,9 @@
-import { lookup, excerpt } from "@/field/wiki";
+import {
+  lookup,
+  excerpt,
+  WikipediaUnavailableError,
+  type LookupFailure,
+} from "@/field/wiki";
 import { destination, findGuide } from "@/field/guides";
 import { Search } from "@/field/Search";
 import More from "@/field/More";
@@ -24,12 +29,32 @@ export default async function Results({ searchParams }: Props) {
     </main>
   );
 }
+// Three different things can go wrong and a reader deserves to know
+// which: Wikipedia ran out of time, Wikipedia answered badly, or the
+// search simply matched nothing. Collapsing all three into "taking too
+// long" tells two thirds of readers something untrue.
+const FAILURE_COPY: Record<LookupFailure, string> = {
+  timeout: "Wikipedia is taking too long",
+  upstream: "Wikipedia could not answer right now",
+};
 async function Lookup({ q }: { q: string }) {
-  const data = await lookup(q).catch(() => null);
+  const outcome = await lookup(q).then(
+    (value) => ({ failure: null, value }),
+    (error: unknown) => ({
+      failure:
+        error instanceof WikipediaUnavailableError
+          ? error.kind
+          : ("upstream" as LookupFailure),
+      value: null,
+    }),
+  );
+  const data = outcome.value;
   if (!data?.first)
     return (
       <article>
-        <h1>{data ? "No matching topic" : "Wikipedia is taking too long"}</h1>
+        <h1>
+          {outcome.failure ? FAILURE_COPY[outcome.failure] : "No matching topic"}
+        </h1>
         <p>
           Try a different search or{" "}
           <a
