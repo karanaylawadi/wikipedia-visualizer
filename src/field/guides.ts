@@ -19,7 +19,7 @@ export const guides = [
       "A shorter route through air leaves most colors in the direct beam.",
       "The longer route scatters more blue out of the direct beam.",
     ],
-    links: [5, 3],
+    links: [6, 5, 3],
   },
   {
     slug: "why-does-the-moon-change-shape",
@@ -128,6 +128,27 @@ export const guides = [
       "Compare the red edges. They face each other across the darker band.",
     ],
     links: [0, 2],
+  },
+  {
+    slug: "why-are-clouds-white",
+    topic: "Cloud",
+    category: "Light",
+    title: "Why are clouds white — or grey?",
+    answer:
+      "Tiny water droplets in clouds scatter the colours of sunlight about equally, so the scattered light looks white. A thick cloud can look grey from below because less light reaches its base.",
+    body: "Imagine looking up at two clouds under the same midday Sun. Light can travel through the thinner one more easily. In a thicker cloud, repeated scattering sends much of the incoming light back upward or sideways, leaving the underside dimmer. Cloud thickness and lighting both affect how bright a cloud appears.",
+    facts: [
+      "The particles in a cloud are much larger than the air molecules responsible for the blue sky.",
+      "At sunset, clouds can look orange or red because they receive sunlight that has already lost much of its blue light.",
+    ],
+    source: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
+    publisher: "Met Office",
+    controls: ["Thin cloud", "Thick cloud"],
+    notes: [
+      "More light escapes from the base, making the underside brighter.",
+      "More light is scattered back or sideways; less escapes from the base, which looks darker.",
+    ],
+    links: [0, 5],
   },
 ];
 export type Guide = (typeof guides)[number];

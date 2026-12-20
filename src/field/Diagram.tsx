@@ -25,7 +25,7 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
               ? n
                 ? "#ffb47a"
                 : "#86cbff"
-              : g.topic === "Rainbow"
+              : g.topic === "Rainbow" || g.topic === "Cloud"
                 ? "#dbeafa"
                 : "#142958",
         }}
@@ -126,6 +126,31 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
               fill="#050f29"
             />
             <circle cx="209" cy={n ? 102 : 41} r="15" fill="#bcbac1" />
+          </>
+        )}
+        {g.topic === "Cloud" && (
+          <>
+            <circle cx="215" cy="24" r="15" fill="#ffb440" />
+            <text x="240" y="29" fill="#233b60" fontSize="12">Sunlight</text>
+            {[170, 215, 260].map((x) => (
+              <path key={x} d={`M${x} 46v23`} stroke="#bc7600" strokeWidth="3" strokeLinecap="round" />
+            ))}
+            <path
+              d={n
+                ? "M82 153Q42 146 61 111Q65 80 102 85Q116 49 161 73Q191 49 222 67Q266 48 286 80Q330 63 345 105Q388 110 370 147Q360 167 82 153Z"
+                : "M82 120Q47 115 65 91Q80 71 114 82Q141 57 174 83Q201 65 236 83Q270 60 298 84Q350 73 365 101Q379 120 350 120Z"}
+              fill={n ? "#7c8da6" : "#ffffff"}
+              stroke="#526780"
+              strokeWidth="1.5"
+            />
+            <path d="M129 81L103 57M300 86L330 60M84 109L48 109M350 109L386 109"
+              stroke="#bc7600" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeDasharray="5 4" />
+            {(n ? [215] : [145, 215, 285]).map((x) => (
+              <path key={x} d={`M${x} ${n ? 158 : 125}V178`} stroke={n ? "#8b9bb2" : "#bc7600"} strokeWidth="3" strokeLinecap="round" />
+            ))}
+            <text x="215" y="196" textAnchor="middle" fontSize="13" fill="#233b60">
+              {n ? "Less light below" : "More light below"}
+            </text>
           </>
         )}
         {g.topic === "Rainbow" && (
