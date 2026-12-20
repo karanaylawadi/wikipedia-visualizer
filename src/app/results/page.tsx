@@ -1,7 +1,6 @@
 import { lookup, excerpt, WikipediaUnavailableError } from "@/field/wiki";
 import { analysisEnabled } from "@/lib/ai/aiAvailability";
 import { destination, findGuide } from "@/field/guides";
-import { Search } from "@/field/Search";
 import More from "@/field/More";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -20,12 +19,9 @@ export default async function Results({ searchParams }: Props) {
   if (!q) redirect("/");
   if (findGuide(q)) redirect(destination(q));
   return (
-    <main className="reader">
-      <Search key={q} initialQuery={q} />
-      <Suspense key={q} fallback={<p role="status">Looking up {q}…</p>}>
-        <Lookup q={q} />
-      </Suspense>
-    </main>
+    <Suspense key={q} fallback={<p role="status">Looking up {q}…</p>}>
+      <Lookup q={q} />
+    </Suspense>
   );
 }
 

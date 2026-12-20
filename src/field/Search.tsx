@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { destination, guides } from "./guides";
 
 export function Surprise() {
@@ -23,6 +23,13 @@ export function Surprise() {
       <span aria-hidden="true">⚄</span> Surprise me
     </button>
   );
+}
+
+// The results layout stays mounted across query-only navigations.
+export function ResultsSearch() {
+  const params = useSearchParams();
+  const q = (params.get("topic") ?? "").trim().slice(0, 125);
+  return <Search key={q} initialQuery={q} />;
 }
 
 export function Search({ initialQuery = "" }: { initialQuery?: string }) {

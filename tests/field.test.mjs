@@ -51,3 +51,14 @@ test("directory categories cover all guides without empty groups", () => {
     assert.ok(matches.length > 0);
   }
 });
+
+test("results search lives only in the persistent layout, not streamed pages", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const page = await readFile(new URL("../src/app/results/page.tsx", import.meta.url), "utf8");
+  const layout = await readFile(new URL("../src/app/results/layout.tsx", import.meta.url), "utf8");
+  const search = await readFile(new URL("../src/field/Search.tsx", import.meta.url), "utf8");
+  assert.doesNotMatch(page, /<\s*(?:ResultsSearch|Search)\b/);
+  assert.equal((layout.match(/<ResultsSearch\s*\/>/g) || []).length, 1);
+  assert.match(search, /useSearchParams\(\)/);
+  assert.match(search, /<Search key=\{q\} initialQuery=\{q\}/);
+});
