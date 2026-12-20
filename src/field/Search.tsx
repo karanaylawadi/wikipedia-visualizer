@@ -2,30 +2,36 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { destination, guides } from "./guides";
+
 export function Surprise() {
   const router = useRouter();
   return (
     <button
+      type="button"
       className="random"
+      aria-label="Open a random visual guide"
       onClick={() => {
         const options = guides.filter(
           (g) => !location.pathname.endsWith(g.slug),
         );
+        const pool = options.length > 0 ? options : guides;
         router.push(
-          "/guide/" + options[Math.floor(Math.random() * options.length)].slug,
+          "/guide/" + pool[Math.floor(Math.random() * pool.length)].slug,
         );
       }}
     >
-      <span aria-hidden>⚄</span> Surprise me
+      <span aria-hidden="true">⚄</span> Surprise me
     </button>
   );
 }
-export function Search() {
-  const [q, query] = useState(""),
-    [list, show] = useState<string[]>([]),
-    [active, select] = useState(-1),
-    [open, toggle] = useState(false);
+
+export function Search({ initialQuery = "" }: { initialQuery?: string }) {
+  const [q, query] = useState(initialQuery);
+  const [list, show] = useState<string[]>([]);
+  const [active, select] = useState(-1);
+  const [open, toggle] = useState(false);
   const router = useRouter();
+
   useEffect(() => {
     const controller = new AbortController();
     const timer = setTimeout(async () => {
@@ -46,6 +52,7 @@ export function Search() {
       clearTimeout(timer);
     };
   }, [q]);
+
   const local = q.trim()
     ? guides
         .filter((g) =>
@@ -57,8 +64,10 @@ export function Search() {
     : [];
   const items = [...new Set([...local, ...list])].slice(0, 7);
   const visible = open && items.length > 0;
+
   return (
     <form
+      className="search-form"
       role="search"
       action="/results"
       onSubmit={(e) => {
@@ -74,13 +83,13 @@ export function Search() {
       }}
     >
       <svg
-        width="24"
-        height="24"
+        width="20"
+        height="20"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"
-        aria-hidden
+        aria-hidden="true"
       >
         <circle cx="10" cy="10" r="7" />
         <path d="m15 15 6 6" />
@@ -90,7 +99,7 @@ export function Search() {
         maxLength={125}
         required
         role="combobox"
-        aria-label="Search Wikipedia or guides"
+        aria-label="Search Wikipedia or visual guides"
         aria-expanded={visible}
         aria-controls="suggestions"
         aria-autocomplete="list"
@@ -125,31 +134,44 @@ export function Search() {
           }
         }}
       />
-      <button aria-label="Search" className="go">
-        Search <span>→</span>
+      <button type="submit" aria-label="Search" className="go">
+        Search <span aria-hidden="true">→</span>
       </button>
       <ul
+        className="search-suggestions"
         role="listbox"
         aria-label="Suggestions"
         id="suggestions"
         hidden={!visible}
       >
-        {items.map((s, i) => (
-          <li
-            key={s}
-            id={"item" + i}
-            role="option"
-            aria-selected={i === active}
-            onMouseDown={(e) => e.preventDefault()}
-            onClick={() => {
-              toggle(false);
-              router.push(destination(s));
-            }}
-          >
-            {s}
-            <small>{local.includes(s) ? "Guide" : "Wikipedia"}</small>
-          </li>
-        ))}
+        {items.map((s, i) => {
+          const isGuide = local.includes(s);
+          return (
+            <li
+              key={s}
+              id={"item" + i}
+              role="option"
+              aria-selected={i === active}
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => {
+                toggle(false);
+                router.push(destination(s));
+              }}
+            >
+              <span>{s}</span>
+              <span
+                className={
+                  "suggestion-badge " +
+                  (isGuide
+                    ? "suggestion-badge--guide"
+                    : "suggestion-badge--wiki")
+                }
+              >
+                {isGuide ? "Guide" : "Wikipedia"}
+              </span>
+            </li>
+          );
+        })}
       </ul>
     </form>
   );

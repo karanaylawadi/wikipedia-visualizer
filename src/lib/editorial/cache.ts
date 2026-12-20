@@ -1,4 +1,4 @@
-export const CACHE_VERSION = "results-v21-field-guide";
+export const CACHE_VERSION = "results-v21-field-guide-r2";
 export function createCacheKey(topic: string): string {
   return topic
     .toLowerCase()

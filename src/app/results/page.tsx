@@ -1,15 +1,19 @@
-import { lookup, excerpt } from "@/field/wiki";
+import { lookup, excerpt, WikipediaUnavailableError } from "@/field/wiki";
+import { analysisEnabled } from "@/lib/ai/aiAvailability";
 import { destination, findGuide } from "@/field/guides";
 import { Search } from "@/field/Search";
 import More from "@/field/More";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
+
 export const metadata = {
   title: "Wikipedia lookup",
   robots: { index: false, follow: true },
 };
+
 type Props = { searchParams: Promise<{ topic?: string }> };
+
 export default async function Results({ searchParams }: Props) {
   const { topic } = await searchParams;
   const q = typeof topic === "string" ? topic.trim().slice(0, 125) : "";
@@ -17,19 +21,32 @@ export default async function Results({ searchParams }: Props) {
   if (findGuide(q)) redirect(destination(q));
   return (
     <main className="reader">
-      <Search key={q} />
+      <Search key={q} initialQuery={q} />
       <Suspense key={q} fallback={<p role="status">Looking up {q}…</p>}>
         <Lookup q={q} />
       </Suspense>
     </main>
   );
 }
+
 async function Lookup({ q }: { q: string }) {
-  const data = await lookup(q).catch(() => null);
-  if (!data?.first)
+  const outcome = await lookup(q).then(
+    value => ({ value, failure: null }),
+    (error: unknown) => ({
+      value: null,
+      failure: error instanceof WikipediaUnavailableError && error.kind === "timeout"
+        ? "Wikipedia is taking too long"
+        : "Wikipedia could not answer right now",
+    }),
+  );
+  const data = outcome.value;
+  if (!data?.first) {
     return (
-      <article>
-        <h1>{data ? "No matching topic" : "Wikipedia is taking too long"}</h1>
+      <article className="empty-panel">
+        <span className="pill-badge">Lookup</span>
+        <h1 style={{ marginTop: 12 }}>
+          {outcome.failure ?? "No matching topic"}
+        </h1>
         <p>
           Try a different search or{" "}
           <a
@@ -42,17 +59,24 @@ async function Lookup({ q }: { q: string }) {
           </a>
           .
         </p>
-        <Link href="/featured">Browse visual guides →</Link>
+        <Link href="/featured" className="btn-secondary">
+          Browse visual guides →
+        </Link>
       </article>
     );
+  }
+
   const { first, others } = data;
   const text = excerpt(first.extract ?? "") || first.description;
   const url =
     "https://en.wikipedia.org/wiki/" +
     encodeURIComponent(first.title.replaceAll(" ", "_"));
+
   return (
     <article>
-      <div className="label">Wikipedia · Quick read</div>
+      <div className="breadcrumb">
+        <span className="pill-badge">Wikipedia · Quick read</span>
+      </div>
       <h1>{first.title}</h1>
       {text && <p className="lead">{text}</p>}
       <aside>
@@ -62,12 +86,12 @@ async function Lookup({ q }: { q: string }) {
         </a>{" "}
         · Shortened for display
       </aside>
-      {first.pageprops?.disambiguation === undefined && text && (
+      {analysisEnabled() && first.pageprops?.disambiguation === undefined && text && (
         <More key={first.title} title={first.title} />
       )}
       {others.length > 0 && (
-        <>
-          <h2>Other matches</h2>
+        <section aria-labelledby="other-matches-heading">
+          <h2 id="other-matches-heading">Other matches</h2>
           <div className="matches">
             {others.map((s) => (
               <Link key={s} href={destination(s)}>
@@ -75,8 +99,9 @@ async function Lookup({ q }: { q: string }) {
               </Link>
             ))}
           </div>
-        </>
+        </section>
       )}
     </article>
   );
 }
+
