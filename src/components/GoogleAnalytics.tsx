@@ -1,23 +1,11 @@
 "use client";
 
-import { usePathname, useSearchParams } from "next/navigation";
 import Script from "next/script";
-import { useEffect } from "react";
-import { GA_MEASUREMENT_ID, pageview } from "@/lib/gtag";
+import { GA_MEASUREMENT_ID } from "@/lib/gtag";
 
+// The production GA4 stream tracks page loads and History API changes.
+// Configure the tag once; another config call on navigation can double-count.
 export default function GoogleAnalytics() {
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
-
-  useEffect(() => {
-    if (!GA_MEASUREMENT_ID) {
-      return;
-    }
-
-    const url = `${pathname}${searchParams.toString() ? `?${searchParams.toString()}` : ""}`;
-    pageview(url);
-  }, [pathname, searchParams]);
-
   if (!GA_MEASUREMENT_ID) {
     return null;
   }
@@ -33,9 +21,7 @@ export default function GoogleAnalytics() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){window.dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', '${GA_MEASUREMENT_ID}', {
-            page_path: window.location.pathname + window.location.search,
-          });
+          gtag('config', '${GA_MEASUREMENT_ID}');
         `}
       </Script>
     </>
