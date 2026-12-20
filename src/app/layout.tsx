@@ -1,85 +1,92 @@
-import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
-import { Space_Grotesk } from "next/font/google";
+import Link from "next/link";
+import { Baskervville, Lato } from "next/font/google";
+import { Surprise } from "@/field/Search";
+import { origin } from "@/field/guides";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const baskervville = Baskervville({
+  weight: "400",
+  style: ["normal", "italic"],
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-display",
+  variable: "--font-serif",
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://www.visualizer.wiki"),
+const lato = Lato({
+  weight: ["400", "700"],
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
 
-  title: "Visualizer.wiki",
+export const metadata = {
+  metadataBase: new URL(origin),
+  title: {
+    default: "Visualizer.wiki — Wikipedia search and visual guides",
+    template: "%s | Visualizer.wiki",
+  },
   description:
-    "Explore Wikipedia visually through summaries, timelines and images.",
-  applicationName: "Visualizer.wiki",
-
-  keywords: [
-    "Wikipedia",
-    "visualizer",
-    "timeline",
-    "knowledge",
-    "AI summaries",
-  ],
-
-  verification: {
-    google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE",
-  },
-
+    "Explore a topic in a few lines or try an interactive explanation of the natural world.",
+  verification: { google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE" },
   manifest: "/manifest.json",
-
-  icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-icon.png",
-  },
-
-  alternates: {
-    canonical: "/",
-  },
-
-  openGraph: {
-    title: "Visualizer.wiki",
-    description:
-      "Explore Wikipedia visually through summaries, timelines and images.",
-    url: "https://www.visualizer.wiki",
-    siteName: "Visualizer.wiki",
-    type: "website",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "Visualizer.wiki",
-    description:
-      "Explore Wikipedia visually through summaries, timelines and images.",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-  },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#000000",
-};
+export const viewport = { themeColor: "#FAF9F6" };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" className={spaceGrotesk.variable}>
+    <html lang="en" className={`${baskervville.variable} ${lato.variable}`}>
       <body>
-        <Suspense fallback={null}>
+        <Suspense>
           <GoogleAnalytics />
         </Suspense>
-        {children}
+        <a href="#main-content" className="skip-link">
+          Skip to content
+        </a>
+        <header className="site-header">
+          <nav className="site-nav" aria-label="Primary">
+            <Link href="/" className="brand">
+              <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true">
+                <path
+                  d="M2 9Q11 9 19 16V36Q11 29 2 29ZM38 9Q29 9 21 16V36Q29 29 38 29Z"
+                  fill="#1C3D82"
+                />
+                <circle cx="20" cy="6" r="5" fill="#A8411B" />
+              </svg>
+              <span>
+                Visualizer<em>.wiki</em>
+              </span>
+            </Link>
+            <div className="nav-links">
+              <Link href="/featured">Visual Guides</Link>
+              <Link className="nav-wide" href="/about">
+                About
+              </Link>
+              <Surprise />
+            </div>
+          </nav>
+        </header>
+        <div id="main-content" className="page-shell">
+          {children}
+        </div>
+        <footer className="site-footer">
+          <div className="footer-inner">
+            <Link href="/" className="footer-brand">
+              Visualizer.wiki
+            </Link>
+            <div className="footer-links">
+              <Link href="/featured">Visual Guides</Link>
+              <Link href="/about">About &amp; sources</Link>
+              <Link href="/privacy">Privacy</Link>
+            </div>
+          </div>
+        </footer>
       </body>
     </html>
   );

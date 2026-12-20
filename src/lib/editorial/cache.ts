@@ -1,9 +1,4 @@
-// V19: bumped so Redis-cached responses that predate the editorialBrief
-// field (and the removal of chapter-based reading from the results page)
-// miss and regenerate rather than serving a stale response shape. The
-// version is part of every Redis key below.
-const CACHE_VERSION = "results-v19-editorial-brief";
-
+export const CACHE_VERSION = "results-v21-field-guide-r2";
 export function createCacheKey(topic: string): string {
   return topic
     .toLowerCase()
@@ -70,7 +65,7 @@ export async function setCachedAnalysis(key: string, data: Record<string, unknow
         Authorization: `Bearer ${redisToken}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify(["SET", fullKey, JSON.stringify(data)]),
+      body: JSON.stringify(["SET", fullKey, JSON.stringify(data), "EX", 86400]),
       signal: controller.signal,
     });
     clearTimeout(id);
@@ -171,7 +166,7 @@ export async function setCachedStage(topicKey: string, stageName: string, data: 
         Authorization: `Bearer ${redisToken}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify(["SET", fullKey, JSON.stringify(data)]),
+      body: JSON.stringify(["SET", fullKey, JSON.stringify(data), "EX", 86400]),
       signal: controller.signal,
     });
     clearTimeout(id);

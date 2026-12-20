@@ -1,0 +1,145 @@
+export const origin = "https://www.visualizer.wiki";
+export const guides = [
+  {
+    slug: "why-is-the-sky-blue",
+    topic: "Sky",
+    category: "Light",
+    title: "Why is the sky blue?",
+    answer:
+      "Air molecules scatter blue light more strongly than red light. Look away from the Sun and some of that scattered blue light reaches your eyes from every direction.",
+    body: "Sunlight contains many colors. When the Sun is low, its light travels through a longer stretch of air to reach you. Much of the blue has scattered away before the direct beam arrives. The light left in that beam looks warmer.",
+    facts: [
+      "The blue sky and a red sunset are two views of the same scattering process.",
+      "From the Moon, the daytime sky looks black because there is almost no atmosphere to scatter sunlight.",
+    ],
+    source: "https://spaceplace.nasa.gov/blue-sky/en/",
+    publisher: "NASA Space Place",
+    controls: ["Midday", "Sunset"],
+    notes: [
+      "A shorter route through air leaves most colors in the direct beam.",
+      "The longer route scatters more blue out of the direct beam.",
+    ],
+    links: [5, 3],
+  },
+  {
+    slug: "why-does-the-moon-change-shape",
+    topic: "Lunar phase",
+    category: "Space",
+    title: "Why does the Moon change shape?",
+    answer:
+      "The Sun always lights about half the Moon, except during an eclipse. As the Moon circles Earth, we see a different fraction of that bright half.",
+    body: "Hold a ball at arm’s length beside a lamp. Turn slowly with the ball and watch the bright patch grow and shrink. The lamp stays on the whole time. Your changing view creates the phases.",
+    facts: [
+      "A quarter Moon looks half lit. The word “quarter” describes how far it has traveled through its cycle.",
+      "The cycle from one new moon to the next takes about 29.5 days.",
+    ],
+    source: "https://science.nasa.gov/moon/moon-phases/",
+    publisher: "NASA Science",
+    controls: ["New", "First quarter", "Full", "Last quarter"],
+    notes: [
+      "The lit side faces away from us.",
+      "Half the visible disk is bright and the lit portion is growing.",
+      "We see nearly the entire sunlit side.",
+      "Half the disk is bright and the lit portion is shrinking.",
+    ],
+    links: [4, 2],
+  },
+  {
+    slug: "spring-tides-vs-neap-tides",
+    topic: "Tide",
+    category: "Ocean",
+    title: "Spring tides vs. neap tides",
+    answer:
+      "Spring tides have a bigger gap between high and low water. Neap tides have a smaller one. The difference comes from how the Moon and Sun line up with Earth.",
+    body: "Around new and full moons, the tidal effects of the Moon and Sun reinforce each other. At first and last quarter they partly cancel. The shape of a bay and the depth of the water also affect what you see at a particular beach.",
+    facts: [
+      "Spring tides happen in every season.",
+      "It takes about a week to go from spring tides to neap tides.",
+    ],
+    source: "https://oceanservice.noaa.gov/facts/springtide.html",
+    publisher: "NOAA Ocean Service",
+    controls: ["Spring", "Neap"],
+    notes: [
+      "Around new and full moon, high water rises higher and low water falls lower.",
+      "Near a quarter moon, both levels move closer to the average.",
+    ],
+    links: [1, 3],
+  },
+  {
+    slug: "what-causes-the-seasons",
+    topic: "Season",
+    category: "Earth",
+    title: "What causes the seasons?",
+    answer:
+      "Earth spins on a tilted axis. As Earth travels around the Sun, each hemisphere takes a turn leaning toward the light. That side gets longer days and more direct sunlight.",
+    body: "Shine a flashlight straight down on a table. Now tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine hits the ground at a shallower angle in much the same way.",
+    facts: [
+      "Earth is closest to the Sun in early January, during winter in the Northern Hemisphere.",
+      "When Canada has its longest day, Australia has its shortest.",
+    ],
+    source: "https://spaceplace.nasa.gov/seasons/en/",
+    publisher: "NASA Space Place",
+    controls: ["June", "December"],
+    notes: [
+      "At the June solstice the Northern Hemisphere leans toward the Sun.",
+      "At the December solstice the Southern Hemisphere leans toward the Sun.",
+    ],
+    links: [0, 4],
+  },
+  {
+    slug: "why-not-a-solar-eclipse-every-month",
+    topic: "Solar eclipse",
+    category: "Space",
+    title: "Why isn’t there a solar eclipse every month?",
+    answer:
+      "The Moon usually passes a little above or below the Sun in our sky at new moon. Its orbit tilts about five degrees relative to Earth’s path around the Sun.",
+    body: "Picture two hoops crossing at an angle. There are just two points where the hoops meet. For a solar eclipse, the new moon must pass near one of those crossings so that its shadow reaches Earth.",
+    facts: [
+      "A solar eclipse can only happen at new moon.",
+      "A lunar eclipse can only happen at full moon.",
+    ],
+    source: "https://science.nasa.gov/moon/eclipses/",
+    publisher: "NASA Science",
+    controls: ["Usual new moon", "Eclipse"],
+    notes: [
+      "The Moon’s shadow misses Earth. The offset is exaggerated here.",
+      "With the three bodies lined up, the Moon casts a shadow on Earth.",
+    ],
+    links: [1, 3],
+  },
+  {
+    slug: "how-do-double-rainbows-form",
+    topic: "Rainbow",
+    category: "Light",
+    title: "How do double rainbows form?",
+    answer:
+      "Some sunlight bounces twice inside raindrops before coming back toward you. That extra reflection creates a second, fainter arc with its colors in reverse order.",
+    body: "A drop bends incoming sunlight by a slightly different amount for each color. One internal reflection sends a bright arc back toward you. Light that takes a second bounce reaches you at a wider angle, so the second bow appears outside the first.",
+    facts: [
+      "Red sits on the outside of the primary bow and the inside of the secondary bow.",
+      "The strip of sky between the arcs often looks darker than the sky on either side.",
+    ],
+    source:
+      "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    publisher: "Met Office",
+    controls: ["One reflection", "Two reflections"],
+    notes: [
+      "The inner bow has red along its outer edge.",
+      "Compare the red edges. They face each other across the darker band.",
+    ],
+    links: [0, 2],
+  },
+];
+export type Guide = (typeof guides)[number];
+export function findGuide(term: string) {
+  const key = term.toLowerCase().replaceAll("_", " ").trim();
+  return guides.find((g) =>
+    [g.title, g.topic, g.slug].some((s) => s.toLowerCase() === key),
+  );
+}
+export function destination(term: string) {
+  const g = findGuide(term);
+  return g
+    ? "/guide/" + g.slug
+    : "/results?topic=" + encodeURIComponent(term.trim());
+}

@@ -1,5 +1,8 @@
 import { getCachedStage, setCachedStage } from "./cache";
 import type { TopicKnowledge } from "@/types/wiki";
+type RelatedContext = Pick<TopicKnowledge,"entityType"> & {
+  common: Pick<TopicKnowledge["common"], "title" | "description" | "relatedTopics">
+};
 
 export interface RelatedTopic {
   title: string;
@@ -20,7 +23,7 @@ function cleanAndTokenize(text: string): Set<string> {
 
 function computeSimilarityScore(
   item: RelatedTopic,
-  knowledge: TopicKnowledge
+  knowledge: RelatedContext
 ): number {
   // 1. entity_overlap: shares words/entities
   const topicTitleWords = cleanAndTokenize(knowledge.common.title);
@@ -63,7 +66,7 @@ function computeSimilarityScore(
 
 export async function curateRelatedExploration(
   topicKey: string,
-  knowledge: TopicKnowledge
+  knowledge: RelatedContext
 ): Promise<RelatedTopic[]> {
   const cached = await getCachedStage(topicKey, "stage11-explored");
   if (cached) return (cached as { explored: RelatedTopic[] }).explored;
