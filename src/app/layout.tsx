@@ -30,6 +30,7 @@ export const metadata = {
   description:
     "Explore a topic in a few lines or try an interactive explanation of the natural world.",
   verification: { google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE" },
+  other: { "google-adsense-account": "ca-pub-4829369000566167" },
   manifest: "/manifest.json",
 };
 
