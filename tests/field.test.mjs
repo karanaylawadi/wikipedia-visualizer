@@ -62,3 +62,18 @@ test("results search lives only in the persistent layout, not streamed pages", a
   assert.match(search, /useSearchParams\(\)/);
   assert.match(search, /<Search key=\{q\} initialQuery=\{q\}/);
 });
+
+test("eclipse comparison has distinct routing and reciprocal related guides", () => {
+  const comparison = findGuide("solar vs lunar eclipses");
+  assert.equal(comparison?.topic, "Lunar eclipse");
+  assert.equal(findGuide("How are solar and lunar eclipses different"), comparison);
+  assert.equal(destination("Lunar eclipse"), "/guide/solar-vs-lunar-eclipses");
+  assert.equal(destination("Solar eclipse"), "/guide/why-not-a-solar-eclipse-every-month");
+  assert.deepEqual(comparison.controls, ["Solar eclipse", "Lunar eclipse"]);
+  const index = guides.indexOf(comparison);
+  for (const topic of ["Solar eclipse", "Lunar phase"]) {
+    const related = findGuide(topic);
+    assert.ok(related.links.includes(index));
+    assert.ok(comparison.links.includes(guides.indexOf(related)));
+  }
+});
