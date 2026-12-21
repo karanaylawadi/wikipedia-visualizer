@@ -1,5 +1,11 @@
 export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
+// Only the public site belongs in the production property. Preview, local,
+// and arbitrary deployment aliases are deliberately excluded.
+export function isAnalyticsHost(hostname: string): boolean {
+  return hostname === "www.visualizer.wiki" || hostname === "visualizer.wiki";
+}
+
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
@@ -15,7 +21,11 @@ type EventParams = {
 };
 
 export function trackEvent({ action, category, label, value }: EventParams) {
-  if (!GA_MEASUREMENT_ID || typeof window === "undefined") {
+  if (
+    !GA_MEASUREMENT_ID ||
+    typeof window === "undefined" ||
+    !isAnalyticsHost(window.location.hostname)
+  ) {
     return;
   }
 
