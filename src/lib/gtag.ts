@@ -7,16 +7,6 @@ declare global {
   }
 }
 
-export function pageview(url: string) {
-  if (!GA_MEASUREMENT_ID || typeof window === "undefined") {
-    return;
-  }
-
-  window.gtag?.("config", GA_MEASUREMENT_ID, {
-    page_path: url,
-  });
-}
-
 type EventParams = {
   action: string;
   category?: string;
@@ -37,18 +27,18 @@ export function trackEvent({ action, category, label, value }: EventParams) {
 }
 
 export function trackSearch(query: string) {
+  if (!query.trim()) return;
   trackEvent({
     action: "search",
     category: "engagement",
-    label: query,
   });
 }
 
 export function trackTopicOpened(topic: string) {
+  if (!topic.trim()) return;
   trackEvent({
     action: "topic_opened",
     category: "engagement",
-    label: topic,
   });
 }
 
