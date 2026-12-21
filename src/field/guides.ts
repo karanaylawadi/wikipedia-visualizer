@@ -152,10 +152,22 @@ export const guides = [
   },
 ];
 export type Guide = (typeof guides)[number];
+// Match complete guide aliases, not partial or fuzzy queries. Normalize both
+// sides so a question typed without punctuation reaches its original guide.
+function normalizeGuideTerm(term: string) {
+  return term
+    .toLowerCase()
+    .replace(/[’']/g, "")
+    .replace(/[-_–—.]+/g, " ")
+    .replace(/[?!]+$/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 export function findGuide(term: string) {
-  const key = term.toLowerCase().replaceAll("_", " ").trim();
+  const key = normalizeGuideTerm(term.trim());
+  if (!key) return undefined;
   return guides.find((g) =>
-    [g.title, g.topic, g.slug].some((s) => s.toLowerCase() === key),
+    [g.title, g.topic, g.slug].some((s) => normalizeGuideTerm(s) === key),
   );
 }
 export function destination(term: string) {
