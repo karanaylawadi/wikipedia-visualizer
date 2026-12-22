@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { unstable_cache } from "next/cache";
 import { singleFlight } from "@/lib/net/singleFlight";
 type Entry = {
@@ -76,8 +77,15 @@ export async function wiki(params: Record<string, string>) {
     (a, b) => (a.index ?? 0) - (b.index ?? 0),
   );
 }
-export const suggest = unstable_cache(
-  async (q: string) =>
+// Next logs its invocation key if stale revalidation fails. Keep the
+// original query in a closure rather than in the logged key or arguments.
+// Hash the exact input to retain punctuation/case isolation. This is log
+// minimization, not anonymization (known queries can be guessed).
+function cacheQueryKey(q: string) {
+  return createHash("sha256").update(JSON.stringify(q), "utf8").digest("hex");
+}
+export const suggest = (q: string) => unstable_cache(
+  async () =>
     singleFlight(`suggest:${q.toLowerCase()}`, () =>
       wiki({
         generator: "prefixsearch",
@@ -86,11 +94,11 @@ export const suggest = unstable_cache(
         prop: "description",
       }),
     ),
-  ["prefix-v21-r2"],
+  ["prefix-v21-r3", cacheQueryKey(q)],
   { revalidate: 3600 },
-);
-export const lookup = unstable_cache(
-  async (q: string) =>
+)();
+export const lookup = (q: string) => unstable_cache(
+  async () =>
     singleFlight(`lookup:${q.toLowerCase()}`, async () => {
       const pages = await wiki({
         generator: "search",
@@ -109,9 +117,9 @@ export const lookup = unstable_cache(
       const [first, ...others] = pages;
       return { first, others: others.map((p) => p.title) };
     }),
-  ["read-v21-r2"],
+  ["read-v21-r3", cacheQueryKey(q)],
   { revalidate: 21600 },
-);
+)();
 export function excerpt(raw: string) {
   const paragraphs = raw
     .split("\n")
