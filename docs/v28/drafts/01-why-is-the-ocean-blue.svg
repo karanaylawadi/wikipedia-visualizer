@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Georgia, serif" role="img"><title>Concept: light loses red as it goes deeper into water</title>
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb7d4"/><stop offset="0.5" stop-color="#1d6fa3"/><stop offset="1" stop-color="#0b2545"/></linearGradient></defs>
+<rect width="800" height="450" fill="#f7f4ee"/>
+<text x="40" y="44" font-size="22" fill="#1b1b1b">Why is the ocean blue if water is clear?</text>
+<text x="40" y="70" font-size="14" fill="#555">Concept sketch · illustrative depths, not measured spectra</text>
+<rect x="70" y="250" width="70" height="110" rx="6" fill="#e8f3f7" stroke="#8aa" />
+<text x="62" y="385" font-size="13" fill="#333">A glass: a few cm</text>
+<rect x="260" y="100" width="300" height="320" fill="url(#sea)"/>
+<line x1="410" y1="80" x2="410" y2="400" stroke="#fff" stroke-width="6" opacity="0.8"/>
+<g font-size="13" fill="#1b1b1b">
+<text x="580" y="128">Surface</text><text x="580" y="210">10 m</text><text x="580" y="320">100 m</text>
+</g>
+<g><rect x="660" y="115" width="30" height="16" fill="#d33"/><rect x="692" y="115" width="30" height="16" fill="#3a3"/><rect x="724" y="115" width="30" height="16" fill="#36c"/>
+<rect x="660" y="197" width="10" height="16" fill="#d33"/><rect x="692" y="197" width="26" height="16" fill="#3a3"/><rect x="724" y="197" width="30" height="16" fill="#36c"/>
+<rect x="692" y="307" width="8" height="16" fill="#3a3"/><rect x="724" y="307" width="28" height="16" fill="#36c"/></g>
+<text x="660" y="105" font-size="12" fill="#555">Red · Green · Blue left</text>
+<text x="40" y="430" font-size="14" fill="#333">Water removes red first. Deep water sends back mostly blue.</text>
+</svg>
