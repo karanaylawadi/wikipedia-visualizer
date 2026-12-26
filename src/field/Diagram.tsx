@@ -142,11 +142,11 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
             <circle cx="209" cy="102" r={n ? 32 : 15} fill={n ? "#438bd6" : "#bcbac1"} />
             <circle cx="352" cy="102" r={n ? 15 : 32} fill={n ? "#d87f5b" : "#438bd6"} />
             {!n && <ellipse cx="324" cy="102" rx="3.5" ry="6" fill="#050f29" />}
-            <g fill="#ffffff" fontSize="14" textAnchor="middle">
+            <g fill="#ffffff" fontSize="18" textAnchor="middle">
               <text x="65" y="158">Sun</text>
               <text x="209" y="158">{n ? "Earth" : "Moon"}</text>
               <text x="352" y="158">{n ? "Moon" : "Earth"}</text>
-              <text x="280" y="39" fontSize="13">{n ? "Earth’s shadow" : "Moon’s shadow"}</text>
+              <text x="280" y="39" fontSize="17">{n ? "Earth’s shadow" : "Moon’s shadow"}</text>
             </g>
           </>
         )}
