@@ -128,6 +128,28 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
             <circle cx="209" cy={n ? 102 : 41} r="15" fill="#bcbac1" />
           </>
         )}
+        {g.topic === "Lunar eclipse" && (
+          <>
+            {sun}
+            <path
+              d={n ? "M209 70L430 47V157L209 134Z" : "M209 87L430 49V155L209 117Z"}
+              fill="#304779"
+            />
+            <path
+              d={n ? "M209 70L430 84V120L209 134Z" : "M209 87L386 102L209 117Z"}
+              fill="#050f29"
+            />
+            <circle cx="209" cy="102" r={n ? 32 : 15} fill={n ? "#438bd6" : "#bcbac1"} />
+            <circle cx="352" cy="102" r={n ? 15 : 32} fill={n ? "#d87f5b" : "#438bd6"} />
+            {!n && <ellipse cx="324" cy="102" rx="3.5" ry="6" fill="#050f29" />}
+            <g fill="#ffffff" fontSize="18" textAnchor="middle">
+              <text x="65" y="158">Sun</text>
+              <text x="209" y="158">{n ? "Earth" : "Moon"}</text>
+              <text x="352" y="158">{n ? "Moon" : "Earth"}</text>
+              <text x="280" y="39" fontSize="17">{n ? "Earth’s shadow" : "Moon’s shadow"}</text>
+            </g>
+          </>
+        )}
         {g.topic === "Cloud" && (
           <>
             <circle cx="215" cy="24" r="15" fill="#ffb440" />

@@ -113,7 +113,7 @@ export function Landscape() {
   );
 }
 export function Print({ topic: t }: { topic: string }) {
-  const space = t === "Lunar phase" || t === "Solar eclipse";
+  const space = t === "Lunar phase" || t === "Solar eclipse" || t === "Lunar eclipse";
   return (
     <svg viewBox="0 0 320 164" aria-hidden="true">
       <rect
@@ -140,18 +140,31 @@ export function Print({ topic: t }: { topic: string }) {
               fill="white"
             />
           ))}
-          <circle
-            cx="160"
-            cy="82"
-            r="62"
-            fill={t === "Solar eclipse" ? "#ffab45" : "#fff3bf"}
-          />
-          <circle
-            cx={t === "Solar eclipse" ? 152 : 130}
-            cy={t === "Solar eclipse" ? 82 : 64}
-            r="57"
-            fill={t === "Solar eclipse" ? "#112451" : "#243977"}
-          />
+          {t === "Lunar eclipse" ? (
+            <>
+              <circle cx="91" cy="82" r="48" fill="#ffab45" />
+              <circle cx="91" cy="82" r="43" fill="#112451" />
+              <circle cx="230" cy="82" r="48" fill="#d87f5b" />
+              <circle cx="218" cy="62" r="13" fill="#ab5548" opacity=".55" />
+              <circle cx="248" cy="99" r="9" fill="#ab5548" opacity=".55" />
+              <circle cx="211" cy="105" r="5" fill="#ab5548" opacity=".55" />
+            </>
+          ) : (
+            <>
+              <circle
+                cx="160"
+                cy="82"
+                r="62"
+                fill={t === "Solar eclipse" ? "#ffab45" : "#fff3bf"}
+              />
+              <circle
+                cx={t === "Solar eclipse" ? 152 : 130}
+                cy={t === "Solar eclipse" ? 82 : 64}
+                r="57"
+                fill={t === "Solar eclipse" ? "#112451" : "#243977"}
+              />
+            </>
+          )}
         </>
       ) : (
         <circle

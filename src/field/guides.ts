@@ -42,7 +42,7 @@ export const guides = [
       "We see nearly the entire sunlit side.",
       "Half the disk is bright and the lit portion is shrinking.",
     ],
-    links: [4, 2],
+    links: [4, 2, 7],
   },
   {
     slug: "spring-tides-vs-neap-tides",
@@ -105,7 +105,7 @@ export const guides = [
       "The Moon’s shadow misses Earth. The offset is exaggerated here.",
       "With the three bodies lined up, the Moon casts a shadow on Earth.",
     ],
-    links: [1, 3],
+    links: [1, 3, 7],
   },
   {
     slug: "how-do-double-rainbows-form",
@@ -149,6 +149,27 @@ export const guides = [
       "More light is scattered back or sideways; less escapes from the base, which looks darker.",
     ],
     links: [0, 5],
+  },
+  {
+    slug: "solar-vs-lunar-eclipses",
+    topic: "Lunar eclipse",
+    category: "Space",
+    title: "How are solar and lunar eclipses different?",
+    answer:
+      "In a solar eclipse, the Moon blocks sunlight from reaching part of Earth. In a lunar eclipse, Earth blocks direct sunlight from reaching the Moon. The difference is which body sits in the middle.",
+    body: "Imagine a lamp and two balls in a straight line. Switch the order of the balls to change which one lies in shadow. A solar eclipse requires a new Moon; a lunar eclipse requires a full Moon. Most months the Moon passes above or below the alignment because its orbit is tilted.",
+    facts: [
+      "A lunar eclipse can be seen from places on Earth where the Moon is above the horizon.",
+      "During a total lunar eclipse, some sunlight filtered through Earth’s atmosphere illuminates the Moon with a reddish glow.",
+    ],
+    source: "https://science.nasa.gov/moon/eclipses/",
+    publisher: "NASA Science",
+    controls: ["Solar eclipse", "Lunar eclipse"],
+    notes: [
+      "The Moon is in the middle. Its narrow dark shadow reaches a small part of Earth.",
+      "Earth is in the middle. The Moon moves through Earth’s much wider shadow.",
+    ],
+    links: [4, 1, 0],
   },
 ];
 export type Guide = (typeof guides)[number];
