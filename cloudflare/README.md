@@ -20,4 +20,4 @@ No production DNS changes are authorized by this configuration.
 
 - Worker: `visualizer-v27-staging`; repository: `karanaylawadi/wikipedia-visualizer`; production branch of this isolated Worker: `feat/v27-cloudflare-workers`.
 - Build: `npm run cf:build`; deploy: `npm run cf:deploy:staging`; root: `/`; preview builds disabled. The initial dashboard default-branch build was canceled before deployment. No custom domains or production DNS changes.
-- The first V27 branch build is triggered by this documentation update. Treat the Worker URL as unverified until the build succeeds and all release gates above pass.
+- Dashboard branch settings were explicitly saved after the initial setup. The staging URL is `https://visualizer-v27-staging.karan-aylawadi.workers.dev`; treat it as unverified until the V27 branch build succeeds and all release gates above pass. The previous default-branch build was canceled; verify the next build commit before testing.
