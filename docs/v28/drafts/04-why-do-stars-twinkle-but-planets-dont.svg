@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Georgia, serif" role="img"><title>Concept: one ray from a point flickers, many rays from a disk average out</title>
+<rect width="800" height="450" fill="#0d1222"/>
+<text x="40" y="44" font-size="22" fill="#f3efe6">Why do stars twinkle but planets don't?</text>
+<text x="40" y="70" font-size="14" fill="#a9b0c0">Concept sketch · "Windy night" state</text>
+<circle cx="220" cy="110" r="3" fill="#fff"/><circle cx="560" cy="110" r="12" fill="#e9c58f"/>
+<g fill="#5a78c8" opacity="0.18"><ellipse cx="200" cy="210" rx="70" ry="22"/><ellipse cx="330" cy="240" rx="80" ry="20"/><ellipse cx="520" cy="215" rx="90" ry="24"/><ellipse cx="640" cy="250" rx="60" ry="18"/><ellipse cx="420" cy="270" rx="90" ry="20"/></g>
+<text x="40" y="235" font-size="13" fill="#a9b0c0">moving air</text>
+<path d="M220 113 L215 200 L228 260 L220 330" stroke="#fff" stroke-width="1.5" fill="none"/>
+<g stroke="#e9c58f" stroke-width="1" fill="none" opacity="0.8"><path d="M550 118 L545 200 L556 260 L560 330"/><path d="M560 122 L566 200 L552 260 L560 330"/><path d="M570 118 L560 205 L566 262 L560 330"/></g>
+<polyline points="120,380 140,360 160,395 180,355 200,390 220,365 240,398 260,358 280,385 300,370" stroke="#fff" fill="none" stroke-width="2"/>
+<polyline points="460,375 480,377 500,374 520,376 540,375 560,377 580,374 600,376 620,375 640,376" stroke="#e9c58f" fill="none" stroke-width="2"/>
+<g font-size="13" fill="#e8e4da"><text x="190" y="95">star: a point</text><text x="520" y="90">planet: a small disk</text><text x="120" y="420">star brightness jumps</text><text x="460" y="420">planet brightness steady</text></g>
+</svg>
