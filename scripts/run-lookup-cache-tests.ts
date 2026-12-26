@@ -19,7 +19,7 @@ async function main() {
   const previousFetch = globalThis.fetch;
   const previousError = console.error;
   const incrementalCache = {
-    async generateCacheKey(key: string) { keys.push(key); return key; },
+    async generateSimpleCacheKey(key: string) { keys.push(key); return key; },
     async get(key: string) { return entries.get(key) ?? null; },
     async set(key: string, value: Entry["value"]) { entries.set(key, { value, isStale: false }); },
   };
