@@ -949,6 +949,10 @@ summary {
     font-size: 14px;
   }
 
+  .nav-links a {
+    white-space: nowrap;
+  }
+
   .nav-wide {
     display: none;
   }
@@ -1009,7 +1013,15 @@ summary {
   }
 }
 
-/* Keep all navigation controls visible on narrow phones. */
+/* Keep single-line nav items at 375px and wrap gracefully below 360px. */
+@media (max-width: 385px) {
+  .site-nav { gap: 8px; }
+  .brand { font-size: 17.5px; gap: 5px; }
+  .brand svg { width: 24px; height: 24px; }
+  .nav-links { gap: 8px; font-size: 13.5px; }
+  .random { padding: 7px 10px; font-size: 12.5px; }
+}
+
 @media (max-width: 360px) {
   .site-nav { flex-wrap: wrap; gap: 6px; }
   .nav-links { width: 100%; justify-content: space-between; }
