@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>V26 mobile QA — preview only</title><style>body{font:15px system-ui;background:#e9edf2;color:#152132;margin:16px}main{display:flex;flex-wrap:wrap;gap:18px}section{background:white;padding:8px}iframe{display:block;box-sizing:content-box;border:1px solid #8f9ca9;height:650px}pre{white-space:pre-wrap;max-width:390px;font:12px monospace}button{padding:10px}</style></head><body><h1>V26 eclipse mobile QA</h1><p>Preview-only integration fixture. Frames render actual guide at different CSS viewport sizes. No production analytics or external API calls required.</p><button id="run">Run mobile checks</button><main><section><h2>320 px</h2><iframe id="w320" title="320 px guide" width="320" src="/guide/solar-vs-lunar-eclipses"></iframe><pre id="r320">Waiting</pre></section><section><h2>390 px</h2><iframe id="w390" title="390 px guide" width="390" src="/guide/solar-vs-lunar-eclipses"></iframe><pre id="r390">Waiting</pre></section></main><script>
+const pause = ms=>new Promise(r=>setTimeout(r,ms));
+async function run(w){
+ const f=document.getElementById('w'+w), out=document.getElementById('r'+w);
+ try{
+  const d=f.contentDocument, win=f.contentWindow, fig=d.querySelector('figure.diagram-card'), buttons=Array.from(fig.querySelectorAll('button')); 
+  if(buttons.length!==2)throw Error('Expected two controls');
+  const svg=fig.querySelector('svg'), cap=fig.querySelector('figcaption');
+  const report={viewport:win.innerWidth,docClientWidth:d.documentElement.clientWidth,scrollWidth:d.documentElement.scrollWidth,buttonSizes:buttons.map(b=>({text:b.textContent,width:Math.round(b.getBoundingClientRect().width),height:Math.round(b.getBoundingClientRect().height)})),states:[]};
+  const snap=()=>({pressed:buttons.map(b=>b.getAttribute('aria-pressed')),caption:cap.textContent,label:svg.getAttribute('aria-label'),svgLabels:[...svg.querySelectorAll('text')].map(t=>({text:t.textContent,displayHeight:Math.round(t.getBoundingClientRect().height)}))});
+  buttons[0].click(); await pause(300);report.states.push(snap());
+  buttons[1].click(); await pause(300);report.states.push(snap());
+  buttons[0].click(); await pause(300);report.states.push(snap());
+  report.pass=report.viewport===w && report.scrollWidth<=report.docClientWidth && report.buttonSizes.every(b=>b.height>=44&&b.width>=44) && report.states[0].pressed.join(',')==='true,false' && report.states[1].pressed.join(',')==='false,true' && report.states[2].pressed.join(',')==='true,false' && report.states[0].label!==report.states[1].label && report.states[0].label===report.states[2].label && report.states[0].caption!==report.states[1].caption && report.states[0].caption===report.states[2].caption;
+  fig.scrollIntoView({block:'start'});out.textContent=JSON.stringify(report,null,2);
+ }catch(e){out.textContent='FAIL: '+e.message}
+}
+document.getElementById('run').addEventListener('click',()=>Promise.all([run(320),run(390)]));
+</script></body></html>
