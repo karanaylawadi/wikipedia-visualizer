@@ -15,3 +15,9 @@
 5. Rollback: restore the previous DNS records/proxy state from the inventory and validate the existing Vercel production deployment. Do not delete the staging Worker or Vercel project while diagnosing.
 
 No production DNS changes are authorized by this configuration.
+
+## Cloudflare Builds setup (2026-12-26)
+
+- Worker: `visualizer-v27-staging`; repository: `karanaylawadi/wikipedia-visualizer`; production branch of this isolated Worker: `feat/v27-cloudflare-workers`.
+- Build: `npm run cf:build`; deploy: `npm run cf:deploy:staging`; root: `/`; preview builds disabled. The initial dashboard default-branch build was canceled before deployment. No custom domains or production DNS changes.
+- The first V27 branch build is triggered by this documentation update. Treat the Worker URL as unverified until the build succeeds and all release gates above pass.
