@@ -1008,3 +1008,10 @@ summary {
     padding: 8px 12px;
   }
 }
+
+/* Keep all navigation controls visible on narrow phones. */
+@media (max-width: 360px) {
+  .site-nav { flex-wrap: wrap; gap: 6px; }
+  .nav-links { width: 100%; justify-content: space-between; }
+  .nav-links a, .random { min-height: 44px; display: inline-flex; align-items: center; }
+}
