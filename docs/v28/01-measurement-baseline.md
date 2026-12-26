@@ -2,6 +2,8 @@
 
 ## Access check
 
+> **Update, 26 Dec 2026 (later the same day):** Karan added the service account as a Restricted user on `https://www.visualizer.wiki/`. Search Console now works for that property. See [07-search-console-baseline.md](07-search-console-baseline.md) for queries, pages, CTR, positions and index status. The table below records the first attempt.
+
 The local read-only service-account key (kept outside the repo, never committed) was used for both APIs.
 
 | Source | Result |
@@ -11,9 +13,9 @@ The local read-only service-account key (kept outside the repo, never committed)
 | Search Console `sites.list` | Returns HTTP 200 with **no properties**. The service account has not been added to any Search Console property. |
 | Search Console `searchAnalytics.query` | **HTTP 403** for `sc-domain:visualizer.wiki`, `https://www.visualizer.wiki/` and `https://visualizer.wiki/`: "User does not have sufficient permission for site '…'. See also: https://support.google.com/webmasters/answer/2451999." |
 
-**Fix (owner action, about 2 minutes):** in Search Console, open the `visualizer.wiki` domain property → Settings → Users and permissions → Add user → paste the service account's `client_email` → permission **Restricted** (read-only). No code change is needed; the same query script will then return clicks, impressions, CTR and position by query and page.
+**Fix (owner action, about 2 minutes):** in Search Console, open the `https://www.visualizer.wiki/` property → Settings → Users and permissions → Add user → paste the service account's `client_email` → permission **Restricted** (read-only). No code change is needed; the same query script will then return clicks, impressions, CTR and position by query and page.
 
-Until then, query-level keyword, impression, CTR and ranking analysis is **unknown**. The owner's 20 Dec comment on #7 says a private 28-day Search Console baseline exists outside the repo; it was not available to this review.
+Until then, query-level keyword, impression, CTR and ranking analysis was **unknown** (now resolved, see 07). The owner's 20 Dec comment on #7 says a private 28-day Search Console baseline exists outside the repo; it was not available to this review.
 
 ## GA4: all channels
 

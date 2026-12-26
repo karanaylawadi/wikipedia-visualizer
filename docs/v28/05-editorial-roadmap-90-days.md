@@ -6,29 +6,32 @@ Targets from #16 (20–30 guides by day 30, 50–80 by day 90) are kept as ceili
 
 ## Weeks 1–2 (29 Dec – 11 Jan): measure and fix the base
 
-- Owner: add the service account to Search Console (Restricted). Define GA4 internal traffic.
-- Pull the first real Search Console baseline (28 days, prior 28 days, queries, pages, country, device). Re-rank the keyword list.
+- Done 26 Dec: service account added to Search Console; first baseline pulled ([07](07-search-console-baseline.md)) and the keyword list re-ranked.
+- Owner: resubmit `sitemap.xml` and request indexing for the four unindexed guides (seasons, spring vs neap tides, solar eclipse every month, solar vs lunar eclipses) and `/privacy`. A Restricted user cannot do this.
+- Owner: define GA4 internal traffic.
+- Refresh clouds-white first (grey-cloud FAQ), since it is the only guide already on page 4–5.
 - Small code PR (separate from this one): `og:image` per guide, `datePublished`/`dateModified`, sitemap `lastmod`, home page guide links, slug-based related links. See audit items 3–7.
 - Review the five drafts in this PR. Fix any **[check]** item.
 
 ## Weeks 3–4 (12 – 25 Jan): batch 1, four drafts
 
 - Build visuals and publish drafts 1–4 (ocean blue, blood moon, moon illusion, stars twinkle) after review.
-- Refresh two existing guides with FAQ answers for real variants: sky-blue [3, 5] and moon-phases [30].
+- Refresh two existing guides with FAQ answers for real variants: double rainbows [7, 8] and sky-blue [3, 5].
+- Recheck index status of all guides; any still not indexed after the resubmission get looked at for thin content first.
 - Request indexing for the new URLs in Search Console.
 - Live total: 12 guides.
 
 ## Weeks 5–6 (26 Jan – 8 Feb): batch 2, daylight and Moon geometry
 
 - Publish draft 5 (day length) plus solstice vs equinox [42] and daytime Moon [27].
-- Refresh seasons [40] and double rainbows [7, 8].
+- Refresh seasons [40] and moon-phases [30].
 - Live total: 15 guides.
 
 ## Weeks 7–8 (9 – 22 Feb): first data review
 
 - Check impressions and position per new URL. Note which clusters show impressions at all.
 - For any page at position 5–20 with impressions: test a clearer title or a better first answer, one change at a time.
-- Publish umbra vs penumbra [21–23] and annular vs total [24]. Refresh clouds [9].
+- Publish umbra vs penumbra [21–23] and annular vs total [24]. Re-measure clouds-white after its refresh.
 - Live total: 17 guides.
 
 ## Weeks 9–10 (23 Feb – 8 Mar): expand the winners

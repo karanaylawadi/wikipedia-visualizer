@@ -39,7 +39,7 @@ After removing navigation and footer, each guide carries roughly 120–200 words
 
 | # | Finding | Impact | Effort | Recommendation |
 | --- | --- | --- | --- | --- |
-| 1 | Search Console data not reachable by the service account | Blocks every query-level decision | Owner, minutes | Add the service account as a Restricted user (see 01). |
+| 1 | ~~Search Console data not reachable~~ Resolved 26 Dec; see 07. New finding: **4 of 8 guides are not indexed** (3 unknown to Google, 1 discovered but not indexed) and Google last read the sitemap on 20 Dec | Unindexed guides cannot rank | Owner, minutes | Resubmit `sitemap.xml` and request indexing for the four guides and `/privacy` in Search Console. |
 | 2 | Guides answer one question in ~150 words with one source | Limits ranking for variants and is the main AdSense "low value content" risk | Medium per guide | Add a "Common mistakes" section, a "Try it" step, a second independent source and an FAQ answering 2–3 real autocomplete variants. Keep paragraphs 2–4 sentences. Target 500–800 useful words, not padding. |
 | 3 | No `og:image`, `twitter:image` or `image` in Article JSON-LD | Poor link previews; images are needed for Discover eligibility | Low | Generate a static 1200×630 cover per guide from `Art.tsx` (Next.js `opengraph-image`). Add `max-image-preview:large` robots meta. |
 | 4 | Article JSON-LD has no `datePublished`, `dateModified` or `image` | Weaker freshness and rich-result signals | Low | Add `published` and `reviewed` dates to each guide entry and emit them in JSON-LD and on the page ("Reviewed 26 Dec 2026"). |

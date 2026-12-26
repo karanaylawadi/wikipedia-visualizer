@@ -14,6 +14,16 @@
 
 Why long-tail variants of hard queries can still win: the head term ("why is the sky blue") is owned by NASA and NOAA, but variants that carry a misconception ("…if space is black", "…but a glass of water is clear") are often answered poorly and match what a visual does best, which is to show the two situations side by side.
 
+## Search Console update (26 Dec 2026)
+
+Search Console access now works (see [07](07-search-console-baseline.md)). Its findings change the list as follows:
+
+- Row 9 (clouds grey) is now the **first** refresh. The clouds guide ranks at positions 33–69 for 13 white and grey variants, the best of any guide.
+- Rows 7–8 (rainbows) stay P1, and the FAQ should also answer "what causes a double rainbow" and "how is a double rainbow formed", which already show impressions at positions 52–80.
+- Rows 3 and 5 (sky-blue variants) stay P1 as low-effort FAQ edits, but the head term "why is the sky blue" sits at positions 85–100 and gets no further effort.
+- Row 25 (Moon illusion) is confirmed: "why does the moon change sizes" currently lands on the phases guide at position 67.
+- No query is at positions 5–20 yet, so there are no CTR quick wins.
+
 ## The list
 
 | # | Keyword (autocomplete phrasing) | Intent | Competition | Rel. | Effort | Priority | Target page |
@@ -24,9 +34,9 @@ Why long-tail variants of hard queries can still win: the head term ("why is the
 | 4 | why is the sky blue reflection of ocean | Misconception | Medium E | 3 | S | P2 | Sky-blue FAQ, link to draft 1 |
 | 5 | why is the sunset red | Explain | High E | 3 | S | **P1** | Refresh sky-blue (title/FAQ test) |
 | 6 | why is the sunset on mars blue | Explain | Medium E | 2 | M | P2 | New |
-| 7 | why are rainbows curved | Explain | Medium E | 3 | S | **P1** | Refresh double-rainbows |
+| 7 | why are rainbows curved | Explain | Medium E · GSC: double-rainbow variants at pos 52–87 | 3 | S | **P1** | Refresh double-rainbows |
 | 8 | why are rainbows circles | Explain | Medium E | 3 | — | **P1** | Double-rainbows FAQ |
-| 9 | why do clouds turn grey | Explain | Medium E | 3 | S | **P1** | Refresh clouds-white |
+| 9 | why do clouds turn grey | Explain | Medium E · **GSC: pos 41–61 on 4 grey variants** | 3 | S | **P1, first** | Refresh clouds-white |
 | 10 | why do clouds have flat bottoms | Explain | Medium E | 3 | M | P2 | New |
 | 11 | why do clouds float | Explain | Medium E | 3 | M | P2 | New |
 | 12 | why is snow white but ice is clear | Misconception | Medium E | 3 | M | P2 | New (pairs with clouds-white) |
@@ -42,7 +52,7 @@ Why long-tail variants of hard queries can still win: the head term ("why is the
 | 22 | umbra vs penumbra vs antumbra | Compare | Medium E | 3 | — | **P1** | Same page as #21 |
 | 23 | penumbral lunar eclipse meaning | Event | Medium E | 3 | M | P2 | Section in #21 page **[check upcoming date before using it]** |
 | 24 | annular vs total solar eclipse | Compare | High E | 3 | M | **P1** | New |
-| 25 | why does the moon look bigger on the horizon | Misconception | High S (NASA, Scientific American, National Geographic) | 3 | M | **P1** | New: draft 3 |
+| 25 | why does the moon look bigger on the horizon | Misconception | High S (NASA, Scientific American, National Geographic) · GSC: "why does the moon change sizes" pos 67 on phases guide | 3 | M | **P1** | New: draft 3 |
 | 26 | why is the moon orange tonight | Explain | Medium E | 3 | — | P2 | Draft 3 FAQ |
 | 27 | why do we see the moon during the day | Misconception | Medium E | 3 | M | **P1** | New (listed in V21 plan) |
 | 28 | why is the moon upside down in the southern hemisphere | Explain | Medium E | 3 | M | **P1** | New |
