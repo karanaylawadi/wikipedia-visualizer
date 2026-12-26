@@ -1,0 +1,125 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "what-causes-tides",
+  "topic": "Tide causes",
+  "wikipediaTitle": "Tide",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes tides?",
+  "seoTitle": "What Causes Tides? Why Most Coasts Get Two High Tides a Day",
+  "metaDescription": "The Moon's gravity pulls Earth's oceans into two bulges, one facing the Moon and one opposite. Earth turns through both, so most coasts get two high tides.",
+  "primaryQuery": "what causes tides",
+  "relatedQueries": [
+    "what causes tides simple explanation",
+    "how many high tides in a day",
+    "why are there two high tides a day",
+    "why are tides 50 minutes later each day"
+  ],
+  "answer": "Tides are caused mainly by the Moon's gravity. It pulls Earth's oceans into two bulges, one facing the Moon and one on the far side. As Earth turns through both bulges, most coasts get two high tides and two low tides a day.",
+  "body": [
+    "The bulge on the near side is easy to picture: the Moon pulls the water toward it. The ocean also bulges on the side facing away from the Moon. Spinning Earth carries each beach through both bulges and the low water between them.",
+    "The Moon orbits in the same direction that Earth spins. Earth needs an extra 50 minutes to catch up with it, so a full tidal cycle takes 24 hours 50 minutes. That is why high tide arrives about 50 minutes later each day.",
+    "The Sun also raises tides, though smaller ones. Land, coastline shape and water depth decide what happens at a particular beach. Some places get only one high tide a day, and many get two highs of different heights."
+  ],
+  "facts": [
+    {
+      "headline": "A small Moon, a big job",
+      "text": "The Moon has only about one hundredth of Earth's mass, yet it drives most of the rise and fall of the sea.",
+      "source": 1
+    },
+    {
+      "headline": "The 24 h 50 min day",
+      "text": "A tidal day lasts 24 hours 50 minutes, the time a spot on Earth takes to return to the same position under the Moon.",
+      "source": 0
+    },
+    {
+      "headline": "One tide a day",
+      "text": "Where a coast has just one high and one low tide a day, oceanographers call it a diurnal tide.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many high tides are there in a day?",
+      "a": "Most coasts get two high tides and two low tides every 24 hours 50 minutes. A few get one of each.",
+      "source": 2
+    },
+    {
+      "q": "Why is there a high tide on the side away from the Moon?",
+      "a": "The Moon's tidal force stretches Earth's water into two bulges, one facing the Moon and one opposite it.",
+      "source": 1
+    },
+    {
+      "q": "Does the Sun cause tides?",
+      "a": "Yes, but its tides are smaller than the Moon's. When the two line up you get spring tides.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"High tide only happens on the side facing the Moon.\" There is a second bulge on the far side of Earth.",
+  "visual": {
+    "type": "slider",
+    "description": "Top-down Earth with an exaggerated oval water layer, long axis pointing at the Moon. A marker on a coastline rotates with Earth. A side tide-gauge graph traces the water level as the marker passes through the two bulges.",
+    "controls": [
+      "6 h",
+      "12 h 25 min",
+      "18 h",
+      "24 h 50 min"
+    ],
+    "notes": [
+      "A quarter turn later the coast sits between the bulges: low tide.",
+      "About 12 hours 25 minutes later the coast reaches the far bulge: a second high tide.",
+      "Another low tide as the coast passes between the bulges again.",
+      "After 24 hours 50 minutes the coast is back under the Moon."
+    ],
+    "altText": "Diagram of Earth rotating through two tidal bulges, with a graph of water level at one coast."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/tidefrequency.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How frequent are tides?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "two highs and two lows each lunar day",
+        "lunar day 24 h 50 min",
+        "Moon orbits in same direction; extra 50 minutes; tides 50 minutes later"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides",
+      "publisher": "NOAA NESDIS",
+      "title": "What Causes Tides?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "tides caused by the Moon",
+        "bulges on near and far sides",
+        "Sun causes smaller tides",
+        "Moon about 1/100 of Earth's mass",
+        "land gets in the way"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/high-tide.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How many high tides are there per day?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "most coasts two highs and two lows",
+        "diurnal tide definition",
+        "mixed tide definition"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides",
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "why-is-the-ocean-salty",
+      "supermoon-vs-full-moon"
+    ]
+  }
+}

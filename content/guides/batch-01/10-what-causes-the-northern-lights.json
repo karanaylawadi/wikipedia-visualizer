@@ -1,0 +1,107 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "what-causes-the-northern-lights",
+  "topic": "Aurora",
+  "wikipediaTitle": "Aurora",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "What causes the northern lights?",
+  "seoTitle": "What Causes the Northern Lights? Aurora Colours Explained",
+  "metaDescription": "Charged particles guided by Earth's magnetic field hit oxygen and nitrogen high in the air. Oxygen glows green and red; nitrogen glows blue and pink.",
+  "primaryQuery": "what causes the northern lights",
+  "relatedQueries": [
+    "aurora why it happens",
+    "why aurora happens only in polar region",
+    "what causes aurora colors",
+    "aurora borealis vs aurora australis"
+  ],
+  "answer": "The northern lights appear when energetic particles, driven by the solar wind and guided by Earth's magnetic field, crash into oxygen and nitrogen high in the atmosphere. The gas glows as it releases that energy.",
+  "body": [
+    "The Sun sends out a constant flow of charged particles called the solar wind. Energy from it builds up in Earth's magnetic field. When that energy is released, electrons race down the magnetic field lines toward the north and south magnetic poles.",
+    "That is why auroras form in ovals centred on the magnetic poles. In big geomagnetic storms the oval spreads toward the equator, and people far from the Arctic get a show.",
+    "The colour depends on which gas is hit and how high. Oxygen gives the common green and, higher up, red. Nitrogen gives blue and, lower down, pink."
+  ],
+  "facts": [
+    {
+      "headline": "Northern dawn",
+      "text": "Aurora is Latin for dawn, so aurora borealis means northern dawn. The southern lights are the aurora australis.",
+      "source": 0
+    },
+    {
+      "headline": "Red sits highest",
+      "text": "Red aurora from oxygen appears only high up, above about 300 kilometres according to NOAA's Space Weather Prediction Center.",
+      "source": 1
+    },
+    {
+      "headline": "Not just Earth",
+      "text": "Auroras have also been seen on Jupiter, Saturn and Mars.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do auroras happen near the poles?",
+      "a": "Electrons follow Earth's magnetic field lines toward the magnetic poles, so the glow forms in rings around them.",
+      "source": 1
+    },
+    {
+      "q": "What makes the aurora green?",
+      "a": "Oxygen atoms struck by incoming particles, roughly 100 to 200 kilometres up, give off green light.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The northern lights are sunlight reflecting off polar ice.\" The light is emitted by gas in the upper atmosphere.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Side view of Earth with magnetic field lines looping from pole to pole. Particles stream from the left (Sun), slide down the lines near the poles and light up a band of the upper atmosphere. A second view shows an altitude column coloured red at top, green in the middle and pink at the bottom.",
+    "controls": [
+      "Quiet night",
+      "Geomagnetic storm",
+      "Colours by height"
+    ],
+    "notes": [
+      "On a quiet night the aurora stays in an oval close to the magnetic poles.",
+      "In a strong storm the oval expands toward the equator.",
+      "Red from oxygen high up, green from oxygen lower down, blue and pink from nitrogen."
+    ],
+    "altText": "Diagram of charged particles following Earth's magnetic field into the polar atmosphere, with aurora colours by altitude."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/sun/auroras/",
+      "publisher": "NASA Science",
+      "title": "Auroras",
+      "accessed": "2026-12-26",
+      "supports": [
+        "solar wind energy builds in magnetic shield and rains down",
+        "colours: green/red oxygen, blue/pink nitrogen, with heights",
+        "borealis/australis names; Latin dawn",
+        "auroras on Saturn, Jupiter, Mars"
+      ]
+    },
+    {
+      "url": "https://swpc-drupal.woc.noaa.gov/content/aurora-tutorial",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Aurora Tutorial",
+      "accessed": "2026-12-26",
+      "supports": [
+        "electrons follow field lines to magnetic poles",
+        "oval centred on magnetic pole",
+        "oval moves to lower latitudes at high Kp",
+        "red aurora above 300 km"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-is-mars-red",
+      "what-color-is-the-sun"
+    ]
+  },
+  "reviewNote": "NASA gives green at about 100-200 km; NOAA SWPC gives 120-400 km. The FAQ uses the NASA range and names it. The NOAA tutorial was read via its swpc-drupal mirror because spaceweather.gov did not load; swap to the canonical swpc.noaa.gov URL if it loads at review time."
+}

@@ -1,0 +1,105 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-do-we-have-leap-years",
+  "topic": "Leap year",
+  "wikipediaTitle": "Leap year",
+  "category": "Time",
+  "cluster": "D. Earth's tilt, seasons and daylight",
+  "title": "Why do we have leap years?",
+  "seoTitle": "Why Do We Have Leap Years? The 365.2422-Day Problem",
+  "metaDescription": "A year of seasons lasts about 365.2422 days. Leap days keep the calendar in step, and skipping three century leap years every 400 years fixes the rest.",
+  "primaryQuery": "why do we have leap years",
+  "relatedQueries": [
+    "leap year why does it happen",
+    "why is 1900 not a leap year",
+    "leap year rule 100 400",
+    "what if we didn't have leap years"
+  ],
+  "answer": "A full cycle of the seasons takes about 365.2422 days, not 365. Adding a leap day every four years keeps the calendar in step with the seasons. Century years are leap years only if they divide evenly by 400.",
+  "body": [
+    "A 365-day calendar falls about a quarter of a day behind the seasons every year. Over a century that adds up to about 24 days. Without leap years, the calendar would slowly drift through the seasons.",
+    "Julius Caesar's calendar, introduced in 46 BC, added a day every four years. That overcorrects slightly, because the true extra is a little less than a quarter day.",
+    "The Gregorian calendar we use today fixes this. Years divisible by 4 are leap years, except century years, which must also divide by 400. That is why 1900 was not a leap year but 2000 was."
+  ],
+  "facts": [
+    {
+      "headline": "1900 missed out",
+      "text": "1700, 1800 and 1900 were not leap years, and 2100 won't be either. 1600 and 2000 were.",
+      "source": 0
+    },
+    {
+      "headline": "24 days a century",
+      "text": "Without leap years, the calendar would drift away from the seasons by about 24 days every hundred years.",
+      "source": 0
+    },
+    {
+      "headline": "Dates to 46 BC",
+      "text": "The four-year leap day goes back to the Julian calendar, introduced by Julius Caesar in 46 BC.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is 1900 not a leap year?",
+      "a": "Century years must be divisible by 400 to be leap years. 1900 is not, so it was a common year.",
+      "source": 0
+    },
+    {
+      "q": "When is the next leap day?",
+      "a": "29 February 2028.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A leap year is every four years, no exceptions.\" Three century years in every four hundred are skipped.",
+  "visual": {
+    "type": "slider",
+    "description": "A calendar ring marking the spring equinox date. A year slider runs from 0 to 400. With 'No leap years' the marker drifts about a day every four years; with 'Julian' it creeps the other way slowly; with 'Gregorian' it stays near the same date.",
+    "controls": [
+      "No leap years",
+      "Julian rule",
+      "Gregorian rule"
+    ],
+    "notes": [
+      "A 365-day year loses about a quarter day a year: 24 days a century.",
+      "A leap day every four years overshoots a little.",
+      "Skipping three century leap days every 400 years keeps the seasons in place."
+    ],
+    "altText": "Diagram of the calendar drifting against the seasons under no leap years, the Julian rule and the Gregorian rule."
+  },
+  "sources": [
+    {
+      "url": "https://aa.usno.navy.mil/faq/leap_years",
+      "publisher": "U.S. Naval Observatory",
+      "title": "Leap Years",
+      "accessed": "2026-12-26",
+      "supports": [
+        "tropical year about 365.2422 days",
+        "Gregorian rule",
+        "Julian calendar by Julius Caesar in 46 BC",
+        "1700/1800/1900/2100 not leap; 1600/2000/2400 leap",
+        "24 days drift per century"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/leap-year/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Leap Year?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "leap day keeps calendar aligned with Earth's orbit"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "solstice-vs-equinox",
+      "why-do-we-have-time-zones"
+    ]
+  },
+  "reviewNote": "The next-leap-day FAQ (2028) follows directly from the USNO rule. The NASA Space Place page was found in search but not reopened in this pass."
+}

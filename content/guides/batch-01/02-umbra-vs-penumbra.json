@@ -1,0 +1,120 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "umbra-vs-penumbra",
+  "topic": "Umbra and penumbra",
+  "wikipediaTitle": "Umbra, penumbra and antumbra",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Umbra vs. penumbra: what's the difference?",
+  "seoTitle": "Umbra vs Penumbra vs Antumbra: Eclipse Shadows Explained",
+  "metaDescription": "The umbra is the dark core of a shadow, the penumbra its pale edge and the antumbra the zone beyond the umbra's tip. Each one decides the eclipse you see.",
+  "primaryQuery": "umbra vs penumbra",
+  "relatedQueries": [
+    "umbra vs penumbra vs antumbra",
+    "umbra and penumbra lunar eclipse",
+    "penumbral lunar eclipse meaning",
+    "what is the antumbra"
+  ],
+  "answer": "The umbra is the dark centre of a shadow, where the light source is completely hidden. The penumbra is the paler outer part, where it is only partly hidden. The antumbra lies beyond the tip of the umbra.",
+  "body": [
+    "The Sun is a wide disc, not a point, so the Moon and Earth cast shadows with two layers. Stand in the Moon's umbra and you see a total solar eclipse. Stand in its penumbra and part of the Sun still shows.",
+    "The Moon's umbra narrows as it stretches away. When it reaches Earth it covers only a small patch, which is why a path of totality is narrow. When the Moon is too far away for the umbra to reach us, the region beyond its tip is the antumbra. From there the Moon looks smaller than the Sun and you see a ring.",
+    "Lunar eclipses use Earth's shadow instead. If the Moon passes only through Earth's penumbra, it dims so slightly that many people miss it."
+  ],
+  "facts": [
+    {
+      "headline": "The eclipse you might miss",
+      "text": "During a penumbral lunar eclipse the Moon dims so little that, as NASA puts it, you might miss it if you don't know it is happening.",
+      "source": 1
+    },
+    {
+      "headline": "Next penumbral eclipse",
+      "text": "On 17 August 2027, attentive observers in the Americas may notice a slight darkening on one side of the Moon during a penumbral lunar eclipse.",
+      "source": 1
+    },
+    {
+      "headline": "Two shadows, one eclipse",
+      "text": "A hybrid solar eclipse looks annular from some places and total from others, because both the umbra and antumbra touch Earth along its path.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which part of the shadow gives a total solar eclipse?",
+      "a": "The umbra. Inside it, the Moon completely hides the Sun.",
+      "source": 0
+    },
+    {
+      "q": "What is a penumbral lunar eclipse?",
+      "a": "The Moon passes through Earth's faint outer shadow only. It dims slightly but does not go dark or red.",
+      "source": 1
+    },
+    {
+      "q": "What is the antumbra?",
+      "a": "The part of the Moon's shadow that extends beyond the umbra. People inside it see an annular eclipse.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A penumbral eclipse is a small total eclipse.\" No part of the Moon enters the dark umbra, so it never goes red.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Sun at left, Moon in the middle, Earth at right. Two cone outlines leave the Moon: a dark converging umbra cone and a pale widening penumbra. Beyond the umbra tip, a third diverging cone marks the antumbra. A small observer figure moves between zones; an inset shows what the Sun looks like from there.",
+    "controls": [
+      "Umbra",
+      "Penumbra",
+      "Antumbra"
+    ],
+    "notes": [
+      "Inside the umbra the Sun is fully hidden: a total eclipse.",
+      "In the penumbra part of the Sun still shows: a partial eclipse.",
+      "Beyond the umbra's tip the Moon looks smaller than the Sun: an annular eclipse."
+    ],
+    "altText": "Diagram of the Moon's umbra, penumbra and antumbra and the eclipse seen from each."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/eclipses/geometry/",
+      "publisher": "NASA Science",
+      "title": "Why Do Eclipses Happen?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "umbra and penumbra defined",
+        "umbra narrows so it covers a small area on Earth",
+        "antumbra extends from end of umbra; annular seen there"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/moon/eclipses/",
+      "publisher": "NASA Science",
+      "title": "Eclipses and the Moon",
+      "accessed": "2026-12-26",
+      "supports": [
+        "total, partial and penumbral lunar eclipses",
+        "penumbral dimming hard to notice",
+        "17 August 2027 penumbral eclipse visible in the Americas"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEhelp/SEglossary.html",
+      "publisher": "NASA Goddard",
+      "title": "Glossary of Solar Eclipse Terms",
+      "accessed": "2026-12-26",
+      "supports": [
+        "definitions of umbra, penumbra, antumbra",
+        "hybrid eclipse: umbra and antumbra both traverse Earth"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "solar-vs-lunar-eclipses",
+      "why-not-a-solar-eclipse-every-month"
+    ],
+    "batch": [
+      "annular-vs-total-solar-eclipse",
+      "what-color-is-the-sun"
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-do-we-have-time-zones",
+  "topic": "Time zone",
+  "wikipediaTitle": "Time zone",
+  "category": "Time",
+  "cluster": "H. Maps and time (new)",
+  "title": "Why do we have time zones?",
+  "seoTitle": "Why Do We Have Time Zones? Railways, Noon and Greenwich",
+  "metaDescription": "Every town once set clocks by its own noon. Railways needed one timetable, so in 1883 North American lines adopted standard zones; Greenwich followed in 1884.",
+  "primaryQuery": "why do we have time zones",
+  "relatedQueries": [
+    "who invented time zones",
+    "why are there 24 time zones",
+    "day of two noons",
+    "why is greenwich the prime meridian"
+  ],
+  "answer": "Time zones let places that are near each other share one clock time while still keeping noon roughly when the Sun is highest. They were adopted because railways could not run timetables when every town kept its own local time.",
+  "body": [
+    "Earth turns 360 degrees in 24 hours, or 15 degrees an hour, so the Sun reaches its highest point at different moments in different towns. Before standard time, each place set its own clocks, and railway companies ran trains on their own times.",
+    "On 18 November 1883, North American railways reset their clocks to five zones. Clocks that had already passed noon were turned back, so many towns had two noons that day.",
+    "A year later, the 1884 International Meridian Conference in Washington, D.C., chose Greenwich as the world's prime meridian and recommended a global system based on Greenwich Mean Time. Zones around the world are still counted as hours ahead of or behind it."
+  ],
+  "facts": [
+    {
+      "headline": "The day of two noons",
+      "text": "When North American railways switched to standard time on 18 November 1883, clocks past noon were reset, so noon came twice.",
+      "source": 0
+    },
+    {
+      "headline": "Five original zones",
+      "text": "The 1883 railway system used five zones: Intercolonial, Eastern, Central, Mountain and Pacific.",
+      "source": 0
+    },
+    {
+      "headline": "Two-thirds of ships",
+      "text": "Greenwich won partly because nearly two-thirds of the world's ships already used charts based on its meridian.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When did time zones become law in the United States?",
+      "a": "The Standard Time Act of 19 March 1918 made them federal law. It also created Daylight Saving Time.",
+      "source": 0
+    },
+    {
+      "q": "Why is the prime meridian at Greenwich?",
+      "a": "Delegates in 1884 picked it because most shipping charts already used it, so it caused the least disruption.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Time zones follow straight lines of longitude.\" Zone boundaries bend around countries and regions for political and practical reasons.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "A strip map of a rail line crossing several towns, each with a clock. In 'Local time' every clock shows a different minute; in 'Standard time' towns within a band share one time. A small globe inset shows 15° slices for each hour.",
+    "controls": [
+      "Local solar time",
+      "Standard time zones"
+    ],
+    "notes": [
+      "Each town set its clock by its own noon, so times differed by minutes.",
+      "Towns in one zone share a clock, and zones step by about an hour."
+    ],
+    "altText": "Diagram comparing local solar time in each town with standard time zones along a railway."
+  },
+  "sources": [
+    {
+      "url": "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons",
+      "publisher": "Library of Congress",
+      "title": "The Day of Two Noons",
+      "accessed": "2026-12-26",
+      "supports": [
+        "railroads ran on their own clock times",
+        "18 Nov 1883 station clocks reset",
+        "five zones: Intercolonial, Eastern, Central, Mountain, Pacific",
+        "clocks past noon reset; two noons",
+        "Standard Time Act 19 Mar 1918, also DST"
+      ]
+    },
+    {
+      "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+      "publisher": "Royal Museums Greenwich",
+      "title": "What is the Prime Meridian, and why is it in Greenwich?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "1884 International Meridian Conference in Washington DC",
+        "Greenwich chosen; two-thirds of ships used Greenwich charts",
+        "recommended global time zones based on GMT"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "why-do-we-have-leap-years",
+      "solstice-vs-equinox"
+    ]
+  },
+  "reviewNote": "The 15-degrees-an-hour figure is arithmetic (360/24). The Library of Congress page says 'railroads'; 'North American' follows from the Intercolonial (Canadian Maritimes) zone and is worth a second source. The bent-boundary line in the common mistake is general knowledge."
+}

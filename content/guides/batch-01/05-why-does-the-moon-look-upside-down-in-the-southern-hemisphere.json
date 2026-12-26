@@ -1,0 +1,107 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+  "topic": "Upside-down Moon",
+  "wikipediaTitle": "Moon",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Why does the Moon look upside down in the Southern Hemisphere?",
+  "seoTitle": "Why Is the Moon Upside Down in the Southern Hemisphere?",
+  "metaDescription": "The Moon hasn't flipped; you have. People south of the equator stand at a different angle to the sky, so the Moon's face and its phases appear rotated.",
+  "primaryQuery": "why is the moon upside down in the southern hemisphere",
+  "relatedQueries": [
+    "moon in australia vs usa",
+    "does the moon look different in the southern hemisphere",
+    "why is the crescent moon sideways",
+    "are moon phases the same everywhere"
+  ],
+  "answer": "The Moon has not flipped. You have. People in the Southern Hemisphere stand at a different angle to the sky from people in the north, so the Moon's face and its lit side appear rotated, and fully upside down between the two poles.",
+  "body": [
+    "Imagine two people looking at the same picture on a wall, one standing up and one hanging upside down. They see the same picture rotated. Observers on opposite sides of the equator are in a similar position when they look at the Moon.",
+    "The rotation grows with distance. The Moon's apparent tilt shifts by about one degree for each degree of latitude you travel, and it turns a full 180 degrees only between the North and South Poles. Near the equator a crescent can lie on its side like a boat.",
+    "Everyone on Earth sees the same phase on the same night. In the south, though, the bright side grows from the opposite edge."
+  ],
+  "facts": [
+    {
+      "headline": "A boat in the sky",
+      "text": "Near the equator the Moon rises almost straight up, and a crescent can lie on its back like a golden boat.",
+      "source": 0
+    },
+    {
+      "headline": "Same phase everywhere",
+      "text": "Everyone sees the same lunar phase. People north and south of the equator just view it from different angles.",
+      "source": 1
+    },
+    {
+      "headline": "Orion turns over too",
+      "text": "Stars flip as well. Constellations such as Orion look upside down to people in the opposite hemisphere.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are Moon phases the same everywhere on Earth?",
+      "a": "Yes. The phase depends on the Moon's position relative to the Sun and Earth, not on where you stand.",
+      "source": 1
+    },
+    {
+      "q": "Does the Moon move the other way in Australia?",
+      "a": "After rising, the Moon moves left to right for northern viewers and right to left for southern viewers.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Southern viewers see the other side of the Moon.\" No one on Earth sees the far side, because the same face of the Moon always points at us.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Globe with two stick-figure observers, one at about 50° N and one at about 35° S, each looking at the same Moon. Beside each, a framed view of the Moon as that person sees it: the same waxing crescent rotated, lit on the right in the north and the left in the south.",
+    "controls": [
+      "Northern view",
+      "Equator view",
+      "Southern view"
+    ],
+    "notes": [
+      "From the north a waxing crescent is lit on the right.",
+      "Near the equator the crescent tips onto its side.",
+      "From the south the same crescent appears lit on the left."
+    ],
+    "altText": "Diagram showing the same crescent Moon rotated for viewers in the Northern Hemisphere, at the equator and in the Southern Hemisphere."
+  },
+  "sources": [
+    {
+      "url": "https://www.timeanddate.com/astronomy/moon/upside-down.html",
+      "publisher": "timeanddate.com",
+      "title": "Does the Moon Look the Same Everywhere?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "the viewer, not the Moon, is upside down",
+        "tilt changes with latitude; 180 degrees between poles",
+        "equator crescent lies like a boat",
+        "direction of motion left-right vs right-left",
+        "constellations such as Orion flip",
+        "far side never seen from Earth"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/moon/top-moon-questions/",
+      "publisher": "NASA Science",
+      "title": "Top Moon Questions",
+      "accessed": "2026-12-26",
+      "supports": [
+        "everyone sees the same phases",
+        "Moon appears upside down from the other hemisphere"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape",
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "why-can-you-see-the-moon-during-the-day",
+      "solstice-vs-equinox"
+    ]
+  }
+}

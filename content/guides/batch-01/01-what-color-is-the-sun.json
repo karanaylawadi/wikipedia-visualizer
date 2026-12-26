@@ -1,0 +1,105 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "what-color-is-the-sun",
+  "topic": "Sun colour",
+  "wikipediaTitle": "Sunlight",
+  "category": "Light",
+  "cluster": "A. Colour of light in sky and water",
+  "title": "What colour is the Sun really?",
+  "seoTitle": "What Colour Is the Sun? Why It Looks Yellow From Earth",
+  "metaDescription": "Seen from space, the Sun is white. Air scatters some of its blue light on the way down, so from the ground it looks yellow, and orange or red at sunset.",
+  "primaryQuery": "what color is the sun",
+  "relatedQueries": [
+    "why is the sun white now instead of yellow",
+    "why is the sun yellow and the sky blue",
+    "is the sun white or yellow",
+    "what color is the sun from space"
+  ],
+  "answer": "The Sun is white. Its light mixes every colour of the rainbow. From the ground it looks yellow because air scatters some of the blue out of the direct beam before it reaches your eyes.",
+  "body": [
+    "Astronauts above the atmosphere see a white Sun. Down here, air molecules scatter blue light more than red, which is the same effect that paints the sky blue. Take a little blue out of white light and what remains looks slightly yellow.",
+    "At sunrise and sunset the beam crosses far more air. Even more blue is scattered away, so the Sun turns orange or red. The Sun has not changed; the path its light takes has.",
+    "Astronomers call the Sun a G-type \"yellow dwarf\". That label sorts stars by temperature and size. It is not a description of how the Sun looks from space."
+  ],
+  "facts": [
+    {
+      "headline": "A blue-green peak",
+      "text": "The Sun gives off the most energy near 500 nanometres, close to blue-green light. Our eyes still blend the full spectrum into white.",
+      "source": 0
+    },
+    {
+      "headline": "Same Sun, two colours",
+      "text": "The yellow Sun and the blue sky come from one process. The blue scattered out of the beam is the blue you see across the sky.",
+      "source": 0
+    },
+    {
+      "headline": "A star called yellow",
+      "text": "NASA lists the Sun as a G2 V yellow dwarf with a surface temperature of about 5,500 °C.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Sun white or yellow?",
+      "a": "It is white. It only looks yellow from Earth's surface because the atmosphere removes some blue light from the direct beam.",
+      "source": 0
+    },
+    {
+      "q": "Why does the Sun look red at sunset?",
+      "a": "Near the horizon its light passes through much more air, which scatters away even more blue and leaves mostly orange and red.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Sun is a yellow star, so it is yellow.\" The yellow-dwarf name is a classification. Above the air, the Sun looks white.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "A white Sun at left. A beam travels to an observer through a band of air. Blue dashes peel off the beam into the sky. The Sun disc at the observer end changes colour by state.",
+    "controls": [
+      "From space",
+      "Midday",
+      "Sunset"
+    ],
+    "notes": [
+      "Above the atmosphere nothing removes blue, so the Sun looks white.",
+      "A short path through air scatters a little blue. The Sun looks pale yellow.",
+      "A long path near the horizon scatters most of the blue. The Sun looks orange-red."
+    ],
+    "altText": "Diagram comparing the Sun's colour from space, at midday and at sunset, with blue light scattering out of the beam."
+  },
+  "sources": [
+    {
+      "url": "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
+      "publisher": "NASA Goddard",
+      "title": "What Color is the Sun?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Sun looks white from above the atmosphere",
+        "peak emission near 500 nm",
+        "blue scattered out of the beam makes it look yellow",
+        "more blue scattered at sunrise and sunset"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/sun/facts/",
+      "publisher": "NASA Science",
+      "title": "Sun: Facts",
+      "accessed": "2026-12-26",
+      "supports": [
+        "G2 V yellow dwarf classification",
+        "photosphere about 5,500 °C"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue",
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "why-are-sunsets-blue-on-mars",
+      "what-causes-a-halo-around-the-sun"
+    ]
+  }
+}

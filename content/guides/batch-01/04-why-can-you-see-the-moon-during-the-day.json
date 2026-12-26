@@ -1,0 +1,118 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-can-you-see-the-moon-during-the-day",
+  "topic": "Daytime Moon",
+  "wikipediaTitle": "Orbit of the Moon",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Why can you see the Moon during the day?",
+  "seoTitle": "Why Can You See the Moon During the Day? Simple Explanation",
+  "metaDescription": "The Moon spends almost as much time in the daytime sky as at night. It reflects enough sunlight to shine through blue sky whenever it is above the horizon.",
+  "primaryQuery": "why can you see the moon during the day",
+  "relatedQueries": [
+    "why is the moon out during the day",
+    "why is the moon visible in the morning",
+    "can you see a full moon during the day",
+    "moon in daytime sky"
+  ],
+  "answer": "The Moon is above the horizon for about half of every day, and that half often falls in daylight. It reflects enough sunlight to stand out against the blue sky, so you see it whenever it is up and not too close to the Sun.",
+  "body": [
+    "The Moon does not follow a night shift. It circles Earth about once a month, so it rises about 50 minutes later each day. Over a month its time above the horizon slides through morning, afternoon and night.",
+    "Before full Moon, look east in the late afternoon. The nearly full Moon often rises before the Sun sets. After full Moon, look west in the morning, where it is still setting after sunrise.",
+    "The full Moon itself sits opposite the Sun. It rises around sunset and sets around sunrise, so you normally see it at night."
+  ],
+  "facts": [
+    {
+      "headline": "Half its time in daylight",
+      "text": "NASA says the Moon spends almost as much time in the daytime sky as it does at night.",
+      "source": 0
+    },
+    {
+      "headline": "50 minutes later each day",
+      "text": "The Moon rises and sets about 50 minutes later each day as it moves through its phases.",
+      "source": 0
+    },
+    {
+      "headline": "Full for days",
+      "text": "Full Moon is a single moment. A Moon you see in daylight looking full is usually a day or so before or after it.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is the Moon out in the morning?",
+      "a": "After full Moon, the Moon rises later each night, so it is often still in the western sky after sunrise.",
+      "source": 0
+    },
+    {
+      "q": "Can you see a full Moon during the day?",
+      "a": "Usually not. A full Moon is opposite the Sun, so it rises near sunset. Very rarely you can catch it right on the horizon.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The Moon only comes out at night.\" Its timetable shifts about 50 minutes a day, so it is up in daylight for much of the month.",
+  "visual": {
+    "type": "slider",
+    "description": "Top-down view of Earth with a day side and night side and the Moon at eight positions on its orbit. A small horizon strip below shows a 24-hour bar: daylight band, plus the hours the Moon is above the horizon for the selected phase.",
+    "controls": [
+      "Waxing crescent",
+      "First quarter",
+      "Full",
+      "Last quarter"
+    ],
+    "notes": [
+      "A crescent follows the Sun across the afternoon sky and sets soon after it.",
+      "A first quarter Moon rises around midday and is high in the sky by late afternoon.",
+      "A full Moon is opposite the Sun, so it is up all night.",
+      "A last quarter Moon rises around midnight and is still up in the morning."
+    ],
+    "altText": "Diagram showing when the Moon is above the horizon during daylight at four phases.",
+    "reviewNote": "Rise-time notes are standard sky geometry. Confirm with a NASA or Royal Observatory phase chart before publishing."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/",
+      "publisher": "NASA",
+      "title": "Why Can You See the Moon During the Day? We Asked a NASA Scientist",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Moon spends almost as much time in daytime sky",
+        "visible day or night when in the right part of the sky",
+        "near-full Moon rises before sunset; after full it sets after sunrise",
+        "sets about 50 minutes later each day"
+      ]
+    },
+    {
+      "url": "https://www.timeanddate.com/astronomy/moon/full-moon-daytime.html",
+      "publisher": "timeanddate.com",
+      "title": "How Can Full Moon Be During the Day?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "full Moon usually only seen at night",
+        "Moon looks full for days around the moment",
+        "rare full Moon near the horizon in daylight"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/moon/top-moon-questions/",
+      "publisher": "NASA Science",
+      "title": "Top Moon Questions",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Moon is up as much during the day as at night"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape",
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+      "supermoon-vs-full-moon"
+    ]
+  }
+}
