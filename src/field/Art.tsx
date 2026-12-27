@@ -112,8 +112,12 @@ export function Landscape() {
     </svg>
   );
 }
-export function Print({ topic: t }: { topic: string }) {
-  const space = t === "Lunar phase" || t === "Solar eclipse" || t === "Lunar eclipse";
+export function Print({ topic: t, category }: { topic: string; category?: string }) {
+  const space =
+    t === "Lunar phase" ||
+    t === "Solar eclipse" ||
+    t === "Lunar eclipse" ||
+    category === "Space";
   return (
     <svg viewBox="0 0 320 164" aria-hidden="true">
       <rect
