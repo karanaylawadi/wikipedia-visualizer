@@ -7,7 +7,14 @@ const guides=readdirSync(join(root,'guide')).filter(file=>file.endsWith('.html')
 assert(guides.length>=6)
 assert(!sitemap.includes('/results'))
 const catalogue=readFileSync(join(root,'featured.html'),'utf8')
+const covers=[...catalogue.matchAll(/<svg\b[^>]*data-guide-cover="([^"]+)"[^>]*>([\s\S]*?)<\/svg>/g)]
+const coverSlugs=new Set(covers.map(match=>match[1]))
+const coverBodies=new Set(covers.map(match=>match[2]))
+assert.equal(covers.length,guides.length,'Each guide needs a cover in the directory')
+assert.equal(coverSlugs.size,guides.length,'Duplicate/missing guide cover slug')
+assert.equal(coverBodies.size,guides.length,'Duplicate cover artwork')
 for(const file of guides){
+ assert(coverSlugs.has(file.slice(0,-5)),`Missing guide cover: ${file}`)
  const html=readFileSync(join(root,'guide',file),'utf8')
  const path='/guide/'+file.slice(0,-5)
  const url='https://www.visualizer.wiki'+path

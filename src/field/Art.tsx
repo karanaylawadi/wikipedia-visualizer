@@ -1,3 +1,5 @@
+import { guideCovers } from "./guideCovers";
+
 const cone = "M0 0l-6 17h3l-8 15h5l-9 16h12v7h6v-7h12L6 32h5L3 17h3Z";
 export function Landscape() {
   return (
@@ -112,128 +114,15 @@ export function Landscape() {
     </svg>
   );
 }
-export function Print({ topic: t, category }: { topic: string; category?: string }) {
-  const space =
-    t === "Lunar phase" ||
-    t === "Solar eclipse" ||
-    t === "Lunar eclipse" ||
-    category === "Space";
+export function Print({ slug }: { slug: string }) {
+  const cover = guideCovers[slug];
+  // Fail closed during static generation: every new guide needs original art.
+  if (!cover) throw new Error(`Missing cover illustration for ${slug}`);
   return (
-    <svg viewBox="0 0 320 164" aria-hidden="true">
-      <rect
-        width="320"
-        height="164"
-        fill={
-          space
-            ? "#243977"
-            : t === "Season"
-              ? "#fed893"
-              : t === "Tide"
-                ? "#b9e6da"
-                : "#90ccff"
-        }
-      />
-      {space ? (
-        <>
-          {[16, 68, 218, 295, 105, 248, 53, 275, 80].map((x, i) => (
-            <circle
-              key={x}
-              cx={x}
-              cy={15 + ((i * 39) % 131)}
-              r={(i % 3) + 1}
-              fill="white"
-            />
-          ))}
-          {t === "Lunar eclipse" ? (
-            <>
-              <circle cx="91" cy="82" r="48" fill="#ffab45" />
-              <circle cx="91" cy="82" r="43" fill="#112451" />
-              <circle cx="230" cy="82" r="48" fill="#d87f5b" />
-              <circle cx="218" cy="62" r="13" fill="#ab5548" opacity=".55" />
-              <circle cx="248" cy="99" r="9" fill="#ab5548" opacity=".55" />
-              <circle cx="211" cy="105" r="5" fill="#ab5548" opacity=".55" />
-            </>
-          ) : (
-            <>
-              <circle
-                cx="160"
-                cy="82"
-                r="62"
-                fill={t === "Solar eclipse" ? "#ffab45" : "#fff3bf"}
-              />
-              <circle
-                cx={t === "Solar eclipse" ? 152 : 130}
-                cy={t === "Solar eclipse" ? 82 : 64}
-                r="57"
-                fill={t === "Solar eclipse" ? "#112451" : "#243977"}
-              />
-            </>
-          )}
-        </>
-      ) : (
-        <circle
-          cx="205"
-          cy="70"
-          r="42"
-          fill={t === "Sky" ? "#fff2ae" : "#ff6939"}
-        />
-      )}
-      {t === "Sky" && (
-        <path
-          fill="white"
-          d="M0 140v-39q18-26 49-18c12-47 92-50 99 9q34-19 59 25 52-17 68 23ZM219 54q7-17 28-12 19-28 41 2l32 10Z"
-        />
-      )}
-      {t === "Cloud" && (
-        <>
-          <path fill="#f8fafc" d="M18 91Q3 69 29 54Q45 23 77 45Q103 14 138 44Q175 30 191 67Q214 83 187 101Z" />
-          <path fill="#71849d" d="M130 126Q111 102 141 84Q157 49 192 66Q221 38 254 65Q296 53 304 87Q326 101 302 132Z" />
-        </>
-      )}
-      {t === "Rainbow" &&
-        ["#f35f41", "#feb54a", "#fff699", "#219370", "#2d5bd0"].map((c, i) => (
-          <circle
-            key={c}
-            cx="148"
-            cy="173"
-            r={143 - i * 13}
-            stroke={c}
-            strokeWidth="14"
-            fill="none"
-          />
-        ))}
-      {t === "Season" && (
-        <path fill="#cc502c" d="M0 155L104 48L212 140L278 73L330 149V166H0Z" />
-      )}
-      {t === "Season" && (
-        <>
-          <path fill="#fff9e5" d="M66 87L104 48L143 82L114 72L108 82L98 68Z" />
-          <path fill="#ad4723" d="M0 138Q150 81 320 137V164H0Z" />
-          <path fill="#783923" d="M0 127Q180 169 320 107V164H0Z" />
-          {[22, 37, 61, 188, 200, 240, 271, 294].map((x, i) => (
-            <path
-              key={x}
-              transform={"translate(" + x + " " + (79 + (i % 3) * 11) + ")"}
-              d={cone}
-              fill="#783923"
-            />
-          ))}
-        </>
-      )}
-      {!space &&
-        t !== "Season" &&
-        ["#397f9f", "#1a577c", "#13385c"].map((c, i) => (
-          <path
-            key={c}
-            fill={t === "Tide" ? ["#36b1ac", "#067f89", "#105876"][i] : c}
-            transform={"translate(0 " + i * 21 + ")"}
-            d={
-              i % 2
-                ? "M0 102Q80 138 151 101T320 108V180H0Z"
-                : "M0 103Q80 60 151 101T320 90V180H0Z"
-            }
-          />
-        ))}
+    <svg viewBox="0 0 320 164" aria-hidden="true" data-guide-cover={slug}>
+      <rect width="320" height="164" fill={cover.bg} />
+      {/* Content is committed, original SVG markup only, never user input. */}
+      <g dangerouslySetInnerHTML={{ __html: cover.body }} />
     </svg>
   );
 }
