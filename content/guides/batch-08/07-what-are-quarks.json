@@ -1,0 +1,145 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-quarks",
+  "topic": "Quark",
+  "wikipediaTitle": "Quark",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What are quarks?",
+  "seoTitle": "What Are Quarks? The Building Blocks of Protons and Neutrons",
+  "metaDescription": "Quarks and gluons are the building blocks of protons and neutrons. There are six kinds of quark, held together so tightly they can't easily be separated.",
+  "primaryQuery": "what are quarks",
+  "relatedQueries": [
+    "how many types of quarks are there",
+    "what are gluons",
+    "what is the strong force",
+    "what is quark-gluon plasma"
+  ],
+  "answer": "Quarks are tiny, indivisible particles that, together with gluons, build protons and neutrons. There are six kinds of quark: up, down, charm, strange, top and bottom.",
+  "body": [
+    "Quarks are held together by the strong nuclear force, carried by gluons, which have no electric charge. This force makes it extremely difficult to separate quarks and gluons, so they stay bound inside larger particles.",
+    "The only way to free them is to create a state of matter called quark-gluon plasma. It is so hot and dense that protons and neutrons melt."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Six flavours",
+      "text": "There are six kinds of quark: up, down, charm, strange, top and bottom.",
+      "source": 0
+    },
+    {
+      "headline": "Melting protons",
+      "text": "In quark-gluon plasma, temperature and density are so high that protons and neutrons melt.",
+      "source": 0
+    },
+    {
+      "headline": "Chargeless glue",
+      "text": "Gluons, which carry the strong force between quarks, have no electric charge.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many types of quarks are there?",
+      "a": "Six: up, down, charm, strange, top and bottom.",
+      "source": 0
+    },
+    {
+      "q": "Can quarks be separated?",
+      "a": "Only by creating quark-gluon plasma; otherwise they stay bound inside particles.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Protons are the smallest particles.\" Protons are built from quarks and gluons.",
+  "visual": {
+    "controls": [
+      "Bound",
+      "Freed"
+    ],
+    "notes": [
+      "Normally the strong force keeps quarks bound inside protons and neutrons.",
+      "In quark-gluon plasma, protons and neutrons melt and quarks are freed."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Bound",
+          "leftValue": "Inside protons",
+          "leftPoints": [
+            "Held by gluons",
+            "Strong force",
+            "Hard to separate"
+          ],
+          "rightTitle": "Freed",
+          "rightValue": "Quark-gluon plasma",
+          "rightPoints": [
+            "Extreme heat",
+            "Extreme density",
+            "Protons melt"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Bound",
+          "leftValue": "Inside protons",
+          "leftPoints": [
+            "Held by gluons",
+            "Strong force",
+            "Hard to separate"
+          ],
+          "rightTitle": "Freed",
+          "rightValue": "Quark-gluon plasma",
+          "rightPoints": [
+            "Extreme heat",
+            "Extreme density",
+            "Protons melt"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of bound quarks and quark-gluon plasma.",
+    "brief": "Bound or freed."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Quarks and Gluons",
+      "accessed": "2026-12-27",
+      "supports": [
+        "building blocks of protons and neutrons",
+        "indivisible",
+        "six kinds: up, down, charm, strange, top, bottom",
+        "strong nuclear force connects color charges",
+        "gluons have no electric charge",
+        "extremely difficult to separate; bound inside composite particles",
+        "quark-gluon plasma; protons and neutrons melt"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-standard-model",
+      "what-is-plasma",
+      "how-do-particle-accelerators-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

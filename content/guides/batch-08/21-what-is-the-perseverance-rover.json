@@ -1,0 +1,117 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-perseverance-rover",
+  "topic": "Perseverance (rover)",
+  "wikipediaTitle": "Perseverance (rover)",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is the Perseverance rover doing on Mars?",
+  "seoTitle": "What Is the Perseverance Rover Doing on Mars?",
+  "metaDescription": "NASA's Perseverance rover landed in Mars's Jezero Crater on 18 Feb 2021 to seek signs of ancient life and collect samples. It carried the Ingenuity helicopter.",
+  "primaryQuery": "what is the perseverance rover doing",
+  "relatedQueries": [
+    "when did perseverance land on mars",
+    "where did perseverance land",
+    "what was ingenuity",
+    "what is moxie"
+  ],
+  "answer": "NASA's Perseverance rover is searching Mars for signs of ancient life and collecting samples of rock and soil for possible return to Earth. It launched on 30 July 2020 and landed on 18 February 2021 in Jezero Crater.",
+  "body": [
+    "Jezero Crater is about 45 kilometres (28 miles) wide and sits on the western edge of a basin called Isidis Planitia. The rover explores the crater floor, collecting rock and soil samples as it goes.",
+    "Perseverance brought along Ingenuity, a small helicopter. It completed 72 flights and became the first aircraft to achieve powered, controlled flight on another planet. Another experiment, MOXIE, produced oxygen from the carbon dioxide in Mars's atmosphere."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Flight on another world",
+      "text": "Ingenuity became the first aircraft to achieve powered, controlled flight on another planet, completing 72 flights.",
+      "source": 0
+    },
+    {
+      "headline": "Oxygen from Mars air",
+      "text": "Perseverance's MOXIE experiment made oxygen from carbon dioxide in the Martian atmosphere.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where did Perseverance land?",
+      "a": "In Jezero Crater, on the western edge of Isidis Planitia.",
+      "source": 0
+    },
+    {
+      "q": "When did Perseverance land on Mars?",
+      "a": "On 18 February 2021.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Perseverance has already brought Mars rocks back to Earth.\" It collects samples for possible future return.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Landing"
+    ],
+    "notes": [
+      "Perseverance launched on 30 July 2020.",
+      "It landed in Jezero Crater on 18 February 2021."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "30 Jul 2020",
+          "title": "Launch",
+          "detail": "Leaves Earth",
+          "accent": "cobalt"
+        },
+        {
+          "date": "18 Feb 2021",
+          "title": "Landing",
+          "detail": "Jezero Crater",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of Perseverance from launch to landing.",
+    "brief": "From Earth to Jezero."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "publisher": "NASA Science",
+      "title": "Mars 2020: Perseverance Rover",
+      "accessed": "2026-12-27",
+      "supports": [
+        "launch July 30, 2020; landing Feb. 18, 2021",
+        "Jezero Crater 28 miles (45 km) wide, western edge of Isidis Planitia",
+        "seek signs of ancient life, collect samples for possible Earth return",
+        "Ingenuity 72 flights, first powered controlled flight on another planet",
+        "MOXIE produced oxygen from CO2"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-mars",
+      "why-is-mars-red",
+      "how-do-airplanes-fly"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

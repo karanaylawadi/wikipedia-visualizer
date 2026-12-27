@@ -1,0 +1,128 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-hydrothermal-vents",
+  "topic": "Hydrothermal vent",
+  "wikipediaTitle": "Hydrothermal vent",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What are hydrothermal vents?",
+  "seoTitle": "What Are Hydrothermal Vents? Deep-Sea Hot Springs Full of Life",
+  "metaDescription": "Hydrothermal vents are deep-sea hot springs where seawater heated by magma bursts out at over 340°C. Found in 1977, they host life never seen before.",
+  "primaryQuery": "what are hydrothermal vents",
+  "relatedQueries": [
+    "how hot are hydrothermal vents",
+    "when were hydrothermal vents discovered",
+    "what lives at hydrothermal vents",
+    "where are hydrothermal vents found"
+  ],
+  "answer": "Hydrothermal vents are hot springs on the seafloor. They form when seawater seeps down through cracks in the ocean crust, is heated by magma, and rises back out, often reaching temperatures over 340°C (700°F).",
+  "body": [
+    "Vents occur at underwater volcanoes along spreading ridges and convergent plate boundaries. Scientists first discovered hydrothermal vents in 1977 while exploring a spreading ridge near the Galápagos Islands. To their surprise, the vents were surrounded by large numbers of organisms that had never been seen before.",
+    "These communities do not depend on sunlight. They rely on chemical processes driven by the meeting of seawater and hot magma."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Over 340°C",
+      "text": "Seawater in hydrothermal vents may reach temperatures of over 340°C (700°F).",
+      "source": 0
+    },
+    {
+      "headline": "Found in 1977",
+      "text": "Hydrothermal vents were first discovered in 1977 near the Galápagos Islands.",
+      "source": 0
+    },
+    {
+      "headline": "Life without sunlight",
+      "text": "Vent communities depend on chemical processes from seawater meeting hot magma.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How hot are hydrothermal vents?",
+      "a": "Vent water may exceed 340°C (700°F).",
+      "source": 0
+    },
+    {
+      "q": "Where are hydrothermal vents found?",
+      "a": "At underwater volcanoes along spreading ridges and convergent plate boundaries.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All life on Earth depends on sunlight.\" Vent communities rely on chemical energy from the seafloor.",
+  "visual": {
+    "controls": [
+      "Seeps down",
+      "Heats up",
+      "Vents out"
+    ],
+    "notes": [
+      "Seawater seeps down through cracks in the ocean crust.",
+      "Magma heats it to over 340°C.",
+      "It bursts out at the seafloor, feeding unique life."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Seeps down",
+          "sublabel": "Through cracks",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Heats up",
+          "sublabel": "Over 340°C",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Vents out",
+          "sublabel": "Life gathers",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a hydrothermal vent works.",
+    "brief": "A hot spring on the seafloor."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/vents.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Hydrothermal Vent?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "seawater percolating down through fissures in ocean crust",
+        "underwater volcanoes at spreading ridges and convergent boundaries",
+        "over 700°F (340°C)",
+        "discovered 1977 near Galapagos",
+        "surrounded by organisms never seen before",
+        "communities depend on chemical processes of seawater and hot magma"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-ring-of-fire",
+      "how-much-of-the-ocean-has-been-explored",
+      "how-do-geysers-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-sea-foam",
+  "topic": "Sea foam",
+  "wikipediaTitle": "Sea foam",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes sea foam?",
+  "seoTitle": "What Causes Sea Foam? Churned-Up Organic Matter",
+  "metaDescription": "Sea foam forms when wind and waves churn up dissolved organic matter in seawater. Most sea foam is harmless and often a sign of a productive ocean.",
+  "primaryQuery": "what causes sea foam",
+  "relatedQueries": [
+    "is sea foam harmful",
+    "why is there foam on the beach",
+    "sea foam and algae",
+    "is sea foam pollution"
+  ],
+  "answer": "Sea foam forms when dissolved organic matter in the ocean is churned up by wind and waves. It works like shaking a glass of seawater to make small bubbles, but on a much larger scale.",
+  "body": [
+    "Most sea foam is not harmful to people. It is often a sign of a productive ocean ecosystem.",
+    "Algal blooms are a common source of thick foam. When large blooms decay offshore, the decaying algae wash ashore and are whipped up by the surf; if the bloom is a harmful one, the foam can affect human health and the environment."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A healthy sign",
+      "text": "Most sea foam is harmless and often indicates a productive ocean ecosystem.",
+      "source": 0
+    },
+    {
+      "headline": "Shake a glass",
+      "text": "Shaking a glass of seawater makes small bubbles; wind and waves do the same on a vast scale to make sea foam.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is sea foam harmful?",
+      "a": "Usually not, but foam from decaying harmful algal blooms can affect human health and the environment.",
+      "source": 0
+    },
+    {
+      "q": "Where does thick sea foam come from?",
+      "a": "Often from decaying algal blooms churned up by the surf.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Sea foam is always pollution.\" Most sea foam is natural and harmless.",
+  "visual": {
+    "controls": [
+      "Organic matter",
+      "Churning",
+      "Foam"
+    ],
+    "notes": [
+      "Seawater contains dissolved organic matter, such as from algae.",
+      "Wind and waves churn the water.",
+      "Bubbles pile up as sea foam on the shore."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Organic matter",
+          "sublabel": "Dissolved",
+          "accent": "sage"
+        },
+        {
+          "label": "Churning",
+          "sublabel": "Wind and waves",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Foam",
+          "sublabel": "On the shore",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how sea foam forms.",
+    "brief": "How sea foam forms."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/seafoam.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is Sea Foam?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "forms when dissolved organic matter is churned up",
+        "like shaking a glass of seawater, grander scale; wind and waves",
+        "most not harmful; productive ecosystem",
+        "algal blooms common source of thick foam; decaying blooms washed ashore",
+        "harmful blooms near shore can impact health and environment"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-red-tide",
+      "what-causes-ocean-waves",
+      "are-mermaids-real"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-a-manta-ray",
+  "topic": "Giant oceanic manta ray",
+  "wikipediaTitle": "Giant oceanic manta ray",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big is a giant manta ray?",
+  "seoTitle": "How Big Is a Giant Manta Ray? A 26-Foot Wingspan",
+  "metaDescription": "The giant manta ray is the world's largest ray, with a wingspan of up to 26 feet and weight up to 5,300 pounds. It filter-feeds on tiny zooplankton.",
+  "primaryQuery": "how big is a manta ray",
+  "relatedQueries": [
+    "largest ray in the world",
+    "what do manta rays eat",
+    "how long do manta rays live",
+    "are manta rays endangered"
+  ],
+  "answer": "The giant manta ray is the world's largest ray, with a wingspan of up to 26 feet. It can weigh up to 5,300 pounds.",
+  "body": [
+    "Despite its size, it eats some of the smallest animals in the sea. Mantas are filter feeders that eat large quantities of zooplankton.",
+    "They can live up to 45 years but reproduce slowly, typically giving birth to only one pup every two to three years. NOAA Fisheries listed the species as threatened under the Endangered Species Act in 2018."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "26-foot wings",
+      "text": "The giant manta ray's wingspan can reach 26 feet, the largest of any ray.",
+      "source": 0
+    },
+    {
+      "headline": "One pup at a time",
+      "text": "Manta rays typically give birth to only one pup every two to three years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do manta rays eat?",
+      "a": "Large quantities of zooplankton, which they filter from the water.",
+      "source": 0
+    },
+    {
+      "q": "Are manta rays endangered?",
+      "a": "The giant manta ray was listed as threatened under the Endangered Species Act in 2018.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Giant manta rays hunt large prey.\" They filter-feed on tiny zooplankton.",
+  "visual": {
+    "controls": [
+      "Wingspan",
+      "Weight"
+    ],
+    "notes": [
+      "Wingspan reaches up to 26 feet.",
+      "Weight reaches up to 5,300 pounds."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Up to 26 ft",
+          "causeDetail": "Wingspan",
+          "bridge": "Largest ray",
+          "effect": "Filter feeder",
+          "effectDetail": "Eats zooplankton",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Up to 5,300 lb",
+          "causeDetail": "Weight",
+          "bridge": "Slow breeder",
+          "effect": "One pup",
+          "effectDetail": "Every 2–3 years",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the giant manta ray's size, diet and breeding.",
+    "brief": "A gentle giant."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+      "publisher": "NOAA Fisheries",
+      "title": "Giant Manta Ray",
+      "accessed": "2026-12-27",
+      "supports": [
+        "world's largest ray, wingspan up to 26 feet",
+        "up to 5,300 pounds",
+        "filter feeders, large quantities of zooplankton",
+        "up to 45 years",
+        "one pup every two to three years",
+        "threatened under ESA in 2018"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-a-blue-whale",
+      "what-are-sawfish",
+      "how-big-do-great-white-sharks-get"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
