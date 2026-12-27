@@ -65,7 +65,7 @@
       "source": 0
     }
   ],
-  "commonMistake": "\"The equator is hotter because it is closer to the Sun.\" The difference in distance is tiny. The angle of the sunlight is what matters.",
+  "commonMistake": "\"The equator is hotter because it is closer to the Sun.\" NASA puts the difference down to Earth's round shape and the angle of the sunlight.",
   "visual": {
     "controls": [
       "By latitude",
@@ -170,13 +170,16 @@
       "date": "2026-12-27",
       "note": "Common mistake",
       "resolution": "The distance misconception is stated as a misconception; NASA's page attributes the difference to the sphere and sunlight angle."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

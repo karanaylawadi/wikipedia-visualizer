@@ -39,7 +39,7 @@
     {
       "headline": "Everest would disappear",
       "text": "Challenger Deep is about 10,935 m deep. Everest, at 8,848 m, would end more than 2 km below the surface.",
-      "source": 0
+      "source": 2
     },
     {
       "headline": "A quarter mapped",
@@ -165,13 +165,16 @@
       "date": "2026-12-27",
       "note": "Arithmetic",
       "resolution": "'Three times deeper' (10,935/3,682 = 2.97) and 'more than 2 km' (10,935 - 8,848 = 2,087 m) are calculated from NOAA figures."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

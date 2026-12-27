@@ -17,11 +17,11 @@
     "hurricane wind speed",
     "hurricane vs tropical cyclone"
   ],
-  "answer": "Hurricanes form over warm tropical oceans. Water of at least 26.5 °C fuels thunderstorms, and if the winds around them stay steady, the storms organise and spin up. When winds reach 74 mph, the storm is classed as a hurricane.",
+  "answer": "Hurricanes form over warm tropical oceans. Water of at least 26.5 °C fuels thunderstorms, and low wind shear lets the storm build. When its winds reach 74 mph, it is classed as a hurricane.",
   "body": [
     "A hurricane needs four ingredients: a weather disturbance to start it, warm water, thunderstorms and low wind shear. Many begin as a tropical wave.",
     "Warm water is the fuel. It evaporates into warm, moist air, and thunderstorms turn that ocean heat into energy for the storm. NOAA puts the threshold at water of at least 26.5 °C through a depth of 50 metres.",
-    "A big change in wind speed or direction near the storm can weaken it. When winds stay steady, the storm's winds begin to blow in a circle around a centre. Once they reach 74 mph, it is a hurricane."
+    "A big change in wind speed or direction near the storm can weaken it. Without that shear, the storm's winds begin to blow in a circular pattern around a centre. Once they reach 74 mph, it is a hurricane."
   ],
   "bodySources": [
     [
@@ -76,7 +76,7 @@
     "notes": [
       "A pre-existing disturbance, often a tropical wave, gets things started.",
       "Water of at least 26.5 °C evaporates into warm, moist air: the fuel.",
-      "Thunderstorms turn ocean heat into energy; low wind shear lets them organise.",
+      "Thunderstorms turn ocean heat into fuel; strong wind shear could weaken the storm.",
       "Winds circle a centre. At 74 mph the storm is a hurricane."
     ],
     "spec": {
@@ -145,12 +145,16 @@
       "what-causes-a-tsunami"
     ]
   },
-  "provenance": [],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "3 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

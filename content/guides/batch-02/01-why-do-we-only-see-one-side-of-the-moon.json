@@ -142,12 +142,16 @@
       "what-is-a-blue-moon"
     ]
   },
-  "provenance": [],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

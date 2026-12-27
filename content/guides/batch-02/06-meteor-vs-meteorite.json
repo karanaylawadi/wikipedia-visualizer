@@ -59,7 +59,7 @@
     },
     {
       "q": "How big are meteorites?",
-      "a": "Most are between pebble size and fist size.",
+      "a": "They typically range between the size of a pebble and a fist.",
       "source": 0
     }
   ],
@@ -133,12 +133,16 @@
       "what-is-a-light-year"
     ]
   },
-  "provenance": [],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

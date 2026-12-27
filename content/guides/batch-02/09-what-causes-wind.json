@@ -17,7 +17,7 @@
     "why does air move from high to low pressure",
     "what is the coriolis effect"
   ],
-  "answer": "Wind is air moving from areas of high pressure to areas of low pressure. Those pressure differences come mainly from the Sun heating the ground and air unevenly.",
+  "answer": "Wind is air moving from areas of high pressure to areas of low pressure. Those pressure differences come mainly from the Sun heating the air unevenly.",
   "body": [
     "The Sun warms some places more than others. Warm air rises and leaves an area of low pressure behind it. Air from higher-pressure areas flows in toward it.",
     "Meteorologists call the push behind that flow the pressure gradient force. It always tries to even out differences in pressure.",
@@ -142,12 +142,16 @@
       "why-is-the-equator-hotter-than-the-poles"
     ]
   },
-  "provenance": [],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

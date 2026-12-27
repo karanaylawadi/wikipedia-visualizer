@@ -64,7 +64,7 @@
       "source": 0
     }
   ],
-  "commonMistake": "\"A black hole is a hole in space.\" It is an object, a huge amount of matter packed into a tiny space.",
+  "commonMistake": "\"A black hole is an empty hole in space.\" NASA describes a collapsed star's mass falling into a single tiny point, called a singularity.",
   "visual": {
     "controls": [
       "Massive star",
@@ -139,13 +139,16 @@
       "date": "2026-12-27",
       "note": "Common mistake",
       "resolution": "'An object, a huge amount of matter in a tiny space' paraphrases Space Place ('material many times the mass of our Sun ... into an infinitely small point')."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

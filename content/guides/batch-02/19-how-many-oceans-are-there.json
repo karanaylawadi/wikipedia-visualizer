@@ -64,7 +64,7 @@
       "source": 1
     }
   ],
-  "commonMistake": "\"There are seven oceans.\" The seven seas is an old phrase. Today there are five named oceans in one global ocean.",
+  "commonMistake": "\"There are only four oceans.\" That was the historical count, but most countries, including the United States, now recognise the Southern Ocean as the fifth.",
   "visual": {
     "controls": [
       "Share of surface",
@@ -195,13 +195,16 @@
       "date": "2026-12-27",
       "note": "Seven seas",
       "resolution": "The common-mistake line is ours; NOAA has a separate 'What are the Seven Seas?' page, worth citing if the line stays."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }

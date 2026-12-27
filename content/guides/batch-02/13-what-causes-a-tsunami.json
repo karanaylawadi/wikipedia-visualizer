@@ -17,7 +17,7 @@
     "why is a tsunami not a tidal wave",
     "how fast do tsunamis travel"
   ],
-  "answer": "A tsunami is a series of waves caused by a large, sudden displacement of the ocean. About 80 percent are triggered by earthquakes. Landslides, volcanic activity, certain weather and meteorites cause the rest.",
+  "answer": "A tsunami is a series of waves caused by a large, sudden displacement of the ocean. About 80 percent are triggered by earthquakes. Landslides, volcanic activity, certain types of weather and meteorites can also cause them.",
   "body": [
     "A large undersea earthquake can suddenly displace a huge volume of ocean. That disturbance spreads outward as a series of waves.",
     "In deep water, tsunami waves can travel as fast as jet planes without growing much taller. As they reach shallower water near the coast, they slow down and build higher and higher.",
@@ -48,14 +48,14 @@
     },
     {
       "headline": "A roar can be the warning",
-      "text": "A loud roar from the ocean may be the only warning of an incoming tsunami.",
+      "text": "Feeling an earthquake or hearing a loud roar from the ocean could be your only warning of a tsunami.",
       "source": 0
     }
   ],
   "faq": [
     {
       "q": "What are the warning signs of a tsunami?",
-      "a": "Water disappearing unusually far from the shore, or a roaring sound from the ocean.",
+      "a": "Strong or long ground shaking, water disappearing unusually from the shore, or a roaring sound from the ocean.",
       "source": 0
     },
     {
@@ -136,12 +136,16 @@
       "how-do-hurricanes-form"
     ]
   },
-  "provenance": [],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "3 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Second-pass re-read of answer, facts and FAQ against sources"
-    ]
+    "blockers": []
   }
 }
