@@ -1,0 +1,135 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-global-ocean-conveyor-belt",
+  "topic": "Thermohaline circulation",
+  "wikipediaTitle": "Thermohaline circulation",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is the global ocean conveyor belt?",
+  "seoTitle": "What Is the Global Ocean Conveyor Belt?",
+  "metaDescription": "The global ocean conveyor belt is a deep-ocean circulation driven by temperature and salinity. It starts where Gulf Stream water cools and sinks near Norway.",
+  "primaryQuery": "what is the ocean conveyor belt",
+  "relatedQueries": [
+    "what is thermohaline circulation",
+    "where does the ocean conveyor belt start",
+    "what drives deep ocean currents",
+    "how does deep water return to the surface"
+  ],
+  "answer": "The global ocean conveyor belt is a constantly moving system of deep-ocean circulation driven by differences in temperature and salinity. These deep thermohaline currents combine with wind-driven surface currents to move water around the world.",
+  "body": [
+    "The conveyor starts in the Norwegian Sea. There, warm water carried north by the Gulf Stream loses heat to the cold air, becomes denser and sinks.",
+    "This cold bottom water flows south, past the equator and as far as Antarctica. It eventually returns to the surface through mixing and wind-driven upwelling."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Starts near Norway",
+      "text": "The global conveyor belt begins in the Norwegian Sea, where Gulf Stream water cools and sinks.",
+      "source": 0
+    },
+    {
+      "headline": "Heat and salt",
+      "text": "Thermohaline means driven by temperature (thermo) and salinity (haline).",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What drives the ocean conveyor belt?",
+      "a": "Differences in water temperature and salinity, together with wind-driven surface currents.",
+      "source": 0
+    },
+    {
+      "q": "How does deep water get back to the surface?",
+      "a": "Through mixing and wind-driven upwelling.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All ocean currents are driven by wind.\" Deep currents are driven by differences in temperature and salinity.",
+  "visual": {
+    "controls": [
+      "Cools",
+      "Sinks",
+      "Flows south",
+      "Rises"
+    ],
+    "notes": [
+      "Gulf Stream water loses heat in the Norwegian Sea.",
+      "The colder, denser water sinks.",
+      "It flows south past the equator toward Antarctica.",
+      "Mixing and upwelling bring it back up."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Cools",
+          "sublabel": "Norwegian Sea",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Sinks",
+          "sublabel": "Denser water",
+          "accent": "sage"
+        },
+        {
+          "label": "Flows south",
+          "sublabel": "To Antarctica",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Rises",
+          "sublabel": "Upwelling",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of the global ocean conveyor belt.",
+    "brief": "The ocean's slow loop."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is the Global Ocean Conveyor Belt?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "constantly moving system of deep-ocean circulation driven by temperature and salinity",
+        "thermohaline currents combine with wind-driven surface currents",
+        "starts in Norwegian Sea; Gulf Stream water loses heat and sinks",
+        "flows south past equator to Antarctica",
+        "returns through mixing and wind-driven upwelling"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-fast-is-the-gulf-stream",
+      "what-is-upwelling",
+      "what-is-the-sargasso-sea"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Thermohaline' etymology",
+      "resolution": "thermo = temperature, haline = salinity, matching NOAA's 'driven by temperature and salinity'."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

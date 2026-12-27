@@ -1,0 +1,132 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-loggerhead-turtles-called-loggerheads",
+  "topic": "Loggerhead sea turtle",
+  "wikipediaTitle": "Loggerhead sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are loggerhead turtles called loggerheads?",
+  "seoTitle": "Why Are Loggerhead Turtles Called Loggerheads?",
+  "metaDescription": "Loggerheads are named for their large heads, which anchor jaws strong enough to crush whelks and conch. Some hatchlings migrate nearly 8,000 miles to feed.",
+  "primaryQuery": "why are loggerhead turtles called loggerheads",
+  "relatedQueries": [
+    "what do loggerhead turtles eat",
+    "how far do loggerhead turtles migrate",
+    "how many eggs do loggerheads lay",
+    "are loggerhead turtles endangered"
+  ],
+  "answer": "Loggerhead sea turtles are named for their large heads, which support powerful jaw muscles. Those jaws let them crush hard-shelled prey such as whelks and conch.",
+  "body": [
+    "Loggerheads are carnivores that only occasionally eat plants. Coastal juveniles and adults mostly eat bottom-dwelling animals such as molluscs, crustaceans and horseshoe crabs.",
+    "Adults weigh about 200 to 350 pounds and migrate hundreds to thousands of miles between feeding grounds and nesting beaches. Pacific hatchlings from Japan and Australia have been tracked travelling nearly 8,000 miles to feed off the Americas.",
+    "Females mature at about 35 years and lay three to five nests per season, each holding about 100 eggs. Of nine recognised populations, five are listed as endangered and four as threatened."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Nearly 8,000 miles",
+      "text": "Loggerhead hatchlings from Japan and Australia have been tracked migrating nearly 8,000 miles to feed off the Americas.",
+      "source": 0
+    },
+    {
+      "headline": "35 years to grow up",
+      "text": "Female loggerheads mature at about 35 years old.",
+      "source": 0
+    },
+    {
+      "headline": "Shell crushers",
+      "text": "A loggerhead's big head anchors jaw muscles strong enough to crush whelks and conch.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do loggerhead turtles eat?",
+      "a": "Mostly bottom-dwelling animals such as molluscs, crustaceans and horseshoe crabs.",
+      "source": 0
+    },
+    {
+      "q": "How many eggs do loggerheads lay?",
+      "a": "About 100 eggs per nest, with three to five nests per season.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Sea turtles all eat seagrass.\" Loggerheads are carnivores that crush shellfish.",
+  "visual": {
+    "controls": [
+      "Big head",
+      "Strong jaws"
+    ],
+    "notes": [
+      "A large head supports powerful jaw muscles.",
+      "The jaws crush hard-shelled prey like whelks and conch."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Large head",
+          "causeDetail": "Room for muscle",
+          "bridge": "Powerful jaws",
+          "effect": "Crushes shells",
+          "effectDetail": "Whelks, conch",
+          "tone": "sage"
+        },
+        {
+          "cause": "Long migrations",
+          "causeDetail": "Hundreds to thousands of miles",
+          "bridge": "Feeding to nesting",
+          "effect": "Hatchlings travel",
+          "effectDetail": "Nearly 8,000 miles",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the loggerhead's head, jaws and migrations.",
+    "brief": "Named for the head."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Loggerhead Turtle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "named for large head supporting powerful jaw muscles",
+        "hard-shelled prey like whelks and conch",
+        "carnivores, occasionally plants; mollusks, crustaceans, horseshoe crabs",
+        "200 to 350 pounds",
+        "migrate hundreds to thousands of miles",
+        "Pacific hatchlings from Japan and Australia nearly 8,000 miles",
+        "mature at about 35; 3-5 nests per season; about 100 eggs",
+        "nine DPSs: five endangered, four threatened"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-smallest-sea-turtle",
+      "how-did-the-hawksbill-turtle-get-its-name",
+      "what-is-the-sargasso-sea"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-the-doldrums",
+  "topic": "Intertropical Convergence Zone",
+  "wikipediaTitle": "Intertropical Convergence Zone",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What are the doldrums?",
+  "seoTitle": "What Are the Doldrums? The Calm Belt Near the Equator",
+  "metaDescription": "The doldrums are a belt near the equator where calm winds can strand sailing ships for weeks. Scientists call it the Inter-Tropical Convergence Zone, or ITCZ.",
+  "primaryQuery": "what are the doldrums",
+  "relatedQueries": [
+    "where are the doldrums",
+    "why are there no winds in the doldrums",
+    "what is the itcz",
+    "doldrums vs horse latitudes"
+  ],
+  "answer": "The doldrums are a belt around Earth near the equator where sailing ships sometimes get stuck on windless waters. Scientists call it the Inter-Tropical Convergence Zone, or ITCZ.",
+  "body": [
+    "The belt extends about five degrees north and south of the equator. Intense sunlight heats the surface, pushing warm, moist air upward, where it cools and forms persistent bands of showers and storms.",
+    "Because the air mostly rises, there is often little wind at the surface, and ships could be becalmed for weeks. The ITCZ shifts with the seasons, bringing rainy and dry seasons to the tropics in both hemispheres."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Becalmed for weeks",
+      "text": "The doldrums can leave sailing ships becalmed for weeks.",
+      "source": 0
+    },
+    {
+      "headline": "Pronounced 'itch'",
+      "text": "The doldrums' scientific name, the ITCZ, is pronounced 'itch'.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where are the doldrums?",
+      "a": "In a belt about five degrees north and south of the equator.",
+      "source": 0
+    },
+    {
+      "q": "How are the doldrums different from the horse latitudes?",
+      "a": "The doldrums sit near the equator, where air rises; the horse latitudes sit near 30 degrees, under high pressure.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The doldrums are dry.\" Rising air there forms persistent bands of showers and storms.",
+  "visual": {
+    "controls": [
+      "Heating",
+      "Rising air",
+      "Calm surface"
+    ],
+    "notes": [
+      "Intense sunlight heats the surface near the equator.",
+      "Warm, moist air rises and forms storms.",
+      "Surface winds are often calm."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Heating",
+          "sublabel": "Strong sun",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Rising air",
+          "sublabel": "Showers, storms",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Calm surface",
+          "sublabel": "Little wind",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of why the doldrums are calm.",
+    "brief": "Why the doldrums are still."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/doldrums.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are the Doldrums?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "belt near the equator, sailing ships stuck on windless waters",
+        "ITCZ, pronounced itch",
+        "about five degrees north and south",
+        "solar heating, warm moist air rises, showers and storms",
+        "can becalm sailing ships for weeks",
+        "seasonal shifts bring wet and dry seasons"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are the Horse Latitudes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 30 degrees north and south",
+        "calm winds, high pressure"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-the-horse-latitudes",
+      "why-is-the-equator-hotter-than-the-poles",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

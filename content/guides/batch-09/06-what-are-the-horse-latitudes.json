@@ -1,0 +1,139 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-the-horse-latitudes",
+  "topic": "Horse latitudes",
+  "wikipediaTitle": "Horse latitudes",
+  "category": "Geography",
+  "cluster": "F. Weather",
+  "title": "Why are they called the horse latitudes?",
+  "seoTitle": "Why Are They Called the Horse Latitudes?",
+  "metaDescription": "The horse latitudes lie about 30 degrees north and south of the equator, where high pressure brings calm winds. Legend ties the name to horses thrown overboard.",
+  "primaryQuery": "why are they called the horse latitudes",
+  "relatedQueries": [
+    "where are the horse latitudes",
+    "what are the calms of cancer",
+    "horse latitudes weather",
+    "trade winds and westerlies"
+  ],
+  "answer": "The horse latitudes are belts about 30 degrees north and south of the equator, known for calm winds and little rain. According to legend, the name comes from ships that stalled there and threw horses overboard when drinking water ran low.",
+  "body": [
+    "The calm comes from high pressure, which also brings sunny skies and little or no rain. From these belts, winds diverge, flowing toward the poles as the prevailing westerlies or toward the equator as the trade winds.",
+    "Ships bound for the New World could stall in the calm for days or weeks. The northern and southern belts are also called the 'calms of Cancer' and the 'calms of Capricorn'."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Calms of Cancer",
+      "text": "The northern and southern horse latitudes are also called the calms of Cancer and the calms of Capricorn.",
+      "source": 0
+    },
+    {
+      "headline": "Where winds split",
+      "text": "From the horse latitudes, winds flow either poleward as westerlies or toward the equator as trade winds.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where are the horse latitudes?",
+      "a": "About 30 degrees north and south of the equator.",
+      "source": 0
+    },
+    {
+      "q": "Is the horse story true?",
+      "a": "NOAA describes it as a legend about ships stalled in the calm.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The horse latitudes are stormy.\" High pressure there brings calm winds and little rain.",
+  "visual": {
+    "controls": [
+      "Toward the poles",
+      "Toward the equator"
+    ],
+    "notes": [
+      "Some air flows poleward as the prevailing westerlies.",
+      "Some air flows toward the equator as the trade winds."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Westerlies",
+          "leftValue": "Toward the poles",
+          "leftPoints": [
+            "From ~30°",
+            "Prevailing winds",
+            "Mid-latitudes"
+          ],
+          "rightTitle": "Trade winds",
+          "rightValue": "Toward the equator",
+          "rightPoints": [
+            "From ~30°",
+            "Steady winds",
+            "Tropics"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Westerlies",
+          "leftValue": "Toward the poles",
+          "leftPoints": [
+            "From ~30°",
+            "Prevailing winds",
+            "Mid-latitudes"
+          ],
+          "rightTitle": "Trade winds",
+          "rightValue": "Toward the equator",
+          "rightPoints": [
+            "From ~30°",
+            "Steady winds",
+            "Tropics"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of winds leaving the horse latitudes.",
+    "brief": "Where the winds split."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are the Horse Latitudes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 30 degrees north and south",
+        "calm winds and little precipitation",
+        "high pressure, sunny skies",
+        "winds diverge: westerlies toward poles, trade winds toward equator",
+        "legend: ships to New World stalled; horses thrown overboard",
+        "calms of Cancer and calms of Capricorn"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-the-doldrums",
+      "what-causes-wind",
+      "what-is-the-jet-stream"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
