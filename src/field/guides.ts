@@ -19,7 +19,7 @@ export const guides = [
       "A shorter route through air leaves most colors in the direct beam.",
       "The longer route scatters more blue out of the direct beam.",
     ],
-    links: [6, 5, 3],
+    links: [6, 5, 8, 3],
   },
   {
     slug: "why-does-the-moon-change-shape",
@@ -63,7 +63,7 @@ export const guides = [
       "Around new and full moon, high water rises higher and low water falls lower.",
       "Near a quarter moon, both levels move closer to the average.",
     ],
-    links: [1, 3],
+    links: [1, 3, 8],
   },
   {
     slug: "what-causes-the-seasons",
@@ -170,6 +170,27 @@ export const guides = [
       "Earth is in the middle. The Moon moves through Earth’s much wider shadow.",
     ],
     links: [4, 1, 0],
+  },
+  {
+    slug: "why-is-the-ocean-blue",
+    topic: "Ocean",
+    category: "Ocean",
+    title: "Why is the ocean blue?",
+    answer:
+      "Water absorbs red and orange wavelengths of sunlight more readily than blue wavelengths. Blue light can travel farther through clear water and some returns toward our eyes, giving the ocean its familiar colour.",
+    body: "Imagine looking through a thin layer of clear water, then through a much longer column of the same water. The longer path removes more warm-coloured light. The ocean is not simply a mirror of the sky: water itself changes the mixture of light you see. Suspended particles and sediments can also make seawater appear green, brown or other colours.",
+    facts: [
+      "Most sunlight is lost within the upper 200 metres of the ocean; the deepest ocean has no sunlight.",
+      "The colour of the sea depends on what is in the water as well as the light reaching it.",
+    ],
+    source: "https://oceanservice.noaa.gov/facts/oceanblue.html",
+    publisher: "NOAA Ocean Service",
+    controls: ["Short water path", "Long water path"],
+    notes: [
+      "Both red and blue light remain after a short path through clear water.",
+      "Over a longer path, red light is reduced more strongly than blue light. Eventually both fade.",
+    ],
+    links: [0, 6, 2],
   },
 ];
 export type Guide = (typeof guides)[number];

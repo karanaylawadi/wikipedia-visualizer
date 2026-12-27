@@ -185,6 +185,28 @@ export default function Diagram({ guide: g }: { guide: GuideWithVisual }) {
             </text>
           </>
         )}
+        {g.topic === "Ocean" && (
+          <>
+            <rect x="28" y="18" width="374" height="168" rx="8" fill="#e7f4fb" />
+            <text x="215" y="43" fill="#233b60" fontSize="14" textAnchor="middle">
+              Light travelling through clear water
+            </text>
+            <rect x="126" y="57" width={n ? 238 : 110} height="90" rx="5" fill="#b3d9ee" />
+            <g fill="#233b60" fontSize="13">
+              <text x="43" y="85">Red</text>
+              <text x="43" y="127">Blue</text>
+            </g>
+            <g strokeWidth="8" strokeLinecap="round">
+              <path d="M90 80H126" stroke="#d44e45" />
+              <path d={n ? "M126 80H205" : "M126 80H236"} stroke="#d44e45" opacity={n ? ".45" : ".87"} />
+              <path d="M90 122H126" stroke="#2f71c7" />
+              <path d={n ? "M126 122H364" : "M126 122H236"} stroke="#2f71c7" opacity={n ? ".75" : ".95"} />
+            </g>
+            <text x="215" y="170" fill="#233b60" fontSize="13" textAnchor="middle">
+              {n ? "Red fades sooner than blue" : "Both colours remain visible"}
+            </text>
+          </>
+        )}
         {g.topic === "Rainbow" && (
           <>
             {colors.map((c, i) => (
