@@ -1,0 +1,157 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-much-water-is-on-earth",
+  "topic": "Water distribution on Earth",
+  "wikipediaTitle": "Water distribution on Earth",
+  "category": "Earth",
+  "cluster": "E. Ocean and water",
+  "title": "How much water is on Earth?",
+  "seoTitle": "How Much Water Is on Earth? A Sphere 1,385 km Wide",
+  "metaDescription": "All Earth's water would fill a ball about 1,385 km across, roughly 332.5 million cubic miles. The oceans hold about 96.5 percent of it.",
+  "primaryQuery": "how much water is on earth",
+  "relatedQueries": [
+    "how much of earth's water is in the ocean",
+    "how much fresh water is there",
+    "how much water is in rivers",
+    "volume of water on earth"
+  ],
+  "answer": "Earth holds about 332.5 million cubic miles of water. Gathered into a single ball, it would measure only about 1,385 kilometres (860 miles) across, much smaller than the planet itself.",
+  "body": [
+    "Almost all of it is salty. The oceans hold about 96.5 percent of all Earth's water.",
+    "Groundwater makes up about 1.7 percent, and lakes only about 0.013 percent. Rivers hold a tiny share, about one ten-thousandth of one percent of all water.",
+    "More than 8.4 million cubic kilometres of fresh water is stored on Earth. Most of it lies within half a mile of the surface."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An 860-mile water ball",
+      "text": "All of Earth's water gathered into a sphere would be only about 860 miles (1,385 kilometres) across.",
+      "source": 0
+    },
+    {
+      "headline": "Rivers barely register",
+      "text": "Rivers hold about one ten-thousandth of one percent of Earth's water.",
+      "source": 0
+    },
+    {
+      "headline": "96.5 percent ocean",
+      "text": "The oceans hold about 96.5 percent of all Earth's water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much of Earth's water is in the oceans?",
+      "a": "About 96.5 percent.",
+      "source": 0
+    },
+    {
+      "q": "How much water is there in total?",
+      "a": "About 332.5 million cubic miles.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Rivers and lakes hold a big share of Earth's water.\" Together they hold a tiny fraction; groundwater holds far more.",
+  "visual": {
+    "controls": [
+      "All water",
+      "Not ocean"
+    ],
+    "notes": [
+      "The oceans hold about 96.5 percent of Earth's water.",
+      "Of the rest, groundwater far outweighs lakes."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Share of Earth's water (%)",
+          "data": [
+            {
+              "label": "Oceans",
+              "value": 96.5,
+              "display": "96.5%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Groundwater",
+              "value": 1.69,
+              "display": "1.69%",
+              "accent": "sage"
+            },
+            {
+              "label": "Lakes",
+              "value": 0.013,
+              "display": "0.013%",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Groundwater vs lakes (%)",
+          "data": [
+            {
+              "label": "Groundwater",
+              "value": 1.69,
+              "display": "1.69%",
+              "accent": "sage"
+            },
+            {
+              "label": "Lakes",
+              "value": 0.013,
+              "display": "0.013%",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "%"
+    },
+    "altText": "Bar charts of where Earth's water is stored.",
+    "brief": "Where Earth's water is."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+      "publisher": "USGS",
+      "title": "How Much Water Is There on Earth?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 332.5 million cubic miles",
+        "sphere about 860 miles (1,385 km) in diameter",
+        "oceans about 96.5 percent",
+        "groundwater about 1.69 percent",
+        "lakes about 0.013 percent",
+        "rivers about 1/10,000th of one percent",
+        "more than 8,400,000 km3 freshwater, mostly within half a mile of surface"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-groundwater",
+      "what-is-the-water-cycle",
+      "what-is-a-watershed"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

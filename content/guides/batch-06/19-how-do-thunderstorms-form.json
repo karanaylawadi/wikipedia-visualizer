@@ -1,0 +1,137 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-thunderstorms-form",
+  "topic": "Thunderstorm",
+  "wikipediaTitle": "Thunderstorm",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How do thunderstorms form?",
+  "seoTitle": "How Do Thunderstorms Form? Moisture, Unstable Air and Lift",
+  "metaDescription": "Thunderstorms need moisture, rising unstable air and something to lift it. They grow through three stages, and about 16 million form worldwide each year.",
+  "primaryQuery": "how do thunderstorms form",
+  "relatedQueries": [
+    "what are the three stages of a thunderstorm",
+    "what ingredients make a thunderstorm",
+    "how many thunderstorms happen each year",
+    "how many thunderstorms are happening right now"
+  ],
+  "answer": "Thunderstorms need three ingredients: moisture, unstable air that keeps rising, and a lifting mechanism to start the air moving upward. When all three come together, a storm can build.",
+  "body": [
+    "Every thunderstorm goes through three stages: the developing stage, the mature stage and the dissipating stage. Meteorologists use these stages to describe a storm's life from start to finish.",
+    "Thunderstorms are extremely common. Worldwide there are an estimated 16 million each year, and at any moment about 2,000 are in progress.",
+    "The United States alone has about 100,000 thunderstorms a year. That is a small share of the global total of about 16 million."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "2,000 at once",
+      "text": "At any given moment, roughly 2,000 thunderstorms are in progress around the world.",
+      "source": 0
+    },
+    {
+      "headline": "16 million a year",
+      "text": "There are an estimated 16 million thunderstorms worldwide each year.",
+      "source": 0
+    },
+    {
+      "headline": "100,000 in the US",
+      "text": "The United States has about 100,000 thunderstorms each year.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the three stages of a thunderstorm?",
+      "a": "The developing stage, the mature stage and the dissipating stage.",
+      "source": 0
+    },
+    {
+      "q": "What ingredients does a thunderstorm need?",
+      "a": "Moisture, rising unstable air and a lifting mechanism.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Thunderstorms are rare events.\" About 2,000 are happening somewhere on Earth at any moment.",
+  "visual": {
+    "controls": [
+      "Developing",
+      "Mature",
+      "Dissipating"
+    ],
+    "notes": [
+      "The storm cloud builds upward.",
+      "The storm reaches full strength.",
+      "The storm weakens and fades."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Developing",
+          "sublabel": "Cloud builds",
+          "accent": "sage"
+        },
+        {
+          "label": "Mature",
+          "sublabel": "Full strength",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Dissipating",
+          "sublabel": "Storm fades",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Three-stage diagram of a thunderstorm's life cycle.",
+    "brief": "A thunderstorm's three stages."
+  },
+  "sources": [
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Thunderstorms",
+      "accessed": "2026-12-27",
+      "supports": [
+        "three ingredients: moisture, rising unstable air, lifting mechanism",
+        "developing, mature, dissipating stages",
+        "16 million worldwide each year",
+        "about 2,000 in progress at any moment",
+        "about 100,000 in the US each year"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-we-see-lightning-before-thunder",
+      "how-does-hail-form",
+      "what-are-straight-line-winds"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Stage details",
+      "resolution": "NSSL's page names the three stages; descriptions of each stage were removed on re-read."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

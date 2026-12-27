@@ -1,0 +1,163 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-oort-cloud",
+  "topic": "Oort cloud",
+  "wikipediaTitle": "Oort cloud",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is the Oort Cloud?",
+  "seoTitle": "What Is the Oort Cloud? The Solar System's Icy Outer Shell",
+  "metaDescription": "The Oort Cloud is thought to be a giant shell of icy, comet-like objects around the solar system, beyond Pluto and the Kuiper Belt. It has never been imaged.",
+  "primaryQuery": "what is the oort cloud",
+  "relatedQueries": [
+    "where is the oort cloud",
+    "oort cloud vs kuiper belt",
+    "do comets come from the oort cloud",
+    "has anyone seen the oort cloud"
+  ],
+  "answer": "Scientists think the Oort Cloud is a giant spherical shell surrounding the Sun, the planets and the Kuiper Belt. It is like a big, thick bubble around the solar system, made of icy, comet-like objects.",
+  "body": [
+    "The Oort Cloud lies far beyond Pluto and the most distant edges of the Kuiper Belt. It is so far away that NASA has no direct images of it.",
+    "Comets are snowballs of frozen gas, rock and dust. NASA says there are likely billions of comets orbiting the Sun in the Kuiper Belt and even more in the more distant Oort Cloud."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Never photographed",
+      "text": "The Oort Cloud is so far away that NASA has no direct images of it.",
+      "source": 0
+    },
+    {
+      "headline": "A bubble, not a belt",
+      "text": "Unlike the flat Kuiper Belt, the Oort Cloud is thought to be a spherical shell around the whole solar system.",
+      "source": 0
+    },
+    {
+      "headline": "Billions of comets",
+      "text": "There are likely billions of comets in the Kuiper Belt and even more in the Oort Cloud.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the Oort Cloud?",
+      "a": "Far beyond Pluto and the outer edges of the Kuiper Belt, surrounding the whole solar system.",
+      "source": 0
+    },
+    {
+      "q": "Has anyone seen the Oort Cloud?",
+      "a": "No. It is too far away for direct images.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Oort Cloud and the Kuiper Belt are the same thing.\" The Kuiper Belt is a doughnut beyond Neptune; the Oort Cloud is a far more distant shell.",
+  "visual": {
+    "controls": [
+      "Kuiper Belt",
+      "Oort Cloud"
+    ],
+    "notes": [
+      "The Kuiper Belt is a doughnut-shaped region of icy bodies beyond Neptune.",
+      "The Oort Cloud is a much more distant spherical shell around everything."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Kuiper Belt",
+          "leftValue": "Doughnut shape",
+          "leftPoints": [
+            "Beyond Neptune",
+            "Pluto lives here",
+            "Visited by spacecraft"
+          ],
+          "rightTitle": "Oort Cloud",
+          "rightValue": "Spherical shell",
+          "rightPoints": [
+            "Far beyond Pluto",
+            "Icy, comet-like",
+            "Never imaged"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Kuiper Belt",
+          "leftValue": "Doughnut shape",
+          "leftPoints": [
+            "Beyond Neptune",
+            "Pluto lives here",
+            "Visited by spacecraft"
+          ],
+          "rightTitle": "Oort Cloud",
+          "rightValue": "Spherical shell",
+          "rightPoints": [
+            "Far beyond Pluto",
+            "Icy, comet-like",
+            "Never imaged"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Kuiper Belt and the Oort Cloud.",
+    "brief": "Belt versus bubble."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/oort-cloud/",
+      "publisher": "NASA Science",
+      "title": "Oort Cloud",
+      "accessed": "2026-12-27",
+      "supports": [
+        "giant spherical shell surrounding Sun, planets and Kuiper Belt Objects",
+        "big, thick bubble of icy, comet-like objects",
+        "far beyond Pluto and most distant edges of Kuiper Belt",
+        "no direct images"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/comets/",
+      "publisher": "NASA Science",
+      "title": "Comets",
+      "accessed": "2026-12-27",
+      "supports": [
+        "cosmic snowballs of frozen gases, rock and dust",
+        "likely billions in Kuiper Belt and even more distant Oort Cloud"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+      "publisher": "NASA Science",
+      "title": "Kuiper Belt",
+      "accessed": "2026-12-27",
+      "supports": [
+        "doughnut-shaped region beyond Neptune",
+        "Pluto",
+        "visited by New Horizons"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-kuiper-belt",
+      "where-is-voyager-1",
+      "what-is-the-asteroid-belt"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

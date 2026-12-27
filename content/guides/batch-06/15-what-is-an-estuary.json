@@ -1,0 +1,122 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-an-estuary",
+  "topic": "Estuary",
+  "wikipediaTitle": "Estuary",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is an estuary?",
+  "seoTitle": "What Is an Estuary? Where Rivers Meet the Sea",
+  "metaDescription": "An estuary is where a river meets the sea and fresh water mixes with salt water. Estuaries are nursery grounds for many kinds of fish, birds and other animals.",
+  "primaryQuery": "what is an estuary",
+  "relatedQueries": [
+    "what is brackish water",
+    "why are estuaries important",
+    "examples of estuaries",
+    "can a lake have an estuary"
+  ],
+  "answer": "An estuary is a body of water usually found where a river meets the sea. Its water is brackish, a mix of fresh water draining from the land and salty seawater.",
+  "body": [
+    "Estuaries are some of the most productive places on the coast. They provide nursery grounds for many species of birds, fish and other animals.",
+    "Well-known estuaries include Chesapeake Bay and San Francisco Bay. Estuaries also form along the Great Lakes, where river water mixes with lake water in coastal wetlands."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Nurseries of the coast",
+      "text": "Estuaries provide nursery grounds for many species of birds, fish and other animals.",
+      "source": 0
+    },
+    {
+      "headline": "Freshwater estuaries",
+      "text": "Along the Great Lakes, freshwater estuaries form where river water mixes with lake water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is brackish water?",
+      "a": "A mix of fresh water from the land and salty seawater.",
+      "source": 0
+    },
+    {
+      "q": "What is an example of an estuary?",
+      "a": "Chesapeake Bay and San Francisco Bay are both estuaries.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"An estuary is just the end of a river.\" It is a mixing zone where fresh and salt water meet, rich in young sea life.",
+  "visual": {
+    "controls": [
+      "River",
+      "Estuary",
+      "Sea"
+    ],
+    "notes": [
+      "Fresh water drains from the land in rivers.",
+      "In the estuary, fresh and salt water mix into brackish water.",
+      "Salty seawater lies beyond."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "River",
+          "sublabel": "Fresh water",
+          "accent": "sage"
+        },
+        {
+          "label": "Estuary",
+          "sublabel": "Brackish mix",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Sea",
+          "sublabel": "Salt water",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram from river to estuary to sea.",
+    "brief": "Where rivers meet the sea."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/estuary.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is an Estuary?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "bodies of water usually found where rivers meet the sea",
+        "brackish: fresh water from land and salty seawater",
+        "nursery grounds for many species of birds, fish, other animals",
+        "Chesapeake Bay, San Francisco Bay",
+        "freshwater estuaries along the Great Lakes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-watershed",
+      "what-is-a-dead-zone",
+      "why-is-the-ocean-salty"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

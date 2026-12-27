@@ -1,0 +1,144 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-great-pacific-garbage-patch",
+  "topic": "Great Pacific garbage patch",
+  "wikipediaTitle": "Great Pacific garbage patch",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is the Great Pacific Garbage Patch?",
+  "seoTitle": "What Is the Great Pacific Garbage Patch? Not an Island of Trash",
+  "metaDescription": "The garbage patch is not a floating island. It is a popular name for areas of the North Pacific where marine debris, much of it tiny plastic pieces, gathers.",
+  "primaryQuery": "what is the great pacific garbage patch",
+  "relatedQueries": [
+    "is the garbage patch an island",
+    "how big is the great pacific garbage patch",
+    "can you see the garbage patch from space",
+    "where is the garbage patch"
+  ],
+  "answer": "The 'garbage patch' is a popular name for concentrations of marine debris in the North Pacific Ocean. Despite the name, it is not a solid island of trash. Much of the debris is small pieces of floating plastic that are hard to see with the naked eye.",
+  "body": [
+    "The name makes many people imagine a literal island of rubbish that should show up in satellite or aerial photos. That is not the case.",
+    "Debris gathers in several regions of the North Pacific, not just one area. Ocean currents and winds constantly change the patches' borders and contents, so their exact size and location are hard to predict."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not visible from space",
+      "text": "The garbage patch is not an island of trash that can be seen in satellite or aerial photographs.",
+      "source": 0
+    },
+    {
+      "headline": "Mostly tiny plastic",
+      "text": "Much of the debris in the garbage patch is small pieces of floating plastic that are not obvious to the naked eye.",
+      "source": 0
+    },
+    {
+      "headline": "Shifting borders",
+      "text": "Winds and currents constantly change the garbage patches' borders and contents.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the garbage patch an island?",
+      "a": "No. It is an area of concentrated debris, much of it small plastic pieces.",
+      "source": 0
+    },
+    {
+      "q": "How big is the garbage patch?",
+      "a": "Its exact size is hard to predict because currents and winds keep changing its borders.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The garbage patch is a floating island you could walk on.\" It is scattered debris, much of it small bits of plastic.",
+  "visual": {
+    "controls": [
+      "What people imagine",
+      "What it is"
+    ],
+    "notes": [
+      "Many people picture a solid island of trash.",
+      "It is actually scattered debris, much of it tiny plastic pieces."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Imagined",
+          "leftValue": "Island of trash",
+          "leftPoints": [
+            "Solid and floating",
+            "Seen from space",
+            "One fixed place"
+          ],
+          "rightTitle": "Reality",
+          "rightValue": "Scattered debris",
+          "rightPoints": [
+            "Small plastic bits",
+            "Hard to see",
+            "Shifting borders"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Imagined",
+          "leftValue": "Island of trash",
+          "leftPoints": [
+            "Solid and floating",
+            "Seen from space",
+            "One fixed place"
+          ],
+          "rightTitle": "Reality",
+          "rightValue": "Scattered debris",
+          "rightPoints": [
+            "Small plastic bits",
+            "Hard to see",
+            "Shifting borders"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the imagined and real Great Pacific Garbage Patch.",
+    "brief": "Myth versus reality."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is the Great Pacific Garbage Patch?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "popular name for concentrations of marine debris in North Pacific",
+        "not a literal island visible from satellites",
+        "much is small floating plastic not evident to naked eye",
+        "several regions, not one area",
+        "currents and winds change borders and content",
+        "exact size, content and location difficult to predict"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-an-ocean-gyre",
+      "how-much-of-the-ocean-has-been-explored",
+      "what-is-a-dead-zone"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

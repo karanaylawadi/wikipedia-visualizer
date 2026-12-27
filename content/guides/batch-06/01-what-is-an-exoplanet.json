@@ -1,0 +1,148 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-an-exoplanet",
+  "topic": "Exoplanet",
+  "wikipediaTitle": "Exoplanet",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is an exoplanet?",
+  "seoTitle": "What Is an Exoplanet? Worlds Orbiting Other Stars",
+  "metaDescription": "An exoplanet is any planet beyond our solar system, mostly orbiting other stars. They range from giants bigger than Jupiter to rocky worlds the size of Earth.",
+  "primaryQuery": "what is an exoplanet",
+  "relatedQueries": [
+    "how many exoplanets are there",
+    "types of exoplanets",
+    "what is a rogue planet",
+    "how many planets are in the milky way"
+  ],
+  "answer": "An exoplanet is a planet outside our solar system. Most orbit other stars, and they come in a huge range of sizes, from gas giants larger than Jupiter to small, rocky planets about as big around as Earth or Mars.",
+  "body": [
+    "Exoplanets can be very different from the planets we know. Some are hot enough to boil metal, while others are locked in a deep freeze.",
+    "Not every exoplanet has a star. Some are sunless rogues that wander through the galaxy in permanent darkness.",
+    "The Milky Way probably contains about 400 billion stars. NASA says the number of planets in our galaxy is likely heading into the trillions."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Rogue planets",
+      "text": "Some exoplanets have no star at all and wander through the galaxy in permanent darkness.",
+      "source": 0
+    },
+    {
+      "headline": "Hot enough to boil metal",
+      "text": "Some exoplanets are hot enough to boil metal; others are locked in deep freeze.",
+      "source": 0
+    },
+    {
+      "headline": "Trillions of planets",
+      "text": "With about 400 billion stars in the Milky Way, NASA says the galaxy's planet count is likely in the trillions.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a rogue planet?",
+      "a": "An exoplanet with no star, wandering through the galaxy in permanent darkness.",
+      "source": 0
+    },
+    {
+      "q": "How big are exoplanets?",
+      "a": "They range from gas giants larger than Jupiter to rocky planets about the size of Earth or Mars.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Planets are rare in the galaxy.\" NASA estimates the Milky Way's planets likely number in the trillions.",
+  "visual": {
+    "controls": [
+      "Gas giants",
+      "Rocky worlds"
+    ],
+    "notes": [
+      "Some exoplanets are gas giants larger than Jupiter.",
+      "Others are small, rocky planets about as big around as Earth or Mars."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Gas giants",
+          "leftValue": "Bigger than Jupiter",
+          "leftPoints": [
+            "Huge and gassy",
+            "Some boil metal",
+            "Orbit other stars"
+          ],
+          "rightTitle": "Rocky worlds",
+          "rightValue": "Earth or Mars size",
+          "rightPoints": [
+            "Small and rocky",
+            "Some deep-frozen",
+            "Some are rogues"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Gas giants",
+          "leftValue": "Bigger than Jupiter",
+          "leftPoints": [
+            "Huge and gassy",
+            "Some boil metal",
+            "Orbit other stars"
+          ],
+          "rightTitle": "Rocky worlds",
+          "rightValue": "Earth or Mars size",
+          "rightPoints": [
+            "Small and rocky",
+            "Some deep-frozen",
+            "Some are rogues"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of giant and rocky exoplanets.",
+    "brief": "The range of exoplanets."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+      "publisher": "NASA Science",
+      "title": "What Is an Exoplanet?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "worlds orbiting other stars",
+        "gas giants larger than Jupiter to rocky planets about as big as Earth or Mars",
+        "hot enough to boil metal or locked in deep freeze",
+        "sunless rogues wandering in permanent darkness",
+        "Milky Way about 400 billion stars",
+        "planets heading into the trillions"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-james-webb-space-telescope",
+      "what-is-a-galaxy",
+      "what-is-a-constellation"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
