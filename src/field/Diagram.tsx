@@ -1,8 +1,10 @@
 "use client";
 import { useState } from "react";
-import type { Guide } from "./guides";
-export default function Diagram({ guide: g }: { guide: Guide }) {
-  const [n, set] = useState(g.topic === "Lunar phase" ? 1 : 0);
+import type { GuideWithVisual } from "./visuals/types";
+import { VisualRenderer } from "./visuals/VisualRenderer";
+
+export default function Diagram({ guide: g }: { guide: GuideWithVisual }) {
+  const [n, set] = useState(g.defaultState ?? (g.topic === "Lunar phase" ? 1 : 0));
   const colors = [
     "#f66b45",
     "#ffaa39",
@@ -15,21 +17,29 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
   const earth = <circle cx="352" cy="102" r="32" fill="#438bd6" />;
   return (
     <figure className="diagram-card">
-      <svg
-        viewBox="0 0 430 204"
-        role="img"
-        aria-label={g.notes[n]}
-        style={{
-          background:
-            g.topic === "Sky"
-              ? n
-                ? "#ffb47a"
-                : "#86cbff"
-              : g.topic === "Rainbow" || g.topic === "Cloud"
-                ? "#dbeafa"
-                : "#142958",
-        }}
-      >
+      {g.visual ? (
+        <VisualRenderer
+          spec={g.visual}
+          active={n}
+          ariaLabel={g.notes[n] ?? g.title}
+          onSelect={g.controls.length > 1 ? set : undefined}
+        />
+      ) : (
+        <svg
+          viewBox="0 0 430 204"
+          role="img"
+          aria-label={g.notes[n]}
+          style={{
+            background:
+              g.topic === "Sky"
+                ? n
+                  ? "#ffb47a"
+                  : "#86cbff"
+                : g.topic === "Rainbow" || g.topic === "Cloud"
+                  ? "#dbeafa"
+                  : "#142958",
+          }}
+        >
         {g.topic === "Sky" && (
           <>
             <circle cx={n ? 50 : 215} cy={n ? 141 : 46} r="27" fill="#fff4bf" />
@@ -187,7 +197,8 @@ export default function Diagram({ guide: g }: { guide: Guide }) {
             ))}
           </>
         )}
-      </svg>
+        </svg>
+      )}
       <div className="switch" role="group" aria-label="Diagram state controls">
         {g.controls.map((v, i) => (
           <button
