@@ -151,6 +151,7 @@ export interface ChartVisualSpec {
   kind: "chart";
   chartType: "bar" | "line";
   unit?: string;
+  scaleMode?: "shared" | "per-state";
   states: ChartStateSpec[];
 }
 

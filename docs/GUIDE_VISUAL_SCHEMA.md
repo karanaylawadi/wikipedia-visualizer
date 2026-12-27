@@ -144,13 +144,16 @@ visual: {
 
 ## 8. `chart` — Statistics & Charts
 
-Renders `"bar"` or `"line"` charts (up to 6 data points per state). `states.length` must equal `controls.length`.
+Renders `"bar"` or `"line"` charts (up to 6 data points per state) with a truthful zero baseline and signed range support (negative bars extend downward from zero; `0` has zero bar height). `states.length` must equal `controls.length`.
+
+- `scaleMode` (optional): `"shared"` (default — uses a single scale across all states so comparisons remain truthful) or `"per-state"` (use only when states have different units, e.g. `%` vs `ppm`).
 
 ```ts
 visual: {
   kind: "chart",
   chartType: "bar", // "bar" | "line"
   unit: "%",
+  scaleMode: "shared", // "shared" | "per-state"
   states: [
     {
       subtitle: "Composition of dry air (%)",
@@ -165,7 +168,8 @@ visual: {
 
 ## Verification Checklist for New Guides
 
-1. `npx tsc --noEmit` passes with zero errors.
-2. `npm run build` prerenders `/guide/<slug>` cleanly.
-3. `node scripts/check-guides.mjs` passes canonical, sitemap, directory, and `aria-pressed="true"` checks.
-4. No external dependencies, runtime AI calls, or unverified claims.
+1. `validateVisualSpec(guide)` (`src/field/visuals/validate.ts`) returns `[]` (checks cardinality, finite numbers, and `430×204` canvas bounds).
+2. `npx tsc --noEmit` passes with zero errors.
+3. `npm run build` prerenders `/guide/<slug>` cleanly.
+4. `node scripts/check-guides.mjs` passes canonical, sitemap, directory, and `aria-pressed="true"` checks.
+5. No external dependencies, runtime AI calls, or unverified claims.

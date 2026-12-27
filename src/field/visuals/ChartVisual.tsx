@@ -1,4 +1,5 @@
-import { ACCENT_COLORS, type ChartVisualSpec } from "./types";
+import type { ChartVisualSpec } from "./types";
+import { computeChartGeometry } from "./chartGeometry";
 
 export function ChartVisual({
   spec,
@@ -10,16 +11,11 @@ export function ChartVisual({
   ariaLabel: string;
 }) {
   const s = spec.states[active] ?? spec.states[0];
-  if (!s || s.data.length === 0) return null;
+  const geo = computeChartGeometry(spec, active);
+  if (!s || !geo) return null;
 
-  const data = s.data.slice(0, 6);
-  const maxVal = Math.max(...data.map((d) => d.value), 1);
-  const baselineY = 166;
-  const topY = 44;
-  const plotH = baselineY - topY;
   const plotLeft = 36;
   const plotRight = 394;
-  const plotW = plotRight - plotLeft;
 
   return (
     <svg
@@ -35,48 +31,45 @@ export function ChartVisual({
       )}
       <line
         x1={plotLeft}
-        y1={baselineY}
+        y1={geo.yZero}
         x2={plotRight}
-        y2={baselineY}
+        y2={geo.yZero}
         stroke="#C9C5BA"
         strokeWidth="1.5"
       />
 
       {spec.chartType === "bar" &&
-        data.map((d, i) => {
-          const slotW = plotW / data.length;
-          const barW = Math.min(46, slotW * 0.58);
-          const x = plotLeft + i * slotW + (slotW - barW) / 2;
-          const barH = Math.max(4, (d.value / maxVal) * plotH);
-          const y = baselineY - barH;
-          const tone = ACCENT_COLORS[d.accent ?? "cobalt"].fill;
-          const valLabel = d.display ?? (spec.unit ? `${d.value}${spec.unit}` : String(d.value));
-
-          return (
-            <g key={d.label + i}>
-              <rect x={x} y={y} width={barW} height={barH} rx="6" fill={tone} />
-              <text
-                x={x + barW / 2}
-                y={y - 6}
-                textAnchor="middle"
-                fontSize="11"
-                fontWeight="700"
-                fill="#17212B"
-              >
-                {valLabel}
-              </text>
-              <text
-                x={x + barW / 2}
-                y={baselineY + 18}
-                textAnchor="middle"
-                fontSize="11"
-                fill="#4A5562"
-              >
-                {d.label}
-              </text>
-            </g>
-          );
-        })}
+        geo.bars.map((b, i) => (
+          <g key={b.label + i}>
+            <rect
+              x={b.x}
+              y={b.y}
+              width={b.width}
+              height={b.height}
+              rx={b.height >= 4 ? 5 : 0}
+              fill={b.fill}
+            />
+            <text
+              x={b.x + b.width / 2}
+              y={b.labelY}
+              textAnchor="middle"
+              fontSize="11"
+              fontWeight="700"
+              fill="#17212B"
+            >
+              {b.display}
+            </text>
+            <text
+              x={b.x + b.width / 2}
+              y={geo.baselineY + 22}
+              textAnchor="middle"
+              fontSize="11"
+              fill="#4A5562"
+            >
+              {b.label}
+            </text>
+          </g>
+        ))}
 
       {spec.chartType === "line" && (
         <>
@@ -86,56 +79,39 @@ export function ChartVisual({
             strokeWidth="3"
             strokeLinejoin="round"
             strokeLinecap="round"
-            points={data
-              .map((d, i) => {
-                const x =
-                  data.length > 1
-                    ? plotLeft + 24 + (i * (plotW - 48)) / (data.length - 1)
-                    : 215;
-                const y = baselineY - (d.value / maxVal) * plotH;
-                return `${x},${y}`;
-              })
-              .join(" ")}
+            points={geo.points.map((p) => `${p.x},${p.y}`).join(" ")}
           />
-          {data.map((d, i) => {
-            const x =
-              data.length > 1
-                ? plotLeft + 24 + (i * (plotW - 48)) / (data.length - 1)
-                : 215;
-            const y = baselineY - (d.value / maxVal) * plotH;
-            const valLabel = d.display ?? (spec.unit ? `${d.value}${spec.unit}` : String(d.value));
-            return (
-              <g key={d.label + i}>
-                <circle
-                  cx={x}
-                  cy={y}
-                  r="5.5"
-                  fill="#FFFFFF"
-                  stroke="#1C3D82"
-                  strokeWidth="2.5"
-                />
-                <text
-                  x={x}
-                  y={y - 10}
-                  textAnchor="middle"
-                  fontSize="11"
-                  fontWeight="700"
-                  fill="#17212B"
-                >
-                  {valLabel}
-                </text>
-                <text
-                  x={x}
-                  y={baselineY + 18}
-                  textAnchor="middle"
-                  fontSize="11"
-                  fill="#4A5562"
-                >
-                  {d.label}
-                </text>
-              </g>
-            );
-          })}
+          {geo.points.map((p, i) => (
+            <g key={p.label + i}>
+              <circle
+                cx={p.x}
+                cy={p.y}
+                r="5.5"
+                fill="#FFFFFF"
+                stroke="#1C3D82"
+                strokeWidth="2.5"
+              />
+              <text
+                x={p.x}
+                y={p.labelY}
+                textAnchor="middle"
+                fontSize="11"
+                fontWeight="700"
+                fill="#17212B"
+              >
+                {p.display}
+              </text>
+              <text
+                x={p.x}
+                y={geo.baselineY + 22}
+                textAnchor="middle"
+                fontSize="11"
+                fill="#4A5562"
+              >
+                {p.label}
+              </text>
+            </g>
+          ))}
         </>
       )}
     </svg>

@@ -266,6 +266,7 @@ export const visualExamples: GuideWithVisual[] = [
       kind: "chart",
       chartType: "bar",
       unit: "%",
+      scaleMode: "per-state",
       states: [
         {
           subtitle: "Composition of dry air (%)",
