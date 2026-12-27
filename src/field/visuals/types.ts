@@ -163,18 +163,45 @@ export type VisualSpec =
   | LabelledDiagramVisualSpec
   | ChartVisualSpec;
 
+export interface GuideSourceSpec {
+  url: string;
+  publisher: string;
+  title?: string;
+}
+
+export interface GuideFactItem {
+  headline?: string;
+  text: string;
+  source?: number;
+}
+
+export interface GuideFaqItem {
+  q: string;
+  a: string;
+  source?: number;
+}
+
 export interface GuideWithVisual {
   slug: string;
   topic: string;
+  wikipediaTitle?: string;
   category: string;
   title: string;
+  seoTitle?: string;
+  metaDescription?: string;
   answer: string;
   body: string;
+  paragraphs?: string[];
   facts: string[];
+  factItems?: GuideFactItem[];
+  faq?: GuideFaqItem[];
+  commonMistake?: string;
   source: string;
   publisher: string;
+  sources?: GuideSourceSpec[];
   controls: string[];
   notes: string[];
+  altText?: string;
   links: number[];
   visual?: VisualSpec;
   defaultState?: number;

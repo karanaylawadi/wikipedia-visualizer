@@ -1,0 +1,150 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-does-dew-form",
+  "topic": "Dew",
+  "wikipediaTitle": "Dew",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How does dew form?",
+  "seoTitle": "How Does Dew Form? Dew Point, Clear Nights and Frost",
+  "metaDescription": "Dew forms when a surface cools to the dew point and water vapour in the air condenses on it. Clear, calm nights are best. Below freezing you get frost.",
+  "primaryQuery": "how does dew form",
+  "relatedQueries": [
+    "what is the dew point",
+    "why is grass wet in the morning",
+    "dew vs frost",
+    "why does dew form on clear nights"
+  ],
+  "answer": "Dew forms when a surface cools to the dew point, the temperature at which the air is saturated with water vapour. On clear, calm nights grass and cars lose heat quickly, and vapour in the air condenses on them as droplets.",
+  "body": [
+    "At night the ground gives off heat as longwave radiation and cools. When a surface reaches the dew point, water vapour in the air touching it condenses into droplets.",
+    "Clear skies let the most heat escape to space. A light wind helps too, because it stops the air near the ground mixing with drier air above.",
+    "If the dew point is below freezing, vapour turns straight into ice instead. That is frost, also called hoar frost. Dew that freezes after it forms is called frozen dew."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Your bathroom mirror",
+      "text": "A steamy bathroom mirror works like dew: water vapour touches the cool glass and condenses into tiny droplets.",
+      "source": 1
+    },
+    {
+      "headline": "The frost point",
+      "text": "When the dew point is below freezing, meteorologists call it the frost point.",
+      "source": 0
+    },
+    {
+      "headline": "Clear skies, wet grass",
+      "text": "Clear skies allow the most heat to escape to space, so dew forms most readily on clear nights.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the dew point?",
+      "a": "The temperature at which water vapour in the air starts to turn into liquid droplets.",
+      "source": 1
+    },
+    {
+      "q": "What is the difference between dew and frost?",
+      "a": "Dew is liquid water that condenses on a surface. Frost forms when vapour turns straight to ice because the dew point is below freezing.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Dew falls from the sky like light rain.\" It forms on the spot, from water vapour in the air right next to a cold surface.",
+  "visual": {
+    "controls": [
+      "Dew",
+      "Frost"
+    ],
+    "notes": [
+      "On a clear, calm night the ground cools to the dew point and vapour condenses as droplets.",
+      "If the dew point is below freezing, vapour turns straight to ice: frost."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Clear, calm night",
+          "causeDetail": "Ground loses heat",
+          "bridge": "Cools to dew point",
+          "effect": "Dew forms",
+          "effectDetail": "Liquid droplets",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Freezing dew point",
+          "causeDetail": "The frost point",
+          "bridge": "Vapour to ice",
+          "effect": "Frost forms",
+          "effectDetail": "Also called hoar frost",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of dew and frost forming on a clear night.",
+    "brief": "Dew versus frost, from the same cooling."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/fog_stuff/Dew_Frost/Dew_Frost.htm",
+      "publisher": "National Weather Service",
+      "title": "Dew and Frost Development",
+      "accessed": "2026-12-27",
+      "supports": [
+        "dew forms when temperature equals the dewpoint",
+        "surface cools at night by longwave emission",
+        "clear skies allow maximum release of longwave radiation",
+        "light wind prevents mixing with drier air aloft",
+        "depositional (hoar) frost when dewpoint (frost point) below freezing",
+        "frozen dew",
+        "dew point definition (saturation)"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-humidity",
+      "publisher": "NOAA NESDIS",
+      "title": "What Is Humidity?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "dew point: temperature at which water vapour turns into liquid droplets",
+        "vapour condenses on a cool mirror",
+        "as air cools, moisture condenses into droplets"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "what-causes-wind",
+      "why-is-snow-white",
+      "why-do-leaves-change-color-in-fall"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,7 +1,7 @@
 {
   "number": 4,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "why-can-you-see-the-moon-during-the-day",
   "topic": "Daytime Moon",
   "wikipediaTitle": "Orbit of the Moon",
@@ -17,11 +17,11 @@
     "can you see a full moon during the day",
     "moon in daytime sky"
   ],
-  "answer": "The Moon is above the horizon for about half of every day, and that half often falls in daylight. It reflects enough sunlight to stand out against the blue sky, so you see it whenever it is up and not too close to the Sun.",
+  "answer": "The Moon is above the horizon for about half of every day, and that half often falls in daylight. It shines brightly enough to be seen in daylight, so you can spot it whenever it is in the right part of the sky.",
   "body": [
-    "The Moon does not follow a night shift. It circles Earth about once a month, so it rises about 50 minutes later each day. Over a month its time above the horizon slides through morning, afternoon and night.",
+    "The Moon does not follow a night shift. It circles Earth about once a month, so it sets about 50 minutes later each day. Over a month its time above the horizon slides through morning, afternoon and night.",
     "Before full Moon, look east in the late afternoon. The nearly full Moon often rises before the Sun sets. After full Moon, look west in the morning, where it is still setting after sunrise.",
-    "The full Moon itself sits opposite the Sun. It rises around sunset and sets around sunrise, so you normally see it at night."
+    "The full Moon itself can usually only be seen at night. Very rarely it shows up close to the horizon around sunrise or sunset."
   ],
   "facts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "headline": "50 minutes later each day",
-      "text": "The Moon rises and sets about 50 minutes later each day as it moves through its phases.",
+      "text": "The Moon sets about 50 minutes later each day as it moves through its phases.",
       "source": 0
     },
     {
@@ -43,33 +43,158 @@
   "faq": [
     {
       "q": "Why is the Moon out in the morning?",
-      "a": "After full Moon, the Moon rises later each night, so it is often still in the western sky after sunrise.",
+      "a": "In the days after a full Moon, it is often still setting in the western sky after the Sun has come up.",
       "source": 0
     },
     {
       "q": "Can you see a full Moon during the day?",
-      "a": "Usually not. A full Moon is opposite the Sun, so it rises near sunset. Very rarely you can catch it right on the horizon.",
+      "a": "Usually not. A full Moon can usually only be seen at night, though very rarely you can catch one close to the horizon around sunrise or sunset.",
       "source": 1
     }
   ],
   "commonMistake": "\"The Moon only comes out at night.\" Its timetable shifts about 50 minutes a day, so it is up in daylight for much of the month.",
   "visual": {
-    "type": "slider",
-    "description": "Top-down view of Earth with a day side and night side and the Moon at eight positions on its orbit. A small horizon strip below shows a 24-hour bar: daylight band, plus the hours the Moon is above the horizon for the selected phase.",
     "controls": [
-      "Waxing crescent",
-      "First quarter",
+      "Nearly full",
       "Full",
-      "Last quarter"
+      "Just past full"
     ],
     "notes": [
-      "A crescent follows the Sun across the afternoon sky and sets soon after it.",
-      "A first quarter Moon rises around midday and is high in the sky by late afternoon.",
-      "A full Moon is opposite the Sun, so it is up all night.",
-      "A last quarter Moon rises around midnight and is still up in the morning."
+      "Before full Moon, the Moon often rises in the east before the Sun sets.",
+      "At full Moon it is usually seen only at night.",
+      "After full Moon, look west in the morning: it is still setting after sunrise."
     ],
-    "altText": "Diagram showing when the Moon is above the horizon during daylight at four phases.",
-    "reviewNote": "Rise-time notes are standard sky geometry. Confirm with a NASA or Royal Observatory phase chart before publishing."
+    "spec": {
+      "kind": "astronomy",
+      "states": [
+        {
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 40,
+              "y": 102,
+              "r": 24,
+              "label": "Sun"
+            },
+            {
+              "kind": "earth",
+              "x": 230,
+              "y": 102,
+              "r": 20
+            },
+            {
+              "kind": "moon",
+              "x": 301,
+              "y": 48,
+              "r": 10,
+              "label": "Rises before sunset"
+            }
+          ],
+          "orbits": [
+            {
+              "cx": 230,
+              "cy": 102,
+              "rx": 110,
+              "ry": 70
+            }
+          ],
+          "rays": [
+            {
+              "x1": 64,
+              "y1": 98,
+              "x2": 291,
+              "y2": 50,
+              "dashed": true
+            }
+          ]
+        },
+        {
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 40,
+              "y": 102,
+              "r": 24,
+              "label": "Sun"
+            },
+            {
+              "kind": "earth",
+              "x": 230,
+              "y": 102,
+              "r": 20
+            },
+            {
+              "kind": "moon",
+              "x": 340,
+              "y": 102,
+              "r": 10,
+              "label": "Up all night"
+            }
+          ],
+          "orbits": [
+            {
+              "cx": 230,
+              "cy": 102,
+              "rx": 110,
+              "ry": 70
+            }
+          ],
+          "rays": [
+            {
+              "x1": 64,
+              "y1": 102,
+              "x2": 206,
+              "y2": 102,
+              "dashed": true
+            }
+          ]
+        },
+        {
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 40,
+              "y": 102,
+              "r": 24,
+              "label": "Sun"
+            },
+            {
+              "kind": "earth",
+              "x": 230,
+              "y": 102,
+              "r": 20
+            },
+            {
+              "kind": "moon",
+              "x": 301,
+              "y": 156,
+              "r": 10,
+              "label": "Sets after sunrise"
+            }
+          ],
+          "orbits": [
+            {
+              "cx": 230,
+              "cy": 102,
+              "rx": 110,
+              "ry": 70
+            }
+          ],
+          "rays": [
+            {
+              "x1": 64,
+              "y1": 106,
+              "x2": 291,
+              "y2": 154,
+              "dashed": true
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Top-down diagram of the Sun, Earth and the Moon's orbit, with the Moon just before, at and just after full.",
+    "brief": "Top-down view of Earth with a day side and night side and the Moon at eight positions on its orbit. A small horizon strip below shows a 24-hour bar: daylight band, plus the hours the Moon is above the horizon for the selected phase.",
+    "defaultState": 0
   },
   "sources": [
     {
@@ -114,5 +239,38 @@
       "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
       "supermoon-vs-full-moon"
     ]
+  },
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Source check",
+      "resolution": "Visual notes with unsourced rise times for crescent and quarter Moons were replaced by the three cases NASA's page describes (before, at and after full)."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "7 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
   }
 }

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { guides } from "../src/field/guides.ts";
+import { guides, RAW_BATCH_GUIDES, PUBLISHED_BATCH_SLUGS } from "../src/field/guides.ts";
 import { visualExamples } from "../src/field/visuals/examples.ts";
 import { ACCENT_COLORS } from "../src/field/visuals/types.ts";
 import { wrapLines } from "../src/field/visuals/svgText.ts";
@@ -136,10 +136,44 @@ test("validateVisualSpec catches cardinality and coordinate bound errors", () =>
   assert.ok(validateVisualSpec(badCoords).some((e) => e.includes("out of canvas bounds")));
 });
 
-test("all 14 integrated guides pass validateVisualSpec and word-count limits", () => {
-  assert.equal(guides.length, 14);
-  for (const g of guides) {
+test("all 49 integrated guides pass validateVisualSpec, unique aliases, and link integrity", () => {
+  assert.equal(guides.length, 49);
+  assert.ok(guides.length >= 35);
+  const slugs = new Set();
+  const topics = new Set();
+  for (let i = 0; i < guides.length; i++) {
+    const g = guides[i];
+    assert.ok(!slugs.has(g.slug), `Duplicate slug: ${g.slug}`);
+    slugs.add(g.slug);
+    const topicKey = g.topic.toLowerCase();
+    assert.ok(!topics.has(topicKey), `Duplicate topic: ${g.topic}`);
+    topics.add(topicKey);
     assert.deepEqual(validateVisualSpec(g), []);
+    for (const target of g.links) {
+      assert.ok(target >= 0 && target < guides.length, `${g.slug} invalid link ${target}`);
+      assert.notEqual(target, i, `${g.slug} self-link`);
+    }
+  }
+});
+
+test("batch guides maintain 100% content parity with canonical JSON sources", () => {
+  const rawBySlug = new Map(RAW_BATCH_GUIDES.map((r) => [r.slug, r]));
+  for (const slug of PUBLISHED_BATCH_SLUGS) {
+    const raw = rawBySlug.get(slug);
+    const g = guides.find((item) => item.slug === slug);
+    assert.ok(raw, `Missing raw JSON for ${slug}`);
+    assert.ok(g, `Missing published guide for ${slug}`);
+    assert.equal(g.answer, raw.answer);
+    assert.deepEqual(g.paragraphs, raw.body);
+    assert.deepEqual(g.facts, raw.facts.map((f) => f.text));
+    assert.deepEqual(g.faq, raw.faq);
+    assert.deepEqual(g.sources, raw.sources);
+    assert.equal(g.seoTitle, raw.seoTitle);
+    assert.equal(g.metaDescription, raw.metaDescription);
+    assert.equal(g.wikipediaTitle, raw.wikipediaTitle);
+    assert.deepEqual(g.controls, raw.visual.controls);
+    assert.deepEqual(g.notes, raw.visual.notes);
+    assert.deepEqual(g.visual, raw.visual.spec);
   }
 });
 

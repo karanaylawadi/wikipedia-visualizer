@@ -2,8 +2,8 @@
 // Usage: node scripts/check-content-batch.mjs [content/guides/batch-01]
 // Drafts here are not imported by the app, so nothing is routed or indexed
 // until an entry is added to src/field/guides.ts after review.
-import { readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { readFileSync, readdirSync, statSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
 
 const errors = [];
 const assert = (ok, msg) => {
@@ -54,8 +54,122 @@ const banned = [
   "tbd",
 ];
 
+// Mirrors wrapLines in src/field/visuals/svgText.ts (PR #23): returns true
+// when text fits in maxLines lines of maxChars without truncation.
+function fits(text, maxChars, maxLines = 2) {
+  const ws = text.trim().split(/\s+/).filter(Boolean);
+  const lines = [];
+  let current = "";
+  for (const w of ws) {
+    const next = current ? current + " " + w : w;
+    if (next.length <= maxChars) current = next;
+    else {
+      if (current) lines.push(current);
+      current = w;
+    }
+  }
+  if (current) lines.push(current);
+  return lines.length <= maxLines && lines.every((l) => l.length <= maxChars);
+}
+
+const ACCENTS = ["cobalt", "sage", "terracotta"];
+const KINDS = [
+  "timeline",
+  "process",
+  "comparison",
+  "cause-effect",
+  "astronomy",
+  "geography",
+  "labelled-diagram",
+  "chart",
+];
+const inCanvas = (x, y) => x >= 0 && x <= 430 && y >= 0 && y <= 204;
+
+// Checks a guide's visual against the VisualSpec contract in PR #23
+// (docs/GUIDE_VISUAL_SCHEMA.md): 2-4 controls, one note per control,
+// per-kind cardinality, accent tokens, canvas bounds and label fit.
+function checkVisual(v, at) {
+  assert(v && v.spec && v.altText && v.brief, at("visual needs spec, altText and brief"));
+  if (!v?.spec) return;
+  const n = v.controls.length;
+  assert(n >= 2 && n <= 4, at("visual needs 2-4 controls"));
+  assert(v.notes.length === n, at("one note per control"));
+  if ("defaultState" in v) assert(v.defaultState >= 0 && v.defaultState < n, at("defaultState out of range"));
+  for (const c of v.controls) assert(c.length <= 24, at("control label too long: " + c));
+  const s = v.spec;
+  assert(KINDS.includes(s.kind), at("unknown visual kind " + s.kind));
+  const tone = (t) => t === undefined || ACCENTS.includes(t);
+  const fit = (text, chars, label) => {
+    if (text !== undefined) assert(fits(text, chars), at(label + " does not fit: " + text));
+  };
+  if ("states" in s) assert(s.states.length === n, at("states must match controls"));
+  switch (s.kind) {
+    case "timeline":
+      assert(s.events.length === n, at("events must match controls"));
+      for (const e of s.events) assert(e.date && e.title && tone(e.accent), at("timeline event"));
+      break;
+    case "process":
+      assert(s.steps.length === n && n <= 5, at("steps must match controls"));
+      for (const st of s.steps) {
+        fit(st.label, 12, "process label");
+        fit(st.sublabel, 14, "process sublabel");
+        assert(tone(st.accent), at("accent"));
+      }
+      break;
+    case "comparison":
+      for (const st of s.states) {
+        assert(st.leftPoints.length <= 3 && st.rightPoints.length <= 3, at("max 3 points"));
+        for (const p of [...st.leftPoints, ...st.rightPoints]) fit(p, 24, "comparison point");
+      }
+      break;
+    case "cause-effect":
+      for (const st of s.states) {
+        fit(st.cause, 18, "cause");
+        fit(st.causeDetail, 20, "causeDetail");
+        fit(st.bridge, 14, "bridge");
+        fit(st.effect, 18, "effect");
+        fit(st.effectDetail, 20, "effectDetail");
+        assert(tone(st.tone), at("tone"));
+      }
+      break;
+    case "astronomy":
+      for (const st of s.states)
+        for (const b of st.bodies) assert(inCanvas(b.x, b.y), at("body outside canvas"));
+      break;
+    case "geography":
+      for (const st of s.states)
+        for (const l of st.layers) assert(l.y >= 0 && l.y + l.height <= 204, at("layer outside canvas"));
+      break;
+    case "labelled-diagram":
+      assert(s.callouts.length === n, at("callouts must match controls"));
+      for (const c of s.callouts)
+        assert(inCanvas(c.x, c.y) && inCanvas(c.labelX, c.labelY), at("callout outside canvas"));
+      break;
+    case "chart":
+      assert(["bar", "line"].includes(s.chartType), at("chartType"));
+      for (const st of s.states) {
+        assert(st.data.length >= 2 && st.data.length <= 6, at("chart needs 2-6 points"));
+        for (const d of st.data) assert(Number.isFinite(d.value) && tone(d.accent), at("chart datum"));
+      }
+      break;
+  }
+}
+
 const words = (s) => s.trim().split(/\s+/).length;
 const sentences = (s) => s.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/).length;
+
+// Slugs and topics in sibling batches (content/guides/batch-*), so a new
+// batch never repeats an earlier one and may link to its guides.
+const root = dirname(dir);
+const siblings = readdirSync(root)
+  .filter((d) => d !== basename(dir) && statSync(join(root, d)).isDirectory())
+  .flatMap((d) =>
+    readdirSync(join(root, d))
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => JSON.parse(readFileSync(join(root, d, f), "utf8"))),
+  );
+const siblingSlugs = siblings.map((g) => g.slug);
+const siblingTopics = siblings.map((g) => g.topic.toLowerCase());
 
 const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 assert(files.length > 0, "no guide files in " + dir);
@@ -80,6 +194,8 @@ for (const { file, g } of guides) {
   assert(file.endsWith("-" + g.slug + ".json"), at("file name must end with slug"));
   assert(!live.includes(g.slug), at("slug already live"));
   assert(!reserved.includes(g.slug), at("slug reserved by open PR"));
+  assert(!siblingSlugs.includes(g.slug), at("slug already in another batch"));
+  assert(!siblingTopics.includes(g.topic.toLowerCase()), at("topic already in another batch"));
   assert(!liveTopics.includes(g.topic.toLowerCase()), at("topic alias already live"));
   assert.equal(g.status, "draft-for-review", at("status"));
 
@@ -142,16 +258,30 @@ for (const { file, g } of guides) {
     cites(q, "FAQ");
   }
 
-  const v = g.visual;
-  assert(v && v.type && v.description && v.altText, at("visual spec"));
-  assert(v.controls.length >= 2, at("visual needs 2+ states"));
-  assert.equal(v.controls.length, v.notes.length, at("one note per control"));
+  // Body provenance: each paragraph lists the sources that support it.
+  assert(
+    Array.isArray(g.bodySources) && g.bodySources.length === g.body.length,
+    at("bodySources must have one entry per paragraph"),
+  );
+  for (const list of g.bodySources ?? []) {
+    assert(Array.isArray(list) && list.length > 0, at("paragraph without a source"));
+    for (const i of list) cites({ source: i }, "paragraph");
+  }
+  assert(!("reviewNote" in g), at("unresolved reviewNote"));
+
+  const r = g.readiness;
+  assert(r && ["ready", "checked", "blocked"].includes(r.status), at("readiness status"));
+  if (r?.status === "ready") assert(r.blockers.length === 0, at("ready guide has blockers"));
+  else assert(r?.blockers?.length > 0, at("non-ready guide must name its blockers"));
+
+  checkVisual(g.visual, at);
 
   const allLinks = [...g.links.live, ...g.links.batch];
   assert(allLinks.length >= 2, at("needs 2+ internal links"));
   assert(!allLinks.includes(g.slug), at("links to itself"));
   for (const l of g.links.live) assert(live.includes(l), at("unknown live link " + l));
-  for (const l of g.links.batch) assert(batchSlugs.includes(l), at("unknown batch link " + l));
+  for (const l of g.links.batch)
+    assert(batchSlugs.includes(l) || siblingSlugs.includes(l), at("unknown batch link " + l));
 
   const text = JSON.stringify(g).toLowerCase();
   for (const b of banned) {
@@ -165,6 +295,9 @@ for (const slug of batchSlugs) {
   if (inbound === 0) warnings.push(slug + ": no inbound link from this batch");
 }
 
+const counts = {};
+for (const { g } of guides) counts[g.readiness?.status] = (counts[g.readiness?.status] ?? 0) + 1;
+console.log("readiness: " + JSON.stringify(counts));
 for (const w of warnings) console.warn("warning: " + w);
 if (errors.length) {
   for (const e of errors) console.error("error: " + e);

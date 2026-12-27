@@ -1,7 +1,7 @@
 {
   "number": 12,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "why-does-ice-float",
   "topic": "Floating ice",
   "wikipediaTitle": "Ice",
@@ -19,9 +19,9 @@
   ],
   "answer": "Ice floats because it is less dense than liquid water. When water freezes, its molecules lock into an open, regular lattice that takes up more space, so the density drops by about 9 percent.",
   "body": [
-    "When water freezes, its molecules line up in a regular lattice. That arrangement takes more room, so a given mass of ice fills more space than the same mass of liquid water.",
-    "Liquid water is densest at about 4 °C. In winter, surface water that cools toward 4 °C sinks, and colder water stays on top and freezes first. The ice then insulates the water below.",
-    "If ice sank, lakes could freeze from the bottom up. Fish and other life survive winter because the ice forms a lid instead."
+    "For most substances, the solid is denser than the liquid, so it sinks. Water is an exception. When it freezes, its molecules line up in a regular lattice that takes more room, so a given mass of ice fills more space than the same mass of liquid water.",
+    "Liquid water is densest at about 4 °C. In winter, surface water that cools toward 4 °C sinks, and colder water stays on top and freezes first.",
+    "If ice sank, lakes could freeze from the bottom up. Living things at the bottom of a winter lake survive because the ice stays on top instead."
   ],
   "facts": [
     {
@@ -35,15 +35,15 @@
       "source": 0
     },
     {
-      "headline": "Frozen from the top",
-      "text": "Because water near 0 °C is lighter than water at 4 °C, lakes freeze at the surface first.",
+      "headline": "If ice sank",
+      "text": "If water were densest at its freezing point, USGS notes, a lake could freeze from the bottom up.",
       "source": 0
     }
   ],
   "faq": [
     {
       "q": "Why do lakes freeze from the top down?",
-      "a": "Water at about 4 °C is densest and sinks. The colder water left at the surface freezes first.",
+      "a": "Water at about 4 °C is denser than water at 0 °C and sinks below it, so the colder water reaching freezing is the water nearer the surface.",
       "source": 0
     },
     {
@@ -52,21 +52,80 @@
       "source": 0
     }
   ],
-  "commonMistake": "\"Ice floats because of trapped air bubbles.\" Even clear, bubble-free ice floats. Its molecular lattice is what makes it lighter.",
+  "commonMistake": "\"Solids always sink in their own liquid.\" For most substances the solid is denser, but ice is less dense than liquid water.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Left: a glass with an ice cube floating, about nine tenths below the waterline. Right: a lake cross-section with temperature layers, 4 °C water at the bottom and ice at the surface. A molecule inset shows liquid (packed, irregular) versus ice (open hexagonal lattice).",
     "controls": [
-      "Liquid water",
-      "Ice",
+      "Cooling lake",
       "Frozen lake"
     ],
     "notes": [
-      "In liquid water the molecules pack closely and move freely.",
-      "In ice they lock into an open lattice that takes up about 9% more space.",
-      "Water at 4 °C sinks, so the lake freezes from the top."
+      "As a lake cools, water near 4 °C is densest and sinks to the bottom.",
+      "Colder water stays on top and freezes first. The ice floats."
     ],
-    "altText": "Diagram showing why ice floats, with molecule arrangements and a lake freezing from the top."
+    "spec": {
+      "kind": "geography",
+      "states": [
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Surface water cooling",
+              "color": "#7FB6DA",
+              "y": 60,
+              "height": 50
+            },
+            {
+              "label": "Densest water, about 4 °C",
+              "color": "#1C3D82",
+              "y": 110,
+              "height": 94,
+              "textColor": "#FFFFFF"
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M300 70 L300 140",
+              "label": "Sinks",
+              "color": "#1C3D82"
+            }
+          ]
+        },
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Ice floats on top",
+              "color": "#EEF6FB",
+              "y": 60,
+              "height": 24,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Water near 0 °C",
+              "color": "#7FB6DA",
+              "y": 84,
+              "height": 40
+            },
+            {
+              "label": "Water about 4 °C",
+              "color": "#1C3D82",
+              "y": 124,
+              "height": 80,
+              "textColor": "#FFFFFF"
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 160,
+              "label": "Life survives"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Lake cross-sections showing dense 4 °C water sinking and ice forming on top.",
+    "brief": "Left: a glass with an ice cube floating, about nine tenths below the waterline. Right: a lake cross-section with temperature layers, 4 °C water at the bottom and ice at the surface. A molecule inset shows liquid (packed, irregular) versus ice (open hexagonal lattice)."
   },
   "sources": [
     {
@@ -81,6 +140,17 @@
         "lake would freeze from bottom up otherwise",
         "molecules align in a regular lattice"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/astrobiology/learning-resources/alp/water-so-important-for-life/",
+      "publisher": "NASA Science (Astrobiology)",
+      "title": "Why is water so important for life as we know it?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "for most substances the solid is denser than the liquid",
+        "ice is less dense than liquid water, so it floats",
+        "if ice sank, organisms at the bottoms of winter lakes would freeze"
+      ]
     }
   ],
   "links": {
@@ -93,5 +163,39 @@
       "why-is-the-ocean-salty"
     ]
   },
-  "reviewNote": "Add a second source (for example NOAA or a university chemistry page) for the lattice explanation."
+  "bodySources": [
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "Add a second source (for example NOAA or a university chemistry page) for the lattice explanation.",
+      "resolution": "Second source added 27 Dec (NASA Astrobiology), which supports the 'most substances' sentence and the lake-life point. 'Insulates the water below' removed as unsourced."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "4 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
 }

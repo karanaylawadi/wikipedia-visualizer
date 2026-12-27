@@ -1,7 +1,7 @@
 {
   "number": 6,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "solstice-vs-equinox",
   "topic": "Solstice and equinox",
   "wikipediaTitle": "Solstice",
@@ -43,7 +43,7 @@
   "faq": [
     {
       "q": "Is the equinox really equal day and night?",
-      "a": "Not quite. Refraction of sunlight adds several minutes of daylight, so the equinox day is slightly longer than 12 hours.",
+      "a": "Not quite. Refraction of sunlight keeps them only nearly equal: at the equator, equinox daylight lasts about 12 hours 6½ minutes.",
       "source": 0
     },
     {
@@ -54,8 +54,6 @@
   ],
   "commonMistake": "\"The solstice is when Earth is closest to the Sun.\" Solstices are about tilt. Earth's closest approach comes in early January.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Earth shown four times around a central Sun. The axis keeps the same direction in space. A highlight shows the latitude where the noon Sun is overhead: tropic of Cancer, equator, tropic of Capricorn, equator.",
     "controls": [
       "March equinox",
       "June solstice",
@@ -68,7 +66,45 @@
       "Neither hemisphere leans toward the Sun. Day and night are nearly equal.",
       "The Southern Hemisphere leans toward the Sun. Noon Sun overhead at 23.5° S."
     ],
-    "altText": "Diagram of Earth at the two solstices and two equinoxes, showing where the noon Sun is overhead."
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Axis tilts neither way",
+          "causeDetail": "Around 20 March",
+          "bridge": "Sun over equator",
+          "effect": "Day ≈ night everywhere",
+          "effectDetail": "A few minutes more day",
+          "tone": "sage"
+        },
+        {
+          "cause": "North leans to Sun",
+          "causeDetail": "Around 21 June",
+          "bridge": "Sun over 23.5° N",
+          "effect": "Longest day in north",
+          "effectDetail": "Shortest in the south",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Axis tilts neither way",
+          "causeDetail": "Around 22 September",
+          "bridge": "Sun over equator",
+          "effect": "Day ≈ night everywhere",
+          "effectDetail": "A few minutes more day",
+          "tone": "sage"
+        },
+        {
+          "cause": "South leans to Sun",
+          "causeDetail": "Around 21 December",
+          "bridge": "Sun over 23.5° S",
+          "effect": "Shortest day in north",
+          "effectDetail": "Longest in the south",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Diagram of Earth at the two solstices and two equinoxes, showing where the noon Sun is overhead.",
+    "brief": "Earth shown four times around a central Sun. The axis keeps the same direction in space. A highlight shows the latitude where the noon Sun is overhead: tropic of Cancer, equator, tropic of Capricorn, equator."
   },
   "sources": [
     {
@@ -97,9 +133,10 @@
       "url": "https://spaceplace.nasa.gov/seasons/en/",
       "publisher": "NASA Space Place",
       "title": "What Causes the Seasons?",
-      "accessed": "2026-12-26",
+      "accessed": "2026-12-27",
       "supports": [
-        "Earth closest to the Sun in early January"
+        "perihelion (closest to the Sun) occurs in January",
+        "distance is not the cause of the seasons; tilt is"
       ]
     }
   ],
@@ -113,5 +150,37 @@
       "why-do-we-have-time-zones"
     ]
   },
-  "reviewNote": "Pair with the V28 draft why-are-days-shorter-in-winter."
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "Pair with the V28 draft why-are-days-shorter-in-winter.",
+      "resolution": "Etymology sentence replaced 26 Dec by a NASA-sourced line on perihelion; Space Place page re-opened 27 Dec and confirms January perihelion. Links to the V28 winter-days draft to be added when it ships."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
 }

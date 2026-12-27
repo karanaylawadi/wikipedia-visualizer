@@ -21,7 +21,7 @@ export default function Diagram({ guide: g }: { guide: GuideWithVisual }) {
         <VisualRenderer
           spec={g.visual}
           active={n}
-          ariaLabel={g.notes[n] ?? g.title}
+          ariaLabel={g.altText ? `${g.altText} ${g.notes[n] ?? ""}`.trim() : (g.notes[n] ?? g.title)}
           onSelect={g.controls.length > 1 ? set : undefined}
         />
       ) : (

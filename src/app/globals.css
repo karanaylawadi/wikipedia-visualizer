@@ -778,6 +778,37 @@ figcaption small {
   color: var(--terracotta);
 }
 
+.common-mistake {
+  padding: 14px 18px;
+  background: var(--surface);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.faq-list {
+  margin: 0;
+}
+
+.faq-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.faq-item:last-child {
+  border-bottom: 0;
+}
+
+.faq-item dt {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.faq-item dd {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
 .reader aside {
   margin-top: 28px;
   padding: 18px 0;

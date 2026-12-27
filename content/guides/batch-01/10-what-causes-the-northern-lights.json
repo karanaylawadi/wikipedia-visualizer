@@ -1,7 +1,7 @@
 {
   "number": 10,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "what-causes-the-northern-lights",
   "topic": "Aurora",
   "wikipediaTitle": "Aurora",
@@ -54,19 +54,46 @@
   ],
   "commonMistake": "\"The northern lights are sunlight reflecting off polar ice.\" The light is emitted by gas in the upper atmosphere.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Side view of Earth with magnetic field lines looping from pole to pole. Particles stream from the left (Sun), slide down the lines near the poles and light up a band of the upper atmosphere. A second view shows an altitude column coloured red at top, green in the middle and pink at the bottom.",
     "controls": [
-      "Quiet night",
-      "Geomagnetic storm",
-      "Colours by height"
+      "Solar wind",
+      "Magnetic field",
+      "Collision",
+      "Glow"
     ],
     "notes": [
-      "On a quiet night the aurora stays in an oval close to the magnetic poles.",
-      "In a strong storm the oval expands toward the equator.",
-      "Red from oxygen high up, green from oxygen lower down, blue and pink from nitrogen."
+      "The Sun sends out a steady stream of charged particles, the solar wind.",
+      "Energy builds up in Earth's magnetic field, and electrons race down its field lines toward the magnetic poles.",
+      "The electrons strike oxygen and nitrogen high in the atmosphere.",
+      "The gas gives off light: green and red from oxygen, blue and pink from nitrogen."
     ],
-    "altText": "Diagram of charged particles following Earth's magnetic field into the polar atmosphere, with aurora colours by altitude."
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Solar wind",
+          "sublabel": "Charged particles",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Magnetic field",
+          "sublabel": "Guides to poles",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Collision",
+          "sublabel": "Oxygen, nitrogen",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Glow",
+          "sublabel": "Green, red, blue",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Diagram of charged particles following Earth's magnetic field into the polar atmosphere, with aurora colours by altitude.",
+    "brief": "Side view of Earth with magnetic field lines looping from pole to pole. Particles stream from the left (Sun), slide down the lines near the poles and light up a band of the upper atmosphere. A second view shows an altitude column coloured red at top, green in the middle and pink at the bottom."
   },
   "sources": [
     {
@@ -103,5 +130,38 @@
       "what-color-is-the-sun"
     ]
   },
-  "reviewNote": "NASA gives green at about 100-200 km; NOAA SWPC gives 120-400 km. The FAQ uses the NASA range and names it. The NOAA tutorial was read via its swpc-drupal mirror because spaceweather.gov did not load; swap to the canonical swpc.noaa.gov URL if it loads at review time."
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "NASA gives green at about 100-200 km; NOAA SWPC gives 120-400 km. The FAQ uses the NASA range and names it. The NOAA tutorial was read via its swpc-drupal mirror because spaceweather.gov did not load; swap to the canonical swpc.noaa.gov URL if it loads at review time.",
+      "resolution": "Altitude ranges differ between NASA and NOAA; the guide quotes NASA's 100-200 km by name and NOAA's 300 km red limit by name, so no figure is unattributed. The SWPC tutorial mirror on a noaa.gov host is kept as the cited URL because spaceweather.gov did not load."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
 }

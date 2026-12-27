@@ -1,0 +1,150 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-leaves-change-color-in-fall",
+  "topic": "Autumn leaf colour",
+  "wikipediaTitle": "Autumn leaf color",
+  "category": "Everyday science",
+  "cluster": "I. Living world (new)",
+  "title": "Why do leaves change colour in autumn?",
+  "seoTitle": "Why Do Leaves Change Color in Fall? The Science of Autumn",
+  "metaDescription": "As autumn nights lengthen, leaves stop making green chlorophyll. Yellow and orange pigments there all summer show through, and some trees make new reds.",
+  "primaryQuery": "why do leaves change color in the fall",
+  "relatedQueries": [
+    "why do leaves turn red",
+    "why do leaves turn yellow",
+    "what weather makes the best fall colors",
+    "what causes leaves to change color"
+  ],
+  "answer": "Leaves change colour when they stop making chlorophyll, the green pigment, as autumn nights grow longer. Yellow and orange pigments that were there all summer show through, and some trees make new red pigments.",
+  "body": [
+    "All summer, leaves make and break down chlorophyll, which helps them make energy from sunlight. As nights lengthen in autumn, production slows and stops, and the remaining chlorophyll is destroyed.",
+    "That unmasks carotenoids, the yellow, orange and brown pigments present all season. Many trees also make anthocyanins in autumn, producing reds and purples when bright light and trapped sugars build up in the leaf.",
+    "Weather sets the show. Warm, sunny days followed by cool but not freezing nights give the most brilliant colour, while a warm autumn dulls it."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Yellow is reliable",
+      "text": "Carotenoids are always present in leaves, so yellows and golds stay fairly constant from year to year.",
+      "source": 0
+    },
+    {
+      "headline": "Nights set the timing",
+      "text": "The length of the night is the main thing that decides when leaves start to change.",
+      "source": 0
+    },
+    {
+      "headline": "Drought delays colour",
+      "text": "A late spring or a severe summer drought can delay autumn colour by a few weeks.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do some leaves turn red and others yellow?",
+      "a": "Yellow comes from carotenoids present all summer. Red comes from anthocyanins, which many trees make only in autumn.",
+      "source": 0
+    },
+    {
+      "q": "What weather makes the best autumn colours?",
+      "a": "Warm, sunny days followed by cool, crisp but not freezing nights.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Cold weather paints the leaves.\" Night length mainly sets the timing. Yellows were in the leaf all along.",
+  "visual": {
+    "controls": [
+      "Summer",
+      "Long nights",
+      "Autumn"
+    ],
+    "notes": [
+      "In summer, chlorophyll keeps leaves green.",
+      "As nights lengthen, chlorophyll production slows and stops.",
+      "Yellows and oranges show through, and some trees add reds."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Summer",
+          "sublabel": "Chlorophyll: green",
+          "accent": "sage"
+        },
+        {
+          "label": "Long nights",
+          "sublabel": "Green fades",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Autumn",
+          "sublabel": "Yellow, orange, red",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of leaves changing from green to yellow, orange and red.",
+    "brief": "Leaf pigments through the seasons."
+  },
+  "sources": [
+    {
+      "url": "https://www.fs.usda.gov/visit/fall-colors/science-of-fall-colors",
+      "publisher": "USDA Forest Service",
+      "title": "Science of Fall Colors",
+      "accessed": "2026-12-27",
+      "supports": [
+        "pigments, night length and weather decide colour; night length sets timing",
+        "chlorophyll constantly made and broken down; production stops as nights lengthen",
+        "carotenoids present all season: yellow, orange, brown; fairly constant year to year",
+        "anthocyanins made in autumn with bright light and excess sugar: reds, purples",
+        "warm sunny days and cool not-freezing nights best; warm autumn lowers intensity",
+        "late spring or drought delays colour a few weeks"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-do-leaves-change-color",
+      "publisher": "NOAA NESDIS",
+      "title": "Why Do Leaves Change Color?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "chlorophyll helps plants make energy from sunlight (photosynthesis)",
+        "days get shorter in autumn"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "solstice-vs-equinox",
+      "how-does-dew-form"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

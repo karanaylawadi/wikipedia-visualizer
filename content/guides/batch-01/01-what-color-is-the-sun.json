@@ -1,7 +1,7 @@
 {
   "number": 1,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "what-color-is-the-sun",
   "topic": "Sun colour",
   "wikipediaTitle": "Sunlight",
@@ -19,14 +19,14 @@
   ],
   "answer": "The Sun is white. Its light mixes every colour of the rainbow. From the ground it looks yellow because air scatters some of the blue out of the direct beam before it reaches your eyes.",
   "body": [
-    "Astronauts above the atmosphere see a white Sun. Down here, air molecules scatter blue light more than red, which is the same effect that paints the sky blue. Take a little blue out of white light and what remains looks slightly yellow.",
+    "Above the atmosphere, the Sun looks white. Down here, air molecules scatter blue light more than red, the same effect that makes the sky blue. Take a little blue out of white light and what remains looks slightly yellow.",
     "At sunrise and sunset the beam crosses far more air. Even more blue is scattered away, so the Sun turns orange or red. The Sun has not changed; the path its light takes has.",
-    "Astronomers call the Sun a G-type \"yellow dwarf\". That label sorts stars by temperature and size. It is not a description of how the Sun looks from space."
+    "NASA lists the Sun as a G2 V \"yellow dwarf\". That is a star classification. It is not a description of how the Sun looks from space."
   ],
   "facts": [
     {
       "headline": "A blue-green peak",
-      "text": "The Sun gives off the most energy near 500 nanometres, close to blue-green light. Our eyes still blend the full spectrum into white.",
+      "text": "The Sun gives off the most energy near 500 nanometres, close to blue-green light. Seen from above the air, it still looks white.",
       "source": 0
     },
     {
@@ -54,19 +54,48 @@
   ],
   "commonMistake": "\"The Sun is a yellow star, so it is yellow.\" The yellow-dwarf name is a classification. Above the air, the Sun looks white.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "A white Sun at left. A beam travels to an observer through a band of air. Blue dashes peel off the beam into the sky. The Sun disc at the observer end changes colour by state.",
     "controls": [
       "From space",
       "Midday",
       "Sunset"
     ],
     "notes": [
-      "Above the atmosphere nothing removes blue, so the Sun looks white.",
+      "Above the atmosphere nothing scatters the blue, so the Sun looks white.",
       "A short path through air scatters a little blue. The Sun looks pale yellow.",
       "A long path near the horizon scatters most of the blue. The Sun looks orange-red."
     ],
-    "altText": "Diagram comparing the Sun's colour from space, at midday and at sunset, with blue light scattering out of the beam."
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "White sunlight",
+          "causeDetail": "All colours mixed",
+          "bridge": "No air in the way",
+          "effect": "Sun looks white",
+          "effectDetail": "Seen from orbit",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Short path through air",
+          "causeDetail": "Sun high at midday",
+          "bridge": "A little blue scattered",
+          "effect": "Sun looks yellow",
+          "effectDetail": "Scattered blue fills the sky",
+          "tone": "sage"
+        },
+        {
+          "cause": "Long path through air",
+          "causeDetail": "Sun near the horizon",
+          "bridge": "Most blue scattered",
+          "effect": "Sun looks orange-red",
+          "effectDetail": "Only warm colours get through",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Diagram comparing the Sun's colour from space, at midday and at sunset, with blue light scattering out of the beam.",
+    "brief": "A white Sun at left. A beam travels to an observer through a band of air. Blue dashes peel off the beam into the sky. The Sun disc at the observer end changes colour by state.",
+    "defaultState": 1
   },
   "sources": [
     {
@@ -90,6 +119,15 @@
         "G2 V yellow dwarf classification",
         "photosphere about 5,500 °C"
       ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+      "publisher": "NASA Space Place",
+      "title": "Why Is the Sky Blue?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "air scatters blue light more than other colours, making the sky blue"
+      ]
     }
   ],
   "links": {
@@ -101,5 +139,34 @@
       "why-are-sunsets-blue-on-mars",
       "what-causes-a-halo-around-the-sun"
     ]
+  },
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Source check",
+      "resolution": "Line-by-line audit 27 Dec: 'astronauts' and 'sorts stars by temperature and size' removed as unsupported; NASA Space Place added for the blue-sky link."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
   }
 }

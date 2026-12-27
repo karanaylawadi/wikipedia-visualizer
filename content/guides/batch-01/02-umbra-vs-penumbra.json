@@ -1,7 +1,7 @@
 {
   "number": 2,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "umbra-vs-penumbra",
   "topic": "Umbra and penumbra",
   "wikipediaTitle": "Umbra, penumbra and antumbra",
@@ -19,9 +19,9 @@
   ],
   "answer": "The umbra is the dark centre of a shadow, where the light source is completely hidden. The penumbra is the paler outer part, where it is only partly hidden. The antumbra lies beyond the tip of the umbra.",
   "body": [
-    "The Sun is a wide disc, not a point, so the Moon and Earth cast shadows with two layers. Stand in the Moon's umbra and you see a total solar eclipse. Stand in its penumbra and part of the Sun still shows.",
-    "The Moon's umbra narrows as it stretches away. When it reaches Earth it covers only a small patch, which is why a path of totality is narrow. When the Moon is too far away for the umbra to reach us, the region beyond its tip is the antumbra. From there the Moon looks smaller than the Sun and you see a ring.",
-    "Lunar eclipses use Earth's shadow instead. If the Moon passes only through Earth's penumbra, it dims so slightly that many people miss it."
+    "The Moon's shadow has a dark inner part, the umbra, and a lighter outer part, the penumbra. Stand in the umbra and you see a total solar eclipse. Stand in the penumbra and part of the Sun still shows.",
+    "The umbra narrows as it stretches away from the Moon. When it reaches Earth it covers only a small area, which is why a path of totality is narrow. Beyond the umbra's tip lies the antumbra. From there the Moon looks smaller than the Sun and you see a ring.",
+    "Lunar eclipses use Earth's shadow instead. If the Moon passes only through Earth's penumbra, it dims so slightly that it can be hard to notice."
   ],
   "facts": [
     {
@@ -59,8 +59,6 @@
   ],
   "commonMistake": "\"A penumbral eclipse is a small total eclipse.\" No part of the Moon enters the dark umbra, so it never goes red.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Sun at left, Moon in the middle, Earth at right. Two cone outlines leave the Moon: a dark converging umbra cone and a pale widening penumbra. Beyond the umbra tip, a third diverging cone marks the antumbra. A small observer figure moves between zones; an inset shows what the Sun looks like from there.",
     "controls": [
       "Umbra",
       "Penumbra",
@@ -71,7 +69,69 @@
       "In the penumbra part of the Sun still shows: a partial eclipse.",
       "Beyond the umbra's tip the Moon looks smaller than the Sun: an annular eclipse."
     ],
-    "altText": "Diagram of the Moon's umbra, penumbra and antumbra and the eclipse seen from each."
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M200 88 L405 34 L405 170 L200 116 Z",
+          "fill": "#2A4A85"
+        },
+        {
+          "type": "path",
+          "d": "M200 88 L320 102 L200 116 Z",
+          "fill": "#050F29"
+        },
+        {
+          "type": "path",
+          "d": "M320 102 L405 90 L405 114 Z",
+          "fill": "#1B2F5E"
+        },
+        {
+          "type": "circle",
+          "cx": 52,
+          "cy": 102,
+          "r": 34,
+          "fill": "#FFAE32"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 102,
+          "r": 14,
+          "fill": "#BCBAC1"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 255,
+          "y": 102,
+          "labelX": 255,
+          "labelY": 194,
+          "label": "Umbra: total eclipse",
+          "anchor": "middle"
+        },
+        {
+          "x": 360,
+          "y": 62,
+          "labelX": 360,
+          "labelY": 26,
+          "label": "Penumbra: partial",
+          "anchor": "middle"
+        },
+        {
+          "x": 385,
+          "y": 102,
+          "labelX": 420,
+          "labelY": 152,
+          "label": "Antumbra: ring",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Diagram of the Sun, the Moon and the Moon's shadow, with the umbra, penumbra and antumbra labelled.",
+    "brief": "Sun at left, Moon in the middle, Earth at right. Two cone outlines leave the Moon: a dark converging umbra cone and a pale widening penumbra. Beyond the umbra tip, a third diverging cone marks the antumbra. A small observer figure moves between zones; an inset shows what the Sun looks like from there."
   },
   "sources": [
     {
@@ -116,5 +176,34 @@
       "annular-vs-total-solar-eclipse",
       "what-color-is-the-sun"
     ]
+  },
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Source check",
+      "resolution": "Line-by-line audit 27 Dec: removed the unsourced 'Sun is a wide disc, not a point' causal clause; every paragraph now maps to NASA pages."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
   }
 }
