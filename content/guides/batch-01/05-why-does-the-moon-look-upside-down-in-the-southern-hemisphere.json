@@ -1,7 +1,7 @@
 {
   "number": 5,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
   "topic": "Upside-down Moon",
   "wikipediaTitle": "Moon",
@@ -54,19 +54,55 @@
   ],
   "commonMistake": "\"Southern viewers see the other side of the Moon.\" No one on Earth sees the far side, because the same face of the Moon always points at us.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Globe with two stick-figure observers, one at about 50° N and one at about 35° S, each looking at the same Moon. Beside each, a framed view of the Moon as that person sees it: the same waxing crescent rotated, lit on the right in the north and the left in the south.",
     "controls": [
       "Northern view",
-      "Equator view",
       "Southern view"
     ],
     "notes": [
-      "From the north a waxing crescent is lit on the right.",
-      "Near the equator the crescent tips onto its side.",
-      "From the south the same crescent appears lit on the left."
+      "North of the equator, the Moon moves left to right across the sky after rising.",
+      "South of the equator, the same Moon moves right to left and looks rotated."
     ],
-    "altText": "Diagram showing the same crescent Moon rotated for viewers in the Northern Hemisphere, at the equator and in the Southern Hemisphere."
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Northern Hemisphere",
+          "leftValue": "Your view",
+          "leftPoints": [
+            "Moon moves left to right",
+            "Same phase on the same night",
+            "Orion stands one way up"
+          ],
+          "rightTitle": "Southern Hemisphere",
+          "rightValue": "Rotated",
+          "rightPoints": [
+            "Moon moves right to left",
+            "Same phase on the same night",
+            "Orion looks upside down"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Northern Hemisphere",
+          "leftValue": "Rotated",
+          "leftPoints": [
+            "Moon moves left to right",
+            "Same phase on the same night",
+            "Orion looks upside down"
+          ],
+          "rightTitle": "Southern Hemisphere",
+          "rightValue": "Your view",
+          "rightPoints": [
+            "Moon moves right to left",
+            "Same phase on the same night",
+            "Orion stands one way up"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Side-by-side comparison of how the Moon appears and moves for viewers in the Northern and Southern Hemispheres.",
+    "brief": "Globe with two stick-figure observers, one at about 50° N and one at about 35° S, each looking at the same Moon. Beside each, a framed view of the Moon as that person sees it: the same waxing crescent rotated, lit on the right in the north and the left in the south."
   },
   "sources": [
     {
@@ -102,6 +138,37 @@
     "batch": [
       "why-can-you-see-the-moon-during-the-day",
       "solstice-vs-equinox"
+    ]
+  },
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Source check",
+      "resolution": "Visual switched to sourced points only (direction of motion, same phase, Orion flipping); the unsourced 'lit on the right' crescent orientation was dropped."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
     ]
   }
 }

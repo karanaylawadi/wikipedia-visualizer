@@ -1,7 +1,7 @@
 {
   "number": 20,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "what-is-the-tallest-mountain-on-earth",
   "topic": "Tallest mountain",
   "wikipediaTitle": "Mauna Kea",
@@ -54,19 +54,63 @@
   ],
   "commonMistake": "\"Everest is the tallest mountain by every measure.\" It is the highest above sea level, but not the tallest from base to summit.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Side-by-side silhouettes on a shared scale. Everest rises from a land base, a sea-level line drawn across. Mauna Kea starts on the sea floor with the waterline cutting it about 60 percent of the way up. A third view draws Earth as a slightly squashed sphere with radial lines from the centre to Everest and Chimborazo.",
     "controls": [
       "Above sea level",
-      "Base to peak",
-      "From Earth's centre"
+      "Mauna Kea, base to peak"
     ],
     "notes": [
-      "Everest: 8,848 m above sea level. Mauna Kea: 4,205 m.",
-      "Mauna Kea: about 10,210 m from sea floor to summit.",
-      "Chimborazo's summit is about 2 km farther from Earth's centre than Everest's."
+      "Everest stands 8,848 m above sea level; Mauna Kea 4,205 m.",
+      "Most of Mauna Kea is underwater: about 6,000 m below sea level, about 10,210 m in all."
     ],
-    "altText": "Comparison of Everest, Mauna Kea and Chimborazo by altitude, base-to-peak height and distance from Earth's centre."
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "m",
+      "states": [
+        {
+          "subtitle": "Height above sea level (m)",
+          "data": [
+            {
+              "label": "Everest",
+              "value": 8848,
+              "display": "8,848",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Mauna Kea",
+              "value": 4205,
+              "display": "4,205",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Mauna Kea (m)",
+          "data": [
+            {
+              "label": "Above sea",
+              "value": 4205,
+              "display": "4,205",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Below sea",
+              "value": 6000,
+              "display": "~6,000",
+              "accent": "sage"
+            },
+            {
+              "label": "Base to peak",
+              "value": 10210,
+              "display": "~10,210",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing Everest and Mauna Kea above sea level and showing Mauna Kea's height from base to peak.",
+    "brief": "Side-by-side silhouettes on a shared scale. Everest rises from a land base, a sea-level line drawn across. Mauna Kea starts on the sea floor with the waterline cutting it about 60 percent of the way up. A third view draws Earth as a slightly squashed sphere with radial lines from the centre to Everest and Chimborazo."
   },
   "sources": [
     {
@@ -102,5 +146,35 @@
       "why-do-we-have-time-zones"
     ]
   },
-  "reviewNote": "NOAA gives two figures for Chimborazo's extra distance (6,560 ft and 6,800 ft). Both exceed 2 km, so the guide says 'about 2 kilometres'."
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "NOAA gives two figures for Chimborazo's extra distance (6,560 ft and 6,800 ft). Both exceed 2 km, so the guide says 'about 2 kilometres'.",
+      "resolution": "Chimborazo kept as text only ('about 2 km'), since NOAA gives two figures; it is not charted."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
+    ]
+  }
 }

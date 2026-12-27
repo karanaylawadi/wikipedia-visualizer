@@ -1,7 +1,7 @@
 {
   "number": 17,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "what-causes-earthquakes",
   "topic": "Earthquake causes",
   "wikipediaTitle": "Earthquake",
@@ -19,7 +19,7 @@
   ],
   "answer": "An earthquake is caused by a sudden slip on a fault. Earth's tectonic plates move slowly all the time, but their edges stick together through friction. When the built-up stress beats that friction, the rock lurches and sends out waves that shake the ground.",
   "body": [
-    "Think of pushing a heavy box across a rough floor. Nothing moves until the push beats the grip, and then the box jumps. Plate edges behave the same way, only over years or centuries.",
+    "Picture pushing a heavy box across a rough floor. Nothing moves until the push beats the grip, and then the box jumps. Plate edges stick and slip in a similar way, as stress overcomes friction.",
     "Most large earthquakes happen where plates meet. About 81 percent strike around the rim of the Pacific, in the zone called the Ring of Fire, where ocean plates sink beneath their neighbours.",
     "A large quake is often followed by aftershocks in the same area. They can continue for days to years."
   ],
@@ -54,8 +54,6 @@
   ],
   "commonMistake": "\"Plates slide past each other smoothly.\" Their edges stick through friction, so stress builds until the fault slips all at once.",
   "visual": {
-    "type": "slider",
-    "description": "Block diagram of two crustal blocks along a vertical strike-slip fault with a fence drawn across the boundary. As the slider advances, the blocks' far edges move while the fault stays locked and the fence bends; at release the fence snaps offset and wave rings spread from the slip point.",
     "controls": [
       "Plates moving",
       "Stress building",
@@ -63,10 +61,32 @@
     ],
     "notes": [
       "Plates move slowly, but friction locks the fault.",
-      "Rock on each side bends as stress builds.",
+      "Friction holds the plate edges together while stress builds.",
       "The fault slips suddenly and the stored energy spreads out as waves."
     ],
-    "altText": "Diagram of a fault locking, bending and then slipping to cause an earthquake."
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Plates move",
+          "sublabel": "Slowly, all the time",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Edges stick",
+          "sublabel": "Friction locks fault",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Sudden slip",
+          "sublabel": "Energy leaves as waves",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Diagram of a fault locking, bending and then slipping to cause an earthquake.",
+    "brief": "Block diagram of two crustal blocks along a vertical strike-slip fault with a fence drawn across the boundary. As the slider advances, the blocks' far edges move while the fault stays locked and the fence bends; at release the fence snaps offset and wave rings spread from the slip point."
   },
   "sources": [
     {
@@ -101,5 +121,34 @@
       "why-do-we-see-lightning-before-thunder"
     ]
   },
-  "reviewNote": "Consider adding the USGS Earthquake Facts & Fantasy page for a myth-busting FAQ in a later refresh."
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "Consider adding the USGS Earthquake Facts & Fantasy page for a myth-busting FAQ in a later refresh.",
+      "resolution": "Suggestion only; no claim depended on it. The box analogy now ends on USGS wording (stress overcomes friction) instead of 'over years or centuries', which the source does not give."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
+    ]
+  }
 }

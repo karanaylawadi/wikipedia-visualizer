@@ -1,7 +1,7 @@
 {
   "number": 16,
   "status": "draft-for-review",
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "slug": "why-is-the-ocean-salty",
   "topic": "Ocean salinity",
   "wikipediaTitle": "Seawater",
@@ -54,19 +54,46 @@
   ],
   "commonMistake": "\"The ocean is salty because rivers are salty.\" River water carries only traces of dissolved minerals. They concentrate over a very long time in the sea.",
   "visual": {
-    "type": "toggle-comparison",
-    "description": "Cutaway landscape: rain cloud over rocky hills, a river carrying small ion icons to the sea. A beaker inset at the ocean shows 1 kg of seawater with about 35 g of salt. A second state shows a pie of dissolved ions with sodium and chloride over 90%.",
     "controls": [
-      "Rain on rock",
-      "Rivers to the sea",
-      "What's dissolved"
+      "Rain",
+      "Rock",
+      "Rivers",
+      "Ocean"
     ],
     "notes": [
-      "Rain takes up carbon dioxide and slowly breaks down rock.",
-      "Rivers carry dissolved ions to the ocean, where many stay for ages.",
-      "Sodium and chloride make up more than 90% of the ions in seawater."
+      "Rain takes up carbon dioxide from the air and becomes slightly acidic.",
+      "Over time it wears down rock and releases dissolved ions.",
+      "Streams and rivers carry the ions to the ocean.",
+      "Some ions are used by sea life; others, like sodium and chloride, build up."
     ],
-    "altText": "Diagram of rain weathering rock and rivers carrying dissolved salts into the ocean."
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Rain",
+          "sublabel": "Weak acid",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Rock",
+          "sublabel": "Slowly breaks down",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Rivers",
+          "sublabel": "Carry ions",
+          "accent": "sage"
+        },
+        {
+          "label": "Ocean",
+          "sublabel": "Salts build up",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of rain weathering rock and rivers carrying dissolved salts to the ocean.",
+    "brief": "Cutaway landscape: rain cloud over rocky hills, a river carrying small ion icons to the sea. A beaker inset at the ocean shows 1 kg of seawater with about 35 g of salt. A second state shows a pie of dissolved ions with sodium and chloride over 90%."
   },
   "sources": [
     {
@@ -104,5 +131,32 @@
       "why-does-ice-float"
     ]
   },
-  "reviewNote": "USGS prints 'more than 500 feet (166 meters)'. 500 feet is about 152 m, so the metric figure is left out on purpose."
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "USGS prints 'more than 500 feet (166 meters)'. 500 feet is about 152 m, so the metric figure is left out on purpose.",
+      "resolution": "Metric conversion left out because USGS prints 500 ft as 166 m; the guide uses feet only, as the source's primary figure."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
 }
