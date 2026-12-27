@@ -1,0 +1,131 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-deep-do-leatherback-turtles-dive",
+  "topic": "Leatherback sea turtle",
+  "wikipediaTitle": "Leatherback sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What is the largest turtle in the world?",
+  "seoTitle": "What Is the Largest Turtle in the World? The Leatherback",
+  "metaDescription": "The leatherback is the world's largest turtle at up to 1,000 pounds. It has no hard shell, dives to 4,000 feet and can swim more than 10,000 miles a year.",
+  "primaryQuery": "what is the largest turtle in the world",
+  "relatedQueries": [
+    "how deep can leatherback turtles dive",
+    "do leatherback turtles have shells",
+    "what do leatherback turtles eat",
+    "how far do leatherback turtles migrate"
+  ],
+  "answer": "The leatherback sea turtle is the largest turtle in the world. Adults are 5 to 6 feet long and weigh 750 to 1,000 pounds.",
+  "body": [
+    "Unlike other sea turtles, leatherbacks have no scales and no hard shell. Their shell is made of small bones beneath leathery skin.",
+    "They dive deeper than any other turtle, to about 4,000 feet, and can stay down for up to 85 minutes. They feed mainly on jellyfish and salps.",
+    "Some leatherbacks swim more than 10,000 miles a year. The species is endangered, and some Pacific populations have fallen by more than 80 percent."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "4,000-foot dives",
+      "text": "Leatherbacks dive to about 4,000 feet, deeper than any other turtle.",
+      "source": 0
+    },
+    {
+      "headline": "No hard shell",
+      "text": "Leatherbacks are the only sea turtles that lack scales and a hard shell.",
+      "source": 0
+    },
+    {
+      "headline": "10,000 miles a year",
+      "text": "Some leatherback turtles swim more than 10,000 miles in a year.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do leatherback turtles eat?",
+      "a": "Mainly jellyfish and salps.",
+      "source": 0
+    },
+    {
+      "q": "How long can a leatherback stay underwater?",
+      "a": "Up to 85 minutes on a dive.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All sea turtles have hard shells.\" The leatherback's shell is leathery skin over small bones.",
+  "visual": {
+    "controls": [
+      "Size",
+      "Diving"
+    ],
+    "notes": [
+      "Adult leatherbacks weigh 750 to 1,000 pounds.",
+      "They dive to about 4,000 feet for up to 85 minutes."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Largest turtle",
+          "causeDetail": "750–1,000 lb",
+          "bridge": "5 to 6 feet long",
+          "effect": "No hard shell",
+          "effectDetail": "Leathery skin",
+          "tone": "sage"
+        },
+        {
+          "cause": "Deep diver",
+          "causeDetail": "About 4,000 ft",
+          "bridge": "Up to 85 minutes",
+          "effect": "Eats jellyfish",
+          "effectDetail": "And salps",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the leatherback's size and diving.",
+    "brief": "The giant leathery turtle."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Leatherback Turtle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest turtle in the world",
+        "5 to 6 feet, 750 to 1,000 pounds",
+        "only sea turtle lacking scales and hard shell; small bones under skin",
+        "dives to about 4,000 feet; up to 85 minutes",
+        "jellyfish and salps",
+        "some swim over 10,000 miles a year",
+        "endangered; Western Pacific down more than 80%"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-are-green-sea-turtles-called-green",
+      "how-deep-do-sperm-whales-dive",
+      "how-deep-is-the-ocean"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

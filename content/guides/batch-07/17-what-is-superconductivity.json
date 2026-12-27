@@ -1,0 +1,128 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-superconductivity",
+  "topic": "Superconductivity",
+  "wikipediaTitle": "Superconductivity",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is superconductivity?",
+  "seoTitle": "What Is Superconductivity? Electricity With No Energy Loss",
+  "metaDescription": "Superconductors carry direct current with no energy loss. Discovered in 1911 in mercury cooled near absolute zero, they now power MRI magnets.",
+  "primaryQuery": "what is superconductivity",
+  "relatedQueries": [
+    "who discovered superconductivity",
+    "what are superconductors used for",
+    "high temperature superconductors",
+    "why do superconductors need to be cold"
+  ],
+  "answer": "Superconductivity is the ability of certain materials to conduct direct-current electricity without any energy loss. Because superconducting wires have no electrical resistance, they can carry very high currents.",
+  "body": [
+    "Heike Kamerlingh Onnes discovered superconductivity in 1911. The first superconductor, mercury, had to be cooled to the temperature of liquid helium, about -452°F, just a few degrees above absolute zero.",
+    "In 1986 scientists found a new class of copper-oxide materials that superconduct at much warmer temperatures. Some work above the temperature of liquid nitrogen, -321°F.",
+    "Superconducting wire can be wound into coils to make powerful magnets. These magnets create the strong fields used in MRI scanners and steer particle beams in accelerators."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Zero loss",
+      "text": "Superconductors carry direct current with no energy lost to resistance.",
+      "source": 0
+    },
+    {
+      "headline": "Inside your MRI",
+      "text": "MRI scanners use superconducting magnets to create their strong magnetic fields.",
+      "source": 0
+    },
+    {
+      "headline": "Warmer in 1986",
+      "text": "In 1986, copper-oxide materials were found that superconduct at much warmer temperatures.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who discovered superconductivity?",
+      "a": "Heike Kamerlingh Onnes, in 1911.",
+      "source": 0
+    },
+    {
+      "q": "What are superconductors used for?",
+      "a": "Powerful magnets for MRI machines and particle accelerators, among other uses.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Superconductors only work at absolute zero.\" Some high-temperature superconductors work above -321°F, the temperature of liquid nitrogen.",
+  "visual": {
+    "controls": [
+      "1911",
+      "1986"
+    ],
+    "notes": [
+      "Mercury superconducts when cooled with liquid helium, near -452°F.",
+      "Copper-oxide materials superconduct at much warmer temperatures, some above -321°F."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1911",
+          "title": "Discovered",
+          "detail": "Mercury, -452°F",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1986",
+          "title": "Warmer materials",
+          "detail": "Copper oxides",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of superconductivity from 1911 to 1986.",
+    "brief": "Superconductors get warmer."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainssuperconductivity",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Superconductivity",
+      "accessed": "2026-12-27",
+      "supports": [
+        "conduct DC electricity without energy loss",
+        "no resistance; very high currents",
+        "discovered 1911 by Kamerlingh Onnes",
+        "mercury cooled to liquid helium, about -452°F",
+        "1986 copper-oxide materials",
+        "some above liquid nitrogen (-321°F)",
+        "wound coils for powerful magnets; MRI; accelerators"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-quantum-computing",
+      "how-do-particle-accelerators-work",
+      "how-do-batteries-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

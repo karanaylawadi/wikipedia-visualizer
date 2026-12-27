@@ -1,0 +1,131 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-a-blue-whale",
+  "topic": "Blue whale",
+  "wikipediaTitle": "Blue whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big is a blue whale?",
+  "seoTitle": "How Big Is a Blue Whale? The Largest Animal Ever to Live",
+  "metaDescription": "Blue whales are the largest animals ever to live, reaching 110 feet and 330,000 pounds. The biggest can eat up to 6 tons of krill in a single day.",
+  "primaryQuery": "how big is a blue whale",
+  "relatedQueries": [
+    "largest animal ever",
+    "how much does a blue whale eat",
+    "how loud is a blue whale",
+    "how long do blue whales live"
+  ],
+  "answer": "Blue whales are the largest animals ever to live on Earth. They can grow up to 110 feet long and weigh up to 330,000 pounds.",
+  "body": [
+    "Their main food is krill, tiny shrimp-like animals. Some of the biggest blue whales may eat up to 6 tons of krill in a single day.",
+    "Blue whales are among the loudest animals on the planet. In the right conditions, other whales may hear their calls up to 1,000 miles away.",
+    "They can live around 80 to 90 years. Commercial whaling in the early 1900s cut their numbers sharply, and although populations are increasing, they remain a small fraction of what they were and are listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Six tons of krill a day",
+      "text": "The biggest blue whales may eat up to 6 tons of krill in a single day.",
+      "source": 0
+    },
+    {
+      "headline": "Heard 1,000 miles away",
+      "text": "Blue whale calls may be heard by other whales up to 1,000 miles away in the right conditions.",
+      "source": 0
+    },
+    {
+      "headline": "Biggest ever",
+      "text": "Blue whales are the largest animals ever known to have lived on Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long do blue whales live?",
+      "a": "An estimated 80 to 90 years.",
+      "source": 0
+    },
+    {
+      "q": "Are blue whales endangered?",
+      "a": "Yes. They are listed as endangered, though populations are increasing.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Dinosaurs were bigger than any animal alive today.\" The blue whale is the largest animal ever to have lived.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Daily krill"
+    ],
+    "notes": [
+      "Blue whales grow up to 110 feet long.",
+      "The biggest may eat up to 6 tons of krill a day."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Up to 110 feet",
+          "causeDetail": "Length",
+          "bridge": "Largest ever",
+          "effect": "330,000 lb",
+          "effectDetail": "Weight",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Krill diet",
+          "causeDetail": "Tiny crustaceans",
+          "bridge": "Huge appetite",
+          "effect": "Up to 6 tons",
+          "effectDetail": "Per day",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the blue whale's size and diet.",
+    "brief": "The biggest animal ever."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Blue Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest animals ever to live on our planet",
+        "up to 110 feet",
+        "up to 330,000 pounds",
+        "up to 6 tons of krill a day",
+        "among the loudest animals; heard up to 1,000 miles",
+        "lifespan 80 to 90 years",
+        "populations increasing; small fraction of pre-whaling; endangered"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-humpback-whales-migrate",
+      "how-deep-do-sperm-whales-dive",
+      "how-far-do-gray-whales-migrate"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

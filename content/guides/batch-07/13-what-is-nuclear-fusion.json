@@ -1,0 +1,151 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-nuclear-fusion",
+  "topic": "Nuclear fusion",
+  "wikipediaTitle": "Nuclear fusion",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is nuclear fusion?",
+  "seoTitle": "What Is Nuclear Fusion? How the Sun and Stars Make Energy",
+  "metaDescription": "Nuclear fusion joins two light nuclei into one heavier nucleus, turning a little mass into energy. It powers the Sun and stars, and scientists aim to tame it.",
+  "primaryQuery": "what is nuclear fusion",
+  "relatedQueries": [
+    "how does fusion power the sun",
+    "fusion vs fission",
+    "what is iter",
+    "why is fusion hard"
+  ],
+  "answer": "Nuclear fusion is a reaction in which two light atomic nuclei merge to form a single heavier nucleus. Some mass is left over, and that leftover mass becomes energy. Fusion reactions power the Sun and other stars.",
+  "body": [
+    "The energy comes from Einstein's famous equation, E = mc², which says mass and energy can be converted into each other. A tiny amount of mass yields a large amount of energy.",
+    "Researchers focus on fusing deuterium and tritium, two forms of hydrogen, because that reaction works at lower temperatures than others. It produces a helium nucleus and a neutron.",
+    "The international ITER project will be scientists' first attempt to create self-sustained fusion for long periods. The goal is a practical source of fusion energy."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Starlight's source",
+      "text": "Fusion reactions power the Sun and other stars.",
+      "source": 0
+    },
+    {
+      "headline": "Mass into energy",
+      "text": "In fusion, leftover mass is converted into energy, following E = mc².",
+      "source": 0
+    },
+    {
+      "headline": "ITER's first",
+      "text": "ITER will be scientists' first attempt at self-sustained fusion for long durations.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What fuel do fusion experiments use?",
+      "a": "Mostly deuterium and tritium, which fuse at lower temperatures than other elements.",
+      "source": 0
+    },
+    {
+      "q": "What does deuterium-tritium fusion produce?",
+      "a": "A helium nucleus and a neutron, plus energy.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Fusion and fission are the same thing.\" Fusion joins light nuclei; fission splits heavy atoms, as in today's nuclear reactors.",
+  "visual": {
+    "controls": [
+      "Two nuclei",
+      "Merge",
+      "Energy"
+    ],
+    "notes": [
+      "Two light nuclei, such as deuterium and tritium, come together.",
+      "They merge into one heavier nucleus.",
+      "Leftover mass becomes energy."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Two nuclei",
+          "sublabel": "Light atoms",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Merge",
+          "sublabel": "One heavier",
+          "accent": "sage"
+        },
+        {
+          "label": "Energy",
+          "sublabel": "Mass converted",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of nuclear fusion.",
+    "brief": "How fusion makes energy."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Nuclear Fusion Reactions",
+      "accessed": "2026-12-27",
+      "supports": [
+        "two light nuclei merge to form a single heavier nucleus",
+        "power the Sun and other stars",
+        "leftover mass becomes energy; E=mc2",
+        "DT fusion produces a neutron and a helium nucleus",
+        "DT reactions occur at lower temperatures",
+        "ITER first attempt at self-sustained fusion for long durations",
+        "develop practical fusion energy source"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "title": "Nuclear 101: How Does a Nuclear Reactor Work?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "reactors use fission, atoms split and release energy"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/science/doe-explainsisotopes",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Isotopes",
+      "accessed": "2026-12-27",
+      "supports": [
+        "deuterium and tritium are hydrogen isotopes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-does-a-nuclear-reactor-work",
+      "how-hot-is-the-sun",
+      "what-are-isotopes"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-long-do-bottlenose-dolphins-live",
+  "topic": "Bottlenose dolphin",
+  "wikipediaTitle": "Common bottlenose dolphin",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How long do bottlenose dolphins live?",
+  "seoTitle": "How Long Do Bottlenose Dolphins Live? 40 to 60+ Years",
+  "metaDescription": "Bottlenose dolphins can live at least 40 years, and some females live past 60. They grow 6 to 13 feet long and hunt using high-frequency echolocation.",
+  "primaryQuery": "how long do bottlenose dolphins live",
+  "relatedQueries": [
+    "how big are bottlenose dolphins",
+    "how do dolphins find food",
+    "what do dolphins eat",
+    "where do bottlenose dolphins live"
+  ],
+  "answer": "Bottlenose dolphins can live at least 40 years, and some females outlive males to reach 60 years or more.",
+  "body": [
+    "They grow 6 to 13 feet long and weigh 300 to 1,400 pounds. They live in temperate and tropical waters around the world.",
+    "Dolphins find prey by listening and by high-frequency echolocation. They eat fish, squid and crustaceans such as crabs and shrimp, and sometimes herd fish together and take turns feeding.",
+    "Bottlenose dolphins may travel alone or in groups. Those groups often break apart and form again."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Taking turns",
+      "text": "Bottlenose dolphins sometimes herd fish together and take turns feeding.",
+      "source": 0
+    },
+    {
+      "headline": "60 years and up",
+      "text": "Some female bottlenose dolphins live to 60 years or more.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do dolphins find food?",
+      "a": "By passive listening and high-frequency echolocation.",
+      "source": 0
+    },
+    {
+      "q": "How big are bottlenose dolphins?",
+      "a": "6 to 13 feet long and 300 to 1,400 pounds.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Dolphins live only a few years.\" Bottlenose dolphins live at least 40 years, some females past 60.",
+  "visual": {
+    "controls": [
+      "Listen",
+      "Echolocate",
+      "Feed"
+    ],
+    "notes": [
+      "Dolphins listen for prey.",
+      "They send out high-frequency clicks and read the echoes.",
+      "They catch fish, squid and crustaceans, sometimes taking turns."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Listen",
+          "sublabel": "Passive hearing",
+          "accent": "sage"
+        },
+        {
+          "label": "Echolocate",
+          "sublabel": "High clicks",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Feed",
+          "sublabel": "Fish and squid",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how bottlenose dolphins hunt.",
+    "brief": "How dolphins find food."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+      "publisher": "NOAA Fisheries",
+      "title": "Common Bottlenose Dolphin",
+      "accessed": "2026-12-27",
+      "supports": [
+        "6 to 13 feet; 300 to 1,400 pounds",
+        "live at least 40 years; some females 60 or more",
+        "passive listening and high frequency echolocation",
+        "fish, squid, crustaceans; herd fish and take turns",
+        "alone or in groups that break apart and reform",
+        "temperate and tropical waters worldwide"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "why-are-beluga-whales-white",
+      "what-is-bioluminescence"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

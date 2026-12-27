@@ -1,0 +1,149 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "are-orcas-dolphins",
+  "topic": "Orca",
+  "wikipediaTitle": "Orca",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Are orcas whales or dolphins?",
+  "seoTitle": "Are Orcas Whales or Dolphins? The Killer Whale Explained",
+  "metaDescription": "Orcas, or killer whales, are the largest members of the dolphin family, reaching 32 feet and 11 tons. They live in family pods with distinct diets.",
+  "primaryQuery": "are orcas dolphins",
+  "relatedQueries": [
+    "how big are orcas",
+    "what do orcas eat",
+    "how long do orcas live",
+    "how many southern resident orcas are left"
+  ],
+  "answer": "Orcas, also called killer whales, are dolphins. They are the largest members of the dolphin family, growing up to 32 feet long and 11 tons.",
+  "body": [
+    "Orcas live in pods of a few to 20 or more closely related animals. In the North Pacific there are three main types, Resident, Transient and Offshore, that differ in diet, habitat and behaviour.",
+    "Residents eat mainly fish, especially salmon, while Transients hunt marine mammals and squid. Offshore orcas eat fish, including sharks.",
+    "Females live longer than males, averaging about 50 years and reaching at least 90. The endangered Southern Resident population counted only 74 whales in July 2025."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The biggest dolphin",
+      "text": "The killer whale is the largest member of the dolphin family.",
+      "source": 0
+    },
+    {
+      "headline": "Different menus",
+      "text": "Resident orcas mainly eat salmon, while Transient orcas hunt marine mammals.",
+      "source": 0
+    },
+    {
+      "headline": "Only 74 left",
+      "text": "The endangered Southern Resident orca population counted only 74 whales in July 2025.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long do orcas live?",
+      "a": "Males average about 30 years (up to at least 60); females about 50 (up to at least 90).",
+      "source": 0
+    },
+    {
+      "q": "What do orcas eat?",
+      "a": "It depends on the type: Residents eat fish, Transients eat marine mammals and squid, Offshores eat fish including sharks.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Killer whales are true whales, not dolphins.\" They are the largest members of the dolphin family.",
+  "visual": {
+    "controls": [
+      "Residents",
+      "Transients"
+    ],
+    "notes": [
+      "Resident orcas mainly eat fish, especially salmon.",
+      "Transient orcas mainly hunt marine mammals and squid."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Residents",
+          "leftValue": "Fish eaters",
+          "leftPoints": [
+            "Mainly salmon",
+            "Family pods",
+            "North Pacific type"
+          ],
+          "rightTitle": "Transients",
+          "rightValue": "Mammal hunters",
+          "rightPoints": [
+            "Seals and squid",
+            "Family pods",
+            "North Pacific type"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Residents",
+          "leftValue": "Fish eaters",
+          "leftPoints": [
+            "Mainly salmon",
+            "Family pods",
+            "North Pacific type"
+          ],
+          "rightTitle": "Transients",
+          "rightValue": "Mammal hunters",
+          "rightPoints": [
+            "Seals and squid",
+            "Family pods",
+            "North Pacific type"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Resident and Transient orcas.",
+    "brief": "Two kinds of orca."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Killer Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest member of the dolphin family",
+        "up to 11 tons and 32 feet",
+        "pods of a few to 20 or more related individuals",
+        "Resident, Transient, Offshore ecotypes",
+        "Residents fish/salmon; Transients marine mammals and squid; Offshore fish including sharks",
+        "males ~30 up to 60; females ~50 up to 90",
+        "Southern Residents endangered 2005; July 2025 census 74"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-long-do-bottlenose-dolphins-live",
+      "how-big-do-great-white-sharks-get",
+      "why-are-beluga-whales-white"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

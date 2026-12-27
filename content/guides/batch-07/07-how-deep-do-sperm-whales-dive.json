@@ -1,0 +1,165 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-deep-do-sperm-whales-dive",
+  "topic": "Sperm whale",
+  "wikipediaTitle": "Sperm whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How deep do sperm whales dive?",
+  "seoTitle": "How Deep Do Sperm Whales Dive? 2,000 Feet for 45 Minutes",
+  "metaDescription": "Sperm whales routinely dive to 2,000 feet for 45 minutes, hunting squid in the deep sea. They are the largest toothed whales, up to 52 feet long.",
+  "primaryQuery": "how deep do sperm whales dive",
+  "relatedQueries": [
+    "largest toothed whale",
+    "what do sperm whales eat",
+    "what is spermaceti",
+    "how long do sperm whales live"
+  ],
+  "answer": "Sperm whales make deep dives that routinely reach 2,000 feet and can last 45 minutes. They hunt squid, sharks, skates and fish that live in the deep ocean.",
+  "body": [
+    "Sperm whales are the largest toothed whales. Males grow to about 52 feet and 45 tons, while females reach about 40 feet and 15 tons.",
+    "They are named after spermaceti, a waxy substance in their heads. It fills an oil sac that helps the whales focus sound.",
+    "Sperm whales can live up to 60 years. They are listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "45-minute dives",
+      "text": "Sperm whale dives routinely reach 2,000 feet and can last 45 minutes.",
+      "source": 0
+    },
+    {
+      "headline": "Biggest with teeth",
+      "text": "Sperm whales are the largest of the toothed whales, with males up to 52 feet long.",
+      "source": 0
+    },
+    {
+      "headline": "A sound lens",
+      "text": "The spermaceti oil sac in a sperm whale's head helps it focus sound.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do sperm whales eat?",
+      "a": "Deep-sea squid, sharks, skates and fish.",
+      "source": 0
+    },
+    {
+      "q": "What is spermaceti?",
+      "a": "A waxy substance in the whale's head, in an oil sac that helps focus sound.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The blue whale is the biggest whale with teeth.\" Blue whales are filter feeders; the sperm whale is the largest toothed whale.",
+  "visual": {
+    "controls": [
+      "Males",
+      "Females"
+    ],
+    "notes": [
+      "Male sperm whales reach about 52 feet and 45 tons.",
+      "Females reach about 40 feet and 15 tons."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Females",
+              "value": 40,
+              "display": "40 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "Males",
+              "value": 52,
+              "display": "52 ft",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Weight (tons)",
+          "data": [
+            {
+              "label": "Females",
+              "value": 15,
+              "display": "15 t",
+              "accent": "sage"
+            },
+            {
+              "label": "Males",
+              "value": 45,
+              "display": "45 t",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing male and female sperm whale size.",
+    "brief": "Males are much bigger."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Sperm Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest of the toothed whales",
+        "15 tons females to 45 tons males; 40 to 52 feet",
+        "dives routinely 2,000 feet, up to 45 minutes",
+        "squid, sharks, skates, fish of deep waters",
+        "spermaceti in heads; oil sac helps focus sound",
+        "up to 60 years",
+        "endangered"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Blue Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "primary diet krill"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-a-blue-whale",
+      "how-deep-do-leatherback-turtles-dive",
+      "how-deep-is-the-ocean"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Filter feeding",
+      "resolution": "Blue whales eating krill is from NOAA's blue whale page; 'filter feeders' is the standard term for that krill diet."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

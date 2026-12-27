@@ -1,0 +1,150 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-particle-accelerators-work",
+  "topic": "Particle accelerator",
+  "wikipediaTitle": "Particle accelerator",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "How do particle accelerators work?",
+  "seoTitle": "How Do Particle Accelerators Work? Linear vs Circular Colliders",
+  "metaDescription": "Particle accelerators speed up tiny particles and smash them into targets or each other. Magnets steer the beam; CERN's LHC is the world's largest.",
+  "primaryQuery": "how do particle accelerators work",
+  "relatedQueries": [
+    "linear vs circular accelerator",
+    "largest particle accelerator",
+    "what is the large hadron collider",
+    "why smash particles together"
+  ],
+  "answer": "Particle accelerators speed up the particles that make up all matter and collide them with each other or with a target. Scientists study the collisions to learn about those particles and the forces that shape them.",
+  "body": [
+    "Particles are injected into a low-pressure pipe called a beamline. A series of electromagnets steers and focuses the beam as the particles gain speed.",
+    "In a linear accelerator, particles shoot straight toward a fixed target. In a circular one, they travel around a ring, gaining speed on every lap; circular machines fit in less space but are more complex to build and run.",
+    "CERN's Large Hadron Collider is the largest particle accelerator in the world, more than 5 miles across. Fermilab's Main Injector speeds protons up to 99.997 percent of the speed of light."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "99.997% of light speed",
+      "text": "Fermilab's Main Injector accelerates protons to 99.997 percent of the speed of light.",
+      "source": 0
+    },
+    {
+      "headline": "Five miles across",
+      "text": "CERN's Large Hadron Collider, the world's largest particle accelerator, is more than 5 miles across.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the largest particle accelerator?",
+      "a": "CERN's Large Hadron Collider, more than 5 miles across.",
+      "source": 0
+    },
+    {
+      "q": "What is the difference between linear and circular accelerators?",
+      "a": "Linear ones fire particles straight at a target; circular ones send them around a ring, gaining speed each lap.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Accelerators fire particles through open air.\" Beams travel inside a low-pressure pipe called a beamline.",
+  "visual": {
+    "controls": [
+      "Linear",
+      "Circular"
+    ],
+    "notes": [
+      "Linear accelerators shoot particles straight at a fixed target.",
+      "Circular accelerators send particles around a ring, faster each lap."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Linear",
+          "leftValue": "Straight line",
+          "leftPoints": [
+            "Fixed target",
+            "Simpler to run",
+            "Needs length"
+          ],
+          "rightTitle": "Circular",
+          "rightValue": "Ring",
+          "rightPoints": [
+            "Speed builds each lap",
+            "Fits in less space",
+            "More complex"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Linear",
+          "leftValue": "Straight line",
+          "leftPoints": [
+            "Fixed target",
+            "Simpler to run",
+            "Needs length"
+          ],
+          "rightTitle": "Circular",
+          "rightValue": "Ring",
+          "rightPoints": [
+            "Speed builds each lap",
+            "Fits in less space",
+            "More complex"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of linear and circular particle accelerators.",
+    "brief": "Two shapes of accelerator."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsparticle-accelerators",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Particle Accelerators",
+      "accessed": "2026-12-27",
+      "supports": [
+        "speed up particles and collide them together or into a target",
+        "study particles and forces",
+        "low-pressure beamline; electromagnets steer and focus",
+        "linear: straight toward fixed target",
+        "circular: around a ring, gaining speed; less space but more complex",
+        "LHC largest, more than 5 miles across",
+        "Fermilab main injector 99.997% speed of light"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-higgs-boson",
+      "what-is-superconductivity",
+      "what-is-antimatter"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Linear trade-offs",
+      "resolution": "'Simpler to run' and 'Needs length' are the converse of DOE's statement that circular machines fit in less space but are more complex."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "number": 22,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-does-a-nuclear-reactor-work",
+  "topic": "Nuclear reactor",
+  "wikipediaTitle": "Nuclear reactor",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "How does a nuclear reactor work?",
+  "seoTitle": "How Does a Nuclear Reactor Work? Fission, Steam and Turbines",
+  "metaDescription": "A nuclear reactor splits uranium atoms in a controlled chain reaction. The heat turns water to steam, which spins a turbine to make electricity.",
+  "primaryQuery": "how does a nuclear reactor work",
+  "relatedQueries": [
+    "what is nuclear fission",
+    "what do control rods do",
+    "how many nuclear reactors are in the us",
+    "pwr vs bwr"
+  ],
+  "answer": "A nuclear reactor contains and controls a chain reaction called fission, in which atoms split and release energy as heat. That heat turns water into steam, which spins a turbine to produce electricity.",
+  "body": [
+    "The fuel is uranium, pressed into small ceramic pellets and stacked inside sealed metal tubes called fuel rods. More than 200 rods are bundled into an assembly, and a reactor core holds a couple of hundred assemblies.",
+    "The rods sit in water that acts as both a coolant and a moderator, slowing neutrons so the chain reaction continues. Operators insert control rods to slow the reaction and withdraw them to speed it up.",
+    "All US commercial reactors are light-water reactors of two types: pressurised water reactors and boiling water reactors. The United States has 94 commercial reactors, and more than 65 percent are pressurised water reactors."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Ceramic fuel",
+      "text": "Reactor fuel is uranium pressed into small ceramic pellets, stacked in sealed metal fuel rods.",
+      "source": 0
+    },
+    {
+      "headline": "Water does two jobs",
+      "text": "In US reactors, water acts as both coolant and moderator, slowing neutrons to sustain the chain reaction.",
+      "source": 0
+    },
+    {
+      "headline": "94 reactors",
+      "text": "The United States has 94 commercial nuclear reactors.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do control rods do?",
+      "a": "Inserting them slows the chain reaction; withdrawing them speeds it up.",
+      "source": 0
+    },
+    {
+      "q": "What is nuclear fission?",
+      "a": "A process in which atoms split and release energy.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Nuclear reactors make electricity directly from radiation.\" Like other power plants, they boil water to spin a turbine.",
+  "visual": {
+    "controls": [
+      "Fission",
+      "Steam",
+      "Turbine"
+    ],
+    "notes": [
+      "Uranium atoms split in a controlled chain reaction, releasing heat.",
+      "The heat turns water into steam.",
+      "Steam spins a turbine to make electricity."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Fission",
+          "sublabel": "Atoms split",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Steam",
+          "sublabel": "Water boils",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Turbine",
+          "sublabel": "Electricity",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a nuclear reactor makes electricity.",
+    "brief": "From atoms to electricity."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "title": "Nuclear 101: How Does a Nuclear Reactor Work?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "contain and control chain reactions; fission, atoms split and release energy",
+        "heat turns water to steam, spins a turbine",
+        "uranium ceramic pellets in sealed metal fuel rods; 200+ rods per assembly; couple hundred assemblies",
+        "water coolant and moderator",
+        "control rods inserted slow, withdrawn speed up",
+        "light-water reactors: PWR and BWR",
+        "94 commercial reactors; over 65% PWR"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-nuclear-fusion",
+      "what-are-isotopes",
+      "how-do-wind-turbines-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
