@@ -1,0 +1,106 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "what-causes-a-halo-around-the-sun",
+  "topic": "Sun halo",
+  "wikipediaTitle": "Halo (optical phenomenon)",
+  "category": "Light",
+  "cluster": "A. Colour of light in sky and water",
+  "title": "What causes a halo around the Sun?",
+  "seoTitle": "What Causes a Halo Around the Sun? Halos and Sun Dogs Explained",
+  "metaDescription": "A ring around the Sun forms when sunlight passes through six-sided ice crystals in thin cirrus cloud. Sun dogs are bright spots that sit 22° to each side.",
+  "primaryQuery": "what causes a halo around the sun",
+  "relatedQueries": [
+    "22 degree halo",
+    "sun dog meaning",
+    "what causes sun dogs",
+    "ring around the moon meaning"
+  ],
+  "answer": "A halo forms when sunlight passes through tiny six-sided ice crystals in thin, high cirrus clouds. The crystals bend the light, and the most common result is a ring about 22 degrees from the Sun.",
+  "body": [
+    "Cirrus clouds sit high enough to be made of ice, not water droplets. Most of their crystals are hexagonal. Light that enters one face and leaves through another is bent by about 22 degrees, so a ring of light appears at that distance around the Sun or Moon.",
+    "Sun dogs, also called mock suns or parhelia, come from the same kind of crystals. They appear as bright, often coloured patches about 22 degrees to the left, the right or both sides of the Sun. Their colours run from red nearest the Sun to blue on the outside.",
+    "Halos and sun dogs are easiest to spot when a thin veil of cirrus covers the sky. Never look straight at the Sun; block it with a building or your hand."
+  ],
+  "facts": [
+    {
+      "headline": "The commonest halo",
+      "text": "The 22-degree halo is the most frequently seen halo. It forms when light passes through ice crystals at that angle.",
+      "source": 1
+    },
+    {
+      "headline": "Red faces the Sun",
+      "text": "A sun dog's colours run from red on the side nearest the Sun to blue on the outside.",
+      "source": 0
+    },
+    {
+      "headline": "Light pillars",
+      "text": "Sun pillars are vertical shafts of light above a low Sun, made when slowly falling ice crystals reflect sunlight.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a halo around the Moon mean?",
+      "a": "The same thing as one around the Sun: high cirrus clouds full of ice crystals are bending the light.",
+      "source": 0
+    },
+    {
+      "q": "What are sun dogs?",
+      "a": "Bright patches about 22 degrees on either side of the Sun, made by sunlight passing through hexagonal ice crystals in cirrus cloud.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A halo is a rainbow.\" Rainbows need liquid raindrops and appear opposite the Sun. Halos need ice crystals and surround the Sun.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Sky view centred on the Sun with a faint cirrus texture. A 22° ring is drawn around it; sun dogs appear at 3 and 9 o'clock on the ring with a red inner edge. An inset shows a hexagonal ice crystal with a ray entering one face and leaving another, bent by about 22°.",
+    "controls": [
+      "22° halo",
+      "Sun dogs",
+      "Inside a crystal"
+    ],
+    "notes": [
+      "Randomly oriented crystals bend light into a full ring around the Sun.",
+      "Crystals drifting in the same orientation make bright spots on each side.",
+      "Light entering one face and leaving another is bent by about 22°."
+    ],
+    "altText": "Diagram of a 22-degree halo and sun dogs, with a hexagonal ice crystal bending a light ray."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/arx/why_halos_sundogs_pillars",
+      "publisher": "National Weather Service",
+      "title": "What Causes Halos, Sundogs and Sun Pillars?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "halos from light refracting through ice crystals in cirrus",
+        "sun dogs about 22° left/right; red nearest Sun to blue outside; mock suns, parhelia",
+        "sun pillars from falling ice crystals reflecting light"
+      ]
+    },
+    {
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects",
+      "publisher": "Met Office",
+      "title": "Optical effects",
+      "accessed": "2026-12-26",
+      "supports": [
+        "most ice crystals hexagonal",
+        "22° halo most frequently seen",
+        "sun dogs from hexagonal crystals in cirrus"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "how-do-double-rainbows-form",
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "why-is-snow-white",
+      "what-color-is-the-sun"
+    ]
+  },
+  "reviewNote": "Plate-crystal orientation for sun dogs (visual note 2) is standard optics but is not stated on either source page. Add a source such as the Met Office parhelion page before publishing, or reword the note."
+}

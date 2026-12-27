@@ -1,0 +1,108 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-is-the-ocean-salty",
+  "topic": "Ocean salinity",
+  "wikipediaTitle": "Seawater",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "Why is the ocean salty?",
+  "seoTitle": "Why Is the Ocean Salty but Rivers Aren't? Simple Answer",
+  "metaDescription": "Rain wears down rocks on land, and rivers carry the dissolved salts to the sea. Some stay there for ages and build up, so seawater is about 3.5% salt.",
+  "primaryQuery": "why is the ocean salty",
+  "relatedQueries": [
+    "why is the ocean salty but rivers are not",
+    "where does salt in the ocean come from",
+    "how salty is the ocean",
+    "why is sea water salty"
+  ],
+  "answer": "Ocean salt comes mostly from rocks on land. Rain is slightly acidic, so it slowly breaks down rock, and rivers carry the dissolved minerals to the sea. Many of them stay in the ocean for a very long time and build up.",
+  "body": [
+    "Rain picks up carbon dioxide from the air and becomes a weak acid. Over time it wears down rock and releases ions such as sodium and chloride. Streams and rivers carry them to the ocean.",
+    "Sea life uses up some of those ions. Others, including sodium and chloride, are not used much and keep accumulating. Together, those two make up more than 90 percent of the ions dissolved in seawater.",
+    "Rivers taste fresh because rain keeps refilling them with fresh water. The ocean is where all that dissolved material ends up."
+  ],
+  "facts": [
+    {
+      "headline": "A 500-foot salt blanket",
+      "text": "If the ocean's salt were spread evenly over the land, USGS estimates it would form a layer more than 500 feet thick, about as tall as a 40-storey building.",
+      "source": 0
+    },
+    {
+      "headline": "3.5 percent by weight",
+      "text": "Seawater salinity is about 35 parts per thousand, meaning about 3.5 percent of its weight is dissolved salt.",
+      "source": 0
+    },
+    {
+      "headline": "Two ions dominate",
+      "text": "Sodium and chloride together make up more than 90 percent of the ions dissolved in seawater.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are rivers not salty if they flow into the sea?",
+      "a": "Rain keeps replacing river water with fresh water, so rivers don't build up salt. The ocean collects what all the rivers carry.",
+      "source": 1
+    },
+    {
+      "q": "How salty is the ocean?",
+      "a": "About 35 parts per thousand, or 3.5 percent dissolved salts by weight.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The ocean is salty because rivers are salty.\" River water carries only traces of dissolved minerals. They concentrate over a very long time in the sea.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Cutaway landscape: rain cloud over rocky hills, a river carrying small ion icons to the sea. A beaker inset at the ocean shows 1 kg of seawater with about 35 g of salt. A second state shows a pie of dissolved ions with sodium and chloride over 90%.",
+    "controls": [
+      "Rain on rock",
+      "Rivers to the sea",
+      "What's dissolved"
+    ],
+    "notes": [
+      "Rain takes up carbon dioxide and slowly breaks down rock.",
+      "Rivers carry dissolved ions to the ocean, where many stay for ages.",
+      "Sodium and chloride make up more than 90% of the ions in seawater."
+    ],
+    "altText": "Diagram of rain weathering rock and rivers carrying dissolved salts into the ocean."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/faqs/why-ocean-salty",
+      "publisher": "USGS",
+      "title": "Why is the ocean salty?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "salt comes from rocks on land",
+        "rain with carbon dioxide forms carbonic acid and erodes rock",
+        "ions carried by rivers; some used by organisms; others accumulate",
+        "sodium and chloride over 90% of ions",
+        "salinity about 35 ppt / 3.5%",
+        "salt layer over 500 feet, 40-storey building"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "Why is the ocean salty, but rivers flowing into it are not?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "rain replenishes rivers so they don't taste salty",
+        "ocean collects salt and minerals from all rivers"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides",
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "what-causes-tides",
+      "why-does-ice-float"
+    ]
+  },
+  "reviewNote": "USGS prints 'more than 500 feet (166 meters)'. 500 feet is about 152 m, so the metric figure is left out on purpose."
+}

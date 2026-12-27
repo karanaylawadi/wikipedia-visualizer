@@ -1,0 +1,115 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-is-snow-white",
+  "topic": "Snow colour",
+  "wikipediaTitle": "Snow",
+  "category": "Light",
+  "cluster": "A. Colour of light in sky and water",
+  "title": "Why is snow white if ice is clear?",
+  "seoTitle": "Why Is Snow White if Ice Is Clear? And Why Deep Snow Looks Blue",
+  "metaDescription": "Snow is a heap of tiny ice grains. Light bounces between them and comes straight back out, all colours together, so snow looks white instead of clear.",
+  "primaryQuery": "why is snow white",
+  "relatedQueries": [
+    "why is snow white but ice is clear",
+    "why does snow look blue",
+    "why are glaciers blue",
+    "what color is snow"
+  ],
+  "answer": "Snow is made of countless small ice grains with air between them. Light does not travel far into snow before it is scattered back out, and it returns all colours together, so snow looks white.",
+  "body": [
+    "A clear ice cube is one smooth piece, so light passes through it. Snow has a huge number of grain surfaces. Each one redirects a little light, and together they send most of it back toward you.",
+    "Let light travel deeper, about a metre into snow, and something changes. Ice absorbs slightly more red light than blue, so light that comes back from deep inside a snowbank or a hole in the snow looks blue.",
+    "Glacier ice follows the same rule. Ice full of small bubbles scatters light and looks white. Dense, bubble-free ice is the bluest of all."
+  ],
+  "facts": [
+    {
+      "headline": "Blue inside an igloo",
+      "text": "The inside of an igloo can look blue, because light reaching it has travelled a long way through snow.",
+      "source": 1
+    },
+    {
+      "headline": "Bubbles turn ice white",
+      "text": "Coarse, bubbly glacier ice looks whiter than other ice because its bubbles scatter light.",
+      "source": 2
+    },
+    {
+      "headline": "Mostly small flakes",
+      "text": "Most snowflakes are less than 1.3 centimetres across, though flakes near 5 centimetres can form.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does deep snow look blue?",
+      "a": "Ice absorbs a little more red light than blue. Light that has travelled about a metre through snow comes back mostly blue.",
+      "source": 0
+    },
+    {
+      "q": "Why are glaciers blue?",
+      "a": "Dense glacier ice absorbs other colours more than blue. Bubble-free ice looks bluest.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Snow is white because it is frozen water with white in it.\" Snow is clear ice. Its many grain surfaces scatter light back.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Three panels: a clear ice block with a light ray passing through; a snow pile with a ray bouncing between grains and exiting white; a deep snow hole where the returning ray is tinted blue.",
+    "controls": [
+      "Clear ice",
+      "Fresh snow",
+      "Deep snow"
+    ],
+    "notes": [
+      "One smooth piece of ice lets most light pass through.",
+      "Many tiny grains bounce light straight back out. It looks white.",
+      "Light that travels deep into snow loses more red and returns blue."
+    ],
+    "altText": "Diagram comparing light passing through clear ice, scattering back from snow, and turning blue deep in snow."
+  },
+  "sources": [
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/snow/science-snow",
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Science of Snow",
+      "accessed": "2026-12-26",
+      "supports": [
+        "clean snow reflects most visible light, white",
+        "ice grains scatter light; red absorbed more than blue; about a metre gives blue",
+        "most snowflakes under 1.3 cm; up to about 5 cm"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/media/audio/why-snow-white",
+      "publisher": "USGS",
+      "title": "Why is snow white?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "light does not penetrate far before being scattered back",
+        "igloo interior is blue"
+      ]
+    },
+    {
+      "url": "https://www.earthdata.nasa.gov/topics/cryosphere/glaciers/glacier-power/why-is-glacier-ice-blue",
+      "publisher": "NASA Earthdata",
+      "title": "Why is Glacier Ice Blue?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "dense ice absorbs other colours except blue",
+        "bubbly ice whiter; clear ice bluest"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white",
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-does-ice-float",
+      "what-causes-a-halo-around-the-sun"
+    ]
+  },
+  "reviewNote": "The clear-ice-cube sentence is an explanatory contrast, not quoted from a source. It is consistent with the Earthdata clear vs bubbly ice description."
+}

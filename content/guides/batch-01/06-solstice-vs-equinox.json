@@ -1,0 +1,117 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "solstice-vs-equinox",
+  "topic": "Solstice and equinox",
+  "wikipediaTitle": "Solstice",
+  "category": "Earth",
+  "cluster": "D. Earth's tilt, seasons and daylight",
+  "title": "Solstice vs. equinox: what's the difference?",
+  "seoTitle": "Solstice vs Equinox: The Difference, Explained With a Diagram",
+  "metaDescription": "At a solstice Earth's axis leans most toward or away from the Sun. At an equinox it leans neither way, and the noon Sun stands overhead at the equator.",
+  "primaryQuery": "solstice vs equinox",
+  "relatedQueries": [
+    "difference between solstice and equinox",
+    "why is the equinox not equal day and night",
+    "where is the sun overhead on the solstice",
+    "tropic of cancer and capricorn"
+  ],
+  "answer": "A solstice is when Earth's axis leans most directly toward or away from the Sun, giving the longest and shortest days. An equinox is when the axis leans neither way, so day and night are nearly equal everywhere.",
+  "body": [
+    "There are two of each every year, around 20 March, 21 June, 22 September and 21 December. At the June solstice the noon Sun stands directly over the Tropic of Cancer, at 23.5 degrees north. At the December solstice it stands over the Tropic of Capricorn, 23.5 degrees south.",
+    "At both equinoxes the noon Sun is directly overhead at the equator. Day and night are close to 12 hours each, but not exactly. The air bends sunlight over the horizon, so daylight runs a few minutes longer.",
+    "Neither event has anything to do with Earth's distance from the Sun. Earth is closest to the Sun in early January, during northern winter. Solstices and equinoxes are about the direction of the tilt."
+  ],
+  "facts": [
+    {
+      "headline": "More than 12 hours",
+      "text": "Around an equinox, daylight lasts about 12 hours 6½ minutes at the equator and about 12 hours 16 minutes at 60 degrees latitude.",
+      "source": 0
+    },
+    {
+      "headline": "Overhead at the tropics",
+      "text": "The tropics of Cancer and Capricorn mark the farthest north and south the noon Sun is ever directly overhead.",
+      "source": 0
+    },
+    {
+      "headline": "Seasons start on two dates",
+      "text": "Weather scientists start the seasons on the first of March, June, September and December, not on the solstice or equinox.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the equinox really equal day and night?",
+      "a": "Not quite. Refraction of sunlight adds several minutes of daylight, so the equinox day is slightly longer than 12 hours.",
+      "source": 0
+    },
+    {
+      "q": "Where is the Sun overhead on the June solstice?",
+      "a": "Directly over the Tropic of Cancer, at 23.5 degrees north.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The solstice is when Earth is closest to the Sun.\" Solstices are about tilt. Earth's closest approach comes in early January.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Earth shown four times around a central Sun. The axis keeps the same direction in space. A highlight shows the latitude where the noon Sun is overhead: tropic of Cancer, equator, tropic of Capricorn, equator.",
+    "controls": [
+      "March equinox",
+      "June solstice",
+      "September equinox",
+      "December solstice"
+    ],
+    "notes": [
+      "The axis leans neither toward nor away from the Sun. Noon Sun overhead at the equator.",
+      "The Northern Hemisphere leans toward the Sun. Noon Sun overhead at 23.5° N.",
+      "Neither hemisphere leans toward the Sun. Day and night are nearly equal.",
+      "The Southern Hemisphere leans toward the Sun. Noon Sun overhead at 23.5° S."
+    ],
+    "altText": "Diagram of Earth at the two solstices and two equinoxes, showing where the noon Sun is overhead."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/twc/Astronomical_Seasons",
+      "publisher": "National Weather Service",
+      "title": "The Astronomical Seasons Page",
+      "accessed": "2026-12-26",
+      "supports": [
+        "equinox: axis tilted neither toward nor away",
+        "solstice: tilt toward the Sun at maximum",
+        "noon Sun overhead at equator at equinox; tropics at solstices",
+        "equinox day length 12 h 6.5 min at equator, 12 h 16 min at 60°",
+        "2026 dates"
+      ]
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/news/meteorological-versus-astronomical-seasons",
+      "publisher": "NOAA NCEI",
+      "title": "Meteorological Versus Astronomical Seasons",
+      "accessed": "2026-12-26",
+      "supports": [
+        "meteorological seasons start on the first of March, June, September and December"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/seasons/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Causes the Seasons?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Earth closest to the Sun in early January"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons",
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-do-we-have-leap-years",
+      "why-do-we-have-time-zones"
+    ]
+  },
+  "reviewNote": "Pair with the V28 draft why-are-days-shorter-in-winter."
+}

@@ -1,5 +1,8 @@
+import batch01Guides from "./batch01Guides.json" with { type: "json" };
+import type { GuideWithVisual } from "./visuals/types";
+
 export const origin = "https://www.visualizer.wiki";
-export const guides = [
+const legacyGuides: GuideWithVisual[] = [
   {
     slug: "why-is-the-sky-blue",
     topic: "Sky",
@@ -193,7 +196,11 @@ export const guides = [
     links: [0, 6, 2],
   },
 ];
-export type Guide = (typeof guides)[number];
+export const guides: GuideWithVisual[] = [
+  ...legacyGuides,
+  ...(batch01Guides as GuideWithVisual[]),
+];
+export type Guide = GuideWithVisual;
 // Match complete guide aliases, not partial or fuzzy queries. Normalize both
 // sides so a question typed without punctuation reaches its original guide.
 function normalizeGuideTerm(term: string) {

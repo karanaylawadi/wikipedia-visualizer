@@ -1,0 +1,96 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-are-sunsets-blue-on-mars",
+  "topic": "Martian sunset",
+  "wikipediaTitle": "Atmosphere of Mars",
+  "category": "Space",
+  "cluster": "A. Colour of light in sky and water",
+  "title": "Why are sunsets blue on Mars?",
+  "seoTitle": "Why Are Sunsets Blue on Mars? The Opposite of Earth's Sky",
+  "metaDescription": "Fine Martian dust is just the right size to let blue light through slightly more easily, so the sky glows blue around the setting Sun on Mars.",
+  "primaryQuery": "why is the sunset on mars blue",
+  "relatedQueries": [
+    "mars sunset color",
+    "what color is the sky on mars",
+    "blue sunset mars curiosity",
+    "why is mars sky red"
+  ],
+  "answer": "Mars's air is full of very fine dust. Those particles are the right size to let blue light pass through the atmosphere slightly more easily than other colours. Near sunset that blue concentrates in a glow around the Sun.",
+  "body": [
+    "On Earth the pattern is reversed. Air molecules scatter blue light across the whole daytime sky, and sunsets look red because the long path strips the blue out of the beam.",
+    "On Mars, dust does most of the work. In daylight it gives the sky the familiar rusty colour of the dust itself. As the Sun drops, light passes through more of that dust and a cool blue patch forms near the Sun.",
+    "Rovers have photographed this many times. NASA's Perseverance captured a Martian sunset on 9 November 2021, its 257th Martian day."
+  ],
+  "facts": [
+    {
+      "headline": "Dust of the right size",
+      "text": "Curiosity team scientist Mark Lemmon explains that Martian dust is the right size for blue light to get through the air slightly more easily.",
+      "source": 0
+    },
+    {
+      "headline": "A dust-coloured day sky",
+      "text": "In ordinary daylight the Martian sky takes on the rusty colour of the dust hanging in it.",
+      "source": 0
+    },
+    {
+      "headline": "Earth in reverse",
+      "text": "Earth has a blue day sky and red sunsets. Mars has a rusty day sky and blue-tinged sunsets.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What colour is the sky on Mars?",
+      "a": "During the day it looks a dusty, rusty tan. Around sunrise and sunset a blue glow forms near the Sun.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mars has a blue sky like Earth.\" The blue appears mainly near the Sun at sunset. Most of the day the sky is dusty tan.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Split horizon scene. Left: Earth, blue sky above, orange-red glow at the setting Sun. Right: Mars, tan sky with a blue halo around the setting Sun. Small particle icons at the top show air molecules on Earth and dust grains on Mars.",
+    "controls": [
+      "Earth sunset",
+      "Mars sunset"
+    ],
+    "notes": [
+      "On Earth, air molecules scatter blue across the sky. The sunset glow is red.",
+      "On Mars, fine dust lets blue through more easily. The glow near the Sun is blue."
+    ],
+    "altText": "Side-by-side sunsets on Earth and Mars, red glow on Earth and blue glow on Mars."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/planets/mars/what-does-a-sunrise-sunset-look-like-on-mars/",
+      "publisher": "NASA Science",
+      "title": "What Do Sunrises and Sunsets Look Like on Mars?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "fine dust lets blue light penetrate more efficiently (Mark Lemmon)",
+        "daylight sky shows rusty dust colour",
+        "Perseverance sunset 9 Nov 2021, sol 257"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+      "publisher": "NASA Space Place",
+      "title": "Why Is the Sky Blue?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Earth's blue sky and red sunsets from scattering by air"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue",
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "why-is-mars-red",
+      "what-color-is-the-sun"
+    ]
+  }
+}

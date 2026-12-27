@@ -1,0 +1,106 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "what-is-the-tallest-mountain-on-earth",
+  "topic": "Tallest mountain",
+  "wikipediaTitle": "Mauna Kea",
+  "category": "Earth",
+  "cluster": "G. Restless Earth (new)",
+  "title": "What is the tallest mountain on Earth?",
+  "seoTitle": "Tallest Mountain on Earth: Everest, Mauna Kea or Chimborazo?",
+  "metaDescription": "Everest is highest above sea level. Measured from base to peak, Mauna Kea in Hawaii is taller. Chimborazo's summit is farthest from Earth's centre.",
+  "primaryQuery": "what is the tallest mountain in the world",
+  "relatedQueries": [
+    "is mauna kea taller than everest",
+    "tallest mountain from base to peak",
+    "highest point from earth's center",
+    "mount everest vs mauna kea"
+  ],
+  "answer": "It depends on how you measure. Mount Everest is highest above sea level, at 8,848 metres. Mauna Kea in Hawaii is tallest from base to peak, at about 10,210 metres, because most of it is under the sea.",
+  "body": [
+    "Mauna Kea rises 4,205 metres above sea level. Its base sits about 6,000 metres down on the deep Pacific floor. Add the two and the volcano is more than a kilometre taller than Everest from bottom to top.",
+    "There is a third answer. Earth bulges slightly at the equator because it spins. Ecuador's Chimborazo sits just one degree south of the equator, about 2 kilometres farther from Earth's centre than Everest's summit.",
+    "So Everest wins on altitude and Mauna Kea on height from base to peak. Chimborazo wins on distance from the centre of the planet."
+  ],
+  "facts": [
+    {
+      "headline": "Mostly underwater",
+      "text": "About 6,000 metres of Mauna Kea lies below sea level, more than the 4,205 metres that shows above it.",
+      "source": 0
+    },
+    {
+      "headline": "Farthest from the centre",
+      "text": "Because of Earth's equatorial bulge, Chimborazo's summit is farther from Earth's centre than Everest's.",
+      "source": 1
+    },
+    {
+      "headline": "A mountain that sinks",
+      "text": "Neighbouring Mauna Loa is so heavy it has pressed the sea floor down by about 8 kilometres.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Mauna Kea taller than Everest?",
+      "a": "From base to peak, yes: about 10,210 metres against Everest's 8,848 metres above sea level.",
+      "source": 1
+    },
+    {
+      "q": "What is the highest point from Earth's centre?",
+      "a": "The summit of Chimborazo in Ecuador, thanks to the bulge of Earth's equator.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Everest is the tallest mountain by every measure.\" It is the highest above sea level, but not the tallest from base to summit.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Side-by-side silhouettes on a shared scale. Everest rises from a land base, a sea-level line drawn across. Mauna Kea starts on the sea floor with the waterline cutting it about 60 percent of the way up. A third view draws Earth as a slightly squashed sphere with radial lines from the centre to Everest and Chimborazo.",
+    "controls": [
+      "Above sea level",
+      "Base to peak",
+      "From Earth's centre"
+    ],
+    "notes": [
+      "Everest: 8,848 m above sea level. Mauna Kea: 4,205 m.",
+      "Mauna Kea: about 10,210 m from sea floor to summit.",
+      "Chimborazo's summit is about 2 km farther from Earth's centre than Everest's."
+    ],
+    "altText": "Comparison of Everest, Mauna Kea and Chimborazo by altitude, base-to-peak height and distance from Earth's centre."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes",
+      "publisher": "USGS",
+      "title": "How big are the Hawaiian volcanoes?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Mauna Kea 4,205 m above sea level, base about 6,000 m below",
+        "total about 10,211 m",
+        "Everest 8,848 m",
+        "Mauna Loa depresses sea floor about 8 km"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is the highest point on Earth as measured from Earth's center?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "Everest 8,848 m highest above sea level",
+        "Mauna Kea tallest base to peak, over 10,210 m",
+        "Chimborazo one degree south of the Equator, farthest from centre",
+        "equatorial bulge from rotation"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-earthquakes",
+      "why-is-the-ocean-salty",
+      "why-do-we-have-time-zones"
+    ]
+  },
+  "reviewNote": "NOAA gives two figures for Chimborazo's extra distance (6,560 ft and 6,800 ft). Both exceed 2 km, so the guide says 'about 2 kilometres'."
+}

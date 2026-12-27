@@ -1,0 +1,95 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "supermoon-vs-full-moon",
+  "topic": "Supermoon",
+  "wikipediaTitle": "Supermoon",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Supermoon vs. full moon: how much bigger is it?",
+  "seoTitle": "Supermoon vs Full Moon: How Much Bigger and Brighter?",
+  "metaDescription": "A supermoon is a full moon near the Moon's closest point to Earth. It can look up to 14% bigger and 30% brighter than the year's faintest full moon.",
+  "primaryQuery": "supermoon vs full moon",
+  "relatedQueries": [
+    "what is a supermoon",
+    "how much bigger is a supermoon",
+    "supermoon vs micromoon",
+    "how often is there a supermoon"
+  ],
+  "answer": "A supermoon is a full moon that happens when the Moon is near its closest point to Earth. It can look up to 14 percent bigger and 30 percent brighter than the faintest full moon of the year, a difference that is hard to spot by eye.",
+  "body": [
+    "The Moon's orbit is an oval. Its closest point, perigee, is about 363,300 kilometres away. Its farthest, apogee, is about 405,500 kilometres. When a full moon lands near perigee, it is a supermoon.",
+    "The comparison is with the most distant full moon, not an average one. Without a side-by-side photo, most people cannot tell a 14 percent change in size. The extra brightness is easier to notice.",
+    "Supermoons come in runs. There are three or four a year, always one after another."
+  ],
+  "facts": [
+    {
+      "headline": "Three or four a year",
+      "text": "Supermoons happen three to four times a year and always come in consecutive months.",
+      "source": 0
+    },
+    {
+      "headline": "Brighter rather than bigger",
+      "text": "NASA notes that a 14 percent size change is hard to detect, but a supermoon is a bit brighter than other full moons.",
+      "source": 0
+    },
+    {
+      "headline": "Over 40,000 km closer",
+      "text": "The gap between the Moon's nearest and farthest points is about 42,000 kilometres.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much bigger is a supermoon?",
+      "a": "Up to 14 percent bigger and 30 percent brighter than the year's faintest full moon.",
+      "source": 0
+    },
+    {
+      "q": "How often is there a supermoon?",
+      "a": "Three or four times a year, in consecutive months.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A supermoon is twice the size of a normal moon.\" The largest difference is 14 percent, and only against the smallest full moon.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Left: the Moon's elliptical orbit with perigee and apogee labelled in kilometres. Right: two Moon discs drawn to true relative scale (14 percent diameter difference), with a brightness bar beneath each.",
+    "controls": [
+      "Supermoon (perigee)",
+      "Farthest full moon (apogee)"
+    ],
+    "notes": [
+      "At about 363,300 km the full Moon looks up to 14% wider and 30% brighter.",
+      "At about 405,500 km the full Moon looks smallest and faintest."
+    ],
+    "altText": "Comparison of a supermoon at perigee and a distant full moon at apogee, drawn to scale."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/moon/supermoons/",
+      "publisher": "NASA Science",
+      "title": "Supermoons",
+      "accessed": "2026-12-26",
+      "supports": [
+        "supermoon definition",
+        "perigee 363,300 km; apogee 405,500 km",
+        "up to 14% bigger and 30% brighter than faintest",
+        "3-4 per year, consecutive",
+        "hard to detect visually; a bit brighter"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape",
+      "spring-tides-vs-neap-tides"
+    ],
+    "batch": [
+      "annular-vs-total-solar-eclipse",
+      "what-causes-tides"
+    ]
+  },
+  "reviewNote": "Fact 3 is arithmetic from NASA's perigee and apogee figures (405,500 - 363,300 = 42,200 km). Once the V28 Moon-illusion draft ships, add it to links."
+}

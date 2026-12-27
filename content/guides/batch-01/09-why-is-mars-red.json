@@ -1,0 +1,104 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-is-mars-red",
+  "topic": "Red planet",
+  "wikipediaTitle": "Mars",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "Why is Mars red?",
+  "seoTitle": "Why Is Mars Red? The Rusty Dust and What It Says About Water",
+  "metaDescription": "Mars is coated in dust rich in iron oxides. A 2025 study points to ferrihydrite, a mineral that forms with cool water, as the main cause of its red colour.",
+  "primaryQuery": "why is mars red",
+  "relatedQueries": [
+    "why is mars called the red planet",
+    "is mars actually red",
+    "what makes mars red rust",
+    "ferrihydrite mars"
+  ],
+  "answer": "Mars is covered in dust that contains iron oxides, the same family of compounds as rust. A 2025 NASA-supported study suggests the main culprit is ferrihydrite, a water-rich iron mineral that forms in the presence of cool water.",
+  "body": [
+    "Iron in Martian rock reacted long ago and broke down into fine dust. Wind spreads that dust across the planet, so from Earth the whole disc looks orange-red.",
+    "Scientists long credited hematite, a dry iron oxide. The 2025 study, published in Nature Communications, compared Martian data with lab-made dust and found ferrihydrite fits better.",
+    "That matters because ferrihydrite forms in cool water and at lower temperatures than hematite. If it colours the dust, Mars may once have had conditions that could sustain liquid water."
+  ],
+  "facts": [
+    {
+      "headline": "Rust with a water clue",
+      "text": "Ferrihydrite, the mineral now thought to redden Mars, forms only in the presence of cool water.",
+      "source": 0
+    },
+    {
+      "headline": "Published in 2025",
+      "text": "The ferrihydrite result was published on 25 February 2025 in the journal Nature Communications.",
+      "source": 0
+    },
+    {
+      "headline": "A dust mix",
+      "text": "Martian dust is a blend of minerals. Ferrihydrite is one of several iron oxides in it.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Mars actually red?",
+      "a": "Up close its surface shows brown, gold and tan. Rusty dust kicked into the air makes the planet look mostly red from a distance.",
+      "source": 1
+    },
+    {
+      "q": "Is Mars red because of rust?",
+      "a": "Broadly yes. Its dust contains iron oxides, the family that includes rust. The leading candidate is ferrihydrite.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mars is red because it is hot.\" Mars is a cold desert world. The colour comes from iron minerals in its dust.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Close-up cutaway of the Martian surface: dark basalt rock at bottom, a layer of fine reddish dust grains, and a magnified grain labelled iron oxide. Toggle switches the grain label between hematite (older idea) and ferrihydrite (2025 study) and shows a small water droplet icon for ferrihydrite.",
+    "controls": [
+      "Older idea: hematite",
+      "2025 study: ferrihydrite"
+    ],
+    "notes": [
+      "Hematite is a dry iron oxide. It was long thought to give Mars its colour.",
+      "Ferrihydrite holds water in its structure and forms with cool water."
+    ],
+    "altText": "Diagram of reddish iron-oxide dust on Mars, comparing hematite and ferrihydrite."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/centers-and-facilities/goddard/nasa-new-study-on-why-mars-is-red-supports-potentially-habitable-past/",
+      "publisher": "NASA",
+      "title": "NASA: New Study on Why Mars is Red Supports Potentially Habitable Past",
+      "accessed": "2026-12-26",
+      "supports": [
+        "ferrihydrite may be main culprit of red dust",
+        "published 25 Feb 2025 in Nature Communications",
+        "forms with cool water at lower temperatures than hematite",
+        "Mars may have sustained liquid water",
+        "dust is a mix; ferrihydrite one of several iron oxides"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mars/facts/",
+      "publisher": "NASA Science",
+      "title": "Mars: Facts",
+      "accessed": "2026-12-26",
+      "supports": [
+        "dusty, cold, desert world",
+        "reddish from oxidised (rusting) iron in rocks, regolith and dust",
+        "surface colours brown, gold and tan"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-are-sunsets-blue-on-mars",
+      "what-causes-the-northern-lights"
+    ]
+  }
+}

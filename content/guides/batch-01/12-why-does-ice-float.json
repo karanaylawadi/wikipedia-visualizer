@@ -1,0 +1,97 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-26",
+  "slug": "why-does-ice-float",
+  "topic": "Floating ice",
+  "wikipediaTitle": "Ice",
+  "category": "Everyday science",
+  "cluster": "E. Ocean and water",
+  "title": "Why does ice float on water?",
+  "seoTitle": "Why Does Ice Float? Water's Unusual Density, Explained",
+  "metaDescription": "Water expands when it freezes, so ice is about 9 percent less dense than liquid water and floats. That is also why lakes freeze from the top down.",
+  "primaryQuery": "why does ice float",
+  "relatedQueries": [
+    "why does ice float on water",
+    "why is ice less dense than water",
+    "why do lakes freeze from the top",
+    "density of water at 4 degrees"
+  ],
+  "answer": "Ice floats because it is less dense than liquid water. When water freezes, its molecules lock into an open, regular lattice that takes up more space, so the density drops by about 9 percent.",
+  "body": [
+    "When water freezes, its molecules line up in a regular lattice. That arrangement takes more room, so a given mass of ice fills more space than the same mass of liquid water.",
+    "Liquid water is densest at about 4 °C. In winter, surface water that cools toward 4 °C sinks, and colder water stays on top and freezes first. The ice then insulates the water below.",
+    "If ice sank, lakes could freeze from the bottom up. Fish and other life survive winter because the ice forms a lid instead."
+  ],
+  "facts": [
+    {
+      "headline": "Nine percent lighter",
+      "text": "Freezing lowers water's density by about 9 percent, which is why ice floats.",
+      "source": 0
+    },
+    {
+      "headline": "Densest at 4 °C",
+      "text": "Fresh water reaches its greatest density near 4 °C (39.2 °F), not at its freezing point.",
+      "source": 0
+    },
+    {
+      "headline": "Frozen from the top",
+      "text": "Because water near 0 °C is lighter than water at 4 °C, lakes freeze at the surface first.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do lakes freeze from the top down?",
+      "a": "Water at about 4 °C is densest and sinks. The colder water left at the surface freezes first.",
+      "source": 0
+    },
+    {
+      "q": "How dense is ice compared with water?",
+      "a": "About 90 percent as dense as liquid water.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Ice floats because of trapped air bubbles.\" Even clear, bubble-free ice floats. Its molecular lattice is what makes it lighter.",
+  "visual": {
+    "type": "toggle-comparison",
+    "description": "Left: a glass with an ice cube floating, about nine tenths below the waterline. Right: a lake cross-section with temperature layers, 4 °C water at the bottom and ice at the surface. A molecule inset shows liquid (packed, irregular) versus ice (open hexagonal lattice).",
+    "controls": [
+      "Liquid water",
+      "Ice",
+      "Frozen lake"
+    ],
+    "notes": [
+      "In liquid water the molecules pack closely and move freely.",
+      "In ice they lock into an open lattice that takes up about 9% more space.",
+      "Water at 4 °C sinks, so the lake freezes from the top."
+    ],
+    "altText": "Diagram showing why ice floats, with molecule arrangements and a lake freezing from the top."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/water-science-school/science/water-density",
+      "publisher": "USGS Water Science School",
+      "title": "Water Density",
+      "accessed": "2026-12-26",
+      "supports": [
+        "ice less dense, floats",
+        "density decreases about 9% on freezing; ice about 90% of water",
+        "maximum density at 4.0 °C (39.2 °F)",
+        "lake would freeze from bottom up otherwise",
+        "molecules align in a regular lattice"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides",
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "why-is-snow-white",
+      "why-is-the-ocean-salty"
+    ]
+  },
+  "reviewNote": "Add a second source (for example NOAA or a university chemistry page) for the lattice explanation."
+}

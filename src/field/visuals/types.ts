@@ -1,5 +1,3 @@
-import type { Guide } from "../guides";
-
 export type AccentTone = "cobalt" | "sage" | "terracotta";
 
 export interface TimelineEventSpec {
@@ -165,10 +163,22 @@ export type VisualSpec =
   | LabelledDiagramVisualSpec
   | ChartVisualSpec;
 
-export type GuideWithVisual = Guide & {
+export interface GuideWithVisual {
+  slug: string;
+  topic: string;
+  category: string;
+  title: string;
+  answer: string;
+  body: string;
+  facts: string[];
+  source: string;
+  publisher: string;
+  controls: string[];
+  notes: string[];
+  links: number[];
   visual?: VisualSpec;
   defaultState?: number;
-};
+}
 
 export const ACCENT_COLORS: Record<AccentTone, { fill: string; tint: string }> = {
   cobalt: { fill: "#1C3D82", tint: "#EEF2FA" },

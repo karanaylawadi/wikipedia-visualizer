@@ -136,8 +136,11 @@ test("validateVisualSpec catches cardinality and coordinate bound errors", () =>
   assert.ok(validateVisualSpec(badCoords).some((e) => e.includes("out of canvas bounds")));
 });
 
-test("existing 8 production guides remain intact", () => {
-  assert.equal(guides.length, 8);
+test("all 14 integrated guides pass validateVisualSpec and word-count limits", () => {
+  assert.equal(guides.length, 14);
+  for (const g of guides) {
+    assert.deepEqual(validateVisualSpec(g), []);
+  }
 });
 
 test("wrapLines respects maxChars and maxLines", () => {
