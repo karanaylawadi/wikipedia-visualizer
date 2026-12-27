@@ -1,0 +1,153 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "first-moon-landing",
+  "topic": "Apollo 11",
+  "wikipediaTitle": "Apollo 11",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "When did humans first land on the Moon?",
+  "seoTitle": "When Did Humans First Land on the Moon? Apollo 11, 1969",
+  "metaDescription": "Apollo 11 landed on the Moon on 20 July 1969. Neil Armstrong and Buzz Aldrin explored for two and a half hours while Michael Collins orbited in Columbia.",
+  "primaryQuery": "when did humans first land on the moon",
+  "relatedQueries": [
+    "who was on apollo 11",
+    "what did neil armstrong say",
+    "how long were they on the moon",
+    "when did apollo 11 launch"
+  ],
+  "answer": "Humans first landed on the Moon on 20 July 1969, during NASA's Apollo 11 mission. Neil Armstrong and Buzz Aldrin set the lunar module Eagle down in the Sea of Tranquility, while Michael Collins orbited above in the command module Columbia.",
+  "body": [
+    "Apollo 11 launched on 16 July 1969. When Eagle touched down at 4:17 p.m. EDT on 20 July, only 30 seconds of fuel remained.",
+    "At 10:56 p.m. EDT, Armstrong stepped onto the surface, and Aldrin soon joined him. They explored for two and a half hours, collecting samples and taking photographs.",
+    "Armstrong and Aldrin stayed on the Moon for about 22 hours in all. The crew splashed down safely on Earth on 24 July 1969."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "30 seconds of fuel",
+      "text": "When Eagle landed, only 30 seconds of fuel remained.",
+      "source": 1
+    },
+    {
+      "headline": "Magnificent desolation",
+      "text": "Buzz Aldrin described the lunar surface in two words: 'magnificent desolation'.",
+      "source": 1
+    },
+    {
+      "headline": "A plaque on the leg",
+      "text": "A plaque left on Eagle's leg reads, 'We came in peace for all mankind.'",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who was on Apollo 11?",
+      "a": "Neil Armstrong, Buzz Aldrin and Michael Collins.",
+      "source": 0
+    },
+    {
+      "q": "How long did Armstrong and Aldrin spend outside on the Moon?",
+      "a": "About two and a half hours exploring the surface.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"All three Apollo 11 astronauts walked on the Moon.\" Michael Collins stayed in orbit in the command module Columbia.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Landing",
+      "Splashdown"
+    ],
+    "notes": [
+      "Apollo 11 launched on 16 July 1969.",
+      "Eagle landed in the Sea of Tranquility on 20 July 1969.",
+      "The crew splashed down on Earth on 24 July 1969."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "16 Jul 1969",
+          "title": "Launch",
+          "detail": "Three astronauts",
+          "accent": "cobalt"
+        },
+        {
+          "date": "20 Jul 1969",
+          "title": "Eagle lands",
+          "detail": "Sea of Tranquility",
+          "accent": "terracotta"
+        },
+        {
+          "date": "24 Jul 1969",
+          "title": "Splashdown",
+          "detail": "Back on Earth",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Timeline of Apollo 11 from launch to landing to splashdown.",
+    "brief": "Apollo 11 in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/mission/apollo-11/",
+      "publisher": "NASA",
+      "title": "Apollo 11",
+      "accessed": "2026-12-27",
+      "supports": [
+        "launch July 16, 1969",
+        "splashdown July 24, 1969",
+        "crew Armstrong, Aldrin, Collins",
+        "lunar module Eagle",
+        "22-hour stay on the Moon"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/july-20-1969-one-giant-leap-for-mankind/",
+      "publisher": "NASA",
+      "title": "July 20, 1969: One Giant Leap For Mankind",
+      "accessed": "2026-12-27",
+      "supports": [
+        "lands 4:17 p.m. EDT, 30 seconds of fuel",
+        "Sea of Tranquility",
+        "10:56 p.m. EDT first step",
+        "Aldrin: magnificent desolation",
+        "explored two and a half hours, samples and photographs",
+        "Collins orbits in command module Columbia",
+        "plaque: we came in peace for all mankind",
+        "flag, Apollo 1 patch"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "how-far-away-is-the-moon",
+      "how-do-rockets-work",
+      "why-do-we-only-see-one-side-of-the-moon"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

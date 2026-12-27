@@ -1,0 +1,133 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-supernova",
+  "topic": "Supernova",
+  "wikipediaTitle": "Supernova",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is a supernova?",
+  "seoTitle": "What Is a Supernova? The Biggest Explosions in Space",
+  "metaDescription": "A supernova is a star exploding. It can outshine its whole galaxy for days or months, and it spreads newly made elements through space. Two kinds explain most.",
+  "primaryQuery": "what is a supernova",
+  "relatedQueries": [
+    "what causes a supernova",
+    "how often do supernovas happen",
+    "what is left after a supernova",
+    "types of supernova"
+  ],
+  "answer": "A supernova is the explosion of a star, the biggest explosion humans have ever seen. One kind happens when a dying massive star blows apart. Another happens when a white dwarf takes on too much matter from a neighbour, or collides with another white dwarf, and explodes.",
+  "body": [
+    "Supernovae can be so bright that they outshine their entire galaxy for a few days or even months. Astronomers think about two or three happen each century in a galaxy like the Milky Way.",
+    "After the explosion, a very dense core is usually left behind, surrounded by an expanding cloud of hot gas called a nebula. The blast spreads elements the star stored up and newly created ones through space."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Brighter than a galaxy",
+      "text": "A supernova can outshine its entire galaxy for a few days or even months.",
+      "source": 0
+    },
+    {
+      "headline": "Two or three a century",
+      "text": "Astronomers believe about two or three supernovae occur each century in galaxies like the Milky Way.",
+      "source": 0
+    },
+    {
+      "headline": "Spreading the elements",
+      "text": "Supernovae spread both stored-up and newly created elements throughout space.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes a supernova?",
+      "a": "Either the collapse of a dying massive star, or a white dwarf exploding after colliding with another or pulling too much matter from a nearby star.",
+      "source": 0
+    },
+    {
+      "q": "What is left after a supernova?",
+      "a": "Usually a very dense core, surrounded by an expanding cloud of hot gas called a nebula.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Our Sun will end as a supernova.\" NASA's types involve massive stars or white dwarfs in pairs, not lone Sun-like stars.",
+  "visual": {
+    "controls": [
+      "Massive star",
+      "White dwarf"
+    ],
+    "notes": [
+      "A dying massive star makes its last hurrah and explodes.",
+      "A white dwarf explodes after colliding with another or pulling too much matter from a neighbour."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Massive star dies",
+          "causeDetail": "Runs out of fuel",
+          "bridge": "Last hurrah",
+          "effect": "Supernova",
+          "effectDetail": "Dense core left",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "White dwarf",
+          "causeDetail": "Takes on matter",
+          "bridge": "Too much mass",
+          "effect": "Supernova",
+          "effectDetail": "Star explodes",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the two ways a supernova happens.",
+    "brief": "Two roads to a supernova."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/supernova/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Supernova?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "biggest explosion humans have seen",
+        "last hurrah of a dying massive star",
+        "white dwarf collides or pulls too much matter, explodes",
+        "outshine entire galaxies for days or months",
+        "two or three each century in galaxies like ours",
+        "dense core left with expanding nebula",
+        "distribute stored-up and newly created elements"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-nebula",
+      "what-is-a-black-hole",
+      "how-old-is-the-universe"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake and 'runs out of fuel'",
+      "resolution": "Space Place names only dying massive stars and white dwarfs as supernova sources; the misconception line infers from that list. 'Runs out of fuel' is shorthand for 'dying'; if a reviewer prefers, change to 'Dying star'."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

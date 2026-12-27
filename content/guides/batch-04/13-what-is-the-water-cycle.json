@@ -1,0 +1,149 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-water-cycle",
+  "topic": "Water cycle",
+  "wikipediaTitle": "Water cycle",
+  "category": "Earth",
+  "cluster": "E. Ocean and water",
+  "title": "What is the water cycle?",
+  "seoTitle": "What Is the Water Cycle? Evaporation to Precipitation",
+  "metaDescription": "The water cycle is the nonstop movement of water between Earth and the air: evaporation, condensation, precipitation, then runoff or soaking into soil.",
+  "primaryQuery": "what is the water cycle",
+  "relatedQueries": [
+    "steps of the water cycle",
+    "what drives the water cycle",
+    "how much water is in the ocean",
+    "how much of earth's water is fresh"
+  ],
+  "answer": "The water cycle is the continuous movement of water within the Earth and atmosphere. Water evaporates, condenses into clouds, falls as rain or snow, and then flows over the land or soaks into the soil before the cycle repeats.",
+  "body": [
+    "Evaporation turns liquid water into water vapour when the water absorbs energy from the Sun, the atmosphere or even body heat. In the atmosphere, that vapour can condense back into liquid.",
+    "Once water has condensed, it eventually falls back to Earth as rain, snow or other precipitation. On the ground, it can flow over the surface as runoff or move into the soil.",
+    "Most of the water in the cycle is salty. About 97 percent of Earth's water is stored in the ocean, and freshwater makes up just 2.5 percent."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "97 percent ocean",
+      "text": "About 97 percent of Earth's total water is stored in the ocean.",
+      "source": 0
+    },
+    {
+      "headline": "Underground stores",
+      "text": "There is about a hundred times more fresh water in the ground than in all the world's rivers and freshwater lakes.",
+      "source": 1
+    },
+    {
+      "headline": "2.5 percent fresh",
+      "text": "Freshwater makes up only about 2.5 percent of Earth's water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the main steps of the water cycle?",
+      "a": "Evaporation, condensation, precipitation, and then runoff or infiltration into the soil.",
+      "source": 0
+    },
+    {
+      "q": "What powers evaporation?",
+      "a": "Energy absorbed from the Sun, the atmosphere or even body heat.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Most of Earth's water is fresh water.\" About 97 percent is in the ocean; fresh water is about 2.5 percent.",
+  "visual": {
+    "controls": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Runoff"
+    ],
+    "notes": [
+      "Water absorbs energy and evaporates into vapour.",
+      "Vapour condenses into liquid droplets in the atmosphere.",
+      "Water falls back as rain, snow or other precipitation.",
+      "On land, water runs off the surface or soaks into the soil."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "cycle",
+      "steps": [
+        {
+          "label": "Evaporation",
+          "sublabel": "Liquid to vapour",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Condensation",
+          "sublabel": "Vapour to drops",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Rain & snow",
+          "sublabel": "Precipitation",
+          "accent": "sage"
+        },
+        {
+          "label": "Runoff",
+          "sublabel": "Flows or soaks",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cycle diagram of evaporation, condensation, precipitation and runoff.",
+    "brief": "The water cycle in four steps."
+  },
+  "sources": [
+    {
+      "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle",
+      "publisher": "NOAA",
+      "title": "Water Cycle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "continuous movement of water within Earth and atmosphere",
+        "evaporation; absorbs energy from sun, atmosphere, body heat",
+        "condensation",
+        "precipitation rain, snow",
+        "runoff over land; infiltration into soil",
+        "97% in ocean",
+        "freshwater 2.5%"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/groundwater-what-groundwater",
+      "publisher": "USGS",
+      "title": "Groundwater: What Is Groundwater?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about a hundred times more fresh water in the ground than in rivers and lakes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-groundwater",
+      "what-is-fog",
+      "what-causes-acid-rain"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-kuiper-belt",
+  "topic": "Kuiper Belt",
+  "wikipediaTitle": "Kuiper belt",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is the Kuiper Belt?",
+  "seoTitle": "What Is the Kuiper Belt? Pluto's Icy Neighbourhood",
+  "metaDescription": "The Kuiper Belt is a doughnut-shaped region of icy bodies beyond Neptune. It is home to Pluto, Arrokoth, most known dwarf planets and some comets.",
+  "primaryQuery": "what is the kuiper belt",
+  "relatedQueries": [
+    "where is the kuiper belt",
+    "what is in the kuiper belt",
+    "has any spacecraft visited the kuiper belt",
+    "what is arrokoth"
+  ],
+  "answer": "The Kuiper Belt is a doughnut-shaped region of icy bodies beyond the orbit of Neptune. It is home to Pluto, most of the known dwarf planets and some comets. There may be millions of icy worlds there, left over from the formation of the solar system.",
+  "body": [
+    "Only one spacecraft has visited the Kuiper Belt. NASA's New Horizons flew past Pluto in July 2015, sending back the first clear, close-up images of it.",
+    "On 1 January 2019, New Horizons flew by a smaller Kuiper Belt object, later named Arrokoth. The flyby came about three and a half years after its Pluto encounter."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Millions of icy worlds",
+      "text": "There may be millions of icy worlds in the Kuiper Belt, left over from the formation of the solar system.",
+      "source": 0
+    },
+    {
+      "headline": "One visitor",
+      "text": "Only one spacecraft, NASA's New Horizons, has visited the Kuiper Belt.",
+      "source": 0
+    },
+    {
+      "headline": "New Year's flyby",
+      "text": "New Horizons flew past the Kuiper Belt object Arrokoth on 1 January 2019.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the Kuiper Belt?",
+      "a": "Beyond the orbit of Neptune.",
+      "source": 0
+    },
+    {
+      "q": "Is Pluto in the Kuiper Belt?",
+      "a": "Yes. The Kuiper Belt is home to Pluto and most of the known dwarf planets.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Kuiper Belt is the same as the asteroid belt.\" The asteroid belt is rocky and lies between Mars and Jupiter; the Kuiper Belt is icy and lies beyond Neptune.",
+  "visual": {
+    "controls": [
+      "Asteroid belt",
+      "Kuiper Belt"
+    ],
+    "notes": [
+      "The main asteroid belt lies between Mars and Jupiter and is mostly rocky.",
+      "The Kuiper Belt lies beyond Neptune and is made of icy bodies."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Asteroid belt",
+          "leftValue": "Mars–Jupiter",
+          "leftPoints": [
+            "Rocky objects",
+            "Inner solar system",
+            "Source of meteoroids"
+          ],
+          "rightTitle": "Kuiper Belt",
+          "rightValue": "Beyond Neptune",
+          "rightPoints": [
+            "Icy bodies",
+            "Pluto and Arrokoth",
+            "Some comets"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Asteroid belt",
+          "leftValue": "Mars–Jupiter",
+          "leftPoints": [
+            "Rocky objects",
+            "Inner solar system",
+            "Source of meteoroids"
+          ],
+          "rightTitle": "Kuiper Belt",
+          "rightValue": "Beyond Neptune",
+          "rightPoints": [
+            "Icy bodies",
+            "Pluto and Arrokoth",
+            "Some comets"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the asteroid belt and the Kuiper Belt.",
+    "brief": "Two belts of leftovers."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+      "publisher": "NASA Science",
+      "title": "Kuiper Belt",
+      "accessed": "2026-12-27",
+      "supports": [
+        "doughnut-shaped region of icy bodies beyond Neptune",
+        "home to Pluto, most known dwarf planets, some comets",
+        "Pluto and Arrokoth",
+        "millions of icy worlds left over from formation",
+        "only one spacecraft visited",
+        "New Horizons Pluto July 2015",
+        "Arrokoth flyby Jan. 1, 2019"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/asteroid-or-meteor/en/",
+      "publisher": "NASA Space Place",
+      "title": "What's the Difference Between an Asteroid, Comet, Meteoroid, Meteor and Meteorite?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "asteroids rocky; main belt between Mars and Jupiter; meteoroids from asteroids"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-pluto-not-a-planet",
+      "asteroid-vs-comet",
+      "what-is-jupiters-great-red-spot"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Most distant object explored up close'",
+      "resolution": "Removed on re-read: NASA's Kuiper Belt page does not state it. The sentence now says only the flyby date and name."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

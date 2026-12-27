@@ -1,0 +1,131 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-groundwater",
+  "topic": "Groundwater",
+  "wikipediaTitle": "Groundwater",
+  "category": "Earth",
+  "cluster": "E. Ocean and water",
+  "title": "What is groundwater?",
+  "seoTitle": "What Is Groundwater? Aquifers and the Water Table",
+  "metaDescription": "Groundwater fills the tiny spaces in soil and rock below the water table. There is about 100 times more fresh water underground than in all rivers and lakes.",
+  "primaryQuery": "what is groundwater",
+  "relatedQueries": [
+    "what is an aquifer",
+    "what is the water table",
+    "how does groundwater move",
+    "how much fresh water is underground"
+  ],
+  "answer": "Groundwater is water that fills the tiny spaces, or pores, in soil and rock below the water table. Where it collects in usable amounts underground, those rock layers are called aquifers. There is about a hundred times more fresh water in the ground than in all the world's rivers and freshwater lakes.",
+  "body": [
+    "Above the water table is the unsaturated zone, where soil and rock hold air as well as some water. Rainwater that keeps seeping down until it reaches saturated rock recharges the groundwater.",
+    "Groundwater moves slowly. It flows sideways through aquifers and may eventually discharge into streams, lakes and the ocean."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "100 times the rivers",
+      "text": "There is about a hundred times more fresh water in the ground than in all the world's rivers and freshwater lakes.",
+      "source": 0
+    },
+    {
+      "headline": "Seeping from rock",
+      "text": "Groundwater can sometimes be seen seeping out through exposed rock layers.",
+      "source": 0
+    },
+    {
+      "headline": "Wells reach it",
+      "text": "People in dry places rely on wells to get at underground water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is an aquifer?",
+      "a": "An underground layer of rock or sediment that holds usable amounts of groundwater.",
+      "source": 0
+    },
+    {
+      "q": "What is the water table?",
+      "a": "The top of the saturated zone, below which water fills the pores in soil and rock.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Groundwater flows in underground rivers.\" Most of it fills tiny pores in soil and rock and moves slowly.",
+  "visual": {
+    "controls": [
+      "Unsaturated",
+      "Water table",
+      "Aquifer"
+    ],
+    "notes": [
+      "Near the surface, soil holds air and some water.",
+      "Below the water table, water fills every pore.",
+      "In aquifers, groundwater moves slowly toward rivers, lakes and the sea."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Unsaturated",
+          "sublabel": "Air and water",
+          "accent": "sage"
+        },
+        {
+          "label": "Water table",
+          "sublabel": "Pores filled",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Aquifer",
+          "sublabel": "Flows slowly",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram from the unsaturated zone down to an aquifer.",
+    "brief": "Down through the ground to the aquifer."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/groundwater-what-groundwater",
+      "publisher": "USGS",
+      "title": "Groundwater: What Is Groundwater?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "immense water in aquifers",
+        "usable quantities in aquifers",
+        "saturated zone below water table fills pores",
+        "unsaturated zone air and some water",
+        "recharge when water reaches saturated rock",
+        "moves slowly; discharges to streams, lakes, oceans",
+        "flows horizontally across aquifer",
+        "about a hundred times more fresh water in ground than rivers and lakes",
+        "wells; water seeping from exposed rock"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-water-cycle",
+      "how-are-caves-formed",
+      "how-do-geysers-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

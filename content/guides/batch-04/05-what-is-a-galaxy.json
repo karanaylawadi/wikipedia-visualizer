@@ -1,0 +1,124 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-galaxy",
+  "topic": "Galaxy",
+  "wikipediaTitle": "Galaxy",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is a galaxy?",
+  "seoTitle": "What Is a Galaxy? Spiral, Elliptical and Irregular",
+  "metaDescription": "A galaxy is a huge collection of gas, dust and billions of stars held together by gravity. Our solar system is a small part of the spiral Milky Way.",
+  "primaryQuery": "what is a galaxy",
+  "relatedQueries": [
+    "types of galaxies",
+    "how many galaxies are there",
+    "what galaxy do we live in",
+    "what holds a galaxy together"
+  ],
+  "answer": "A galaxy is a huge collection of gas, dust and billions of stars, all held together by gravity. Our solar system is a small part of one, the Milky Way. Some scientists think there could be as many as one hundred billion galaxies in the universe.",
+  "body": [
+    "Galaxies come in different shapes. Spiral galaxies, like ours, have curved arms that make them look like a pinwheel.",
+    "Elliptical galaxies are smooth and oval shaped. Galaxies that are neither spirals nor ovals are called irregular galaxies."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A hundred billion galaxies",
+      "text": "Some scientists think there could be as many as one hundred billion galaxies in the universe.",
+      "source": 0
+    },
+    {
+      "headline": "Pinwheel arms",
+      "text": "Spiral galaxies, like the Milky Way, have curved arms that make them look like a pinwheel.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What galaxy do we live in?",
+      "a": "The Milky Way. Our solar system is a small part of it.",
+      "source": 0
+    },
+    {
+      "q": "What are the main types of galaxies?",
+      "a": "Spiral, elliptical (smooth and oval) and irregular galaxies.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Milky Way is the whole universe.\" It is one galaxy among possibly a hundred billion.",
+  "visual": {
+    "controls": [
+      "Spiral",
+      "Elliptical",
+      "Irregular"
+    ],
+    "notes": [
+      "Spiral galaxies have curved arms, like a pinwheel. The Milky Way is one.",
+      "Elliptical galaxies are smooth and oval shaped.",
+      "Irregular galaxies are neither spirals nor ovals."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Spiral",
+          "sublabel": "Pinwheel arms",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Elliptical",
+          "sublabel": "Smooth oval",
+          "accent": "sage"
+        },
+        {
+          "label": "Irregular",
+          "sublabel": "No set shape",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Diagram of the three main galaxy types.",
+    "brief": "Three galaxy shapes."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/galaxy/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Galaxy?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "held together by gravity",
+        "huge collection of gas, dust and billions of stars",
+        "solar system small part of the Milky Way",
+        "spiral like ours, pinwheel arms",
+        "elliptical smooth and oval",
+        "irregular",
+        "as many as one hundred billion galaxies"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-light-year",
+      "what-is-a-black-hole",
+      "how-old-is-the-universe"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

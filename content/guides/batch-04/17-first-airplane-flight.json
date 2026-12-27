@@ -1,0 +1,151 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "first-airplane-flight",
+  "topic": "Wright Flyer",
+  "wikipediaTitle": "Wright Flyer",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "When was the first airplane flight?",
+  "seoTitle": "When Was the First Airplane Flight? The Wright Brothers, 1903",
+  "metaDescription": "On 17 December 1903 at Kill Devil Hills, Orville Wright flew about 120 feet. The brothers made four flights that day; Wilbur's last went 852 feet in 59 seconds.",
+  "primaryQuery": "when was the first airplane flight",
+  "relatedQueries": [
+    "who flew the first airplane",
+    "how far was the wright brothers first flight",
+    "where did the wright brothers fly",
+    "how many flights on december 17 1903"
+  ],
+  "answer": "The first successful powered airplane flight took place on 17 December 1903, at the Kill Devil Hills in North Carolina. Orville Wright was at the controls, with his brother Wilbur running alongside, and the flyer touched down about 120 feet from its launching rail.",
+  "body": [
+    "The brothers took turns and flew three more times that day, making four flights in all. The last was the longest.",
+    "Wilbur made the final and longest flight of the day, covering 852 feet in 59 seconds. Soon afterward, a gust of wind caught the flyer, rolled it over and damaged it beyond easy repair."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "852 feet in 59 seconds",
+      "text": "Wilbur Wright's last flight on 17 December 1903 covered 852 feet in 59 seconds.",
+      "source": 0
+    },
+    {
+      "headline": "Four flights in one day",
+      "text": "Orville and Wilbur took turns, making four flights on 17 December 1903.",
+      "source": 0
+    },
+    {
+      "headline": "Wrecked by the wind",
+      "text": "After the fourth flight, a gust of wind rolled the flyer over and damaged it beyond easy repair.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who flew the first airplane?",
+      "a": "Orville Wright piloted the first flight, with Wilbur running alongside.",
+      "source": 0
+    },
+    {
+      "q": "How far did the first flight go?",
+      "a": "About 120 feet from the launching rail.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Wright brothers made a single short hop.\" They made four flights that day, the longest 852 feet.",
+  "visual": {
+    "controls": [
+      "First flight",
+      "Longest flight"
+    ],
+    "notes": [
+      "Orville's first flight landed about 120 feet from the rail.",
+      "Wilbur's fourth flight covered 852 feet in 59 seconds."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Flight 1",
+          "leftValue": "~120 feet",
+          "leftPoints": [
+            "Orville at controls",
+            "Wilbur ran alongside",
+            "From launching rail"
+          ],
+          "rightTitle": "Flight 4",
+          "rightValue": "852 feet",
+          "rightPoints": [
+            "Wilbur at controls",
+            "59 seconds aloft",
+            "Longest of the day"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Flight 1",
+          "leftValue": "~120 feet",
+          "leftPoints": [
+            "Orville at controls",
+            "Wilbur ran alongside",
+            "From launching rail"
+          ],
+          "rightTitle": "Flight 4",
+          "rightValue": "852 feet",
+          "rightPoints": [
+            "Wilbur at controls",
+            "59 seconds aloft",
+            "Longest of the day"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the first and last Wright flights on 17 December 1903.",
+    "brief": "How far the first flights went."
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+      "publisher": "National Park Service (Wright Brothers National Memorial)",
+      "title": "The First Flight",
+      "accessed": "2026-12-27",
+      "supports": [
+        "December 17, 1903",
+        "Orville's turn; Wilbur alongside",
+        "hit the sand about 120 feet from the rail",
+        "three more flights that day",
+        "Wilbur 852 feet in 59 seconds",
+        "Kill Devil Hills",
+        "gust of wind rolled it over, damaged beyond easy repair"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-airplanes-fly",
+      "first-moon-landing",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Location and 'farther each time'",
+      "resolution": "NPS names Kill Devil Hills; 'North Carolina' is the memorial's state. 'Each one went farther' was removed on re-read because NPS gives only the first and last distances."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
