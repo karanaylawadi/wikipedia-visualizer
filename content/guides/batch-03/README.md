@@ -1,6 +1,6 @@
 # SEO content batch 03: 20 draft visual guides
 
-Status: **drafts for review. Nothing here is published.** Like batches 01 and 02, these JSON files are not imported by the app, so nothing is routed, prerendered, listed or added to the sitemap.
+Status: **wired into `src/field/guides.ts` (import, `RAW_BATCH_GUIDES`, `PUBLISHED_BATCH_SLUGS`), each with a unique cover in `src/field/guideCovers.ts`. They go live when this branch merges to `main`.** The JSON stays the canonical record; only `readiness.status: "ready"` files on the allowlist publish.
 
 Prepared 27 December 2026 for issue #21 (200 guides by 31 January 2027). Every source was opened and read on that date. The file format, checks and publishing steps are the same as batch 01: see [`../batch-01/README.md`](../batch-01/README.md).
 
@@ -35,7 +35,7 @@ Checked against the 8 live guides, the PR #18 drafts, PR #20, the eight PR #23 s
 | 13 | [How are caves formed?](13-how-are-caves-formed.json) | Earth | how are caves formed | `process` | 2 | **Ready** |
 | 14 | [How do glaciers form?](14-how-do-glaciers-form.json) | Earth | how do glaciers form | `process` | 2 | **Ready** |
 | 15 | [What is permafrost?](15-what-is-permafrost.json) | Earth | what is permafrost | `chart` | 3 | **Ready** |
-| 16 | [What is the largest desert in the world?](16-what-is-the-largest-desert-in-the-world.json) | Geography | what is the largest desert in the world | `comparison` | 4 | **Ready** |
+| 16 | [What is the largest desert in the world?](16-what-is-the-largest-desert-in-the-world.json) | Earth | what is the largest desert in the world | `comparison` | 4 | **Ready** |
 | 17 | [How do tornadoes form?](17-how-do-tornadoes-form.json) | Weather | how do tornadoes form | `process` | 3 | **Ready** |
 | 18 | [What is El Niño?](18-what-is-el-nino.json) | Weather | what is el nino | `cause-effect` | 3 | **Ready** |
 | 19 | [What is the ozone layer?](19-what-is-the-ozone-layer.json) | Earth | what is the ozone layer | `timeline` | 2 | **Ready** |
