@@ -17,11 +17,11 @@
     "can you see a full moon during the day",
     "moon in daytime sky"
   ],
-  "answer": "The Moon is above the horizon for about half of every day, and that half often falls in daylight. It reflects enough sunlight to stand out against the blue sky, so you see it whenever it is up and not too close to the Sun.",
+  "answer": "The Moon is above the horizon for about half of every day, and that half often falls in daylight. It shines brightly enough to be seen in daylight, so you can spot it whenever it is in the right part of the sky.",
   "body": [
-    "The Moon does not follow a night shift. It circles Earth about once a month, so it rises about 50 minutes later each day. Over a month its time above the horizon slides through morning, afternoon and night.",
+    "The Moon does not follow a night shift. It circles Earth about once a month, so it sets about 50 minutes later each day. Over a month its time above the horizon slides through morning, afternoon and night.",
     "Before full Moon, look east in the late afternoon. The nearly full Moon often rises before the Sun sets. After full Moon, look west in the morning, where it is still setting after sunrise.",
-    "The full Moon itself sits opposite the Sun. It rises around sunset and sets around sunrise, so you normally see it at night."
+    "The full Moon itself can usually only be seen at night. Very rarely it shows up close to the horizon around sunrise or sunset."
   ],
   "facts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "headline": "50 minutes later each day",
-      "text": "The Moon rises and sets about 50 minutes later each day as it moves through its phases.",
+      "text": "The Moon sets about 50 minutes later each day as it moves through its phases.",
       "source": 0
     },
     {
@@ -43,12 +43,12 @@
   "faq": [
     {
       "q": "Why is the Moon out in the morning?",
-      "a": "After full Moon, the Moon rises later each night, so it is often still in the western sky after sunrise.",
+      "a": "In the days after a full Moon, it is often still setting in the western sky after the Sun has come up.",
       "source": 0
     },
     {
       "q": "Can you see a full Moon during the day?",
-      "a": "Usually not. A full Moon is opposite the Sun, so it rises near sunset. Very rarely you can catch it right on the horizon.",
+      "a": "Usually not. A full Moon can usually only be seen at night, though very rarely you can catch one close to the horizon around sunrise or sunset.",
       "source": 1
     }
   ],
@@ -61,7 +61,7 @@
     ],
     "notes": [
       "Before full Moon, the Moon often rises in the east before the Sun sets.",
-      "At full Moon it sits opposite the Sun, so it is up through the night.",
+      "At full Moon it is usually seen only at night.",
       "After full Moon, look west in the morning: it is still setting after sunrise."
     ],
     "spec": {
@@ -261,13 +261,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "7 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

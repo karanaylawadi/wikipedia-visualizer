@@ -26,7 +26,7 @@
   "facts": [
     {
       "headline": "Dust of the right size",
-      "text": "Curiosity team scientist Mark Lemmon explains that Martian dust is the right size for blue light to get through the air slightly more easily.",
+      "text": "Curiosity science team member Mark Lemmon explains that Martian dust is the right size for blue light to get through the air slightly more easily.",
       "source": 0
     },
     {
@@ -37,17 +37,17 @@
     {
       "headline": "Earth in reverse",
       "text": "Earth has a blue day sky and red sunsets. Mars has a rusty day sky and blue-tinged sunsets.",
-      "source": 0
+      "source": 1
     }
   ],
   "faq": [
     {
       "q": "What colour is the sky on Mars?",
-      "a": "During the day it looks a dusty, rusty tan. Around sunrise and sunset a blue glow forms near the Sun.",
+      "a": "During the day it looks orange or reddish, from the rusty dust. Around sunset the sky near the Sun turns blue-grey.",
       "source": 0
     }
   ],
-  "commonMistake": "\"Mars has a blue sky like Earth.\" The blue appears mainly near the Sun at sunset. Most of the day the sky is dusty tan.",
+  "commonMistake": "\"Mars has a blue sky like Earth.\" The blue appears mainly near the Sun at sunset. During the day the sky looks orange or reddish.",
   "visual": {
     "controls": [
       "Earth sunset",
@@ -147,13 +147,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "3 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

@@ -48,11 +48,11 @@
     },
     {
       "q": "What are sun dogs?",
-      "a": "Bright patches about 22 degrees on either side of the Sun, made by sunlight passing through hexagonal ice crystals in cirrus cloud.",
-      "source": 1
+      "a": "Bright, often coloured spots about 22 degrees to one or both sides of the Sun, made by sunlight refracting through ice crystals in cirrus cloud.",
+      "source": 0
     }
   ],
-  "commonMistake": "\"A halo is a rainbow.\" Rainbows need liquid raindrops and appear opposite the Sun. Halos need ice crystals and surround the Sun.",
+  "commonMistake": "\"A halo is made by the Sun itself.\" It is made by ice crystals in high cirrus cloud bending the light.",
   "visual": {
     "controls": [
       "22° halo",
@@ -193,13 +193,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

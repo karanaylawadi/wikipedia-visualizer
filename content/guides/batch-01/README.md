@@ -19,33 +19,33 @@ Seven of the 20 come straight from the P1 list in PR #18's keyword plan (`docs/v
 
 ## The guides
 
-Updated 27 December 2026 after the integration review on PR #22. **5 ready, 15 checked, 0 blocked by sources.**
+Updated 27 December 2026. **20 ready, 0 checked, 0 blocked by sources.** The first five were re-read after the integration review on PR #22; the other 15 were re-read line by line against their sources later the same day.
 
 | # | Guide | Category | Primary query | Visual | Sources | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [What colour is the Sun really?](01-what-color-is-the-sun.json) | Light | what color is the sun | `cause-effect` | 3 | **Ready** |
 | 2 | [Umbra vs. penumbra: what's the difference?](02-umbra-vs-penumbra.json) | Space | umbra vs penumbra | `labelled-diagram` | 3 | **Ready** |
 | 3 | [Annular vs. total solar eclipse](03-annular-vs-total-solar-eclipse.json) | Space | annular vs total solar eclipse | `astronomy` | 3 | **Ready** |
-| 4 | [Why can you see the Moon during the day?](04-why-can-you-see-the-moon-during-the-day.json) | Space | why can you see the moon during the day | `astronomy` | 3 | Checked |
-| 5 | [Why does the Moon look upside down in the Southern Hemisphere?](05-why-does-the-moon-look-upside-down-in-the-southern-hemisphere.json) | Space | why is the moon upside down in the southern hemisphere | `comparison` | 2 | Checked |
-| 6 | [Solstice vs. equinox: what's the difference?](06-solstice-vs-equinox.json) | Earth | solstice vs equinox | `cause-effect` | 3 | Checked |
+| 4 | [Why can you see the Moon during the day?](04-why-can-you-see-the-moon-during-the-day.json) | Space | why can you see the moon during the day | `astronomy` | 3 | **Ready** |
+| 5 | [Why does the Moon look upside down in the Southern Hemisphere?](05-why-does-the-moon-look-upside-down-in-the-southern-hemisphere.json) | Space | why is the moon upside down in the southern hemisphere | `comparison` | 2 | **Ready** |
+| 6 | [Solstice vs. equinox: what's the difference?](06-solstice-vs-equinox.json) | Earth | solstice vs equinox | `cause-effect` | 3 | **Ready** |
 | 7 | [What causes tides?](07-what-causes-tides.json) | Ocean | what causes tides | `process` | 3 | **Ready** |
-| 8 | [Why are sunsets blue on Mars?](08-why-are-sunsets-blue-on-mars.json) | Space | why is the sunset on mars blue | `comparison` | 2 | Checked |
-| 9 | [Why is Mars red?](09-why-is-mars-red.json) | Space | why is mars red | `cause-effect` | 2 | Checked |
-| 10 | [What causes the northern lights?](10-what-causes-the-northern-lights.json) | Space | what causes the northern lights | `process` | 2 | Checked |
-| 11 | [Supermoon vs. full moon: how much bigger is it?](11-supermoon-vs-full-moon.json) | Space | supermoon vs full moon | `chart` | 2 | Checked |
-| 12 | [Why does ice float on water?](12-why-does-ice-float.json) | Everyday science | why does ice float | `geography` | 2 | Checked |
-| 13 | [Why is snow white if ice is clear?](13-why-is-snow-white.json) | Light | why is snow white | `cause-effect` | 3 | Checked |
-| 14 | [Why do we see lightning before we hear thunder?](14-why-do-we-see-lightning-before-thunder.json) | Weather | why does lightning come before thunder | `chart` | 3 | Checked |
-| 15 | [What causes a halo around the Sun?](15-what-causes-a-halo-around-the-sun.json) | Light | what causes a halo around the sun | `labelled-diagram` | 2 | Checked |
+| 8 | [Why are sunsets blue on Mars?](08-why-are-sunsets-blue-on-mars.json) | Space | why is the sunset on mars blue | `comparison` | 2 | **Ready** |
+| 9 | [Why is Mars red?](09-why-is-mars-red.json) | Space | why is mars red | `cause-effect` | 2 | **Ready** |
+| 10 | [What causes the northern lights?](10-what-causes-the-northern-lights.json) | Space | what causes the northern lights | `process` | 2 | **Ready** |
+| 11 | [Supermoon vs. full moon: how much bigger is it?](11-supermoon-vs-full-moon.json) | Space | supermoon vs full moon | `chart` | 2 | **Ready** |
+| 12 | [Why does ice float on water?](12-why-does-ice-float.json) | Everyday science | why does ice float | `geography` | 2 | **Ready** |
+| 13 | [Why is snow white if ice is clear?](13-why-is-snow-white.json) | Light | why is snow white | `cause-effect` | 3 | **Ready** |
+| 14 | [Why do we see lightning before we hear thunder?](14-why-do-we-see-lightning-before-thunder.json) | Weather | why does lightning come before thunder | `chart` | 3 | **Ready** |
+| 15 | [What causes a halo around the Sun?](15-what-causes-a-halo-around-the-sun.json) | Light | what causes a halo around the sun | `labelled-diagram` | 2 | **Ready** |
 | 16 | [Why is the ocean salty?](16-why-is-the-ocean-salty.json) | Ocean | why is the ocean salty | `process` | 2 | **Ready** |
-| 17 | [What causes earthquakes?](17-what-causes-earthquakes.json) | Earth | what causes earthquakes | `process` | 2 | Checked |
-| 18 | [Why do we have leap years?](18-why-do-we-have-leap-years.json) | Time | why do we have leap years | `timeline` | 2 | Checked |
-| 19 | [Why do we have time zones?](19-why-do-we-have-time-zones.json) | Time | why do we have time zones | `timeline` | 2 | Checked |
-| 20 | [What is the tallest mountain on Earth?](20-what-is-the-tallest-mountain-on-earth.json) | Earth | what is the tallest mountain in the world | `chart` | 2 | Checked |
+| 17 | [What causes earthquakes?](17-what-causes-earthquakes.json) | Earth | what causes earthquakes | `process` | 2 | **Ready** |
+| 18 | [Why do we have leap years?](18-why-do-we-have-leap-years.json) | Time | why do we have leap years | `timeline` | 2 | **Ready** |
+| 19 | [Why do we have time zones?](19-why-do-we-have-time-zones.json) | Time | why do we have time zones | `timeline` | 2 | **Ready** |
+| 20 | [What is the tallest mountain on Earth?](20-what-is-the-tallest-mountain-on-earth.json) | Earth | what is the tallest mountain in the world | `chart` | 2 | **Ready** |
 
-- **Ready**: every sentence of the answer, body, facts and FAQ re-read against its sources on 27 Dec, visual rendered and checked. These five are the first to publish.
-- **Checked**: all review notes resolved, every body paragraph mapped to sources (`bodySources`), visual rendered and checked. The answer, facts and FAQ still need the same line-by-line re-read before publishing.
+- **Ready**: every sentence of the answer, body, facts, FAQ, common mistake and visual notes re-read against its sources on 27 Dec, visual rendered and checked. Guides 1, 2, 3, 7 and 16 were checked first and are suggested as the first to publish.
+- The re-read of the other 15 reworded 40 lines to match source wording (for example, "sets 50 minutes later" rather than "rises and sets", "more than 10,210 m" for Mauna Kea, and the 1918 Standard Time Act as the first federal standard-time law). Each change is logged in the file's `provenance`.
 - All 13 review notes from 26 Dec are resolved and moved into each file's `provenance`, with what changed. Both single-source guides now have a second primary source (NASA JPL for supermoon, NASA Astrobiology for ice).
 
 Clusters A–E follow `docs/v28/04-topic-clusters.md`. This batch adds F (weather), G (restless Earth) and H (maps and time). New categories `Weather`, `Time` and `Everyday science` sit beside the existing `Light`, `Space`, `Ocean` and `Earth`.

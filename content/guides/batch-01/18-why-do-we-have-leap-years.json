@@ -17,7 +17,7 @@
     "leap year rule 100 400",
     "what if we didn't have leap years"
   ],
-  "answer": "A full cycle of the seasons takes about 365.2422 days, not 365. Adding a leap day every four years keeps the calendar in step with the seasons. Century years are leap years only if they divide evenly by 400.",
+  "answer": "A full cycle of the seasons takes about 365.2422 days, not 365. Adding a leap day in most years divisible by four keeps the calendar in step with the seasons. Century years are leap years only if they divide evenly by 400.",
   "body": [
     "A 365-day calendar falls about a quarter of a day behind the seasons every year. Over a century that adds up to about 24 days. Without leap years, the calendar would slowly drift through the seasons.",
     "Julius Caesar's calendar, introduced in 46 BC, added a day every four years. That overcorrects slightly, because the true extra is a little less than a quarter day.",
@@ -155,13 +155,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }
