@@ -1,0 +1,148 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "meteor-vs-meteorite",
+  "topic": "Meteor",
+  "wikipediaTitle": "Meteoroid",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "Meteor vs. meteorite: what is a shooting star?",
+  "seoTitle": "Meteor vs Meteorite vs Meteoroid: What Is a Shooting Star?",
+  "metaDescription": "A meteoroid is a space rock. As it burns up in the air it is a meteor, or shooting star. A piece that survives and lands on the ground is a meteorite.",
+  "primaryQuery": "meteor vs meteorite",
+  "relatedQueries": [
+    "what is a shooting star",
+    "meteoroid meteor meteorite difference",
+    "what causes meteor showers",
+    "is a shooting star a star"
+  ],
+  "answer": "A meteoroid is a space rock. When it plunges into Earth's atmosphere and burns up as a streak of light, that streak is a meteor, or shooting star. Any piece that survives and lands is a meteorite.",
+  "body": [
+    "Meteoroids range from dust grains to small asteroids. Most are pieces of larger bodies, such as comets and asteroids, that broke apart.",
+    "They hit the air at tens of thousands of miles an hour. Most space rocks smaller than a football field break apart in the atmosphere, and usually less than 5 percent of the original object reaches the ground.",
+    "Meteor showers happen when Earth passes through the dusty trail left by a comet. Most of that debris is between sand-grain and pea size and burns up before reaching the ground."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "44,000 kilograms a day",
+      "text": "Scientists estimate that about 44,000 kilograms (48.5 tons) of meteoritic material falls on Earth every day.",
+      "source": 0
+    },
+    {
+      "headline": "Brighter than Venus",
+      "text": "Meteors that shine brighter than the planet Venus are called fireballs.",
+      "source": 0
+    },
+    {
+      "headline": "Named after stars",
+      "text": "Meteor showers are usually named after a star or constellation close to where the meteors appear in the sky.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a shooting star really a star?",
+      "a": "No. A shooting star is a meteor: a small piece of rock burning up in the atmosphere.",
+      "source": 1
+    },
+    {
+      "q": "How big are meteorites?",
+      "a": "They typically range between the size of a pebble and a fist.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Meteor and meteorite mean the same thing.\" A meteor is the streak of light in the sky; a meteorite is a rock on the ground.",
+  "visual": {
+    "controls": [
+      "Meteoroid",
+      "Meteor",
+      "Meteorite"
+    ],
+    "notes": [
+      "In space, the rock is a meteoroid.",
+      "Burning up in the atmosphere, it is a meteor: a shooting star.",
+      "A piece that survives and lands is a meteorite."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Meteoroid",
+          "sublabel": "Rock in space",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Meteor",
+          "sublabel": "Burns in the air",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Meteorite",
+          "sublabel": "Lands on Earth",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a meteoroid becoming a meteor and then a meteorite.",
+    "brief": "A space rock's three names, in order."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/",
+      "publisher": "NASA Science",
+      "title": "Meteors and Meteorites: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "definitions of meteoroid, meteor, meteorite",
+        "meteoroids from dust grains to small asteroids; pieces of comets, asteroids",
+        "tens of thousands of mph; less than 5% usually reaches the ground",
+        "about 48.5 tons (44,000 kg) per day",
+        "fireballs brighter than Venus",
+        "showers from comet debris; named after a star or constellation",
+        "meteorites pebble- to fist-sized"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/directorates/smd/whats-the-difference-between-asteroids-comets-and-meteors-we-asked-a-nasa-scientist-episode-16/",
+      "publisher": "NASA",
+      "title": "What's the Difference Between Asteroids, Comets and Meteors?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "a meteor burns up and produces a streak of light called a shooting star"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-pluto-not-a-planet",
+      "what-causes-the-northern-lights",
+      "what-is-a-light-year"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

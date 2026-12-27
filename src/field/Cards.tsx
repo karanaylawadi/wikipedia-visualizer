@@ -10,7 +10,7 @@ export function Cards({ ids }: { ids: number[] }) {
         if (!g) return null;
         return (
           <Link key={g.slug} href={"/guide/" + g.slug} className="guide-card">
-            <Print topic={g.topic} />
+            <Print slug={g.slug} />
             <div className="guide-card-body">
               <span className="label">{g.category}</span>
               <h3>{g.title}</h3>

@@ -1,0 +1,179 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "annular-vs-total-solar-eclipse",
+  "topic": "Annular eclipse",
+  "wikipediaTitle": "Solar eclipse",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Annular vs. total solar eclipse",
+  "seoTitle": "Annular vs Total Solar Eclipse: Why Some Leave a Ring of Fire",
+  "metaDescription": "In a total eclipse the Moon covers the whole Sun. In an annular eclipse the Moon is near its farthest point, looks smaller, and leaves a bright ring.",
+  "primaryQuery": "annular vs total solar eclipse",
+  "relatedQueries": [
+    "what is an annular solar eclipse",
+    "ring of fire eclipse",
+    "difference between annular and total eclipse",
+    "hybrid solar eclipse"
+  ],
+  "answer": "In a total solar eclipse the Moon covers the whole face of the Sun. In an annular eclipse the Moon is near the far point of its orbit, so it looks slightly smaller than the Sun and leaves a bright ring of sunlight around its edge.",
+  "body": [
+    "The Moon's orbit is not a perfect circle, so its distance from Earth changes. When a solar eclipse happens with the Moon close to Earth, its disc is big enough to hide the Sun completely.",
+    "When the eclipse happens with the Moon farther away, the disc falls just short. The sky takes on a twilight cast, but a ring of the Sun stays bright. During totality, by contrast, the Sun's faint outer atmosphere, the corona, becomes visible to the naked eye.",
+    "Never look at an annular eclipse without protection. Regular sunglasses are not enough. Use eclipse glasses or a filter rated for direct solar viewing, or project the Sun through a pinhole onto card."
+  ],
+  "facts": [
+    {
+      "headline": "A ring in South America",
+      "text": "On 6 February 2027 an annular eclipse will be visible at midday from parts of Chile, Argentina and Uruguay.",
+      "source": 1
+    },
+    {
+      "headline": "Half one, half the other",
+      "text": "A hybrid eclipse switches along its path. It usually starts annular, turns total, then returns to annular.",
+      "source": 2
+    },
+    {
+      "headline": "Only in totality",
+      "text": "The corona, the Sun's faint outer atmosphere, becomes visible to the naked eye only when the Moon completely covers the Sun.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called a ring of fire?",
+      "a": "In an annular eclipse the Moon looks slightly smaller than the Sun, so a bright ring of the Sun's surface surrounds the dark Moon.",
+      "source": 0
+    },
+    {
+      "q": "Is an annular eclipse safe to look at?",
+      "a": "No. Some of the Sun stays uncovered, so you need eclipse glasses or a proper solar filter for the whole event.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"An annular eclipse is just a partial eclipse.\" In a partial eclipse the Moon covers one side of the Sun. In an annular eclipse the Moon sits fully inside the Sun's disc.",
+  "visual": {
+    "controls": [
+      "Moon close: total",
+      "Moon far: annular"
+    ],
+    "notes": [
+      "Near Earth, the Moon looks big enough to cover the Sun. The corona appears.",
+      "Farther away, the Moon looks smaller and a bright ring of the Sun remains."
+    ],
+    "spec": {
+      "kind": "astronomy",
+      "states": [
+        {
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 82,
+              "r": 56
+            },
+            {
+              "kind": "moon",
+              "x": 215,
+              "y": 82,
+              "r": 58,
+              "label": "Moon covers the whole Sun"
+            }
+          ]
+        },
+        {
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 82,
+              "r": 56,
+              "label": "A ring of the Sun stays bright"
+            },
+            {
+              "kind": "moon",
+              "x": 215,
+              "y": 82,
+              "r": 47
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Two views of a solar eclipse: the Moon fully covering the Sun, and a smaller-looking Moon leaving a bright ring.",
+    "brief": "Left panel: Moon orbit ellipse with Earth near one focus, the Moon marker moving between near and far points. Right panel: Sun disc with the Moon disc scaled by distance, showing full cover or a ring."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2023/faq/",
+      "publisher": "NASA Science",
+      "title": "2023 Annular Eclipse FAQ",
+      "accessed": "2026-12-26",
+      "supports": [
+        "total: Moon completely blocks the Sun",
+        "annular: Moon at its farthest point appears smaller",
+        "eye safety: eclipse glasses, sunglasses not suitable, pinhole projection"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/moon/eclipses/",
+      "publisher": "NASA Science",
+      "title": "Eclipses and the Moon",
+      "accessed": "2026-12-26",
+      "supports": [
+        "twilight cast during annular eclipse",
+        "6 February 2027 annular visible from Chile, Argentina and Uruguay"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/SEhelp/SEglossary.html",
+      "publisher": "NASA Goddard",
+      "title": "Glossary of Solar Eclipse Terms",
+      "accessed": "2026-12-26",
+      "supports": [
+        "corona visible to the naked eye at total eclipse",
+        "hybrid eclipse sequence"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-not-a-solar-eclipse-every-month",
+      "solar-vs-lunar-eclipses"
+    ],
+    "batch": [
+      "umbra-vs-penumbra",
+      "supermoon-vs-full-moon"
+    ]
+  },
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Source check",
+      "resolution": "Line-by-line audit 27 Dec: 'apparent size changes month to month' replaced with the FAQ's wording about the non-circular orbit."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

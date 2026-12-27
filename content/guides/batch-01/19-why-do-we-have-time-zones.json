@@ -1,0 +1,162 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-we-have-time-zones",
+  "topic": "Time zone",
+  "wikipediaTitle": "Time zone",
+  "category": "Time",
+  "cluster": "H. Maps and time (new)",
+  "title": "Why do we have time zones?",
+  "seoTitle": "Why Do We Have Time Zones? Railways, Noon and Greenwich",
+  "metaDescription": "Every town once kept its own time. Railroads needed one timetable, so in 1883 they adopted five standard zones, and in 1884 the world chose Greenwich.",
+  "primaryQuery": "why do we have time zones",
+  "relatedQueries": [
+    "who invented time zones",
+    "why are there 24 time zones",
+    "day of two noons",
+    "why is greenwich the prime meridian"
+  ],
+  "answer": "Time zones let places across a wide area share one standard clock time instead of each keeping its own local solar time. In the United States they began with the railroads, whose clocks differed from company to company and could cause wrecks.",
+  "body": [
+    "Earth turns 360 degrees in 24 hours, or 15 degrees an hour, so the Sun reaches its highest point at different moments in different towns. Before standard time, each place set its own clocks, and railway companies ran trains on their own times.",
+    "On 18 November 1883, railroads reset their station clocks to five standard zones: Intercolonial, Eastern, Central, Mountain and Pacific. Clocks that had already passed noon were turned back, so many towns had two noons that day.",
+    "A year later, the 1884 International Meridian Conference in Washington, D.C., chose Greenwich as the world's prime meridian and recommended a global system based on Greenwich Mean Time. Zones around the world are still counted as hours ahead of or behind it."
+  ],
+  "facts": [
+    {
+      "headline": "The day of two noons",
+      "text": "When the railroads switched to standard time on 18 November 1883, clocks past noon were reset, so noon came twice.",
+      "source": 0
+    },
+    {
+      "headline": "Five original zones",
+      "text": "The 1883 railway system used five zones: Intercolonial, Eastern, Central, Mountain and Pacific.",
+      "source": 0
+    },
+    {
+      "headline": "Two-thirds of ships",
+      "text": "Greenwich won partly because nearly two-thirds of the world's ships already used charts based on its meridian.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When did time zones become law in the United States?",
+      "a": "The Standard Time Act of 1918 was the first federal law implementing standard time. It also created Daylight Saving Time.",
+      "source": 0
+    },
+    {
+      "q": "Why is the prime meridian at Greenwich?",
+      "a": "Delegates in 1884 picked it because most shipping charts already used it, so it caused the least disruption.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Governments created time zones.\" In the United States, the railroads adopted standard zones in 1883, 35 years before the Standard Time Act of 1918, the first federal law on standard time.",
+  "visual": {
+    "controls": [
+      "1883",
+      "1884",
+      "1918"
+    ],
+    "notes": [
+      "Railroads reset their clocks to five standard zones: the day of two noons.",
+      "The International Meridian Conference in Washington chooses Greenwich as the prime meridian.",
+      "The US Standard Time Act, the first federal law on standard time, also creates Daylight Saving Time."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1883",
+          "title": "Railroad time zones",
+          "detail": "Day of two noons",
+          "accent": "terracotta"
+        },
+        {
+          "date": "1884",
+          "title": "Greenwich chosen",
+          "detail": "Meridian Conference",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1918",
+          "title": "Standard Time Act",
+          "detail": "Zones become US law",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Timeline of railroad time zones in 1883, the 1884 International Meridian Conference and the 1918 Standard Time Act.",
+    "brief": "A strip map of a rail line crossing several towns, each with a clock. In 'Local time' every clock shows a different minute; in 'Standard time' towns within a band share one time. A small globe inset shows 15° slices for each hour."
+  },
+  "sources": [
+    {
+      "url": "https://guides.loc.gov/this-month-in-business-history/november/day-of-two-noons",
+      "publisher": "Library of Congress",
+      "title": "The Day of Two Noons",
+      "accessed": "2026-12-26",
+      "supports": [
+        "railroads ran on their own clock times",
+        "18 Nov 1883 station clocks reset",
+        "five zones: Intercolonial, Eastern, Central, Mountain, Pacific",
+        "clocks past noon reset; two noons",
+        "Standard Time Act 19 Mar 1918, also DST"
+      ]
+    },
+    {
+      "url": "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+      "publisher": "Royal Museums Greenwich",
+      "title": "What is the Prime Meridian, and why is it in Greenwich?",
+      "accessed": "2026-12-26",
+      "supports": [
+        "1884 International Meridian Conference in Washington DC",
+        "Greenwich chosen; two-thirds of ships used Greenwich charts",
+        "recommended global time zones based on GMT"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "why-do-we-have-leap-years",
+      "solstice-vs-equinox"
+    ]
+  },
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-26",
+      "note": "The 15-degrees-an-hour figure is arithmetic (360/24). The Library of Congress page says 'railroads'; 'North American' follows from the Intercolonial (Canadian Maritimes) zone and is worth a second source. The bent-boundary line in the common mistake is general knowledge.",
+      "resolution": "'North American railways' replaced with the Library of Congress's own wording ('railroads') plus the five zone names. The unsourced bent-boundary common mistake was replaced with a sourced one. 15 degrees an hour remains, as arithmetic (360/24)."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Render QA",
+      "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "4 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

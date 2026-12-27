@@ -1,0 +1,157 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-we-only-see-one-side-of-the-moon",
+  "topic": "Moon's near side",
+  "wikipediaTitle": "Tidal locking",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "Why do we only see one side of the Moon?",
+  "seoTitle": "Why Do We Only See One Side of the Moon? Tidal Locking",
+  "metaDescription": "The Moon spins once for every orbit of Earth, about every 27 days, so the same face always points at us. Astronomers call this tidal locking.",
+  "primaryQuery": "why do we only see one side of the moon",
+  "relatedQueries": [
+    "does the moon rotate",
+    "what is tidal locking",
+    "why can't we see the far side of the moon",
+    "is the far side of the moon dark"
+  ],
+  "answer": "The Moon spins exactly once for every trip around Earth, about every 27 days. Because its spin and its orbit keep pace, the same side always faces us. Astronomers call this tidal locking.",
+  "body": [
+    "Picture walking once around a chair while always facing it. By the time you are back where you started, you have also turned around once. The Moon does the same as it circles Earth.",
+    "NASA describes this as synchronous rotation, a special case of tidal locking. The hemisphere we never see is the far side. Calling it the dark side is misleading.",
+    "The Moon is also slowly drifting away from Earth, about an inch farther each year. On average it sits 384,400 kilometres away."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One spin per orbit",
+      "text": "The Moon takes about 27 days to orbit Earth and spins on its axis at that same rate.",
+      "source": 0
+    },
+    {
+      "headline": "Far, not dark",
+      "text": "The far side is the hemisphere we never see from Earth. NASA calls the name dark side misleading.",
+      "source": 0
+    },
+    {
+      "headline": "An inch a year",
+      "text": "The Moon is slowly moving away from Earth, getting about an inch farther each year.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the Moon rotate?",
+      "a": "Yes. It spins once about every 27 days, the same time it takes to orbit Earth.",
+      "source": 0
+    },
+    {
+      "q": "Can we ever see the far side of the Moon from Earth?",
+      "a": "No. The same hemisphere faces Earth all the time.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Moon doesn't spin.\" It does, once per orbit. That is exactly why one face always points at us.",
+  "visual": {
+    "controls": [
+      "Day 0",
+      "Day 7",
+      "Day 14",
+      "Day 20"
+    ],
+    "notes": [
+      "The near side faces Earth.",
+      "About a week later the Moon has gone a quarter of the way round and turned a quarter turn. The same side still faces us.",
+      "Halfway round, halfway turned: still the same side.",
+      "Three quarters round. After about 27 days the Moon is back where it started, having turned once."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "cycle",
+      "steps": [
+        {
+          "label": "Day 0",
+          "sublabel": "Near side to Earth",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Day 7",
+          "sublabel": "Quarter turn, same face",
+          "accent": "sage"
+        },
+        {
+          "label": "Day 14",
+          "sublabel": "Half turn, same face",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Day 20",
+          "sublabel": "Full turn by day 27",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Cycle diagram of the Moon turning once on its axis during one 27-day orbit, keeping the same side toward Earth.",
+    "brief": "Four stops round one orbit, each a quarter turn of spin, showing the same face toward Earth."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/moon/facts/",
+      "publisher": "NASA Science",
+      "title": "Moon Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "orbit in 27 days; spins at the same rate",
+        "tidally locked; only one side seen",
+        "same hemisphere faces Earth",
+        "far side; 'dark side' misleading",
+        "average distance 384,400 km",
+        "moving away about an inch a year"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/resource/the-moons-rotation/",
+      "publisher": "NASA Science",
+      "title": "The Moon's Rotation",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rotates at the same rate as its orbit: synchronous rotation, a special case of tidal locking"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+      "why-can-you-see-the-moon-during-the-day",
+      "what-is-a-blue-moon"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

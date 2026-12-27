@@ -1,0 +1,172 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-blue-moon",
+  "topic": "Blue moon",
+  "wikipediaTitle": "Blue moon",
+  "category": "Space",
+  "cluster": "B. Moon, shadows and eclipses",
+  "title": "What is a blue moon?",
+  "seoTitle": "What Is a Blue Moon? Two Meanings, and Neither Is Blue",
+  "metaDescription": "A blue moon is an extra full moon: usually the second in a calendar month, or the third of four in a season. It comes every two to three years and isn't blue.",
+  "primaryQuery": "what is a blue moon",
+  "relatedQueries": [
+    "how often is a blue moon",
+    "is a blue moon actually blue",
+    "seasonal blue moon",
+    "once in a blue moon meaning"
+  ],
+  "answer": "A blue moon is an extra full moon: usually the second full moon in a calendar month, or the third full moon in a season that has four. Neither kind looks blue.",
+  "body": [
+    "Most months have one full moon and most seasons have three. Now and then a month squeezes in two, or a season gets four. The extra one is called a blue moon.",
+    "A monthly blue moon comes along every two to three years. The second-full-moon meaning has been in use since the 1940s.",
+    "The name has nothing to do with colour. On rare occasions, smoke or dust in the air can make the Moon look blue, but that is a separate thing."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Next seasonal blue moon",
+      "text": "The next seasonal blue moon, the third full moon in a season with four, falls on 21 August 2032.",
+      "source": 0
+    },
+    {
+      "headline": "Looks like any full moon",
+      "text": "A blue moon does not look any different from a regular full moon.",
+      "source": 1
+    },
+    {
+      "headline": "A 1940s meaning",
+      "text": "Using blue moon for the second full moon in a calendar month dates from the 1940s.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How often is there a blue moon?",
+      "a": "A monthly blue moon happens every two to three years.",
+      "source": 0
+    },
+    {
+      "q": "Is a blue moon actually blue?",
+      "a": "No. It is just the name for an extra full moon.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A blue moon is a blue-coloured Moon.\" It is a calendar term for an extra full moon.",
+  "visual": {
+    "controls": [
+      "Monthly",
+      "Seasonal"
+    ],
+    "notes": [
+      "Monthly blue moon: the second full moon in one calendar month.",
+      "Seasonal blue moon: the third full moon in a season that has four."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Monthly blue moon",
+          "leftValue": "Calendar month",
+          "leftPoints": [
+            "Second full moon in a month",
+            "Every two to three years",
+            "Meaning since the 1940s"
+          ],
+          "rightTitle": "Seasonal blue moon",
+          "rightValue": "Season",
+          "rightPoints": [
+            "Third of four full moons",
+            "The older meaning",
+            "Next: 21 August 2032"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Monthly blue moon",
+          "leftValue": "Calendar month",
+          "leftPoints": [
+            "Second full moon in a month",
+            "Every two to three years",
+            "Meaning since the 1940s"
+          ],
+          "rightTitle": "Seasonal blue moon",
+          "rightValue": "Season",
+          "rightPoints": [
+            "Third of four full moons",
+            "The older meaning",
+            "Next: 21 August 2032"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of monthly and seasonal blue moons.",
+    "brief": "Two definitions of blue moon side by side."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/moon/super-blue-moons-your-questions-answered/",
+      "publisher": "NASA Science",
+      "title": "Super Blue Moons: Your Questions Answered",
+      "accessed": "2026-12-27",
+      "supports": [
+        "monthly blue moon: two full moons in a month, every two to three years",
+        "seasonal blue moon: third full moon in a season with four",
+        "next seasonal blue moon 21 Aug 2032",
+        "not blue; smoke or dust can rarely make the Moon look blue"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/full-moons/en/",
+      "publisher": "NASA Space Place",
+      "title": "Supermoon, Blood Moon, Blue Moon and Harvest Moon",
+      "accessed": "2026-12-27",
+      "supports": [
+        "extra moon in a season with four full moons",
+        "second full moon in a month since the 1940s",
+        "not blue in colour; looks like a regular full moon"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "supermoon-vs-full-moon",
+      "why-do-we-only-see-one-side-of-the-moon"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Older meaning",
+      "resolution": "Space Place lists the seasonal definition first and dates the monthly one to the 1940s; 'older meaning' follows from that order and date."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

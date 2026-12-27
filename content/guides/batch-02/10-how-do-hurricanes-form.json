@@ -1,0 +1,160 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-hurricanes-form",
+  "topic": "Hurricane",
+  "wikipediaTitle": "Tropical cyclone",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How do hurricanes form?",
+  "seoTitle": "How Do Hurricanes Form? The Four Ingredients, Explained",
+  "metaDescription": "Hurricanes need a weather disturbance, ocean water of at least 26.5 °C, thunderstorms and low wind shear. At 74 mph a tropical storm becomes a hurricane.",
+  "primaryQuery": "how do hurricanes form",
+  "relatedQueries": [
+    "what causes hurricanes",
+    "what temperature water for hurricane",
+    "hurricane wind speed",
+    "hurricane vs tropical cyclone"
+  ],
+  "answer": "Hurricanes form over warm tropical oceans. Water of at least 26.5 °C fuels thunderstorms, and low wind shear lets the storm build. When its winds reach 74 mph, it is classed as a hurricane.",
+  "body": [
+    "A hurricane needs four ingredients: a weather disturbance to start it, warm water, thunderstorms and low wind shear. Many begin as a tropical wave.",
+    "Warm water is the fuel. It evaporates into warm, moist air, and thunderstorms turn that ocean heat into energy for the storm. NOAA puts the threshold at water of at least 26.5 °C through a depth of 50 metres.",
+    "A big change in wind speed or direction near the storm can weaken it. Without that shear, the storm's winds begin to blow in a circular pattern around a centre. Once they reach 74 mph, it is a hurricane."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "80 °F and up",
+      "text": "Hurricanes typically form only where the tropical ocean is at least 80 °F.",
+      "source": 1
+    },
+    {
+      "headline": "Same storm, two names",
+      "text": "NOAA notes that hurricane and tropical cyclone refer to the same kind of storm.",
+      "source": 0
+    },
+    {
+      "headline": "It starts as a wave",
+      "text": "Many hurricanes begin as a tropical wave, a pre-existing weather disturbance.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How warm does the ocean need to be for a hurricane?",
+      "a": "At least 26.5 °C (about 80 °F), through a depth of about 50 metres.",
+      "source": 0
+    },
+    {
+      "q": "What wind speed makes a storm a hurricane?",
+      "a": "74 mph.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Any big storm over the sea can become a hurricane.\" It also needs very warm water, thunderstorms and low wind shear.",
+  "visual": {
+    "controls": [
+      "Disturbance",
+      "Warm water",
+      "Storms",
+      "Hurricane"
+    ],
+    "notes": [
+      "A pre-existing disturbance, often a tropical wave, gets things started.",
+      "Water of at least 26.5 °C evaporates into warm, moist air: the fuel.",
+      "Thunderstorms turn ocean heat into fuel; strong wind shear could weaken the storm.",
+      "Winds circle a centre. At 74 mph the storm is a hurricane."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Disturbance",
+          "sublabel": "Tropical wave",
+          "accent": "sage"
+        },
+        {
+          "label": "Warm water",
+          "sublabel": "26.5 °C or more",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Storms",
+          "sublabel": "Heat to fuel",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Hurricane",
+          "sublabel": "Winds 74 mph+",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of how a hurricane forms from a tropical disturbance.",
+    "brief": "Hurricane ingredients in order."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/how-hurricanes-form.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How do hurricanes form?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "four ingredients: disturbance, warm water, thunderstorms, low wind shear",
+        "often starts as a tropical wave",
+        "water at least 26.5 °C over 50 m",
+        "thunderstorms turn ocean heat into fuel",
+        "wind shear can weaken it",
+        "74 mph = hurricane",
+        "hurricane and tropical cyclone same storm"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/how-do-hurricanes-form",
+      "publisher": "NOAA NESDIS",
+      "title": "How Do Hurricanes Form?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "warm water near the equator",
+        "ocean at least 80 °F",
+        "evaporation makes warm moist air, the storm's fuel",
+        "winds blow in a circular pattern around a centre"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-wind",
+      "what-is-the-jet-stream",
+      "what-causes-a-tsunami"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "3 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
