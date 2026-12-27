@@ -1,0 +1,128 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-ring-of-fire",
+  "topic": "Ring of Fire",
+  "wikipediaTitle": "Ring of Fire",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "What is the Ring of Fire?",
+  "seoTitle": "What Is the Ring of Fire? The Pacific's Volcano Belt",
+  "metaDescription": "The Ring of Fire is a 40,000-km horseshoe of more than 450 volcanoes and frequent earthquakes around the Pacific Ocean, driven mostly by subduction zones.",
+  "primaryQuery": "what is the ring of fire",
+  "relatedQueries": [
+    "where is the ring of fire",
+    "how many volcanoes are in the ring of fire",
+    "why does the ring of fire have so many earthquakes",
+    "what is a subduction zone"
+  ],
+  "answer": "The Ring of Fire is a string of volcanoes and earthquake sites around the edges of the Pacific Ocean. It stretches for nearly 40,250 kilometres (25,000 miles) and includes more than 450 volcanoes.",
+  "body": [
+    "Despite the name, it is shaped more like a horseshoe than a ring. It runs from the southern tip of South America up the west coast of North America, across the Bering Strait, down through Japan and on to New Zealand.",
+    "Most of its volcanoes sit along subduction zones, where one tectonic plate dives beneath another. These convergent boundaries are also where the deepest ocean trenches and deep earthquakes are found."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "450-plus volcanoes",
+      "text": "The Ring of Fire is made up of more than 450 volcanoes.",
+      "source": 0
+    },
+    {
+      "headline": "A horseshoe, really",
+      "text": "The Ring of Fire is shaped more like a horseshoe than a circle, running from South America to New Zealand.",
+      "source": 0
+    },
+    {
+      "headline": "25,000 miles long",
+      "text": "The Ring of Fire stretches for nearly 40,250 kilometres, or 25,000 miles.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the Ring of Fire?",
+      "a": "Around the edges of the Pacific Ocean, from South America and North America across the Bering Strait to Japan and New Zealand.",
+      "source": 0
+    },
+    {
+      "q": "Why are there so many volcanoes there?",
+      "a": "Much of the Ring of Fire follows subduction zones, where one plate slides beneath another.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Ring of Fire is a full circle.\" It is a horseshoe around the Pacific's edges.",
+  "visual": {
+    "controls": [
+      "Plates meet",
+      "One dives",
+      "Volcanoes"
+    ],
+    "notes": [
+      "Around the Pacific, tectonic plates converge.",
+      "At subduction zones, one plate dives beneath another, forming deep trenches.",
+      "Volcanoes and earthquakes cluster along these boundaries."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Plates meet",
+          "sublabel": "Convergent",
+          "accent": "sage"
+        },
+        {
+          "label": "One dives",
+          "sublabel": "Subduction",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Volcanoes",
+          "sublabel": "450-plus",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how subduction builds the Ring of Fire.",
+    "brief": "Why the Pacific rim is fiery."
+  },
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/facts/rof.html",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What Is the Ring of Fire?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "string of underwater volcanoes and earthquake sites around edges of the Pacific",
+        "nearly 40,250 km (25,000 miles)",
+        "more than 450 volcanoes",
+        "horseshoe from South America, North America, Bering Strait, Japan, New Zealand",
+        "subduction zones, convergent plate boundaries",
+        "deepest trenches and deep earthquakes at subduction zones"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-earthquakes",
+      "what-causes-a-tsunami",
+      "how-is-earthquake-magnitude-measured"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

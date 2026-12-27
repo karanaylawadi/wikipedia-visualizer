@@ -1,0 +1,138 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-old-is-the-earth",
+  "topic": "Age of Earth",
+  "wikipediaTitle": "Age of Earth",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How old is the Earth?",
+  "seoTitle": "How Old Is the Earth? 4.54 Billion Years, and How We Know",
+  "metaDescription": "Earth is about 4.54 billion years old, within 1 percent. The figure comes from dating meteorites and old lead ores, because the first rocks were recycled.",
+  "primaryQuery": "how old is the earth",
+  "relatedQueries": [
+    "how do scientists know the age of the earth",
+    "oldest rock on earth",
+    "oldest mineral on earth",
+    "what is radiometric dating"
+  ],
+  "answer": "Earth is about 4.54 billion years old, with an uncertainty of less than 1 percent. Scientists worked this out by measuring radioactive decay in meteorites and in Earth's oldest lead ores, because the planet's first rocks have long since been recycled.",
+  "body": [
+    "Plate tectonics has destroyed or reworked Earth's earliest crust, so no rock survives from the planet's birth. The oldest rocks and crystals show only that Earth is at least 4.3 billion years old.",
+    "Meteorites fill the gap. They formed with the rest of the solar system, and they date its birth to between 4.53 and 4.58 billion years ago.",
+    "The oldest known Earth rocks are the Acasta Gneisses of northwestern Canada, at about 4.03 billion years. Zircon crystals from Western Australia are older still, at up to 4.3 billion years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Older than any rock",
+      "text": "Earth's oldest known rocks, the Acasta Gneisses in Canada, are about 4.03 billion years old, half a billion years younger than the planet.",
+      "source": 0
+    },
+    {
+      "headline": "4.3-billion-year crystals",
+      "text": "Zircon crystals from Western Australia, up to 4.3 billion years old, are the oldest materials found on Earth.",
+      "source": 0
+    },
+    {
+      "headline": "Moon rocks agree",
+      "text": "The oldest Moon rocks brought back by the Apollo and Luna missions are 4.4 to 4.5 billion years old.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do scientists know how old the Earth is?",
+      "a": "By radiometric dating, measuring how much long-lived radioactive isotopes have decayed in meteorites and Earth's oldest lead ores.",
+      "source": 0
+    },
+    {
+      "q": "What is the oldest rock on Earth?",
+      "a": "The Acasta Gneisses near Great Slave Lake in Canada, about 4.03 billion years old.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The age of Earth comes from dating its oldest rock.\" Those rocks are younger than Earth; the 4.54-billion-year figure comes from meteorites and lead ores.",
+  "visual": {
+    "controls": [
+      "Solar system",
+      "Oldest crystals",
+      "Oldest rock"
+    ],
+    "notes": [
+      "Meteorites date the solar system's birth to 4.53–4.58 billion years ago.",
+      "Western Australian zircons are up to 4.3 billion years old.",
+      "Canada's Acasta Gneisses are about 4.03 billion years old."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "4.54 bn yrs ago",
+          "title": "Earth forms",
+          "detail": "From meteorites",
+          "accent": "terracotta"
+        },
+        {
+          "date": "4.3 bn yrs ago",
+          "title": "Oldest crystals",
+          "detail": "Zircon, Australia",
+          "accent": "sage"
+        },
+        {
+          "date": "4.03 bn yrs ago",
+          "title": "Oldest rock",
+          "detail": "Acasta, Canada",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline from Earth's formation to its oldest crystals and rocks.",
+    "brief": "Earth's oldest dates."
+  },
+  "sources": [
+    {
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "publisher": "USGS",
+      "title": "Age of the Earth",
+      "accessed": "2026-12-27",
+      "supports": [
+        "4.54 billion years, uncertainty less than 1 percent",
+        "from lead isotopes in meteorites and oldest lead ores",
+        "oldest rocks recycled by plate tectonics",
+        "at least 4.3 billion from oldest rocks and crystals",
+        "meteorites 4.53-4.58 billion years",
+        "Moon rocks 4.4-4.5 billion",
+        "Acasta Gneisses 4.03 billion, near Great Slave Lake",
+        "Western Australia zircons up to 4.3 billion, oldest materials",
+        "radiometric dating of long-lived isotopes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-old-is-the-universe",
+      "how-was-the-grand-canyon-formed",
+      "what-is-the-ring-of-fire"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-was-the-grand-canyon-formed",
+  "topic": "Grand Canyon",
+  "wikipediaTitle": "Geology of the Grand Canyon area",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How was the Grand Canyon formed?",
+  "seoTitle": "How Was the Grand Canyon Formed? Uplift and the Colorado River",
+  "metaDescription": "The Grand Canyon formed as uplift raised the Colorado Plateau and the Colorado River cut down through it over 5 to 6 million years, exposing ancient rock.",
+  "primaryQuery": "how was the grand canyon formed",
+  "relatedQueries": [
+    "how old is the grand canyon",
+    "how long is the grand canyon",
+    "how old are the rocks in the grand canyon",
+    "what river carved the grand canyon"
+  ],
+  "answer": "The Grand Canyon formed through deposition, uplift, down-cutting and erosion. Layers of sediment piled up over hundreds of millions of years, then uplift raised the whole region. Over the last 5 to 6 million years the Colorado River cut down through those layers while side streams widened the canyon.",
+  "body": [
+    "The uplift happened between roughly 70 and 30 million years ago, forming the Colorado Plateau. Once the river began cutting down, about 5 to 6 million years ago, the canyon started to take shape.",
+    "The canyon's walls are a record of deep time. Its oldest rocks are about 1.8 billion years old, and the youngest layer at the rim, the Kaibab Formation, is about 270 million years old.",
+    "The Colorado River runs 277 miles through the canyon. Along the way it drops about 2,000 feet and averages about 300 feet wide."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "1.8 billion-year-old rock",
+      "text": "The oldest rocks exposed in the Grand Canyon are about 1.8 billion years old.",
+      "source": 0
+    },
+    {
+      "headline": "Lava dams",
+      "text": "Lava flows dammed the Colorado River at least 13 times, starting about 630,000 years ago; one dam was over 2,000 feet high.",
+      "source": 0
+    },
+    {
+      "headline": "277 river miles",
+      "text": "The Colorado River flows 277 miles through the Grand Canyon.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How old is the Grand Canyon?",
+      "a": "Scientists estimate the canyon is about 5 to 6 million years old, though its rocks are far older.",
+      "source": 0
+    },
+    {
+      "q": "What river carved the Grand Canyon?",
+      "a": "The Colorado River, helped by side streams that widened the canyon.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The canyon is as old as its rocks.\" The rocks are up to 1.8 billion years old, but the canyon itself is only about 5 to 6 million.",
+  "visual": {
+    "controls": [
+      "Oldest rock",
+      "Uplift",
+      "River cuts"
+    ],
+    "notes": [
+      "The oldest rocks at the bottom formed about 1.8 billion years ago.",
+      "Uplift raised the region between about 70 and 30 million years ago.",
+      "The Colorado River began cutting the canyon about 5 to 6 million years ago."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1.8 bn yrs ago",
+          "title": "Oldest rocks",
+          "detail": "Canyon floor",
+          "accent": "terracotta"
+        },
+        {
+          "date": "70–30 m yrs ago",
+          "title": "Uplift",
+          "detail": "Plateau rises",
+          "accent": "sage"
+        },
+        {
+          "date": "5–6 m yrs ago",
+          "title": "River cuts",
+          "detail": "Canyon forms",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline from the canyon's oldest rocks to the river cutting the canyon.",
+    "brief": "Grand Canyon in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+      "publisher": "National Park Service (Grand Canyon)",
+      "title": "Geology",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Deposition, Uplift, Down cutting and Erosion",
+        "uplift between roughly 70 and 30 million years ago, Colorado Plateau",
+        "river began cutting 5 to 6 million years ago",
+        "tributaries widened the canyon",
+        "oldest rocks about 1.8 billion years",
+        "Kaibab Formation about 270 million years",
+        "277 miles, descends about 2,000 feet",
+        "averages about 300 feet wide",
+        "lava dams at least 13 times from about 630,000 years ago; one over 2,000 feet"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-old-is-the-earth",
+      "what-causes-sinkholes",
+      "how-are-caves-formed"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

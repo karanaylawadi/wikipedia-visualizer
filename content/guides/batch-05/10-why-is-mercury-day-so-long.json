@@ -1,0 +1,157 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-is-mercury-day-so-long",
+  "topic": "Mercury",
+  "wikipediaTitle": "Mercury (planet)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "How long is a day on Mercury?",
+  "seoTitle": "How Long Is a Day on Mercury? 176 Earth Days, Two Mercury Years",
+  "metaDescription": "One sunrise-to-sunrise day on Mercury lasts 176 Earth days, just over two of its 88-day years. Days hit 430°C and nights fall to -180°C.",
+  "primaryQuery": "how long is a day on mercury",
+  "relatedQueries": [
+    "how long is a year on mercury",
+    "how hot is mercury",
+    "does mercury have moons",
+    "is there ice on mercury"
+  ],
+  "answer": "One full day-night cycle on Mercury, from sunrise to sunrise, lasts 176 Earth days. Mercury circles the Sun every 88 days, so a single Mercury day lasts just over two Mercury years.",
+  "body": [
+    "Mercury is the smallest planet in the solar system and the closest to the Sun. It is only slightly larger than Earth's Moon, and it has no moons of its own.",
+    "Temperatures swing wildly between day and night. Daytime highs reach 430°C, and at night temperatures can plunge to -180°C.",
+    "Even so, Mercury may have water ice. It could be hiding inside deep craters at the north and south poles, in places that are always in shadow."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A day longer than a year",
+      "text": "A solar day on Mercury lasts 176 Earth days, just over two Mercury years.",
+      "source": 0
+    },
+    {
+      "headline": "Ice next to the Sun",
+      "text": "The planet closest to the Sun may hold water ice in permanently shadowed craters at its poles.",
+      "source": 0
+    },
+    {
+      "headline": "610-degree swing",
+      "text": "Mercury's days reach 430°C and its nights drop to -180°C.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long is a year on Mercury?",
+      "a": "88 Earth days.",
+      "source": 0
+    },
+    {
+      "q": "Does Mercury have any moons?",
+      "a": "No. Mercury has no moons.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mercury is the hottest planet because it is closest to the Sun.\" Its nights plunge to -180°C; Venus is hotter, as our Venus guide explains.",
+  "visual": {
+    "controls": [
+      "Mercury year",
+      "Mercury day"
+    ],
+    "notes": [
+      "Mercury orbits the Sun once every 88 Earth days.",
+      "One sunrise-to-sunrise day lasts 176 Earth days, just over two Mercury years."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (Earth days)",
+          "data": [
+            {
+              "label": "Year",
+              "value": 88,
+              "display": "88",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Day",
+              "value": 176,
+              "display": "176",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Length (Earth days)",
+          "data": [
+            {
+              "label": "Year",
+              "value": 88,
+              "display": "88",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Day",
+              "value": 176,
+              "display": "176",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "days"
+    },
+    "altText": "Bar chart comparing the length of a year and a day on Mercury.",
+    "brief": "A day longer than a year."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "publisher": "NASA Science",
+      "title": "Mercury: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "smallest planet, nearest to the Sun",
+        "slightly larger than Earth's Moon",
+        "88 days around the Sun",
+        "solar day 176 Earth days, just over two years",
+        "430°C days; -180°C nights",
+        "no moons",
+        "water ice in permanently shadowed polar craters"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-venus-so-hot",
+      "how-hot-is-the-sun",
+      "how-big-is-mars"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Venus comparison",
+      "resolution": "Points to the batch 02 Venus guide, which cites NASA for Venus being the hottest planet."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

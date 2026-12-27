@@ -1,0 +1,127 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-upwelling",
+  "topic": "Upwelling",
+  "wikipediaTitle": "Upwelling",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is upwelling?",
+  "seoTitle": "What Is Upwelling? How Wind Brings Cold Water to the Surface",
+  "metaDescription": "Upwelling is when deep, cold, nutrient-rich water rises toward the surface after wind pushes surface water away. It feeds sea life and good fishing grounds.",
+  "primaryQuery": "what is upwelling",
+  "relatedQueries": [
+    "what causes upwelling",
+    "why is upwelling important",
+    "upwelling vs downwelling",
+    "where does upwelling happen"
+  ],
+  "answer": "Upwelling is a process in which deep, cold water rises toward the ocean surface. It happens when wind pushes surface water away and water from below rises to replace it.",
+  "body": [
+    "The water that rises is colder and rich in nutrients. Those nutrients fertilise surface waters, so good fishing grounds are typically found where upwelling is common.",
+    "Upwelling happens in the open ocean and along coastlines. Along coasts it works best when the wind blows parallel to the shore.",
+    "Downwelling is the reverse. When wind piles surface water up against a coast, that water sinks."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Wind-powered fertiliser",
+      "text": "Upwelling brings cold, nutrient-rich water to the surface, which is why good fishing grounds are often found where it happens.",
+      "source": 0
+    },
+    {
+      "headline": "Parallel winds work best",
+      "text": "Along coastlines, upwelling is strongest when winds blow parallel to the shore.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes upwelling?",
+      "a": "Wind pushes surface water away, and deeper water rises to replace it.",
+      "source": 0
+    },
+    {
+      "q": "What is downwelling?",
+      "a": "The opposite: wind piles surface water against a coast, and the water sinks.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Cold coastal water means polluted or lifeless water.\" Upwelled cold water is often the richest in nutrients and sea life.",
+  "visual": {
+    "controls": [
+      "Wind pushes",
+      "Deep water rises",
+      "Life thrives"
+    ],
+    "notes": [
+      "Wind pushes surface water away.",
+      "Deep, cold water rises to replace it.",
+      "Its nutrients feed sea life, making good fishing grounds."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Wind pushes",
+          "sublabel": "Surface water",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Water rises",
+          "sublabel": "Cold, deep",
+          "accent": "sage"
+        },
+        {
+          "label": "Life thrives",
+          "sublabel": "Nutrients",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of coastal upwelling.",
+    "brief": "How upwelling works."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/upwelling.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is Upwelling?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "deep, cold water rises toward the surface",
+        "winds push surface water away, water rises from beneath",
+        "colder, rich in nutrients, fertilize surface waters",
+        "good fishing grounds where upwelling common",
+        "open ocean and along coastlines; winds parallel to shore",
+        "downwelling: wind piles water against coast, sinks"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-el-nino",
+      "what-causes-red-tide",
+      "what-causes-ocean-waves"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

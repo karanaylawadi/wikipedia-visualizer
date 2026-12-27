@@ -1,0 +1,128 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-io",
+  "topic": "Io",
+  "wikipediaTitle": "Io (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Io?",
+  "seoTitle": "What Is Io? The Most Volcanic World in the Solar System",
+  "metaDescription": "Io, a moon of Jupiter, is the most volcanically active world in the solar system, with hundreds of volcanoes. Gravity from Jupiter and two moons squeezes it.",
+  "primaryQuery": "what is io",
+  "relatedQueries": [
+    "why does io have volcanoes",
+    "how many volcanoes are on io",
+    "how big is io",
+    "most volcanic place in the solar system"
+  ],
+  "answer": "Io is one of Jupiter's moons and the most volcanically active world in the solar system. It has hundreds of volcanoes, and some shoot lava fountains dozens of kilometres high.",
+  "body": [
+    "Io's volcanoes are driven by gravity. The moon is constantly pulled between Jupiter's huge gravity and smaller, precisely timed tugs from its neighbouring moons Europa and Ganymede.",
+    "Io is only slightly larger than Earth's Moon, about a quarter of Earth's width. NASA's Voyager 1 spotted the first signs of its volcanism in 1979."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Hundreds of volcanoes",
+      "text": "Io, a moon of Jupiter, has hundreds of volcanoes, more volcanic activity than any other world in the solar system.",
+      "source": 0
+    },
+    {
+      "headline": "Lava fountains",
+      "text": "Some of Io's lava fountains reach dozens of kilometres high.",
+      "source": 0
+    },
+    {
+      "headline": "Spotted in 1979",
+      "text": "Voyager 1 captured the first signs of Io's volcanoes in 1979.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does Io have so many volcanoes?",
+      "a": "It is pulled between Jupiter's powerful gravity and smaller, regular tugs from the moons Europa and Ganymede.",
+      "source": 0
+    },
+    {
+      "q": "How big is Io?",
+      "a": "Slightly larger than Earth's Moon, about one quarter of Earth's diameter.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Earth is the most volcanic place in the solar system.\" That title belongs to Io.",
+  "visual": {
+    "controls": [
+      "Jupiter pulls",
+      "Moons tug",
+      "Volcanoes"
+    ],
+    "notes": [
+      "Jupiter's huge gravity pulls on Io.",
+      "Europa and Ganymede add smaller, precisely timed tugs.",
+      "The constant pulling powers hundreds of volcanoes."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Jupiter pulls",
+          "sublabel": "Huge gravity",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Moons tug",
+          "sublabel": "Europa, Ganymede",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Volcanoes",
+          "sublabel": "Hundreds",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how gravity powers Io's volcanoes.",
+    "brief": "Why Io erupts."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/io/",
+      "publisher": "NASA Science",
+      "title": "Io",
+      "accessed": "2026-12-27",
+      "supports": [
+        "most volcanically active world in solar system",
+        "hundreds of volcanoes",
+        "lava fountains dozens of miles (or km) high",
+        "pulled between Jupiter's gravity and timed pulls of Europa and Ganymede",
+        "slightly larger than Earth's Moon, about a quarter of Earth's diameter",
+        "Voyager 1 first signs of volcanism 1979"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "does-europa-have-an-ocean",
+      "what-is-jupiters-great-red-spot",
+      "what-is-titan"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

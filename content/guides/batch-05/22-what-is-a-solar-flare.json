@@ -1,0 +1,193 @@
+{
+  "number": 22,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-solar-flare",
+  "topic": "Solar flare",
+  "wikipediaTitle": "Solar flare",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is a solar flare?",
+  "seoTitle": "What Is a Solar Flare? Flare Classes and Radio Blackouts",
+  "metaDescription": "A solar flare is a huge burst of radiation from the Sun lasting minutes to hours. Flares are graded A, B, C, M and X, each class ten times stronger.",
+  "primaryQuery": "what is a solar flare",
+  "relatedQueries": [
+    "solar flare classes",
+    "what is an x-class flare",
+    "how do solar flares affect earth",
+    "what is a radio blackout"
+  ],
+  "answer": "A solar flare is a large eruption of electromagnetic radiation from the Sun, lasting from minutes to hours. Because the energy travels at the speed of light, its effects reach the sunlit side of Earth at the same moment the flare is seen.",
+  "body": [
+    "Flares are graded by their peak X-ray brightness. The classes run A, B, C, M and X, and each step is ten times stronger than the one before.",
+    "Strong flares can cause radio blackouts. They disturb the upper atmosphere on Earth's daylight side, degrading or completely absorbing high-frequency radio signals.",
+    "NOAA rates these blackouts on a five-step scale, from R1 (minor) to R5 (extreme). An X1 flare corresponds to an R3, or strong, blackout."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Ten times per letter",
+      "text": "Each solar flare class, from A through B, C, M and X, is ten times stronger than the one before.",
+      "source": 0
+    },
+    {
+      "headline": "No warning time",
+      "text": "Flare energy travels at the speed of light, so effects arrive on Earth's sunlit side as soon as the flare is seen.",
+      "source": 0
+    },
+    {
+      "headline": "Radios go quiet",
+      "text": "Strong flares can cause radio blackouts, mainly in the 3 to 30 MHz high-frequency band.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is an X-class flare?",
+      "a": "The strongest class of solar flare, ten times stronger than an M-class flare.",
+      "source": 0
+    },
+    {
+      "q": "How do solar flares affect Earth?",
+      "a": "They can degrade or block high-frequency radio on the sunlit side of Earth, called a radio blackout.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Solar flares and sunspots are the same thing.\" Flares are bursts of radiation; sunspot regions are where they most often start.",
+  "visual": {
+    "controls": [
+      "Flare classes",
+      "Radio blackout"
+    ],
+    "notes": [
+      "Flare classes rise tenfold at each step: A, B, C, M, X.",
+      "An X1 flare can cause a strong (R3) radio blackout on Earth's sunlit side."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Peak X-ray strength (A = 1)",
+          "data": [
+            {
+              "label": "A",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "B",
+              "value": 10,
+              "display": "10×",
+              "accent": "sage"
+            },
+            {
+              "label": "C",
+              "value": 100,
+              "display": "100×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "M",
+              "value": 1000,
+              "display": "1,000×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "X",
+              "value": 10000,
+              "display": "10,000×",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Blackout level",
+          "data": [
+            {
+              "label": "M1",
+              "value": 1,
+              "display": "R1",
+              "accent": "sage"
+            },
+            {
+              "label": "M5",
+              "value": 2,
+              "display": "R2",
+              "accent": "cobalt"
+            },
+            {
+              "label": "X1",
+              "value": 3,
+              "display": "R3",
+              "accent": "cobalt"
+            },
+            {
+              "label": "X10",
+              "value": 4,
+              "display": "R4",
+              "accent": "terracotta"
+            },
+            {
+              "label": "X20",
+              "value": 5,
+              "display": "R5",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of solar flare classes and matching radio blackout levels.",
+    "brief": "How flares are graded."
+  },
+  "sources": [
+    {
+      "url": "https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Solar Flares (Radio Blackouts)",
+      "accessed": "2026-12-27",
+      "supports": [
+        "large eruptions of electromagnetic radiation lasting minutes to hours",
+        "travels at speed of light; effects on sunlit side at same time as observed",
+        "classes A, B, C, M, X by peak X-ray flux; each ten times higher",
+        "radio blackout, HF 3 to 30 MHz",
+        "R1 minor to R5 extreme; R1=M1, R2=M5, R3=X1, R4=X10, R5=X20"
+      ]
+    },
+    {
+      "url": "https://www.spaceweather.gov/phenomena/sunspotssolar-cycle",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Sunspots/Solar Cycle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "sunspots most likely sources of flares"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-sunspots",
+      "what-causes-the-northern-lights",
+      "how-hot-is-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
