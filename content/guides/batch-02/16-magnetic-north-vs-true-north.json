@@ -1,0 +1,184 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "magnetic-north-vs-true-north",
+  "topic": "Magnetic north",
+  "wikipediaTitle": "Magnetic declination",
+  "category": "Earth",
+  "cluster": "H. Maps and time",
+  "title": "Magnetic north vs. true north",
+  "seoTitle": "Magnetic North vs True North: Why Your Compass Is Off",
+  "metaDescription": "True north follows the lines of longitude; magnetic north is where a compass points. The angle between them, magnetic declination, changes with place and time.",
+  "primaryQuery": "magnetic north vs true north",
+  "relatedQueries": [
+    "why doesn't a compass point true north",
+    "what is magnetic declination",
+    "does magnetic north move",
+    "grid north"
+  ],
+  "answer": "True north points along the lines of longitude toward the geographic North Pole. Magnetic north is the direction a compass needle points. The angle between them is called magnetic declination, and it changes with location and over time.",
+  "body": [
+    "A compass lines up with Earth's magnetic field, not with the map's grid of longitude. So in most places it points a little east or west of true north.",
+    "That angle is the magnetic declination, also called magnetic variation. You need it to work out true north from a compass reading. It is positive when magnetic north lies east of true north and negative when it lies west.",
+    "Earth's magnetic field changes over time, so declination does too. Values printed on old maps may no longer be accurate."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Three norths on a map",
+      "text": "USGS topographic maps can show three norths: true north, magnetic north and grid north.",
+      "source": 1
+    },
+    {
+      "headline": "A star for true north",
+      "text": "On USGS topographic maps, true north is marked with a star.",
+      "source": 1
+    },
+    {
+      "headline": "Also called variation",
+      "text": "Sailors and pilots often call magnetic declination magnetic variation.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why doesn't a compass point to true north?",
+      "a": "Compasses point toward magnetic north, which differs from true north by the local declination.",
+      "source": 0
+    },
+    {
+      "q": "Does magnetic north move?",
+      "a": "Yes. The direction of magnetic north varies over time and from place to place.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A compass always points to the North Pole.\" It points to magnetic north, which can be well east or west of true north.",
+  "visual": {
+    "controls": [
+      "True north",
+      "Magnetic north",
+      "Declination"
+    ],
+    "notes": [
+      "True north runs along the line of longitude to the geographic North Pole.",
+      "Magnetic north is where the compass needle points.",
+      "The angle between the two is the magnetic declination."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 172,
+          "r": 8,
+          "fill": "#17212B"
+        },
+        {
+          "type": "path",
+          "d": "M215 172 L215 40",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M215 172 L262 48",
+          "stroke": "#A8411B",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M215 82 A90 90 0 0 1 247 88",
+          "stroke": "#26604D",
+          "strokeWidth": 3,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 44,
+          "labelX": 150,
+          "labelY": 34,
+          "label": "True north",
+          "anchor": "end"
+        },
+        {
+          "x": 260,
+          "y": 52,
+          "labelX": 290,
+          "labelY": 34,
+          "label": "Magnetic north",
+          "anchor": "start"
+        },
+        {
+          "x": 231,
+          "y": 84,
+          "labelX": 300,
+          "labelY": 110,
+          "label": "Declination",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Diagram of two arrows from one point, true north and magnetic north, with the declination angle between them.",
+    "brief": "Two north arrows and the angle between them."
+  },
+  "sources": [
+    {
+      "url": "https://www.ncei.noaa.gov/products/magnetic-declination",
+      "publisher": "NOAA NCEI",
+      "title": "Magnetic Declination",
+      "accessed": "2026-12-27",
+      "supports": [
+        "declination (variation) is the angle between magnetic north and true north",
+        "positive east, negative west",
+        "needed to determine true north because compasses point to magnetic north",
+        "changes over time and with location",
+        "compass follows the local magnetic field"
+      ]
+    },
+    {
+      "url": "https://usgs.gov/faqs/what-do-different-north-arrows-a-usgs-map-mean",
+      "publisher": "USGS",
+      "title": "What do the different north arrows on a USGS topographic map mean?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "true, magnetic and grid north",
+        "true north marked with a star",
+        "magnetic north varies over time and with position; old map values may be inaccurate"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-international-date-line",
+      "what-causes-the-northern-lights",
+      "why-do-we-have-time-zones"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

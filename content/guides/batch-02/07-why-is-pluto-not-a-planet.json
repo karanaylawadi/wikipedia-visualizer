@@ -1,0 +1,164 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-is-pluto-not-a-planet",
+  "topic": "Pluto",
+  "wikipediaTitle": "Pluto",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "Why is Pluto not a planet anymore?",
+  "seoTitle": "Why Is Pluto Not a Planet? The 2006 Rules Explained",
+  "metaDescription": "In 2006 astronomers defined a planet as a round body orbiting the Sun that has cleared its orbit. Pluto hasn't cleared its orbit, so it's a dwarf planet.",
+  "primaryQuery": "why is pluto not a planet",
+  "relatedQueries": [
+    "what are the 3 rules to be a planet",
+    "when was pluto demoted",
+    "is pluto a dwarf planet",
+    "what is a dwarf planet"
+  ],
+  "answer": "In 2006 the International Astronomical Union defined a planet as a round body orbiting the Sun that has cleared the neighbourhood around its orbit. Pluto is round and orbits the Sun, but it has not cleared its orbit, so it is now a dwarf planet.",
+  "body": [
+    "Pluto was discovered in 1930 and was long counted as the ninth planet. Then astronomers began finding similar worlds farther out in the Kuiper Belt.",
+    "The 2006 definition has three tests. A planet orbits the Sun, is massive enough for its own gravity to pull it nearly round, and has cleared the neighbourhood around its orbit. Pluto passes the first two and fails the third.",
+    "Pluto now shares the dwarf planet category with Ceres and Eris. It is smaller than Earth's Moon, about two-thirds as wide."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Smaller than our Moon",
+      "text": "Pluto is about two-thirds as wide as Earth's Moon and has about one-sixth of its mass.",
+      "source": 0
+    },
+    {
+      "headline": "Ceres moved up",
+      "text": "Ceres, once counted as the largest asteroid, became a dwarf planet under the same 2006 rules.",
+      "source": 1
+    },
+    {
+      "headline": "Ninth no more",
+      "text": "Pluto was classed as the ninth planet from its discovery in 1930 until 2006.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the three rules for being a planet?",
+      "a": "It must orbit the Sun, be round from its own gravity, and have cleared the neighbourhood around its orbit.",
+      "source": 1
+    },
+    {
+      "q": "When did Pluto stop being a planet?",
+      "a": "In 2006, when the International Astronomical Union reclassified it as a dwarf planet.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Pluto was demoted because it is too small.\" The deciding test is whether it has cleared its orbit, not its size alone.",
+  "visual": {
+    "controls": [
+      "Planet",
+      "Dwarf planet"
+    ],
+    "notes": [
+      "A planet passes all three tests: it orbits the Sun, is round, and has cleared its orbit.",
+      "Pluto passes two of the three. It has not cleared its orbit."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Planet",
+          "leftValue": "3 of 3 tests",
+          "leftPoints": [
+            "Orbits the Sun",
+            "Nearly round",
+            "Has cleared its orbit"
+          ],
+          "rightTitle": "Dwarf planet: Pluto",
+          "rightValue": "2 of 3 tests",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Nearly round",
+            "Has not cleared its orbit"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Planet",
+          "leftValue": "3 of 3 tests",
+          "leftPoints": [
+            "Orbits the Sun",
+            "Nearly round",
+            "Has cleared its orbit"
+          ],
+          "rightTitle": "Dwarf planet: Pluto",
+          "rightValue": "2 of 3 tests",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Nearly round",
+            "Has not cleared its orbit"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the three planet tests for a planet and for Pluto.",
+    "brief": "Side-by-side checklist: planet versus dwarf planet."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+      "publisher": "NASA Science",
+      "title": "Pluto: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "reclassified as a dwarf planet by the IAU in 2006",
+        "similar worlds found in the Kuiper Belt",
+        "two-thirds the Moon's diameter; one-sixth its mass",
+        "discovered 1930",
+        "has not cleared its orbit"
+      ]
+    },
+    {
+      "url": "https://ssd.jpl.nasa.gov/planets/def.html",
+      "publisher": "NASA JPL Solar System Dynamics",
+      "title": "What is a Planet?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "IAU 2006 three-part planet definition",
+        "dwarf planet definition",
+        "Ceres, Pluto and Eris designated dwarf planets",
+        "Ceres previously the largest minor planet; Pluto previously the ninth planet"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-does-saturn-have-rings",
+      "meteor-vs-meteorite",
+      "what-is-a-light-year"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

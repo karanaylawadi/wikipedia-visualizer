@@ -1,0 +1,153 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-wind",
+  "topic": "Wind",
+  "wikipediaTitle": "Wind",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What causes wind?",
+  "seoTitle": "What Causes Wind? High Pressure, Low Pressure and the Sun",
+  "metaDescription": "Wind is air moving from high pressure to low pressure. The Sun heats the ground unevenly, warm air rises, and cooler air flows in to take its place.",
+  "primaryQuery": "what causes wind",
+  "relatedQueries": [
+    "why does wind blow",
+    "how is wind formed",
+    "why does air move from high to low pressure",
+    "what is the coriolis effect"
+  ],
+  "answer": "Wind is air moving from areas of high pressure to areas of low pressure. Those pressure differences come mainly from the Sun heating the ground and air unevenly.",
+  "body": [
+    "The Sun warms some places more than others. Warm air rises and leaves an area of low pressure behind it. Air from higher-pressure areas flows in toward it.",
+    "Meteorologists call the push behind that flow the pressure gradient force. It always tries to even out differences in pressure.",
+    "Wind does not flow straight from high to low, though. Earth's rotation turns it to the right in the Northern Hemisphere, the Coriolis effect, and friction with the rough ground slows it down."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "It starts with temperature",
+      "text": "NOAA calls temperature the surprising main cause of wind: the Sun heats the air unevenly.",
+      "source": 0
+    },
+    {
+      "headline": "Turning right",
+      "text": "The Coriolis force makes moving air in the Northern Hemisphere turn to the right.",
+      "source": 1
+    },
+    {
+      "headline": "Rough ground, slower wind",
+      "text": "Friction with Earth's rough surface slows the wind near the ground.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does wind blow from high to low pressure?",
+      "a": "Gases move from high-pressure areas to low-pressure areas, and the pressure gradient force pushes air to even out the difference.",
+      "source": 0
+    },
+    {
+      "q": "What is the Coriolis effect?",
+      "a": "The turning of moving air caused by Earth's rotation. In the Northern Hemisphere it turns air to the right.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Wind blows straight from high to low pressure.\" Earth's rotation and friction bend and slow it along the way.",
+  "visual": {
+    "controls": [
+      "Uneven heating",
+      "Air rises",
+      "Air flows in",
+      "Wind turns"
+    ],
+    "notes": [
+      "The Sun warms some places more than others.",
+      "Warm air rises, leaving low pressure behind.",
+      "Air flows from high pressure toward low pressure.",
+      "Earth's rotation turns the wind; friction slows it."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Sun heats",
+          "sublabel": "Unevenly",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Warm air rises",
+          "sublabel": "Low pressure",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Air flows in",
+          "sublabel": "High to low",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Wind turns",
+          "sublabel": "Coriolis, friction",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of uneven heating creating pressure differences that drive wind.",
+    "brief": "From uneven heating to moving air."
+  },
+  "sources": [
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-does-wind-blow",
+      "publisher": "NOAA NESDIS",
+      "title": "Why Does Wind Blow?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "main cause of wind is temperature",
+        "Sun warms the air unevenly",
+        "warm air rises, leaving low pressure",
+        "gases move from high to low pressure"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/jetstream/synoptic/origin-of-wind",
+      "publisher": "NOAA JetStream",
+      "title": "Origin of Wind",
+      "accessed": "2026-12-27",
+      "supports": [
+        "pressure gradient force equalizes pressure differences",
+        "air would flow from high to low if only that force acted",
+        "Coriolis turns objects right in the Northern Hemisphere",
+        "friction from the rough surface slows wind"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "what-is-the-jet-stream",
+      "how-do-hurricanes-form",
+      "why-is-the-equator-hotter-than-the-poles"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

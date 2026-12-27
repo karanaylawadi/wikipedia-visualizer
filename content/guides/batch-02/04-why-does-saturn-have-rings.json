@@ -1,0 +1,172 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-does-saturn-have-rings",
+  "topic": "Saturn's rings",
+  "wikipediaTitle": "Rings of Saturn",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "Why does Saturn have rings?",
+  "seoTitle": "Why Does Saturn Have Rings? What They're Made Of",
+  "metaDescription": "Saturn's rings are billions of chunks of ice and rock, thought to be pieces of comets, asteroids or shattered moons. The main rings are only about 10 m thick.",
+  "primaryQuery": "why does saturn have rings",
+  "relatedQueries": [
+    "what are saturn's rings made of",
+    "how thick are saturn's rings",
+    "how did saturn get its rings",
+    "do other planets have rings"
+  ],
+  "answer": "Saturn's rings are billions of chunks of ice and rock circling the planet. Scientists think they are pieces of comets, asteroids or shattered moons.",
+  "body": [
+    "From far away the rings look solid, but they are countless separate pieces. They range from smaller than a grain of sand to the size of a mountain, and almost all are water ice.",
+    "The rings are vast but astonishingly thin. The system reaches up to 282,000 kilometres from the planet, yet the main rings are typically only about 10 metres thick.",
+    "Saturn is not the only planet with rings. No other planet in our solar system, though, has rings as splendid as Saturn's."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Thinner than a house is tall",
+      "text": "Saturn's main rings are typically only about 10 metres (30 feet) thick.",
+      "source": 0
+    },
+    {
+      "headline": "A planet that would float",
+      "text": "Saturn is the only planet in our solar system with an average density less than water.",
+      "source": 0
+    },
+    {
+      "headline": "Rings by letter",
+      "text": "The main rings are A, B and C. Rings D, E, F and G are fainter and were discovered more recently.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are Saturn's rings made of?",
+      "a": "Billions of chunks of ice and rock, coated with materials such as dust.",
+      "source": 0
+    },
+    {
+      "q": "Do other planets have rings?",
+      "a": "Yes, Saturn is not the only one. But no other planet's rings are as splendid.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Saturn's rings are solid sheets.\" They are made of separate chunks, from sand-grain size to mountain size.",
+  "visual": {
+    "controls": [
+      "The planet",
+      "Main rings",
+      "Ring particles"
+    ],
+    "notes": [
+      "Saturn itself is less dense than water.",
+      "The main rings, A, B and C, are wide but typically only about 10 m thick.",
+      "Each ring is made of billions of chunks of ice and rock."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M85 104 a130 30 0 1 0 260 0 a130 30 0 1 0 -260 0",
+          "fill": "none",
+          "stroke": "#D7B46A",
+          "strokeWidth": 10
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 104,
+          "r": 48,
+          "fill": "#E8C57B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 70,
+          "labelX": 215,
+          "labelY": 30,
+          "label": "Saturn",
+          "anchor": "middle"
+        },
+        {
+          "x": 330,
+          "y": 118,
+          "labelX": 300,
+          "labelY": 182,
+          "label": "Main rings: ~10 m thick",
+          "anchor": "end"
+        },
+        {
+          "x": 98,
+          "y": 96,
+          "labelX": 14,
+          "labelY": 50,
+          "label": "Ice and rock chunks",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Diagram of Saturn and its rings with the planet, main rings and ring particles labelled.",
+    "brief": "Saturn with a tilted ring ellipse and three callouts."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "publisher": "NASA Science",
+      "title": "Saturn: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rings are billions of chunks of ice and rock coated with dust",
+        "main rings about 10 m (30 ft) thick",
+        "ring system extends up to 282,000 km",
+        "main rings A, B, C; fainter D, E, F, G",
+        "thought to be pieces of comets, asteroids or shattered moons",
+        "only planet less dense than water",
+        "not the only planet with rings"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/cassini/science/rings/",
+      "publisher": "NASA Science (Cassini)",
+      "title": "Saturn's Rings",
+      "accessed": "2026-12-27",
+      "supports": [
+        "almost completely chunks of water ice",
+        "sizes from smaller than a grain of sand to a mountain",
+        "no other planet has rings as splendid"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-venus-so-hot",
+      "why-is-pluto-not-a-planet",
+      "why-does-ice-float"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

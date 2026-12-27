@@ -1,0 +1,151 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-international-date-line",
+  "topic": "International Date Line",
+  "wikipediaTitle": "International Date Line",
+  "category": "Time",
+  "cluster": "H. Maps and time",
+  "title": "What is the International Date Line?",
+  "seoTitle": "What Is the International Date Line? Why You Gain or Lose a Day",
+  "metaDescription": "The International Date Line runs through the mid-Pacific near 180° longitude. Cross it heading west and the date jumps a day ahead; head east and it goes back.",
+  "primaryQuery": "what is the international date line",
+  "relatedQueries": [
+    "do you gain or lose a day crossing the date line",
+    "why is the date line not straight",
+    "where is the international date line",
+    "why do we need a date line"
+  ],
+  "answer": "The International Date Line is where the calendar date changes. It runs through the mid-Pacific, roughly along 180° longitude, halfway round the world from Greenwich. Cross it heading west and the date jumps a day ahead; head east and it goes back a day.",
+  "body": [
+    "Longitude tells you the hour, not the date. Travel west through the time zones and your clock keeps turning back. Go far enough and you would reach midnight and slip into the previous day, so the date has to change somewhere.",
+    "That somewhere is the date line, established in 1884. It mostly follows the 180th meridian, but it zigzags around borders such as eastern Russia and Alaska's Aleutian Islands.",
+    "The line has no legal international status. Each country is free to choose which date it observes."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A day apart across a strait",
+      "text": "The date line passes through the Bering Strait, so Alaska and Siberia keep different dates.",
+      "source": 1
+    },
+    {
+      "headline": "No legal status",
+      "text": "The International Date Line has no legal international status; countries choose their own date.",
+      "source": 0
+    },
+    {
+      "headline": "Halfway from Greenwich",
+      "text": "The date line sits roughly halfway around the world from the prime meridian at Greenwich.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you gain or lose a day crossing the date line?",
+      "a": "Heading west, the date moves one day ahead. Heading east, it goes back one day.",
+      "source": 0
+    },
+    {
+      "q": "Why isn't the date line straight?",
+      "a": "It zigzags around political borders, such as eastern Russia and Alaska's Aleutian Islands.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The date line is a straight line at 180°.\" It bends around borders, and countries decide which side of it they keep.",
+  "visual": {
+    "controls": [
+      "Heading west",
+      "Heading east"
+    ],
+    "notes": [
+      "Crossing the line heading west, the calendar moves one day ahead.",
+      "Crossing heading east, the calendar goes back one day."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Travel west",
+          "causeDetail": "E.g. Hawaii to Japan",
+          "bridge": "Cross the line",
+          "effect": "Date jumps ahead",
+          "effectDetail": "One day later",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Travel east",
+          "causeDetail": "E.g. Japan to Hawaii",
+          "bridge": "Cross the line",
+          "effect": "Date goes back",
+          "effectDetail": "One day earlier",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the date changing when crossing the International Date Line westward and eastward.",
+    "brief": "Crossing the date line in each direction."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is the international date line?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "line of demarcation between two calendar dates",
+        "established 1884; mid-Pacific, roughly 180° longitude",
+        "halfway round the world from the prime meridian at Greenwich",
+        "zigzags around eastern Russia and Alaska's Aleutian Islands",
+        "westward one day ahead; eastward one day behind",
+        "no legal international status; countries choose"
+      ]
+    },
+    {
+      "url": "https://pwg.gsfc.nasa.gov/stargaze/Slatlong.htm",
+      "publisher": "NASA Goddard (Stargazers)",
+      "title": "Latitude and Longitude",
+      "accessed": "2026-12-27",
+      "supports": [
+        "longitude determines the hour, not the date",
+        "180 degrees away one reaches midnight, then the previous day",
+        "date line mostly follows the 180th meridian",
+        "passes the Bering Strait; Alaska and Siberia have different dates"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-we-have-time-zones",
+      "magnetic-north-vs-true-north",
+      "why-do-we-have-leap-years"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Visual examples",
+      "resolution": "'Hawaii to Japan' is an illustrative westward crossing of the mid-Pacific line; it adds no claim beyond the direction rule."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

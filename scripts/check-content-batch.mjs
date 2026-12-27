@@ -2,8 +2,8 @@
 // Usage: node scripts/check-content-batch.mjs [content/guides/batch-01]
 // Drafts here are not imported by the app, so nothing is routed or indexed
 // until an entry is added to src/field/guides.ts after review.
-import { readFileSync, readdirSync } from "node:fs";
-import { join } from "node:path";
+import { readFileSync, readdirSync, statSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
 
 const errors = [];
 const assert = (ok, msg) => {
@@ -158,6 +158,19 @@ function checkVisual(v, at) {
 const words = (s) => s.trim().split(/\s+/).length;
 const sentences = (s) => s.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/).length;
 
+// Slugs and topics in sibling batches (content/guides/batch-*), so a new
+// batch never repeats an earlier one and may link to its guides.
+const root = dirname(dir);
+const siblings = readdirSync(root)
+  .filter((d) => d !== basename(dir) && statSync(join(root, d)).isDirectory())
+  .flatMap((d) =>
+    readdirSync(join(root, d))
+      .filter((f) => f.endsWith(".json"))
+      .map((f) => JSON.parse(readFileSync(join(root, d, f), "utf8"))),
+  );
+const siblingSlugs = siblings.map((g) => g.slug);
+const siblingTopics = siblings.map((g) => g.topic.toLowerCase());
+
 const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
 assert(files.length > 0, "no guide files in " + dir);
 const guides = files.map((f) => ({
@@ -181,6 +194,8 @@ for (const { file, g } of guides) {
   assert(file.endsWith("-" + g.slug + ".json"), at("file name must end with slug"));
   assert(!live.includes(g.slug), at("slug already live"));
   assert(!reserved.includes(g.slug), at("slug reserved by open PR"));
+  assert(!siblingSlugs.includes(g.slug), at("slug already in another batch"));
+  assert(!siblingTopics.includes(g.topic.toLowerCase()), at("topic already in another batch"));
   assert(!liveTopics.includes(g.topic.toLowerCase()), at("topic alias already live"));
   assert.equal(g.status, "draft-for-review", at("status"));
 
@@ -265,7 +280,8 @@ for (const { file, g } of guides) {
   assert(allLinks.length >= 2, at("needs 2+ internal links"));
   assert(!allLinks.includes(g.slug), at("links to itself"));
   for (const l of g.links.live) assert(live.includes(l), at("unknown live link " + l));
-  for (const l of g.links.batch) assert(batchSlugs.includes(l), at("unknown batch link " + l));
+  for (const l of g.links.batch)
+    assert(batchSlugs.includes(l) || siblingSlugs.includes(l), at("unknown batch link " + l));
 
   const text = JSON.stringify(g).toLowerCase();
   for (const b of banned) {

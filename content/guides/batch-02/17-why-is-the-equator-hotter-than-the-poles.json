@@ -1,0 +1,182 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-is-the-equator-hotter-than-the-poles",
+  "topic": "Equator heat",
+  "wikipediaTitle": "Insolation",
+  "category": "Earth",
+  "cluster": "D. Earth's tilt, seasons and daylight",
+  "title": "Why is the equator hotter than the poles?",
+  "seoTitle": "Why Is the Equator Hotter Than the Poles? Sunlight Angle",
+  "metaDescription": "Earth is round, so sunlight hits the equator steeply and the poles at a slant. Near the poles the same light spreads over more ground, so each patch gets less.",
+  "primaryQuery": "why is the equator hotter than the poles",
+  "relatedQueries": [
+    "why is it hot at the equator",
+    "why are the poles cold",
+    "sunlight angle and temperature",
+    "how does heat move from equator to poles"
+  ],
+  "answer": "Because Earth is round, sunlight strikes the equator steeply and the poles at a low slant. Near the poles the same light is spread over a much larger area, so each patch of ground gets less energy.",
+  "body": [
+    "Shine a torch straight down and you get a small, bright spot. Tilt it and the light spreads into a larger, dimmer patch. Sunlight does the same as it meets Earth at smaller angles toward the poles.",
+    "At an equinox, NASA estimates the tropics get about 90 percent of the equator's solar energy. Mid-latitudes get about 70 percent and the polar circles about 40 percent.",
+    "The air and ocean work non-stop to even out the imbalance. Winds carry heat toward the poles, and the ocean stores and moves heat too."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "1,360 watts per square metre",
+      "text": "Sunlight reaching the top of the atmosphere, on a surface facing the Sun, carries about 1,360 watts per square metre.",
+      "source": 0
+    },
+    {
+      "headline": "40 percent at the polar circles",
+      "text": "At an equinox, the Arctic and Antarctic Circles get about 40 percent of the solar energy that reaches the equator.",
+      "source": 0
+    },
+    {
+      "headline": "Earth's heat engine",
+      "text": "NASA calls the linked air and ocean system that moves heat poleward Earth's heat engine.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it hotter at the equator?",
+      "a": "The Sun's rays come down steeply there, so their energy is concentrated on a smaller area.",
+      "source": 1
+    },
+    {
+      "q": "How does heat get from the equator to the poles?",
+      "a": "Winds and ocean circulation carry it, evening out some of the difference.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The equator is hotter because it is closer to the Sun.\" The difference in distance is tiny. The angle of the sunlight is what matters.",
+  "visual": {
+    "controls": [
+      "By latitude",
+      "Whole planet"
+    ],
+    "notes": [
+      "At an equinox: equator 100%, tropics about 90%, mid-latitudes about 70%, polar circles about 40%.",
+      "About 1,360 W/m² arrives facing the Sun, but averaged over the whole globe it is about 340 W/m²."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Solar energy vs equator, at equinox (%)",
+          "data": [
+            {
+              "label": "Equator",
+              "value": 100,
+              "display": "100%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Tropics",
+              "value": 90,
+              "display": "~90%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "45°",
+              "value": 70,
+              "display": "~70%",
+              "accent": "sage"
+            },
+            {
+              "label": "Polar circles",
+              "value": 40,
+              "display": "~40%",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Sunlight at top of atmosphere (W/m²)",
+          "data": [
+            {
+              "label": "Facing the Sun",
+              "value": 1360,
+              "display": "1,360",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Global average",
+              "value": 340,
+              "display": "340",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of solar energy by latitude and of sunlight facing the Sun versus averaged over Earth.",
+    "brief": "How much sunlight each latitude gets, and the global average."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+      "publisher": "NASA Earth Observatory",
+      "title": "Climate and Earth's Energy Budget",
+      "accessed": "2026-12-27",
+      "supports": [
+        "sphere: Sun heats equator more than poles",
+        "rays meet Earth at smaller angles and spread over larger areas",
+        "equinox: tropics ~90%, 45° ~70%, polar circles ~40% of equator",
+        "1,360 W/m² total solar irradiance; ~340 W/m² global average",
+        "atmosphere and ocean even out imbalances; Earth's heat engine"
+      ]
+    },
+    {
+      "url": "https://pwg.gsfc.nasa.gov/stargaze/Sweather2.htm",
+      "publisher": "NASA Goddard (Stargazers)",
+      "title": "Weather and Climate",
+      "accessed": "2026-12-27",
+      "supports": [
+        "heating most intense near the equator where rays come down steeply",
+        "slanting light spread over a wider area",
+        "winds carry heat poleward; oceans store heat"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "solstice-vs-equinox",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "The distance misconception is stated as a misconception; NASA's page attributes the difference to the sphere and sunlight angle."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

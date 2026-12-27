@@ -1,0 +1,177 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-deep-is-the-ocean",
+  "topic": "Ocean depth",
+  "wikipediaTitle": "Challenger Deep",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How deep is the ocean?",
+  "seoTitle": "How Deep Is the Ocean? Average Depth and Challenger Deep",
+  "metaDescription": "The ocean averages about 3,682 metres deep. Its deepest known point, Challenger Deep in the Mariana Trench, is about 10,935 metres, deeper than Everest is tall.",
+  "primaryQuery": "how deep is the ocean",
+  "relatedQueries": [
+    "deepest part of the ocean",
+    "how deep is the mariana trench",
+    "average depth of the ocean",
+    "how much of the ocean floor is mapped"
+  ],
+  "answer": "The ocean averages about 3,682 metres deep. Its deepest known point, Challenger Deep in the Pacific's Mariana Trench, reaches about 10,935 metres.",
+  "body": [
+    "An average depth of 3,682 metres is more than 12,000 feet of water. Challenger Deep is roughly three times deeper than that.",
+    "Challenger Deep lies beneath the western Pacific at the southern end of the Mariana Trench. If Mount Everest stood on its floor, the summit would still be more than 2 kilometres underwater.",
+    "Much of the sea floor is still poorly known. As of June 2024, only about 26 percent of it had been mapped in high resolution."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Everest would disappear",
+      "text": "Challenger Deep is about 10,935 m deep. Everest, at 8,848 m, would end more than 2 km below the surface.",
+      "source": 0
+    },
+    {
+      "headline": "A quarter mapped",
+      "text": "As of June 2024, only about 26 percent of Earth's seafloor had been mapped in high resolution.",
+      "source": 1
+    },
+    {
+      "headline": "12,080 feet on average",
+      "text": "The average depth of the ocean is about 3,682 metres, or 12,080 feet.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the deepest part of the ocean?",
+      "a": "Challenger Deep, at the southern end of the Mariana Trench in the western Pacific, about 10,935 metres deep.",
+      "source": 0
+    },
+    {
+      "q": "How much of the ocean floor has been mapped?",
+      "a": "About 26 percent in high resolution, as of June 2024.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Most of the ocean is as deep as the Mariana Trench.\" The average is about 3,682 metres, roughly a third of Challenger Deep.",
+  "visual": {
+    "controls": [
+      "Average vs deepest",
+      "Everest comparison"
+    ],
+    "notes": [
+      "The ocean averages about 3,682 m; Challenger Deep reaches about 10,935 m.",
+      "Everest is 8,848 m tall, more than 2 km less than Challenger Deep is deep."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "m",
+      "states": [
+        {
+          "subtitle": "Depth (m)",
+          "data": [
+            {
+              "label": "Average",
+              "value": 3682,
+              "display": "3,682",
+              "accent": "sage"
+            },
+            {
+              "label": "Challenger Deep",
+              "value": 10935,
+              "display": "10,935",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Height vs depth (m)",
+          "data": [
+            {
+              "label": "Everest",
+              "value": 8848,
+              "display": "8,848",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Challenger Deep",
+              "value": 10935,
+              "display": "10,935",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing average ocean depth, Challenger Deep and the height of Everest.",
+    "brief": "Average depth, deepest point and Everest on one scale."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/oceandepth.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How deep is the ocean?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "average depth about 3,682 m (12,080 ft)",
+        "Challenger Deep about 10,935 m (35,876 ft)",
+        "western Pacific, southern end of the Mariana Trench"
+      ]
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "How deep is the ocean?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "deepest place 10,935 m in the Mariana Trench",
+        "about 26% of seafloor mapped in high resolution as of June 2024"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is the highest point on Earth as measured from Earth's center?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Everest 8,848 m above sea level"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides"
+    ],
+    "batch": [
+      "how-many-oceans-are-there",
+      "what-is-the-tallest-mountain-on-earth",
+      "what-causes-a-tsunami"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Arithmetic",
+      "resolution": "'Three times deeper' (10,935/3,682 = 2.97) and 'more than 2 km' (10,935 - 8,848 = 2,087 m) are calculated from NOAA figures."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-black-hole",
+  "topic": "Black hole",
+  "wikipediaTitle": "Black hole",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "What is a black hole?",
+  "seoTitle": "What Is a Black Hole? How They Form and the First Image",
+  "metaDescription": "A black hole is a region where gravity is so strong that nothing, not even light, escapes. Many form when a giant star collapses after a supernova.",
+  "primaryQuery": "what is a black hole",
+  "relatedQueries": [
+    "how are black holes formed",
+    "can light escape a black hole",
+    "what is an event horizon",
+    "first picture of a black hole"
+  ],
+  "answer": "A black hole is a place where gravity is so strong that nothing, not even light, can escape. Its boundary is the event horizon: inside it, the speed needed to get out is greater than the speed of light.",
+  "body": [
+    "Many black holes form when a very massive star dies. A star of more than about 20 times the Sun's mass runs out of fuel in its core, collapses and explodes as a supernova. If the crushed core left behind is more than about three times the Sun's mass, it becomes a black hole.",
+    "Supermassive black holes, from 100,000 to billions of times the Sun's mass, sit at the centres of most large galaxies, including the Milky Way. Some black holes pack millions of Suns' worth of mass into a point smaller than the tip of a pin.",
+    "In 2019 the Event Horizon Telescope linked eight radio telescopes into an Earth-sized dish and captured the first image of a black hole. It shows a dark circle ringed by glowing hot matter in the galaxy M87, about 55 million light-years away."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Billions of Suns",
+      "text": "The black hole in the first image, in galaxy M87, has about 6.5 billion times the mass of the Sun.",
+      "source": 0
+    },
+    {
+      "headline": "Why it looks black",
+      "text": "A black hole pulls in everything, even light. That is why it is black.",
+      "source": 1
+    },
+    {
+      "headline": "Smaller than a pin",
+      "text": "Large black holes can have tens to millions of times the Sun's mass packed into a point smaller than a pinhead.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can light escape a black hole?",
+      "a": "No. Inside the event horizon, escaping would take a speed greater than the speed of light.",
+      "source": 0
+    },
+    {
+      "q": "Has anyone photographed a black hole?",
+      "a": "Yes. In 2019 the Event Horizon Telescope captured the first image, of the black hole in galaxy M87.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A black hole is a hole in space.\" It is an object, a huge amount of matter packed into a tiny space.",
+  "visual": {
+    "controls": [
+      "Massive star",
+      "Supernova",
+      "Black hole"
+    ],
+    "notes": [
+      "A star of more than about 20 Suns runs out of fuel in its core.",
+      "The core collapses and the star explodes as a supernova.",
+      "A leftover core of more than about three Suns becomes a black hole."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Massive star",
+          "sublabel": "20+ Suns",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Supernova",
+          "sublabel": "Core collapses",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Black hole",
+          "sublabel": "Core 3+ Suns",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a massive star collapsing in a supernova to form a black hole.",
+    "brief": "Life cycle from giant star to black hole."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/universe/what-are-black-holes/",
+      "publisher": "NASA",
+      "title": "What Are Black Holes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "gravity so strong nothing, not even light, escapes",
+        "event horizon: escape speed exceeds light speed",
+        "stars over 20 solar masses collapse; supernova; core over ~3 solar masses becomes a black hole",
+        "supermassive 100,000 to billions of solar masses at centres of most big galaxies incl. ours",
+        "2019 Event Horizon Telescope, eight radio telescopes, M87, 55 million light-years, 6.5 billion solar masses"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/black-holes/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Black Hole?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "nothing, not even light, can escape",
+        "large black holes: tens to millions of solar masses in a point smaller than a pin tip",
+        "sucks in everything, even light: that's why it's black"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-light-year",
+      "how-long-does-sunlight-take-to-reach-earth",
+      "why-is-venus-so-hot"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "'An object, a huge amount of matter in a tiny space' paraphrases Space Place ('material many times the mass of our Sun ... into an infinitely small point')."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

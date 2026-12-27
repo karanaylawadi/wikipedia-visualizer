@@ -1,0 +1,172 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-jet-stream",
+  "topic": "Jet stream",
+  "wikipediaTitle": "Jet stream",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is the jet stream?",
+  "seoTitle": "What Is the Jet Stream? Why Eastbound Flights Are Faster",
+  "metaDescription": "The jet stream is a narrow band of strong wind about 9 km up, blowing west to east at up to 440 km/h. It steers storms and speeds up eastbound flights.",
+  "primaryQuery": "what is the jet stream",
+  "relatedQueries": [
+    "why are flights faster going east",
+    "how fast is the jet stream",
+    "polar jet stream",
+    "how does the jet stream affect weather"
+  ],
+  "answer": "The jet stream is a narrow band of strong wind high in the atmosphere, usually blowing from west to east. It sits around 9 kilometres up, can exceed 440 km/h, steers storms and gives eastbound flights a boost.",
+  "body": [
+    "Jet streams form along the boundaries between hot and cold air. The winds are strongest where the temperature changes most, which is why jet streams are strongest in winter.",
+    "Earth has four main jet streams, two in each hemisphere. The polar jet runs between about 50 and 60 degrees latitude, and the subtropical jet sits near 30 degrees.",
+    "Storms tend to follow the edge of the jet stream. Planes flying with it get a boost, so a west-to-east flight usually takes less time than the same route flown east to west."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Faster than a race car",
+      "text": "Jet stream winds can reach more than 275 mph (442 km/h).",
+      "source": 0
+    },
+    {
+      "headline": "Five to nine miles up",
+      "text": "Jet streams blow about five to nine miles above the ground, in the mid to upper troposphere.",
+      "source": 1
+    },
+    {
+      "headline": "It wanders",
+      "text": "Jet streams meander, split, form eddies and shift north or south with the seasons.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are flights faster going east?",
+      "a": "Flying west to east, planes can ride the jet stream and get a boost.",
+      "source": 1
+    },
+    {
+      "q": "How fast is the jet stream?",
+      "a": "About 110 mph on average, and more than 275 mph at its strongest.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The jet stream is a single steady river of air.\" There are several, and they meander, split and shift with the seasons.",
+  "visual": {
+    "controls": [
+      "Polar jet",
+      "Subtropical jet"
+    ],
+    "notes": [
+      "The polar jet runs between about 50° and 60° latitude.",
+      "The subtropical jet sits near 30° latitude."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Polar jet",
+          "leftValue": "50–60° latitude",
+          "leftPoints": [
+            "Blows west to east",
+            "Strongest in winter",
+            "Storms follow its edge"
+          ],
+          "rightTitle": "Subtropical jet",
+          "rightValue": "Near 30° latitude",
+          "rightPoints": [
+            "Blows west to east",
+            "Strongest in winter",
+            "Shifts with the seasons"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Polar jet",
+          "leftValue": "50–60° latitude",
+          "leftPoints": [
+            "Blows west to east",
+            "Strongest in winter",
+            "Storms follow its edge"
+          ],
+          "rightTitle": "Subtropical jet",
+          "rightValue": "Near 30° latitude",
+          "rightPoints": [
+            "Blows west to east",
+            "Strongest in winter",
+            "Shifts with the seasons"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the polar jet stream and the subtropical jet stream.",
+    "brief": "Two main jet streams side by side."
+  },
+  "sources": [
+    {
+      "url": "https://www.noaa.gov/jetstream/global/jet-stream",
+      "publisher": "NOAA JetStream",
+      "title": "The Jet Stream",
+      "accessed": "2026-12-27",
+      "supports": [
+        "narrow bands of strong wind in the upper atmosphere",
+        "around 30,000 ft (9,100 m)",
+        "more than 275 mph (442 km/h)",
+        "strongest where temperature changes are greatest; follow hot-cold boundaries",
+        "blow west to east",
+        "polar jet 50-60°; subtropical jet 30°",
+        "strongest in winter",
+        "meander, split, form eddies, shift with seasons"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-jet-stream",
+      "publisher": "NOAA NESDIS",
+      "title": "What Is the Jet Stream?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "five to nine miles up",
+        "about 110 mph average",
+        "four primary jet streams",
+        "storms follow the edge of the jet stream",
+        "eastbound flights get a boost"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-wind",
+      "how-do-hurricanes-form",
+      "why-do-we-have-time-zones"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Four jets, two per hemisphere",
+      "resolution": "NESDIS gives four primary jet streams; NOAA JetStream places polar and subtropical jets in both hemispheres."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}

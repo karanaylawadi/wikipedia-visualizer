@@ -1,0 +1,149 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-light-year",
+  "topic": "Light-year",
+  "wikipediaTitle": "Light-year",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "What is a light-year?",
+  "seoTitle": "What Is a Light-Year? A Distance, Not a Time",
+  "metaDescription": "A light-year is the distance light travels in one year: about 5.88 trillion miles, or 9.46 trillion kilometres. The next star is just over four away.",
+  "primaryQuery": "what is a light year",
+  "relatedQueries": [
+    "how far is a light year in miles",
+    "is a light year a measure of time",
+    "how far is the nearest star in light years",
+    "light year in km"
+  ],
+  "answer": "A light-year is a distance, not a time. It is how far light travels in one year: about 5.88 trillion miles, or 9.46 trillion kilometres.",
+  "body": [
+    "Light moves at about 186,000 miles every second. Keep that up for a whole year and it covers nearly 6 trillion miles. Astronomers use light-time to measure the vast distances of space.",
+    "Proxima Centauri, the next star over from Earth after the Sun, is a little more than four light-years away. That is about 24 trillion miles.",
+    "Because light takes time to travel, telescopes show distant objects as they were in the past. We see Proxima Centauri as it was about 4.3 years ago."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The Sun is 8 light-minutes away",
+      "text": "You always see the Sun as it was about 8.3 minutes ago.",
+      "source": 1
+    },
+    {
+      "headline": "24 trillion miles",
+      "text": "The nearest star after the Sun, Proxima Centauri, is about 24 trillion miles away.",
+      "source": 0
+    },
+    {
+      "headline": "A time machine",
+      "text": "Looking at distant objects through powerful telescopes means looking back in time.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a light-year a measure of time?",
+      "a": "No. It is a distance: how far light travels in one year.",
+      "source": 0
+    },
+    {
+      "q": "How many miles is a light-year?",
+      "a": "About 5.88 trillion miles, or 9.46 trillion kilometres.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A light-year is a long time.\" It measures distance, the way a mile does.",
+  "visual": {
+    "controls": [
+      "One second",
+      "One year",
+      "Four-plus years"
+    ],
+    "notes": [
+      "In one second light covers about 186,000 miles.",
+      "In one year it covers about 5.88 trillion miles: one light-year.",
+      "Light needs a little over four years to reach us from the next star."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Light for 1 second",
+          "bridge": "186,000 mi/s",
+          "effect": "186,000 miles",
+          "tone": "sage"
+        },
+        {
+          "cause": "Light for 1 year",
+          "bridge": "Same speed",
+          "effect": "5.88 trillion miles",
+          "effectDetail": "One light-year",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Light for 4+ years",
+          "bridge": "~24 trillion miles",
+          "effect": "Reaches the next star",
+          "effectDetail": "Proxima Centauri",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of how far light travels in a second, a year and four years.",
+    "brief": "Three time spans of light travel and the distance each covers."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+      "publisher": "NASA Science",
+      "title": "What is a light-year?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "distance light travels in one year",
+        "5.88 trillion miles (9.46 trillion km)",
+        "186,000 miles (300,000 km) per second",
+        "Proxima Centauri a little more than four light-years, 24 trillion miles",
+        "light-time measures the vast distances of space"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/light-year/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Light-Year?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "telescopes look back in time",
+        "nearest star seen as it was 4.3 years ago",
+        "Sun seen as it was about 8.3 minutes ago"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-long-does-sunlight-take-to-reach-earth",
+      "what-is-a-black-hole",
+      "why-is-pluto-not-a-planet"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-27",
+    "blockers": [
+      "Second-pass re-read of answer, facts and FAQ against sources"
+    ]
+  }
+}
