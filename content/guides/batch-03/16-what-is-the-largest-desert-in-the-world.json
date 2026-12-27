@@ -1,0 +1,187 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-largest-desert-in-the-world",
+  "topic": "Polar desert",
+  "wikipediaTitle": "Polar desert",
+  "category": "Geography",
+  "cluster": "L. World records (new)",
+  "title": "What is the largest desert in the world?",
+  "seoTitle": "What Is the Largest Desert in the World? It's Not the Sahara",
+  "metaDescription": "Antarctica is the largest desert on Earth at 14.2 million km². Deserts are defined by low precipitation, not heat. The Sahara is the largest hot desert.",
+  "primaryQuery": "what is the largest desert in the world",
+  "relatedQueries": [
+    "is antarctica a desert",
+    "largest hot desert",
+    "what makes a desert a desert",
+    "how big is the sahara"
+  ],
+  "answer": "The largest desert on Earth is Antarctica, which covers 14.2 million square kilometres. A desert is defined by how little precipitation it gets, not by heat. The Sahara, at 9.4 million square kilometres, is the largest hot desert.",
+  "body": [
+    "Deserts typically get around 25 centimetres (10 inches) of precipitation a year, or less. Some are sandy and scorching, but others are icy.",
+    "Antarctica counts as a desert because it receives very little rain or snowfall. Polar deserts are very cold and dry, and their precipitation falls mainly as snow and fog.",
+    "Antarctica is also the coldest of them. Its lowest recorded temperature is minus 89.4 °C, while summer in the Sahara can top 50 °C."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Ice 3.5 km thick",
+      "text": "Antarctic ice averages about 3.5 kilometres thick.",
+      "source": 0
+    },
+    {
+      "headline": "Meteorite treasure",
+      "text": "As many meteorites have been found in Antarctica as in the rest of the world combined.",
+      "source": 1
+    },
+    {
+      "headline": "Dry valleys",
+      "text": "Antarctica's Dry Valleys are a polar desert that has been ice-free for thousands of years.",
+      "source": 3
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Antarctica really a desert?",
+      "a": "Yes. It is considered a desert because it receives very little rain or snowfall.",
+      "source": 1
+    },
+    {
+      "q": "What is the largest hot desert?",
+      "a": "The Sahara, at about 9.4 million square kilometres.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Deserts have to be hot and sandy.\" A desert is defined by low precipitation, so icy Antarctica counts.",
+  "visual": {
+    "controls": [
+      "Area",
+      "Temperature"
+    ],
+    "notes": [
+      "Antarctica covers 14.2 million km²; the Sahara 9.4 million km².",
+      "Antarctica's record low is −89.4 °C; Sahara summers can top 50 °C."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Antarctica",
+          "leftValue": "14.2 million km²",
+          "leftPoints": [
+            "Largest desert overall",
+            "Record low −89.4 °C",
+            "Ice ~3.5 km thick"
+          ],
+          "rightTitle": "Sahara",
+          "rightValue": "9.4 million km²",
+          "rightPoints": [
+            "Largest hot desert",
+            "Can top 50 °C",
+            "Hot and dry"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Antarctica",
+          "leftValue": "14.2 million km²",
+          "leftPoints": [
+            "Largest desert overall",
+            "Record low −89.4 °C",
+            "Ice ~3.5 km thick"
+          ],
+          "rightTitle": "Sahara",
+          "rightValue": "9.4 million km²",
+          "rightPoints": [
+            "Largest hot desert",
+            "Can top 50 °C",
+            "Hot and dry"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Antarctica and the Sahara as deserts.",
+    "brief": "The largest cold desert against the largest hot desert."
+  },
+  "sources": [
+    {
+      "url": "https://education.nationalgeographic.org/resource/deserts/",
+      "publisher": "National Geographic Society",
+      "title": "Not All Deserts Are Sandy",
+      "accessed": "2026-12-27",
+      "supports": [
+        "desert: very little precipitation, typically ~25 cm (10 in) or less",
+        "Antarctica largest desert, 14.2 million km²",
+        "Sahara largest hot desert, 9.4 million km²",
+        "Sahara can exceed 50 °C",
+        "Antarctic ice averages 3.5 km thick"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/frequently-asked-questions-about-antarctica/",
+      "publisher": "NASA",
+      "title": "Frequently Asked Questions About Antarctica",
+      "accessed": "2026-12-27",
+      "supports": [
+        "considered a desert because very little rain or snowfall",
+        "lowest temperature −89.4 °C",
+        "meteorites equal to rest of world combined"
+      ]
+    },
+    {
+      "url": "https://astrobiology.nasa.gov/news/life-in-the-extreme-cold-deserts/",
+      "publisher": "NASA Astrobiology",
+      "title": "Life in the Extreme: Polar Deserts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "polar deserts extremely low temperatures, arid",
+        "precipitation mainly snow and fog",
+        "Dry Valleys of Antarctica"
+      ]
+    },
+    {
+      "url": "https://pubs.usgs.gov/gip/deserts/types/",
+      "publisher": "USGS",
+      "title": "Types of Deserts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "polar deserts: precipitation under 250 mm, warmest month under 10 °C",
+        "Dry Valleys ice-free for thousands of years"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-permafrost",
+      "how-do-glaciers-form",
+      "what-is-the-tallest-mountain-on-earth"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Conflicting wording",
+      "resolution": "USGS's older Types of Deserts page calls the Sahara 'the world's largest desert' in a sand-desert context; it is cited only for the polar desert definition and the Dry Valleys."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

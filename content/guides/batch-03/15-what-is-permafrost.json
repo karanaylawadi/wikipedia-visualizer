@@ -1,0 +1,192 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-permafrost",
+  "topic": "Permafrost",
+  "wikipediaTitle": "Permafrost",
+  "category": "Earth",
+  "cluster": "K. Ice and cold (new)",
+  "title": "What is permafrost?",
+  "seoTitle": "What Is Permafrost? Ground Frozen for Years on End",
+  "metaDescription": "Permafrost is ground that stays at or below 0 °C for at least two years in a row. It underlies about a quarter of exposed land in the Northern Hemisphere.",
+  "primaryQuery": "what is permafrost",
+  "relatedQueries": [
+    "where is permafrost found",
+    "what happens when permafrost thaws",
+    "how deep is permafrost",
+    "what is the active layer"
+  ],
+  "answer": "Permafrost is ground that stays frozen, at or below 0 °C (32 °F), for at least two years in a row. It is soil, rock and sand held together by ice. It underlies about a quarter of the exposed land in the Northern Hemisphere.",
+  "body": [
+    "Ground that freezes and thaws every year is seasonally frozen ground, not permafrost. On top of permafrost sits an active layer that thaws each summer; in colder places it can be only 10 to 15 centimetres thick.",
+    "Permafrost ranges from less than a metre to more than 1,500 metres thick. The deepest found, in Siberia, reaches down 1,650 metres.",
+    "Permafrost soils hold large amounts of carbon from plants that could not decay in the cold. When permafrost thaws, it releases greenhouse gases such as carbon dioxide and methane, and the shifting ground can damage roads and buildings."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "400,000-year-old microbes",
+      "text": "Scientists have found microbes more than 400,000 years old in thawed permafrost.",
+      "source": 2
+    },
+    {
+      "headline": "Half a million years frozen",
+      "text": "The deepest permafrost under Prudhoe Bay, Alaska, has been frozen for more than 500,000 years.",
+      "source": 0
+    },
+    {
+      "headline": "Drunken forests",
+      "text": "As permafrost thaws, trees can tilt in all directions, creating what scientists call 'drunken forests'.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is permafrost found?",
+      "a": "Mostly in cold regions near the poles and in high mountains. About 25 percent of exposed land in the Northern Hemisphere has it.",
+      "source": 1
+    },
+    {
+      "q": "What happens when permafrost thaws?",
+      "a": "It releases greenhouse gases such as carbon dioxide and methane, and the ground can shift and damage roads and buildings.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Permafrost is just ice.\" It is soil, rock and sand held together by ice.",
+  "visual": {
+    "controls": [
+      "Northern land",
+      "Thickness"
+    ],
+    "notes": [
+      "About 25% of exposed land in the Northern Hemisphere has permafrost underneath.",
+      "Permafrost ranges from under 1 m to over 1,500 m thick; Siberia's reaches 1,650 m."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Northern Hemisphere exposed land (%)",
+          "data": [
+            {
+              "label": "Permafrost",
+              "value": 25,
+              "display": "~25%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Seasonal frost",
+              "value": 50,
+              "display": "~50%",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "Thickness (m)",
+          "data": [
+            {
+              "label": "Discontinuous",
+              "value": 10,
+              "display": "~10",
+              "accent": "sage"
+            },
+            {
+              "label": "Continuous",
+              "value": 100,
+              "display": "100+",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Siberia",
+              "value": 1650,
+              "display": "1,650",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of how much northern land has permafrost or seasonal frost, and how thick permafrost gets.",
+    "brief": "How widespread and how deep permafrost is."
+  },
+  "sources": [
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/science-frozen-ground",
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Science of Frozen Ground",
+      "accessed": "2026-12-27",
+      "supports": [
+        "frozen for at least two consecutive years",
+        "seasonally frozen ground",
+        "active layer thaws each summer",
+        "continuous often >100 m; discontinuous ~10 m",
+        "deepest in Siberia, 1,650 m",
+        "Prudhoe Bay frozen >500,000 years",
+        "drunken forests"
+      ]
+    },
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/frozen-ground-permafrost/quick-facts-frozen-ground",
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Quick Facts on Frozen Ground",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 25% of exposed Northern Hemisphere land",
+        "<1 m to >1,500 m thick",
+        "seasonally frozen ground ~50% of Northern Hemisphere land",
+        "at or below 0 °C for at least two years"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/kids/earth/what-is-permafrost/",
+      "publisher": "NASA Science",
+      "title": "What Is Permafrost?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "frozen at 32 °F (0 °C) or colder for at least two years",
+        "soil, rocks and sand held together by ice",
+        "cold regions, high mountains, near poles",
+        "large amounts of organic carbon",
+        "thaw releases CO2 and methane",
+        "microbes >400,000 years old",
+        "damage to houses and roads",
+        "active layer 4-6 inches in colder regions"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-glaciers-form",
+      "what-is-the-largest-desert-in-the-world",
+      "what-is-the-ozone-layer"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Coverage figure",
+      "resolution": "NSIDC gives about 25% of exposed Northern Hemisphere land; NASA's kids page says about 15%. The guide uses NSIDC's figure and does not cite NASA for it."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

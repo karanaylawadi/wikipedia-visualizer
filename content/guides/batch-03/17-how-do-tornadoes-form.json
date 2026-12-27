@@ -1,0 +1,164 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-tornadoes-form",
+  "topic": "Tornado",
+  "wikipediaTitle": "Tornado",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How do tornadoes form?",
+  "seoTitle": "How Do Tornadoes Form? Supercells and Wind Shear",
+  "metaDescription": "Most tornadoes come from supercell storms. Wind shear sets air spinning, an updraft tilts the spin upright, and a rotating storm can drop a tornado.",
+  "primaryQuery": "how do tornadoes form",
+  "relatedQueries": [
+    "what causes tornadoes",
+    "what is a supercell",
+    "how many tornadoes happen a year",
+    "what is wind shear"
+  ],
+  "answer": "Tornadoes form in thunderstorms, most often in rotating storms called supercells. Wind shear, winds blowing at different speeds or directions at different heights, sets the air spinning horizontally. A strong updraft tilts that spin upright, and a rotating storm fed by warm, moist air can produce a tornado.",
+  "body": [
+    "Inside a big thunderstorm, warm, humid air rises while cool air falls with rain or hail. When winds change speed or direction with height, the air between them starts to roll.",
+    "Rising air tilts that horizontal roll so it spins vertically through much of the storm. A rotating updraft is the key to a supercell and, eventually, a tornado.",
+    "Even so, as few as 20 percent of supercells produce tornadoes. Some tornadoes, such as landspouts and waterspouts, form without a rotating updraft at all."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "About 1,200 a year",
+      "text": "The United States has about 1,200 tornadoes a year, though the number varies widely.",
+      "source": 2
+    },
+    {
+      "headline": "318 mph",
+      "text": "The strongest tornado wind ever measured was 318 mph, near Bridge Creek and Moore, Oklahoma, on 3 May 1999.",
+      "source": 2
+    },
+    {
+      "headline": "Five minutes, on average",
+      "text": "The average tornado lasts about five minutes, though some last seconds and others several hours.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What time of year do tornadoes happen?",
+      "a": "Mostly in spring and summer, usually in the late afternoon and early evening.",
+      "source": 2
+    },
+    {
+      "q": "What is wind shear?",
+      "a": "Winds at different altitudes blowing in different directions or at different speeds.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Every big thunderstorm makes a tornado.\" As few as 20 percent of supercells produce one.",
+  "visual": {
+    "controls": [
+      "Wind shear",
+      "Updraft",
+      "Tornado"
+    ],
+    "notes": [
+      "Winds at two levels blow at different speeds or directions, so air rolls horizontally.",
+      "A rising updraft tilts the spin upright, making a rotating storm.",
+      "Fed by warm, moist air, the rotating storm can drop a tornado."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Wind shear",
+          "sublabel": "Air rolls",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Updraft",
+          "sublabel": "Spin tilts up",
+          "accent": "sage"
+        },
+        {
+          "label": "Tornado",
+          "sublabel": "Reaches ground",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of wind shear and an updraft producing a tornado.",
+    "brief": "How a spinning storm becomes a tornado."
+  },
+  "sources": [
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-tornadoes",
+      "publisher": "NOAA NESDIS",
+      "title": "What Causes Tornadoes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "tornado forms from a large thunderstorm",
+        "warm humid air rises, cool air falls with rain or hail",
+        "wind shear definition",
+        "spin starts horizontal, turns vertical"
+      ]
+    },
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/types/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Tornado Types",
+      "accessed": "2026-12-27",
+      "supports": [
+        "supercell tornadoes most common and often most dangerous",
+        "rotating updraft key to supercell and tornado",
+        "shear at two levels; rising air tilts rotation vertical",
+        "fed by warm, moist air",
+        "as few as 20% of supercells produce tornadoes",
+        "landspouts and waterspouts without rotating updraft"
+      ]
+    },
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/faq/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Tornado FAQ",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 1,200 a year in the U.S.",
+        "mostly spring and summer, late afternoon and early evening",
+        "318 mph, 3 May 1999, Bridge Creek/Moore",
+        "average about five minutes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "how-do-hurricanes-form",
+      "what-causes-wind",
+      "why-do-we-see-lightning-before-thunder"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Yearly count",
+      "resolution": "NESDIS says about 1,000 U.S. tornadoes a year; NSSL's FAQ says about 1,200 and that the number varies widely. The guide uses NSSL's figure and cites only NSSL for it."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

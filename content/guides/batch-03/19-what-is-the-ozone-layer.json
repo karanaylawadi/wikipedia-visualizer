@@ -1,0 +1,161 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-ozone-layer",
+  "topic": "Ozone layer",
+  "wikipediaTitle": "Ozone layer",
+  "category": "Earth",
+  "cluster": "L. World records (new)",
+  "title": "What is the ozone layer?",
+  "seoTitle": "What Is the Ozone Layer? And What Happened to the Hole?",
+  "metaDescription": "The ozone layer, 15–40 km up, blocks most of the Sun's UVB. CFCs thinned it, the 1987 Montreal Protocol curbed them, and recovery is expected by 2070.",
+  "primaryQuery": "what is the ozone layer",
+  "relatedQueries": [
+    "what is the ozone hole",
+    "is the ozone hole healing",
+    "what destroys ozone",
+    "what is the montreal protocol"
+  ],
+  "answer": "The ozone layer is a region of the stratosphere, about 15 to 40 kilometres up, rich in ozone, a molecule of three oxygen atoms. It protects Earth from most of the Sun's UVB radiation. Chlorine and bromine from human-made chemicals thinned it, creating the Antarctic ozone hole.",
+  "body": [
+    "Chemicals such as CFCs, once used in refrigerants, spray cans and fire extinguishers, drift up into the stratosphere. There, intense ultraviolet light breaks them apart and releases chlorine and bromine.",
+    "Those atoms destroy ozone fast. One chlorine atom can destroy over 100,000 ozone molecules before it is removed, and bromine is many times more destructive still.",
+    "The Montreal Protocol, begun in 1987, controlled the production and use of these chemicals. If progress continues, the Antarctic ozone hole could return to 1980 levels by 2070."
+  ],
+  "bodySources": [
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A thousandth of a percent",
+      "text": "Ozone makes up only about 0.001 percent of the atmosphere.",
+      "source": 1
+    },
+    {
+      "headline": "Thinnest in September",
+      "text": "The ozone layer over Antarctica is thinnest each year in September and early October.",
+      "source": 1
+    },
+    {
+      "headline": "Biggest hole, 2006",
+      "text": "The largest ozone hole on record covered about 29.5 million square kilometres, on 25 September 2006.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the ozone hole healing?",
+      "a": "If progress continues, the Antarctic ozone hole could be back to 1980 levels by 2070.",
+      "source": 1
+    },
+    {
+      "q": "What does the ozone layer do?",
+      "a": "It protects Earth against most of the UVB radiation coming from the Sun.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The ozone hole is a literal hole in the sky.\" It is a large area of the stratosphere with extremely low amounts of ozone.",
+  "visual": {
+    "controls": [
+      "Discovered",
+      "Montreal Protocol",
+      "Recovery"
+    ],
+    "notes": [
+      "The Antarctic ozone hole was discovered in the 1980s.",
+      "The 1987 Montreal Protocol controlled ozone-depleting chemicals.",
+      "If progress continues, the hole could be back to 1980 levels by 2070."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1980s",
+          "title": "Hole discovered",
+          "detail": "Over Antarctica",
+          "accent": "terracotta"
+        },
+        {
+          "date": "1987",
+          "title": "Montreal Protocol",
+          "detail": "CFCs controlled",
+          "accent": "cobalt"
+        },
+        {
+          "date": "2070",
+          "title": "Recovery expected",
+          "detail": "Back to 1980 levels",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Timeline of the ozone hole: discovered in the 1980s, the 1987 Montreal Protocol, and expected recovery by 2070.",
+    "brief": "Three moments in the ozone layer's story."
+  },
+  "sources": [
+    {
+      "url": "https://www.epa.gov/ozone-layer-protection/basic-ozone-layer-science",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "Basic Ozone Layer Science",
+      "accessed": "2026-12-27",
+      "supports": [
+        "ozone: three oxygen atoms",
+        "15-40 km (10-25 miles) up, stratosphere",
+        "protects against most UVB",
+        "one chlorine atom destroys >100,000 ozone molecules",
+        "bromine many times more effective",
+        "ODS degrade under intense UV in stratosphere",
+        "ozone hole: area of extremely low ozone"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/explore/nasa-knows-the-ozone-hole/",
+      "publisher": "NASA Science",
+      "title": "NASA Knows: The Ozone Hole",
+      "accessed": "2026-12-27",
+      "supports": [
+        "thin patch over Antarctica from CFC chlorine and bromine",
+        "CFCs in refrigerants, spray cans, fire extinguishers",
+        "discovered in the 1980s",
+        "lowest in September and early October",
+        "Montreal Protocol begun 1987",
+        "restored to 1980 levels by 2070",
+        "largest hole 2006, 29.5 million km² on 25 Sept",
+        "ozone ~0.001% of atmosphere"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "what-color-is-the-sun",
+      "what-is-permafrost",
+      "what-causes-the-northern-lights"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Fact headline",
+      "resolution": "NASA gives September and early October as the low point; the headline names the month rather than a season."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

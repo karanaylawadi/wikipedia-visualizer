@@ -1,0 +1,143 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-microwave-ovens-heat-food",
+  "topic": "Microwave oven",
+  "wikipediaTitle": "Microwave oven",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How does a microwave oven heat food?",
+  "seoTitle": "How Does a Microwave Oven Heat Food? Water Molecules, Explained",
+  "metaDescription": "A magnetron fills the oven with microwaves that make water molecules in food vibrate and heat up. They don't cook from the inside out or make food radioactive.",
+  "primaryQuery": "how does a microwave heat food",
+  "relatedQueries": [
+    "do microwaves cook from the inside out",
+    "does microwaving make food radioactive",
+    "why can't you put metal in a microwave",
+    "what is a magnetron"
+  ],
+  "answer": "A microwave oven fills its box with microwaves, a form of electromagnetic radiation similar to radio waves. The microwaves make water molecules in food vibrate, and that vibration produces the heat that cooks it.",
+  "body": [
+    "The microwaves come from an electron tube called a magnetron. They bounce around the metal interior and are absorbed by the food.",
+    "They do not cook food from the inside out. In thick foods, microwaves mainly heat the outer layers, and the inside cooks as heat travels inward by conduction.",
+    "Metal reflects microwaves. Metal pans or foil can bounce them away from the food, so it cooks unevenly."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "About 12 centimetres",
+      "text": "The microwaves in a microwave oven are about 12 centimetres long.",
+      "source": 1
+    },
+    {
+      "headline": "Two locks on the door",
+      "text": "U.S. rules require two independent interlocks that stop microwave production when the door opens.",
+      "source": 0
+    },
+    {
+      "headline": "Water and fat",
+      "text": "NASA notes that oven microwaves make water and fat molecules in food rotate, and the resulting heat cooks it.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does microwaving make food radioactive?",
+      "a": "No. The FDA says microwave energy does not make food radioactive or contaminated.",
+      "source": 0
+    },
+    {
+      "q": "Do microwaves cook food from the inside out?",
+      "a": "No. The outer layers are heated mainly by microwaves, and the inside cooks by heat conduction from those layers.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Microwaves cook food from the inside out.\" They heat the outer layers, and heat moves inward from there.",
+  "visual": {
+    "controls": [
+      "Magnetron",
+      "Water molecules",
+      "Heat"
+    ],
+    "notes": [
+      "A magnetron produces microwaves inside the oven.",
+      "Microwaves make water molecules in the food vibrate.",
+      "That vibration produces heat; thick food cooks inward by conduction."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Magnetron",
+          "sublabel": "Makes microwaves",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Water",
+          "sublabel": "Molecules vibrate",
+          "accent": "sage"
+        },
+        {
+          "label": "Heat",
+          "sublabel": "Cooks the food",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a microwave oven heating food.",
+    "brief": "From magnetron to hot food."
+  },
+  "sources": [
+    {
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+      "publisher": "U.S. Food and Drug Administration",
+      "title": "Microwave Ovens",
+      "accessed": "2026-12-27",
+      "supports": [
+        "electromagnetic radiation similar to radio waves",
+        "produced by a magnetron",
+        "water molecules vibrate, producing heat",
+        "reflected by metal; uneven cooking",
+        "does not make food radioactive",
+        "not inside out; outer layers then conduction",
+        "two independent interlock systems"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/ems/06_microwaves/",
+      "publisher": "NASA Science",
+      "title": "Microwaves",
+      "accessed": "2026-12-27",
+      "supports": [
+        "oven microwave about 12 cm long",
+        "water and fat molecules rotate; heat cooks food"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-led-lights-work",
+      "what-is-a-light-year",
+      "how-does-gps-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
