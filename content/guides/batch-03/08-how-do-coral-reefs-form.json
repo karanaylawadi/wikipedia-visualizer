@@ -1,0 +1,150 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-coral-reefs-form",
+  "topic": "Coral reef",
+  "wikipediaTitle": "Coral reef",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How do coral reefs form?",
+  "seoTitle": "How Do Coral Reefs Form? Fringing Reefs, Barrier Reefs, Atolls",
+  "metaDescription": "Reefs grow as tiny stony coral polyps build limestone skeletons layer on layer. A fringing reef can take 10,000 years; an atoll up to 30 million.",
+  "primaryQuery": "how do coral reefs form",
+  "relatedQueries": [
+    "what are coral reefs made of",
+    "what is an atoll",
+    "how fast do corals grow",
+    "types of coral reefs"
+  ],
+  "answer": "Coral reefs are built by hard, or stony, corals. Coral larvae settle on rock, grow into tiny polyps, and each polyp builds a skeleton of calcium carbonate. Over thousands of years, layer upon layer of skeletons forms a reef.",
+  "body": [
+    "A reef starts when free-swimming coral larvae attach to submerged rock or another hard surface near a coast. Most stony coral polyps are only 1 to 3 millimetres across, but a colony can hold millions of them and weigh several tons.",
+    "Fringing reefs, the most common type, grow straight out from the shore. Barrier reefs lie farther out, separated from land by a lagoon. An atoll forms when a fringing reef surrounds a volcanic island that slowly sinks while the coral keeps growing.",
+    "Reefs grow slowly. Massive corals add roughly 0.3 to 2 centimetres a year, while branching corals can add up to 10 centimetres."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "30 million years",
+      "text": "An atoll can take as long as 30 million years to form.",
+      "source": 0
+    },
+    {
+      "headline": "Built by the smallest",
+      "text": "Most stony coral polyps are only 1 to 3 millimetres across, yet their skeletons build massive reefs.",
+      "source": 1
+    },
+    {
+      "headline": "Soft corals don't build",
+      "text": "Soft corals do not build reefs, though they are often found living on them.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a coral reef made of?",
+      "a": "Layers of calcium carbonate, the skeletons that stony coral polyps secrete.",
+      "source": 1
+    },
+    {
+      "q": "How long does a coral reef take to form?",
+      "a": "A fringing reef can take up to 10,000 years. Barrier reefs and atolls take from 100,000 to 30 million years.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Coral is a rock or a plant.\" Reefs are built by animals: tiny polyps that make limestone skeletons.",
+  "visual": {
+    "controls": [
+      "Fringing reef",
+      "Barrier reef",
+      "Atoll"
+    ],
+    "notes": [
+      "A fringing reef grows straight out from the shore.",
+      "A barrier reef is separated from land by a lagoon.",
+      "An atoll is a ring of reef around a lagoon where a volcanic island has sunk."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Fringing",
+          "sublabel": "Hugs the shore",
+          "accent": "sage"
+        },
+        {
+          "label": "Barrier",
+          "sublabel": "Lagoon behind",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Atoll",
+          "sublabel": "Island sunk",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of the three main reef types, from fringing reef to atoll.",
+    "brief": "Fringing reef, barrier reef and atoll."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How Do Coral Reefs Form?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "created by hard, or stony, coral; soft corals don't form reefs",
+        "larvae attach to submerged rocks",
+        "fringing most common, from shore; barrier separated by lagoon",
+        "atoll from fringing reef around sinking volcanic island; circular with lagoon",
+        "fringing up to 10,000 years; atoll up to 30 million; barrier/atoll 100,000-30 million",
+        "0.3-2 cm/yr massive, up to 10 cm/yr branching"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/coralmadeof.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a coral reef made of?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "layers of calcium carbonate secreted by stony corals",
+        "polyps 1-3 mm",
+        "colony millions of polyps, several tons"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-coral-bleaching",
+      "what-is-bioluminescence",
+      "why-is-the-ocean-salty"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "'Built by animals' follows NOAA's description of coral polyps; 'rock or plant' is stated only as the misconception."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

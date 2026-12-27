@@ -235,6 +235,26 @@ import raw36 from "../../content/guides/batch-02/17-why-is-the-equator-hotter-th
 import raw37 from "../../content/guides/batch-02/18-what-is-the-international-date-line.json" with { type: "json" };
 import raw38 from "../../content/guides/batch-02/19-how-many-oceans-are-there.json" with { type: "json" };
 import raw39 from "../../content/guides/batch-02/20-what-is-a-black-hole.json" with { type: "json" };
+import raw40 from "../../content/guides/batch-03/01-how-does-gps-work.json" with { type: "json" };
+import raw41 from "../../content/guides/batch-03/02-how-do-solar-panels-work.json" with { type: "json" };
+import raw42 from "../../content/guides/batch-03/03-how-do-wind-turbines-work.json" with { type: "json" };
+import raw43 from "../../content/guides/batch-03/04-how-do-led-lights-work.json" with { type: "json" };
+import raw44 from "../../content/guides/batch-03/05-how-do-microwave-ovens-heat-food.json" with { type: "json" };
+import raw45 from "../../content/guides/batch-03/06-how-do-satellites-stay-in-orbit.json" with { type: "json" };
+import raw46 from "../../content/guides/batch-03/07-what-is-bioluminescence.json" with { type: "json" };
+import raw47 from "../../content/guides/batch-03/08-how-do-coral-reefs-form.json" with { type: "json" };
+import raw48 from "../../content/guides/batch-03/09-what-causes-coral-bleaching.json" with { type: "json" };
+import raw49 from "../../content/guides/batch-03/10-what-is-the-oldest-tree-in-the-world.json" with { type: "json" };
+import raw50 from "../../content/guides/batch-03/11-why-do-birds-migrate.json" with { type: "json" };
+import raw51 from "../../content/guides/batch-03/12-how-do-geysers-work.json" with { type: "json" };
+import raw52 from "../../content/guides/batch-03/13-how-are-caves-formed.json" with { type: "json" };
+import raw53 from "../../content/guides/batch-03/14-how-do-glaciers-form.json" with { type: "json" };
+import raw54 from "../../content/guides/batch-03/15-what-is-permafrost.json" with { type: "json" };
+import raw55 from "../../content/guides/batch-03/16-what-is-the-largest-desert-in-the-world.json" with { type: "json" };
+import raw56 from "../../content/guides/batch-03/17-how-do-tornadoes-form.json" with { type: "json" };
+import raw57 from "../../content/guides/batch-03/18-what-is-el-nino.json" with { type: "json" };
+import raw58 from "../../content/guides/batch-03/19-what-is-the-ozone-layer.json" with { type: "json" };
+import raw59 from "../../content/guides/batch-03/20-what-is-dna.json" with { type: "json" };
 
 interface RawBatchGuide {
   slug: string;
@@ -307,6 +327,26 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw37 as unknown as RawBatchGuide,
   raw38 as unknown as RawBatchGuide,
   raw39 as unknown as RawBatchGuide,
+  raw40 as unknown as RawBatchGuide,
+  raw41 as unknown as RawBatchGuide,
+  raw42 as unknown as RawBatchGuide,
+  raw43 as unknown as RawBatchGuide,
+  raw44 as unknown as RawBatchGuide,
+  raw45 as unknown as RawBatchGuide,
+  raw46 as unknown as RawBatchGuide,
+  raw47 as unknown as RawBatchGuide,
+  raw48 as unknown as RawBatchGuide,
+  raw49 as unknown as RawBatchGuide,
+  raw50 as unknown as RawBatchGuide,
+  raw51 as unknown as RawBatchGuide,
+  raw52 as unknown as RawBatchGuide,
+  raw53 as unknown as RawBatchGuide,
+  raw54 as unknown as RawBatchGuide,
+  raw55 as unknown as RawBatchGuide,
+  raw56 as unknown as RawBatchGuide,
+  raw57 as unknown as RawBatchGuide,
+  raw58 as unknown as RawBatchGuide,
+  raw59 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -350,6 +390,26 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-the-international-date-line",
   "how-many-oceans-are-there",
   "what-is-a-black-hole",
+  "how-does-gps-work",
+  "how-do-solar-panels-work",
+  "how-do-wind-turbines-work",
+  "how-do-led-lights-work",
+  "how-do-microwave-ovens-heat-food",
+  "how-do-satellites-stay-in-orbit",
+  "what-is-bioluminescence",
+  "how-do-coral-reefs-form",
+  "what-causes-coral-bleaching",
+  "what-is-the-oldest-tree-in-the-world",
+  "why-do-birds-migrate",
+  "how-do-geysers-work",
+  "how-are-caves-formed",
+  "how-do-glaciers-form",
+  "what-is-permafrost",
+  "what-is-the-largest-desert-in-the-world",
+  "how-do-tornadoes-form",
+  "what-is-el-nino",
+  "what-is-the-ozone-layer",
+  "what-is-dna",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {

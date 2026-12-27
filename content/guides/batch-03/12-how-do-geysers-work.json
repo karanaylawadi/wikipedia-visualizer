@@ -1,0 +1,160 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-geysers-work",
+  "topic": "Geyser",
+  "wikipediaTitle": "Geyser",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How do geysers work?",
+  "seoTitle": "How Do Geysers Work? Old Faithful and Superheated Water",
+  "metaDescription": "A geyser is a hot spring with narrow plumbing. Pressure keeps deep water from boiling until some is pushed out and the rest flashes into steam.",
+  "primaryQuery": "how do geysers work",
+  "relatedQueries": [
+    "how does old faithful work",
+    "how often does old faithful erupt",
+    "how many geysers are in yellowstone",
+    "what is the biggest geyser"
+  ],
+  "answer": "A geyser is a hot spring with constrictions in its underground plumbing, usually near the surface. The weight of overlying water and rock keeps deep water from boiling even when it is hotter than the surface boiling point. When steam bubbles push water out, the pressure drops and much of the water flashes into steam, blasting out of the vent.",
+  "body": [
+    "Superheated water rises through cracks underground. Steam bubbles that are too big to slip through a narrow constriction get trapped, and the temperature and pressure in the system climb.",
+    "Once water is pushed out of the top, the pressure drops suddenly and the water flashes into steam. The eruption stops when the reservoir runs dry or the system cools.",
+    "Yellowstone has more geysers than anywhere else on Earth: more than 500 among more than 10,000 hydrothermal features. Its Steamboat Geyser is the world's largest, reaching 300 to 400 feet in rare eruptions."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "About every 90 minutes",
+      "text": "Old Faithful erupts on average about every 90 minutes, varying from 50 to 127 minutes.",
+      "source": 2
+    },
+    {
+      "headline": "Up to 8,400 gallons",
+      "text": "Each Old Faithful eruption throws out 3,700 to 8,400 gallons of boiling water.",
+      "source": 2
+    },
+    {
+      "headline": "Named in 1870",
+      "text": "Members of the 1870 Washburn expedition named Old Faithful for its consistent performance.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "How high does Old Faithful erupt?",
+      "a": "Between 106 and 184 feet, with an average near 130 feet.",
+      "source": 1
+    },
+    {
+      "q": "What is the difference between a geyser and a hot spring?",
+      "a": "Geysers are hot springs with constrictions in their plumbing, usually near the surface.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Old Faithful erupts exactly every hour.\" Its interval averages about 90 minutes and varies from 50 to 127.",
+  "visual": {
+    "controls": [
+      "Heating",
+      "Pressure",
+      "Eruption"
+    ],
+    "notes": [
+      "Superheated water rises; pressure from overlying rock and water stops it boiling.",
+      "Steam bubbles trapped at a constriction raise temperature and pressure.",
+      "Water is pushed out, pressure drops, and the rest flashes into steam."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Heating",
+          "sublabel": "Water superheats",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Pressure",
+          "sublabel": "Bubbles trapped",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Eruption",
+          "sublabel": "Flash to steam",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a geyser builds up and erupts.",
+    "brief": "Inside a geyser's plumbing before and during an eruption."
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/features/yell/ofvec/exhibits/treasures/thermals/geysers/geyser2.htm",
+      "publisher": "National Park Service (Yellowstone)",
+      "title": "Geysers: How they work",
+      "accessed": "2026-12-27",
+      "supports": [
+        "superheated water rises",
+        "pressure prevents most water boiling",
+        "constrictions near the surface",
+        "trapped steam bubbles; temperature and pressure increase",
+        "pressure drop; water flashes into steam",
+        "eruption stops when reservoir depleted or cools"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+      "publisher": "National Park Service (Yellowstone)",
+      "title": "Hydrothermal Features",
+      "accessed": "2026-12-27",
+      "supports": [
+        ">10,000 hydrothermal features, >500 geysers",
+        "more geysers than anywhere else on Earth",
+        "geysers are hot springs with constrictions",
+        "deep water can exceed 199 °F (93 °C) surface boiling point",
+        "Old Faithful 106-184 ft, average ~130 ft",
+        "Steamboat largest in the world, 300-400 ft"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "publisher": "National Park Service",
+      "title": "Old Faithful Geyser",
+      "accessed": "2026-12-27",
+      "supports": [
+        "average interval ~90 minutes, 50-127",
+        "1.5-5 minutes",
+        "3,700-8,400 gallons",
+        "named by 1870 Washburn expedition"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-earthquakes",
+      "how-are-caves-formed",
+      "what-causes-a-tsunami"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

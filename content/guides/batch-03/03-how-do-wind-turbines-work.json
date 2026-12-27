@@ -1,0 +1,146 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-wind-turbines-work",
+  "topic": "Wind turbine",
+  "wikipediaTitle": "Wind turbine",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do wind turbines work?",
+  "seoTitle": "How Do Wind Turbines Work? Lift, Rotor and Generator",
+  "metaDescription": "Wind flowing over a turbine's blades creates lift, like an aircraft wing. The blades spin a rotor and shaft that turn a generator, which makes electricity.",
+  "primaryQuery": "how do wind turbines work",
+  "relatedQueries": [
+    "how do wind turbines generate electricity",
+    "why do wind turbines have three blades",
+    "how much electricity comes from wind",
+    "what is inside a wind turbine"
+  ],
+  "answer": "A wind turbine works like a fan in reverse. Wind flowing over the blades creates lift, much like an aircraft wing, and the lift spins the rotor. The rotor turns a shaft connected to a generator, which makes electricity.",
+  "body": [
+    "Air moving across a blade lowers the pressure on one side. The pressure difference creates both lift and drag, and because the lift is stronger, the rotor spins.",
+    "In many turbines a gearbox speeds up the rotation so a smaller generator can be used. Direct-drive turbines skip the gearbox and connect the rotor straight to the generator.",
+    "Most large turbines have a horizontal axis and three blades, and they pivot at the top of the tower to face into the wind. Land-based turbines range from 100 kilowatts to several megawatts."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Taller than Lady Liberty",
+      "text": "Offshore wind turbines tend to be massive, taller than the Statue of Liberty.",
+      "source": 0
+    },
+    {
+      "headline": "A tenth of U.S. power",
+      "text": "In 2025 wind turbines supplied about 10.5 percent of total U.S. utility-scale electricity generation.",
+      "source": 1
+    },
+    {
+      "headline": "Wind is solar power",
+      "text": "Wind is a form of solar energy, caused by the Sun heating the atmosphere unevenly, Earth's rough surface and its rotation.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does a wind turbine generate electricity?",
+      "a": "Lift from the wind turns the blades, which are connected to a drive shaft that turns an electric generator.",
+      "source": 1
+    },
+    {
+      "q": "Do all wind turbines face into the wind?",
+      "a": "No. Vertical-axis designs, such as the eggbeater-style Darrieus turbine, work whichever way the wind blows.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The wind pushes the blades round like a paddle.\" The main force is lift, the same effect that holds up an aircraft wing.",
+  "visual": {
+    "controls": [
+      "Blades",
+      "Gearbox",
+      "Generator"
+    ],
+    "notes": [
+      "Wind flowing over the blades creates lift, which spins the rotor.",
+      "A shaft and, in many turbines, a gearbox speed up the rotation.",
+      "The spinning shaft turns a generator, which makes electricity."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Blades",
+          "sublabel": "Lift spins rotor",
+          "accent": "sage"
+        },
+        {
+          "label": "Gearbox",
+          "sublabel": "Speeds it up",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Generator",
+          "sublabel": "Makes power",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a wind turbine: blades, gearbox and generator.",
+    "brief": "Inside a wind turbine, from blade to generator."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work",
+      "publisher": "U.S. Department of Energy",
+      "title": "How Do Wind Turbines Work?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "opposite of a fan",
+        "pressure difference creates lift and drag; lift stronger, rotor spins",
+        "gearbox speeds up rotation, allows smaller generator; direct-drive",
+        "horizontal-axis, usually three blades, upwind, pivot at top",
+        "vertical-axis Darrieus, omnidirectional",
+        "land-based 100 kW to several MW",
+        "offshore taller than the Statue of Liberty",
+        "wind is a form of solar energy"
+      ]
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/wind/electricity-generation-from-wind.php",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Electricity generation from wind",
+      "accessed": "2026-12-27",
+      "supports": [
+        "lift similar to airplane wings turns the blades",
+        "blades connected to a drive shaft that turns a generator",
+        "about 10.5% of U.S. utility-scale generation in 2025"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-solar-panels-work",
+      "what-causes-wind",
+      "what-is-the-jet-stream"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

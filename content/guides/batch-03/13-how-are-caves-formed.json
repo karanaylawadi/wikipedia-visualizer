@@ -1,0 +1,146 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-are-caves-formed",
+  "topic": "Solution cave",
+  "wikipediaTitle": "Solutional cave",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How are caves formed?",
+  "seoTitle": "How Are Caves Formed? Rainwater, Acid and Limestone",
+  "metaDescription": "Most caves form when rainwater picks up carbon dioxide, turns into weak carbonic acid and slowly dissolves limestone. Passages grow 1 mm a year at most.",
+  "primaryQuery": "how are caves formed",
+  "relatedQueries": [
+    "how do limestone caves form",
+    "what is karst",
+    "what is the longest cave in the world",
+    "how long does it take a cave to form"
+  ],
+  "answer": "Most caves are solution caves, dissolved out of rock such as limestone. Rain and snowmelt pick up carbon dioxide from the air and soil, forming weak carbonic acid. That water seeps into cracks and slowly dissolves the rock into rooms and passages.",
+  "body": [
+    "Carbonic acid forms when carbon dioxide dissolves in water. As acidic water flows along joints, faults and rock layers, it widens them by dissolving the rock and by eroding it.",
+    "The process is slow. Cave passages with active streams grow at most about 1 millimetre a year, and many caves are hundreds of thousands to millions of years old.",
+    "Caves, sinking streams and sinkholes together make a landscape called karst. Some of the dissolved minerals are later deposited again inside caves as formations."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "More than 400 miles",
+      "text": "Mammoth Cave in Kentucky is the longest known cave on Earth, at more than 400 miles.",
+      "source": 0
+    },
+    {
+      "headline": "Acid from below",
+      "text": "Some caves, such as Lechuguilla in Carlsbad Caverns, were dissolved by water carrying sulfuric acid rising from below.",
+      "source": 0
+    },
+    {
+      "headline": "A metre in a thousand years",
+      "text": "At the fastest rate, a cave passage would be about a metre wide after 1,000 years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What rocks do caves form in?",
+      "a": "Mostly limestone, but also marble, dolomite, gypsum and halite.",
+      "source": 0
+    },
+    {
+      "q": "What is karst?",
+      "a": "A landscape of caves, sinking streams and sinkholes, formed where limestone or other soluble rock is dissolved.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Caves are carved mainly by fast rivers.\" Most are dissolved by slightly acidic water, very slowly.",
+  "visual": {
+    "controls": [
+      "Rain",
+      "Carbonic acid",
+      "Cave"
+    ],
+    "notes": [
+      "Rain and snowmelt pick up carbon dioxide from air and soil.",
+      "The water becomes weak carbonic acid and seeps into cracks.",
+      "Over thousands of years it dissolves rooms and passages."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Rain",
+          "sublabel": "Picks up CO2",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Weak acid",
+          "sublabel": "Seeps into cracks",
+          "accent": "sage"
+        },
+        {
+          "label": "Cave",
+          "sublabel": "Rock dissolved",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of rainwater becoming acidic and dissolving a cave in limestone.",
+    "brief": "From raindrop to cave passage."
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/subjects/caves/solution-caves.htm",
+      "publisher": "National Park Service",
+      "title": "Solution Caves",
+      "accessed": "2026-12-27",
+      "supports": [
+        "dissolving rock along joints, faults, layers; corrosion and erosion",
+        "carbonic acid from CO2 dissolved in water",
+        "limestone, marble, dolomite, gypsum, halite",
+        "max ~1 mm per year; ~1 m after 1,000 years",
+        "hundreds of thousands to millions of years old",
+        "karst: caves, sinking streams, sinkholes",
+        "Mammoth Cave >400 miles, longest",
+        "hypogene caves, sulfuric acid; Lechuguilla"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/subjects/caves/making-a-cave.htm",
+      "publisher": "National Park Service",
+      "title": "Making a Cave",
+      "accessed": "2026-12-27",
+      "supports": [
+        "precipitation mixes with CO2 from air and soil, forming carbonic acid",
+        "seeps into cracks, dissolves rock into rooms and passageways",
+        "dissolved minerals redeposited as speleothems"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-geysers-work",
+      "why-is-the-ocean-salty",
+      "how-do-glaciers-form"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-dna",
+  "topic": "DNA",
+  "wikipediaTitle": "DNA",
+  "category": "Everyday science",
+  "cluster": "I. Living world",
+  "title": "What is DNA?",
+  "seoTitle": "What Is DNA? The Double Helix in Plain English",
+  "metaDescription": "DNA is the molecule that carries each species' biological instructions. It is a double helix of four bases, and the human genome has about 3 billion.",
+  "primaryQuery": "what is dna",
+  "relatedQueries": [
+    "what is dna made of",
+    "what does dna stand for",
+    "who discovered the double helix",
+    "how many chromosomes do humans have"
+  ],
+  "answer": "DNA, short for deoxyribonucleic acid, is the molecule that holds the biological instructions that make each species unique. It is built from four chemical bases, A, T, C and G, arranged along two strands twisted into a double helix.",
+  "body": [
+    "Each unit of DNA, a nucleotide, has a phosphate group, a sugar and one of four bases: adenine, thymine, guanine or cytosine. A always pairs with T, and C with G, like rungs on a twisted ladder.",
+    "When a cell divides, the double helix splits into two strands. Each one serves as a template for building a new matching strand.",
+    "The human genome has about 3 billion bases and about 20,000 genes, packed into 23 pairs of chromosomes. Genes make up only about 1 percent of the DNA sequence."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Six feet in every cell",
+      "text": "If the DNA in one human cell were unwound and laid end to end, it would stretch about 6 feet.",
+      "source": 1
+    },
+    {
+      "headline": "Four scientists, 1953",
+      "text": "James Watson, Francis Crick, Maurice Wilkins and Rosalind Franklin worked out the double helix in 1953.",
+      "source": 0
+    },
+    {
+      "headline": "Mum's mitochondria",
+      "text": "The small amount of DNA in mitochondria is inherited only from the female parent.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does DNA stand for?",
+      "a": "Deoxyribonucleic acid.",
+      "source": 0
+    },
+    {
+      "q": "How many chromosomes do humans have?",
+      "a": "46, in 23 pairs.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Most of our DNA is genes.\" Genes make up only about 1 percent of the human DNA sequence.",
+  "visual": {
+    "controls": [
+      "Bases",
+      "Chromosomes",
+      "Genes"
+    ],
+    "notes": [
+      "The human genome has about 3 billion bases.",
+      "It is packed into 46 chromosomes, in 23 pairs.",
+      "It holds about 20,000 genes, about 1% of the sequence."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Four bases",
+          "causeDetail": "A, T, C and G",
+          "bridge": "A–T, C–G pairs",
+          "effect": "3 billion bases",
+          "effectDetail": "In the human genome",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Long DNA strands",
+          "causeDetail": "6 feet per cell",
+          "bridge": "Wound on histones",
+          "effect": "46 chromosomes",
+          "effectDetail": "23 pairs",
+          "tone": "sage"
+        },
+        {
+          "cause": "DNA sequence",
+          "causeDetail": "Instructions",
+          "bridge": "Genes code proteins",
+          "effect": "About 20,000 genes",
+          "effectDetail": "About 1% of DNA",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of DNA bases, chromosomes and genes in the human genome.",
+    "brief": "The human genome by the numbers."
+  },
+  "sources": [
+    {
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet",
+      "publisher": "National Human Genome Research Institute",
+      "title": "Deoxyribonucleic Acid (DNA) Fact Sheet",
+      "accessed": "2026-12-27",
+      "supports": [
+        "molecule with biological instructions that make each species unique",
+        "nucleotide: phosphate, sugar, one of four bases A, T, G, C",
+        "A pairs with T, C with G; twisted ladder",
+        "1953 Watson, Crick, Wilkins, Franklin",
+        "about 3 billion bases, about 20,000 genes, 23 pairs of chromosomes",
+        "helix splits, each strand a template",
+        "genes about 1% of sequence",
+        "mitochondrial DNA from female parent only"
+      ]
+    },
+    {
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet",
+      "publisher": "National Human Genome Research Institute",
+      "title": "Chromosomes Fact Sheet",
+      "accessed": "2026-12-27",
+      "supports": [
+        "DNA wrapped around histones",
+        "DNA in one cell would stretch 6 feet",
+        "23 pairs, 46 chromosomes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-leaves-change-color-in-fall",
+      "what-is-bioluminescence",
+      "why-do-birds-migrate"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Genes 'code proteins'",
+      "resolution": "NHGRI: a gene is a DNA sequence that codes for a protein."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

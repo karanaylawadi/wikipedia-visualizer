@@ -1,0 +1,173 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-led-lights-work",
+  "topic": "Light-emitting diode",
+  "wikipediaTitle": "Light-emitting diode",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do LED lights work?",
+  "seoTitle": "How Do LED Lights Work? Why They Beat Old Bulbs",
+  "metaDescription": "An LED makes light when electrons meet 'holes' in a semiconductor and release energy as photons. It wastes far less energy as heat than an incandescent bulb.",
+  "primaryQuery": "how do led lights work",
+  "relatedQueries": [
+    "why are leds more efficient",
+    "how do leds make white light",
+    "do led bulbs burn out",
+    "led vs incandescent"
+  ],
+  "answer": "An LED, or light-emitting diode, is made of two semiconductor layers. When current flows, electrons meet gaps called electron holes, and each meeting releases a little energy as a photon of light. Because LEDs do not rely on a glowing hot filament, they waste far less energy as heat.",
+  "body": [
+    "An incandescent bulb passes current through a filament that heats up and glows. It releases about 90 percent of its energy as heat.",
+    "An LED works differently. At the junction of its two semiconductor layers, electrons and electron holes meet, and the energy released comes out as visible light.",
+    "A single LED gives nearly one colour. White LED light is made by mixing red, green and blue LEDs, or by coating a coloured LED with a phosphor that turns its light white."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Dimming, not dying",
+      "text": "LEDs typically don't burn out. Their light slowly dims instead, and their rated life is when output has dropped by 30 percent.",
+      "source": 1
+    },
+    {
+      "headline": "Heat sinks matter",
+      "text": "ENERGY STAR calls heat management generally the single most important factor in how well an LED performs over its lifetime.",
+      "source": 1
+    },
+    {
+      "headline": "70 percent less power",
+      "text": "LED holiday light strands consume about 70 percent less energy than conventional incandescent strands.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are LEDs more efficient than incandescent bulbs?",
+      "a": "Incandescent bulbs release about 90 percent of their energy as heat. LED lighting can make light up to 90 percent more efficiently.",
+      "source": 1
+    },
+    {
+      "q": "How do LEDs make white light?",
+      "a": "By mixing red, green and blue LEDs, or by using a phosphor to convert a coloured LED's light to white.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"LEDs burn out like old bulbs.\" They usually fade gradually instead of failing suddenly.",
+  "visual": {
+    "controls": [
+      "Incandescent",
+      "LED"
+    ],
+    "notes": [
+      "An incandescent bulb heats a filament until it glows, releasing about 90% of its energy as heat.",
+      "An LED releases light where electrons meet holes in a semiconductor, with far less heat."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Incandescent",
+          "leftValue": "Hot filament",
+          "leftPoints": [
+            "Filament heats and glows",
+            "About 90% lost as heat",
+            "Light in all directions"
+          ],
+          "rightTitle": "LED",
+          "rightValue": "Semiconductor",
+          "rightPoints": [
+            "Electrons meet holes",
+            "Much less heat",
+            "Light in one direction"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Incandescent",
+          "leftValue": "Hot filament",
+          "leftPoints": [
+            "Filament heats and glows",
+            "About 90% lost as heat",
+            "Light in all directions"
+          ],
+          "rightTitle": "LED",
+          "rightValue": "Semiconductor",
+          "rightPoints": [
+            "Electrons meet holes",
+            "Much less heat",
+            "Light in one direction"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of an incandescent bulb and an LED.",
+    "brief": "Old bulb versus LED, side by side."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/cmei/ssl/led-basics",
+      "publisher": "U.S. Department of Energy",
+      "title": "LED Basics",
+      "accessed": "2026-12-27",
+      "supports": [
+        "LEDs emit nearly monochromatic light",
+        "white light by phosphor conversion, RGB colour mixing or hybrid",
+        "highest luminous efficacy of any light source"
+      ]
+    },
+    {
+      "url": "https://www.energystar.gov/products/learn-about-led-lighting",
+      "publisher": "ENERGY STAR",
+      "title": "Learn About LED Lighting",
+      "accessed": "2026-12-27",
+      "supports": [
+        "LED = light emitting diode",
+        "up to 90% more efficiently than incandescent",
+        "incandescent releases 90% of energy as heat",
+        "heat sinks; thermal management most important factor",
+        "LEDs don't typically burn out; lumen depreciation; life at 30% drop",
+        "LEDs are directional; incandescent emits in all directions",
+        "white from combining colours or phosphor"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/articles/how-do-holiday-lights-work",
+      "publisher": "U.S. Department of Energy",
+      "title": "How Do Holiday Lights Work?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "p-n junction of two semiconductors",
+        "electrons and electron holes; energy released as photons",
+        "incandescent filament heats and glows",
+        "LED strands use 70% less energy"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-solar-panels-work",
+      "how-do-microwave-ovens-heat-food",
+      "what-color-is-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

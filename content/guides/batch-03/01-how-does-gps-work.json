@@ -1,0 +1,163 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-does-gps-work",
+  "topic": "GPS",
+  "wikipediaTitle": "Global Positioning System",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How does GPS work?",
+  "seoTitle": "How Does GPS Work? Satellites, Timing and Trilateration",
+  "metaDescription": "GPS receivers time radio signals from satellites 20,200 km up. Multiply travel time by the speed of light, and three or more distances fix your spot.",
+  "primaryQuery": "how does gps work",
+  "relatedQueries": [
+    "how many satellites does gps use",
+    "what is trilateration",
+    "who runs gps",
+    "how high are gps satellites"
+  ],
+  "answer": "A GPS receiver works out how far it is from several satellites by timing how long their radio signals take to arrive. Distance equals the speed of light multiplied by that travel time. With distances to at least three satellites, it can pin down a position on Earth's surface.",
+  "body": [
+    "Each GPS signal carries the satellite's position. The receiver measures how long the signal took to arrive and multiplies by the speed of light, 299,792,458 metres per second, to get a distance.",
+    "One distance puts you somewhere on a huge sphere around one satellite. Add a second and a third, and the possible spots shrink to a single point. This method is called trilateration.",
+    "GPS satellites fly about 20,200 kilometres up in six orbital planes and circle Earth twice a day. The arrangement lets users see at least four satellites from virtually anywhere on the planet."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Run by the Space Force",
+      "text": "As of 3 July 2023 the GPS constellation had 31 operational satellites, flown by the U.S. Space Force.",
+      "source": 2
+    },
+    {
+      "headline": "Two laps a day",
+      "text": "Each GPS satellite circles Earth twice a day, about 20,200 kilometres above the surface.",
+      "source": 2
+    },
+    {
+      "headline": "Atomic timekeepers",
+      "text": "Each GPS satellite keeps time with onboard atomic clocks, which are crucial for accurate positioning.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many satellites does GPS need to find your location?",
+      "a": "Distances from at least three satellites give a position on Earth's surface. Receivers can often see many more.",
+      "source": 0
+    },
+    {
+      "q": "Who runs GPS?",
+      "a": "The U.S. Space Force operates and maintains it.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Your phone sends its location to GPS satellites.\" The satellites broadcast signals; the receiver times them and works out its own position.",
+  "visual": {
+    "controls": [
+      "One satellite",
+      "Two satellites",
+      "Three satellites"
+    ],
+    "notes": [
+      "One distance puts you anywhere on a sphere around that satellite.",
+      "A second distance narrows the possibilities to where the two spheres meet.",
+      "A third distance fixes a single position on Earth's surface."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "1 satellite",
+          "sublabel": "On a sphere",
+          "accent": "cobalt"
+        },
+        {
+          "label": "2 satellites",
+          "sublabel": "Spheres overlap",
+          "accent": "sage"
+        },
+        {
+          "label": "3 satellites",
+          "sublabel": "One position",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of trilateration: one, two and three satellite distances narrowing down a position.",
+    "brief": "How each extra satellite distance narrows down where you are."
+  },
+  "sources": [
+    {
+      "url": "https://www.gps.gov/trilateration",
+      "publisher": "GPS.gov",
+      "title": "Trilateration",
+      "accessed": "2026-12-27",
+      "supports": [
+        "distance = rate × time",
+        "speed of light 299,792,458 m/s",
+        "signal includes satellite position",
+        "at least 3 satellites give a position on Earth's surface",
+        "often see more than three"
+      ]
+    },
+    {
+      "url": "https://celebrating200years.noaa.gov/transformations/gps/side1.html",
+      "publisher": "NOAA",
+      "title": "What is the Global Positioning System?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "constellation of navigation satellites",
+        "onboard atomic clocks crucial for positioning",
+        "distance from signal travel time × speed of light; trilateration"
+      ]
+    },
+    {
+      "url": "https://www.gps.gov/space-segment",
+      "publisher": "GPS.gov",
+      "title": "Space Segment",
+      "accessed": "2026-12-27",
+      "supports": [
+        "operated by the U.S. Space Force",
+        "31 operational satellites as of 3 July 2023",
+        "about 20,200 km altitude, medium Earth orbit",
+        "twice a day",
+        "six orbital planes",
+        "at least four satellites visible from virtually any point"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-satellites-stay-in-orbit",
+      "how-long-does-sunlight-take-to-reach-earth",
+      "magnetic-north-vs-true-north"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "GPS.gov describes satellites broadcasting signals that include their position, received and timed by the receiver; the misconception line restates that one-way flow."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
