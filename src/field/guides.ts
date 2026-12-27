@@ -1,5 +1,7 @@
+import type { GuideWithVisual, VisualSpec } from "./visuals/types";
+
 export const origin = "https://www.visualizer.wiki";
-export const guides = [
+const legacyGuides: GuideWithVisual[] = [
   {
     slug: "why-is-the-sky-blue",
     topic: "Sky",
@@ -19,7 +21,7 @@ export const guides = [
       "A shorter route through air leaves most colors in the direct beam.",
       "The longer route scatters more blue out of the direct beam.",
     ],
-    links: [6, 5, 3],
+    links: [6, 5, 8, 3],
   },
   {
     slug: "why-does-the-moon-change-shape",
@@ -63,7 +65,7 @@ export const guides = [
       "Around new and full moon, high water rises higher and low water falls lower.",
       "Near a quarter moon, both levels move closer to the average.",
     ],
-    links: [1, 3],
+    links: [1, 3, 8],
   },
   {
     slug: "what-causes-the-seasons",
@@ -171,8 +173,243 @@ export const guides = [
     ],
     links: [4, 1, 0],
   },
+  {
+    slug: "why-is-the-ocean-blue",
+    topic: "Ocean",
+    category: "Ocean",
+    title: "Why is the ocean blue?",
+    answer:
+      "Water absorbs red and orange wavelengths of sunlight more readily than blue wavelengths. Blue light can travel farther through clear water and some returns toward our eyes, giving the ocean its familiar colour.",
+    body: "Imagine looking through a thin layer of clear water, then through a much longer column of the same water. The longer path removes more warm-coloured light. The ocean is not simply a mirror of the sky: water itself changes the mixture of light you see. Suspended particles and sediments can also make seawater appear green, brown or other colours.",
+    facts: [
+      "Most sunlight is lost within the upper 200 metres of the ocean; the deepest ocean has no sunlight.",
+      "The colour of the sea depends on what is in the water as well as the light reaching it.",
+    ],
+    source: "https://oceanservice.noaa.gov/facts/oceanblue.html",
+    publisher: "NOAA Ocean Service",
+    controls: ["Short water path", "Long water path"],
+    notes: [
+      "Both red and blue light remain after a short path through clear water.",
+      "Over a longer path, red light is reduced more strongly than blue light. Eventually both fade.",
+    ],
+    links: [0, 6, 2],
+  },
 ];
-export type Guide = (typeof guides)[number];
+import raw0 from "../../content/guides/batch-01/01-what-color-is-the-sun.json" with { type: "json" };
+import raw1 from "../../content/guides/batch-01/02-umbra-vs-penumbra.json" with { type: "json" };
+import raw2 from "../../content/guides/batch-01/03-annular-vs-total-solar-eclipse.json" with { type: "json" };
+import raw3 from "../../content/guides/batch-01/04-why-can-you-see-the-moon-during-the-day.json" with { type: "json" };
+import raw4 from "../../content/guides/batch-01/05-why-does-the-moon-look-upside-down-in-the-southern-hemisphere.json" with { type: "json" };
+import raw5 from "../../content/guides/batch-01/06-solstice-vs-equinox.json" with { type: "json" };
+import raw6 from "../../content/guides/batch-01/07-what-causes-tides.json" with { type: "json" };
+import raw7 from "../../content/guides/batch-01/08-why-are-sunsets-blue-on-mars.json" with { type: "json" };
+import raw8 from "../../content/guides/batch-01/09-why-is-mars-red.json" with { type: "json" };
+import raw9 from "../../content/guides/batch-01/10-what-causes-the-northern-lights.json" with { type: "json" };
+import raw10 from "../../content/guides/batch-01/11-supermoon-vs-full-moon.json" with { type: "json" };
+import raw11 from "../../content/guides/batch-01/12-why-does-ice-float.json" with { type: "json" };
+import raw12 from "../../content/guides/batch-01/13-why-is-snow-white.json" with { type: "json" };
+import raw13 from "../../content/guides/batch-01/14-why-do-we-see-lightning-before-thunder.json" with { type: "json" };
+import raw14 from "../../content/guides/batch-01/15-what-causes-a-halo-around-the-sun.json" with { type: "json" };
+import raw15 from "../../content/guides/batch-01/16-why-is-the-ocean-salty.json" with { type: "json" };
+import raw16 from "../../content/guides/batch-01/17-what-causes-earthquakes.json" with { type: "json" };
+import raw17 from "../../content/guides/batch-01/18-why-do-we-have-leap-years.json" with { type: "json" };
+import raw18 from "../../content/guides/batch-01/19-why-do-we-have-time-zones.json" with { type: "json" };
+import raw19 from "../../content/guides/batch-01/20-what-is-the-tallest-mountain-on-earth.json" with { type: "json" };
+import raw20 from "../../content/guides/batch-02/01-why-do-we-only-see-one-side-of-the-moon.json" with { type: "json" };
+import raw21 from "../../content/guides/batch-02/02-how-long-does-sunlight-take-to-reach-earth.json" with { type: "json" };
+import raw22 from "../../content/guides/batch-02/03-why-is-venus-so-hot.json" with { type: "json" };
+import raw23 from "../../content/guides/batch-02/04-why-does-saturn-have-rings.json" with { type: "json" };
+import raw24 from "../../content/guides/batch-02/05-what-is-a-light-year.json" with { type: "json" };
+import raw25 from "../../content/guides/batch-02/06-meteor-vs-meteorite.json" with { type: "json" };
+import raw26 from "../../content/guides/batch-02/07-why-is-pluto-not-a-planet.json" with { type: "json" };
+import raw27 from "../../content/guides/batch-02/08-what-is-a-blue-moon.json" with { type: "json" };
+import raw28 from "../../content/guides/batch-02/09-what-causes-wind.json" with { type: "json" };
+import raw29 from "../../content/guides/batch-02/10-how-do-hurricanes-form.json" with { type: "json" };
+import raw30 from "../../content/guides/batch-02/11-what-is-the-jet-stream.json" with { type: "json" };
+import raw31 from "../../content/guides/batch-02/12-how-deep-is-the-ocean.json" with { type: "json" };
+import raw32 from "../../content/guides/batch-02/13-what-causes-a-tsunami.json" with { type: "json" };
+import raw33 from "../../content/guides/batch-02/14-how-does-dew-form.json" with { type: "json" };
+import raw34 from "../../content/guides/batch-02/15-why-do-leaves-change-color-in-fall.json" with { type: "json" };
+import raw35 from "../../content/guides/batch-02/16-magnetic-north-vs-true-north.json" with { type: "json" };
+import raw36 from "../../content/guides/batch-02/17-why-is-the-equator-hotter-than-the-poles.json" with { type: "json" };
+import raw37 from "../../content/guides/batch-02/18-what-is-the-international-date-line.json" with { type: "json" };
+import raw38 from "../../content/guides/batch-02/19-how-many-oceans-are-there.json" with { type: "json" };
+import raw39 from "../../content/guides/batch-02/20-what-is-a-black-hole.json" with { type: "json" };
+
+interface RawBatchGuide {
+  slug: string;
+  topic: string;
+  wikipediaTitle?: string;
+  category: string;
+  title: string;
+  seoTitle?: string;
+  metaDescription?: string;
+  answer: string;
+  body: string[];
+  facts: Array<{ headline?: string; text: string; source?: number }>;
+  faq?: Array<{ q: string; a: string; source?: number }>;
+  commonMistake?: string;
+  sources: Array<{ url: string; publisher: string; title?: string }>;
+  visual: {
+    controls: string[];
+    notes: string[];
+    spec: VisualSpec;
+    altText?: string;
+    defaultState?: number;
+  };
+  links?: {
+    live?: string[];
+    batch?: string[];
+  };
+  readiness?: {
+    status?: string;
+  };
+}
+
+const RAW_BATCH_GUIDES: RawBatchGuide[] = [
+  raw0 as unknown as RawBatchGuide,
+  raw1 as unknown as RawBatchGuide,
+  raw2 as unknown as RawBatchGuide,
+  raw3 as unknown as RawBatchGuide,
+  raw4 as unknown as RawBatchGuide,
+  raw5 as unknown as RawBatchGuide,
+  raw6 as unknown as RawBatchGuide,
+  raw7 as unknown as RawBatchGuide,
+  raw8 as unknown as RawBatchGuide,
+  raw9 as unknown as RawBatchGuide,
+  raw10 as unknown as RawBatchGuide,
+  raw11 as unknown as RawBatchGuide,
+  raw12 as unknown as RawBatchGuide,
+  raw13 as unknown as RawBatchGuide,
+  raw14 as unknown as RawBatchGuide,
+  raw15 as unknown as RawBatchGuide,
+  raw16 as unknown as RawBatchGuide,
+  raw17 as unknown as RawBatchGuide,
+  raw18 as unknown as RawBatchGuide,
+  raw19 as unknown as RawBatchGuide,
+  raw20 as unknown as RawBatchGuide,
+  raw21 as unknown as RawBatchGuide,
+  raw22 as unknown as RawBatchGuide,
+  raw23 as unknown as RawBatchGuide,
+  raw24 as unknown as RawBatchGuide,
+  raw25 as unknown as RawBatchGuide,
+  raw26 as unknown as RawBatchGuide,
+  raw27 as unknown as RawBatchGuide,
+  raw28 as unknown as RawBatchGuide,
+  raw29 as unknown as RawBatchGuide,
+  raw30 as unknown as RawBatchGuide,
+  raw31 as unknown as RawBatchGuide,
+  raw32 as unknown as RawBatchGuide,
+  raw33 as unknown as RawBatchGuide,
+  raw34 as unknown as RawBatchGuide,
+  raw35 as unknown as RawBatchGuide,
+  raw36 as unknown as RawBatchGuide,
+  raw37 as unknown as RawBatchGuide,
+  raw38 as unknown as RawBatchGuide,
+  raw39 as unknown as RawBatchGuide,
+];
+
+export const PUBLISHED_BATCH_SLUGS = new Set<string>([
+  "what-color-is-the-sun",
+  "umbra-vs-penumbra",
+  "annular-vs-total-solar-eclipse",
+  "why-can-you-see-the-moon-during-the-day",
+  "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+  "solstice-vs-equinox",
+  "what-causes-tides",
+  "why-are-sunsets-blue-on-mars",
+  "why-is-mars-red",
+  "what-causes-the-northern-lights",
+  "supermoon-vs-full-moon",
+  "why-does-ice-float",
+  "why-is-snow-white",
+  "why-do-we-see-lightning-before-thunder",
+  "what-causes-a-halo-around-the-sun",
+  "why-is-the-ocean-salty",
+  "what-causes-earthquakes",
+  "why-do-we-have-leap-years",
+  "why-do-we-have-time-zones",
+  "what-is-the-tallest-mountain-on-earth",
+  "why-do-we-only-see-one-side-of-the-moon",
+  "how-long-does-sunlight-take-to-reach-earth",
+  "why-is-venus-so-hot",
+  "why-does-saturn-have-rings",
+  "what-is-a-light-year",
+  "meteor-vs-meteorite",
+  "why-is-pluto-not-a-planet",
+  "what-is-a-blue-moon",
+  "what-causes-wind",
+  "how-do-hurricanes-form",
+  "what-is-the-jet-stream",
+  "how-deep-is-the-ocean",
+  "what-causes-a-tsunami",
+  "how-does-dew-form",
+  "why-do-leaves-change-color-in-fall",
+  "magnetic-north-vs-true-north",
+  "why-is-the-equator-hotter-than-the-poles",
+  "what-is-the-international-date-line",
+  "how-many-oceans-are-there",
+  "what-is-a-black-hole",
+]);
+
+export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
+  const readyBatch = RAW_BATCH_GUIDES.filter(
+    (raw) => PUBLISHED_BATCH_SLUGS.has(raw.slug) && raw.readiness?.status === "ready",
+  );
+
+  const allSlugs = [
+    ...legacyGuides.map((g) => g.slug),
+    ...readyBatch.map((r) => r.slug),
+  ];
+  const indexBySlug = new Map<string, number>(allSlugs.map((slug, idx) => [slug, idx]));
+
+  const mappedBatch: GuideWithVisual[] = readyBatch.map((raw) => {
+    const candidateSlugs = [
+      ...(raw.links?.live ?? []),
+      ...(raw.links?.batch ?? []),
+    ];
+    const resolvedLinks = [
+      ...new Set(
+        candidateSlugs
+          .map((slug) => indexBySlug.get(slug))
+          .filter((idx): idx is number => idx !== undefined && allSlugs[idx] !== raw.slug),
+      ),
+    ].slice(0, 4);
+
+    return {
+      slug: raw.slug,
+      topic: raw.topic,
+      wikipediaTitle: raw.wikipediaTitle,
+      category: raw.category,
+      title: raw.title,
+      seoTitle: raw.seoTitle,
+      metaDescription: raw.metaDescription,
+      answer: raw.answer,
+      body: raw.body.join("\n\n"),
+      paragraphs: raw.body,
+      facts: raw.facts.map((f) => f.text),
+      factItems: raw.facts,
+      faq: raw.faq,
+      commonMistake: raw.commonMistake,
+      source: raw.sources[0]?.url ?? "",
+      publisher: raw.sources[0]?.publisher ?? "",
+      sources: raw.sources,
+      controls: raw.visual.controls,
+      notes: raw.visual.notes,
+      altText: raw.visual.altText,
+      defaultState: raw.visual.defaultState,
+      visual: raw.visual.spec,
+      links: resolvedLinks.length > 0 ? resolvedLinks : [0, 1],
+    };
+  });
+
+  return [...legacyGuides, ...mappedBatch];
+}
+
+export { RAW_BATCH_GUIDES };
+
+export const guides: GuideWithVisual[] = buildPublishedGuides(legacyGuides);
+export type Guide = GuideWithVisual;
 // Match complete guide aliases, not partial or fuzzy queries. Normalize both
 // sides so a question typed without punctuation reaches its original guide.
 function normalizeGuideTerm(term: string) {

@@ -1,0 +1,149 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-long-does-sunlight-take-to-reach-earth",
+  "topic": "Sunlight travel time",
+  "wikipediaTitle": "Sunlight",
+  "category": "Space",
+  "cluster": "C. Stars and planets through air",
+  "title": "How long does sunlight take to reach Earth?",
+  "seoTitle": "How Long Does Sunlight Take to Reach Earth? 8 Minutes 20 Seconds",
+  "metaDescription": "Sunlight takes about 8 minutes 20 seconds to cross the 93 million miles to Earth. You always see the Sun as it was a little over 8 minutes ago.",
+  "primaryQuery": "how long does it take for sunlight to reach earth",
+  "relatedQueries": [
+    "how long does light from the sun take to reach earth",
+    "are we seeing the sun 8 minutes ago",
+    "how far is the sun from earth",
+    "speed of light sun to earth"
+  ],
+  "answer": "Sunlight takes about 8 minutes and 20 seconds to reach Earth. The Sun is about 93 million miles away, and light covers about 186,000 miles every second. So you always see the Sun as it was a little over 8 minutes ago.",
+  "body": [
+    "Light travels about 186,000 miles every second. The Sun is about 93 million miles away. Divide one by the other and you get about 500 seconds, a little over 8 minutes.",
+    "That delay means you never see the Sun as it is right now. You see it as it was about 8 minutes ago. Light from the nearest star after the Sun takes more than 4 years to arrive.",
+    "The farther away something is, the older its light. When astronomers point powerful telescopes at distant objects, they are looking back in time."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Old news from the Sun",
+      "text": "You always see the Sun as it was about 8.3 minutes ago.",
+      "source": 1
+    },
+    {
+      "headline": "Four years to the next star",
+      "text": "Proxima Centauri is about 4 light-years away, so its light left more than four years before you see it.",
+      "source": 0
+    },
+    {
+      "headline": "Telescopes see the past",
+      "text": "Looking at distant objects through powerful telescopes means looking back in time.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are we seeing the Sun as it was 8 minutes ago?",
+      "a": "Yes. Its light takes about 8 minutes 20 seconds to reach Earth.",
+      "source": 0
+    },
+    {
+      "q": "How far away is the Sun?",
+      "a": "About 93 million miles.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Sunlight arrives instantly.\" Light is fast but not instant: it needs a little over 8 minutes to cross the gap.",
+  "visual": {
+    "controls": [
+      "The Sun",
+      "Nearest star"
+    ],
+    "notes": [
+      "Light leaves the Sun and arrives about 8 minutes 20 seconds later.",
+      "Light from Proxima Centauri, about 4 light-years away, arrives more than 4 years after it left."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Light leaves the Sun",
+          "causeDetail": "186,000 miles a second",
+          "bridge": "93 million miles",
+          "effect": "Arrives in 8 min 20 s",
+          "effectDetail": "Sun seen as it was",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Light leaves Proxima",
+          "causeDetail": "Next star over",
+          "bridge": "About 4 light-years",
+          "effect": "Arrives 4+ years later",
+          "effectDetail": "Star seen as it was",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of light travel time from the Sun and from the nearest star.",
+    "brief": "Two journeys of light: Sun to Earth, and Proxima Centauri to Earth."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/all-about-the-sun/en/",
+      "publisher": "NASA Space Place",
+      "title": "All About the Sun",
+      "accessed": "2026-12-27",
+      "supports": [
+        "light from the Sun takes about 8 minutes 20 seconds",
+        "Sun about 93 million miles away",
+        "Proxima Centauri about 4 light-years away"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/light-year/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Light-Year?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "light 186,000 miles per second",
+        "we see the Sun as it was about 8.3 minutes ago",
+        "nearest star seen as it was 4.3 years ago",
+        "telescopes look back in time"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "what-is-a-light-year",
+      "what-color-is-the-sun",
+      "what-is-a-black-hole"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "No changes needed. Each claim re-checked against the cited page on 27 Dec."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
