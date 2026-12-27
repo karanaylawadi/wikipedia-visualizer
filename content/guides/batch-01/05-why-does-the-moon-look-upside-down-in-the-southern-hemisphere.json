@@ -26,7 +26,7 @@
   "facts": [
     {
       "headline": "A boat in the sky",
-      "text": "Near the equator the Moon rises almost straight up, and a crescent can lie on its back like a golden boat.",
+      "text": "Near the equator the Moon rises almost straight up, and a crescent can look like a golden boat.",
       "source": 0
     },
     {
@@ -35,8 +35,8 @@
       "source": 1
     },
     {
-      "headline": "Orion turns over too",
-      "text": "Stars flip as well. Constellations such as Orion look upside down to people in the opposite hemisphere.",
+      "headline": "Orion turns too",
+      "text": "Stars change too. Constellations such as Orion appear at a different orientation to people in the opposite hemisphere.",
       "source": 0
     }
   ],
@@ -162,13 +162,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "3 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

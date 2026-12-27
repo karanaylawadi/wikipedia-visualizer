@@ -35,15 +35,15 @@
       "source": 0
     },
     {
-      "headline": "Frozen from the top",
-      "text": "Because water near 0 °C is lighter than water at 4 °C, lakes freeze at the surface first.",
+      "headline": "If ice sank",
+      "text": "If water were densest at its freezing point, USGS notes, a lake could freeze from the bottom up.",
       "source": 0
     }
   ],
   "faq": [
     {
       "q": "Why do lakes freeze from the top down?",
-      "a": "Water at about 4 °C is densest and sinks. The colder water left at the surface freezes first.",
+      "a": "Water at about 4 °C is denser than water at 0 °C and sinks below it, so the colder water reaching freezing is the water nearer the surface.",
       "source": 0
     },
     {
@@ -52,7 +52,7 @@
       "source": 0
     }
   ],
-  "commonMistake": "\"Ice floats because of trapped air bubbles.\" Even clear, bubble-free ice floats. Its molecular lattice is what makes it lighter.",
+  "commonMistake": "\"Solids always sink in their own liquid.\" For most substances the solid is denser, but ice is less dense than liquid water.",
   "visual": {
     "controls": [
       "Cooling lake",
@@ -186,13 +186,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "4 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

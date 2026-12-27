@@ -17,7 +17,7 @@
     "day of two noons",
     "why is greenwich the prime meridian"
   ],
-  "answer": "Time zones let places that are near each other share one clock time while still keeping noon roughly when the Sun is highest. They were adopted because railways could not run timetables when every town kept its own local time.",
+  "answer": "Time zones let places across a wide area share one standard clock time instead of each keeping its own local solar time. In the United States they began with the railroads, whose clocks differed from company to company and could cause wrecks.",
   "body": [
     "Earth turns 360 degrees in 24 hours, or 15 degrees an hour, so the Sun reaches its highest point at different moments in different towns. Before standard time, each place set its own clocks, and railway companies ran trains on their own times.",
     "On 18 November 1883, railroads reset their station clocks to five standard zones: Intercolonial, Eastern, Central, Mountain and Pacific. Clocks that had already passed noon were turned back, so many towns had two noons that day.",
@@ -43,7 +43,7 @@
   "faq": [
     {
       "q": "When did time zones become law in the United States?",
-      "a": "The Standard Time Act of 19 March 1918 made them federal law. It also created Daylight Saving Time.",
+      "a": "The Standard Time Act of 1918 was the first federal law implementing standard time. It also created Daylight Saving Time.",
       "source": 0
     },
     {
@@ -52,7 +52,7 @@
       "source": 1
     }
   ],
-  "commonMistake": "\"Governments created time zones.\" In the United States, the railroads adopted standard zones in 1883, 35 years before the Standard Time Act of 1918 made them federal law.",
+  "commonMistake": "\"Governments created time zones.\" In the United States, the railroads adopted standard zones in 1883, 35 years before the Standard Time Act of 1918, the first federal law on standard time.",
   "visual": {
     "controls": [
       "1883",
@@ -62,7 +62,7 @@
     "notes": [
       "Railroads reset their clocks to five standard zones: the day of two noons.",
       "The International Meridian Conference in Washington chooses Greenwich as the prime meridian.",
-      "The US Standard Time Act makes time zones federal law and creates Daylight Saving Time."
+      "The US Standard Time Act, the first federal law on standard time, also creates Daylight Saving Time."
     ],
     "spec": {
       "kind": "timeline",
@@ -147,13 +147,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "4 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

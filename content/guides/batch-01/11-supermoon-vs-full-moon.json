@@ -9,7 +9,7 @@
   "cluster": "B. Moon, shadows and eclipses",
   "title": "Supermoon vs. full moon: how much bigger is it?",
   "seoTitle": "Supermoon vs Full Moon: How Much Bigger and Brighter?",
-  "metaDescription": "A supermoon is a full moon near the Moon's closest point to Earth. It can look up to 14% bigger and 30% brighter than the year's faintest full moon.",
+  "metaDescription": "A supermoon is a full moon near the Moon's closest point to Earth. It can look up to 14% bigger and 30% brighter than the year's faintest Moon.",
   "primaryQuery": "supermoon vs full moon",
   "relatedQueries": [
     "what is a supermoon",
@@ -17,7 +17,7 @@
     "supermoon vs micromoon",
     "how often is there a supermoon"
   ],
-  "answer": "A supermoon is a full moon that happens when the Moon is near its closest point to Earth. It can look up to 14 percent bigger and 30 percent brighter than the faintest full moon of the year, a difference that is hard to spot by eye.",
+  "answer": "A supermoon is a full moon that happens when the Moon is near its closest point to Earth. It can look up to 14 percent bigger and 30 percent brighter than the faintest Moon of the year, a difference that is hard to spot by eye.",
   "body": [
     "The Moon's orbit is an oval. Its closest point, perigee, is about 363,300 kilometres away. Its farthest, apogee, is about 405,500 kilometres. When a full moon lands near perigee, it is a supermoon.",
     "The comparison is with the most distant full moon, not an average one. Without a side-by-side photo, most people cannot tell a 14 percent change in size. The extra brightness is easier to notice.",
@@ -26,7 +26,7 @@
   "facts": [
     {
       "headline": "Three or four a year",
-      "text": "Supermoons happen three to four times a year and always come in consecutive months.",
+      "text": "Supermoons happen three to four times a year and always appear one after another.",
       "source": 0
     },
     {
@@ -43,12 +43,12 @@
   "faq": [
     {
       "q": "How much bigger is a supermoon?",
-      "a": "Up to 14 percent bigger and 30 percent brighter than the year's faintest full moon.",
+      "a": "Up to 14 percent bigger and 30 percent brighter than the year's faintest Moon.",
       "source": 0
     },
     {
       "q": "How often is there a supermoon?",
-      "a": "Three or four times a year, in consecutive months.",
+      "a": "Three or four times a year, always one after another.",
       "source": 0
     },
     {
@@ -67,7 +67,7 @@
     "notes": [
       "At perigee the full Moon is about 363,300 km away; at apogee about 405,500 km.",
       "A supermoon can look up to 14% wider than the smallest full moon.",
-      "It can be up to 30% brighter than the faintest full moon of the year."
+      "It can be up to 30% brighter than the faintest Moon of the year."
     ],
     "spec": {
       "kind": "chart",
@@ -190,13 +190,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "4 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

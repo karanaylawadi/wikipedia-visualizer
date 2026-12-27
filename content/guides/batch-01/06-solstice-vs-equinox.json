@@ -43,7 +43,7 @@
   "faq": [
     {
       "q": "Is the equinox really equal day and night?",
-      "a": "Not quite. Refraction of sunlight adds several minutes of daylight, so the equinox day is slightly longer than 12 hours.",
+      "a": "Not quite. Refraction of sunlight keeps them only nearly equal: at the equator, equinox daylight lasts about 12 hours 6½ minutes.",
       "source": 0
     },
     {
@@ -171,13 +171,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "1 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }

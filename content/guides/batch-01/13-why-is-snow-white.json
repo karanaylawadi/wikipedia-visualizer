@@ -9,7 +9,7 @@
   "cluster": "A. Colour of light in sky and water",
   "title": "Why is snow white if ice is clear?",
   "seoTitle": "Why Is Snow White if Ice Is Clear? And Why Deep Snow Looks Blue",
-  "metaDescription": "Snow is a heap of tiny ice grains. Light bounces between them and comes straight back out, all colours together, so snow looks white instead of clear.",
+  "metaDescription": "Snow is a heap of tiny ice grains. Light bounces between them and comes straight back out, so snow looks white instead of clear.",
   "primaryQuery": "why is snow white",
   "relatedQueries": [
     "why is snow white but ice is clear",
@@ -17,11 +17,11 @@
     "why are glaciers blue",
     "what color is snow"
   ],
-  "answer": "Snow is made of countless small ice grains with air between them. Light does not travel far into snow before it is scattered back out, and it returns all colours together, so snow looks white.",
+  "answer": "Snow is made of countless small ice grains with air between them. Light does not travel far into snow before it is scattered back out, so snow looks white.",
   "body": [
-    "Every snow grain is ice, but a snowbank is a jumble of countless grains with air between them. Light does not get far into snow before it is scattered back out, and it comes back without favouring any colour.",
+    "Every snow grain is ice, but a snowbank is a jumble of countless grains with air between them. Light does not get far into snow before it is scattered back out, so the snow looks white.",
     "Let light travel deeper, about a metre into snow, and something changes. Ice absorbs slightly more red light than blue, so light that comes back from deep inside a snowbank or a hole in the snow looks blue.",
-    "Glacier ice follows the same rule. Ice full of small bubbles scatters light and looks white. Dense, bubble-free ice is the bluest of all."
+    "Glacier ice follows the same rule. Ice full of small bubbles looks whiter than most other ice. Dense, bubble-free ice is the bluest of all."
   ],
   "facts": [
     {
@@ -31,7 +31,7 @@
     },
     {
       "headline": "Bubbles turn ice white",
-      "text": "Coarse, bubbly glacier ice looks whiter than other ice because its bubbles scatter light.",
+      "text": "Coarse, bubbly glacier ice looks whiter than most other ice because it is filled with small bubbles.",
       "source": 2
     },
     {
@@ -52,7 +52,7 @@
       "source": 2
     }
   ],
-  "commonMistake": "\"Snow is white because it is frozen water with white in it.\" Snow is clear ice. Its many grain surfaces scatter light back.",
+  "commonMistake": "\"Snow is white because it is frozen water with white in it.\" Snow is tiny ice grains surrounded by air, and the grains scatter light back.",
   "visual": {
     "controls": [
       "Fresh snow",
@@ -60,7 +60,7 @@
       "Clear glacier ice"
     ],
     "notes": [
-      "Light bounces off many grain surfaces and returns, all colours together. Snow looks white.",
+      "Light bounces off many grain surfaces and comes back out. Snow looks white.",
       "Light that travels about a metre into snow loses more red and comes back blue.",
       "Dense, bubble-free glacier ice absorbs other colours and looks the bluest."
     ],
@@ -162,13 +162,16 @@
       "date": "2026-12-27",
       "note": "Render QA",
       "resolution": "Every state rendered with the PR #23 VisualRenderer at 375 px card width and checked by screenshot; labels fit without truncation."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Line-by-line source re-read of answer, facts, FAQ, common mistake, body and visual notes",
+      "resolution": "7 line(s) reworded to match source wording. Each claim re-checked against the cited page on 27 Dec."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-27",
-    "blockers": [
-      "Line-by-line re-read of answer, facts and FAQ against sources (body paragraphs are mapped in bodySources)"
-    ]
+    "blockers": []
   }
 }
