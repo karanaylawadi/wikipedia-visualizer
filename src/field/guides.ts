@@ -371,6 +371,28 @@ import raw167 from "../../content/guides/batch-08/20-what-is-the-hubble-space-te
 import raw168 from "../../content/guides/batch-08/21-what-is-the-perseverance-rover.json" with { type: "json" };
 import raw169 from "../../content/guides/batch-08/22-how-are-hurricanes-named.json" with { type: "json" };
 
+import raw170 from "../../content/guides/batch-09/01-what-is-the-sargasso-sea.json" with { type: "json" };
+import raw171 from "../../content/guides/batch-09/02-what-is-marine-snow.json" with { type: "json" };
+import raw172 from "../../content/guides/batch-09/03-what-is-the-global-ocean-conveyor-belt.json" with { type: "json" };
+import raw173 from "../../content/guides/batch-09/04-what-are-microplastics.json" with { type: "json" };
+import raw174 from "../../content/guides/batch-09/05-what-are-the-doldrums.json" with { type: "json" };
+import raw175 from "../../content/guides/batch-09/06-what-are-the-horse-latitudes.json" with { type: "json" };
+import raw176 from "../../content/guides/batch-09/07-what-are-rogue-waves.json" with { type: "json" };
+import raw177 from "../../content/guides/batch-09/08-what-are-plankton.json" with { type: "json" };
+import raw178 from "../../content/guides/batch-09/09-how-fast-is-the-gulf-stream.json" with { type: "json" };
+import raw179 from "../../content/guides/batch-09/10-how-many-vaquitas-are-left.json" with { type: "json" };
+import raw180 from "../../content/guides/batch-09/11-how-big-do-atlantic-sturgeon-get.json" with { type: "json" };
+import raw181 from "../../content/guides/batch-09/12-what-is-a-narwhal-tusk.json" with { type: "json" };
+import raw182 from "../../content/guides/batch-09/13-why-are-loggerhead-turtles-called-loggerheads.json" with { type: "json" };
+import raw183 from "../../content/guides/batch-09/14-bosons-vs-fermions.json" with { type: "json" };
+import raw184 from "../../content/guides/batch-09/15-what-is-a-coronal-mass-ejection.json" with { type: "json" };
+import raw185 from "../../content/guides/batch-09/16-what-is-the-largest-pacific-salmon.json" with { type: "json" };
+import raw186 from "../../content/guides/batch-09/17-how-big-is-jupiter.json" with { type: "json" };
+import raw187 from "../../content/guides/batch-09/18-how-many-moons-does-saturn-have.json" with { type: "json" };
+import raw188 from "../../content/guides/batch-09/19-how-many-moons-does-mars-have.json" with { type: "json" };
+import raw189 from "../../content/guides/batch-09/20-how-was-neptune-discovered.json" with { type: "json" };
+import raw190 from "../../content/guides/batch-09/21-who-discovered-uranus.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -572,6 +594,27 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw167 as unknown as RawBatchGuide,
   raw168 as unknown as RawBatchGuide,
   raw169 as unknown as RawBatchGuide,
+  raw170 as unknown as RawBatchGuide,
+  raw171 as unknown as RawBatchGuide,
+  raw172 as unknown as RawBatchGuide,
+  raw173 as unknown as RawBatchGuide,
+  raw174 as unknown as RawBatchGuide,
+  raw175 as unknown as RawBatchGuide,
+  raw176 as unknown as RawBatchGuide,
+  raw177 as unknown as RawBatchGuide,
+  raw178 as unknown as RawBatchGuide,
+  raw179 as unknown as RawBatchGuide,
+  raw180 as unknown as RawBatchGuide,
+  raw181 as unknown as RawBatchGuide,
+  raw182 as unknown as RawBatchGuide,
+  raw183 as unknown as RawBatchGuide,
+  raw184 as unknown as RawBatchGuide,
+  raw185 as unknown as RawBatchGuide,
+  raw186 as unknown as RawBatchGuide,
+  raw187 as unknown as RawBatchGuide,
+  raw188 as unknown as RawBatchGuide,
+  raw189 as unknown as RawBatchGuide,
+  raw190 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -745,6 +788,27 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-the-hubble-space-telescope",
   "what-is-the-perseverance-rover",
   "how-are-hurricanes-named",
+  "what-is-the-sargasso-sea",
+  "what-is-marine-snow",
+  "what-is-the-global-ocean-conveyor-belt",
+  "what-are-microplastics",
+  "what-are-the-doldrums",
+  "what-are-the-horse-latitudes",
+  "what-are-rogue-waves",
+  "what-are-plankton",
+  "how-fast-is-the-gulf-stream",
+  "how-many-vaquitas-are-left",
+  "how-big-do-atlantic-sturgeon-get",
+  "what-is-a-narwhal-tusk",
+  "why-are-loggerhead-turtles-called-loggerheads",
+  "bosons-vs-fermions",
+  "what-is-a-coronal-mass-ejection",
+  "what-is-the-largest-pacific-salmon",
+  "how-big-is-jupiter",
+  "how-many-moons-does-saturn-have",
+  "how-many-moons-does-mars-have",
+  "how-was-neptune-discovered",
+  "who-discovered-uranus",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
