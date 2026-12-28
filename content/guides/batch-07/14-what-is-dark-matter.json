@@ -1,0 +1,151 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-dark-matter",
+  "topic": "Dark matter",
+  "wikipediaTitle": "Dark matter",
+  "category": "Space",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is dark matter?",
+  "seoTitle": "What Is Dark Matter? The Invisible 85 Percent of Matter",
+  "metaDescription": "Dark matter makes up about 85 percent of the matter in the universe. It barely interacts with ordinary matter but its gravity shapes galaxies.",
+  "primaryQuery": "what is dark matter",
+  "relatedQueries": [
+    "how much of the universe is dark matter",
+    "how do we know dark matter exists",
+    "who discovered dark matter",
+    "what could dark matter be made of"
+  ],
+  "answer": "Dark matter is matter that interacts very weakly, or not at all, with ordinary matter, yet still pulls on it through gravity. It makes up about 85 percent of all the matter in the universe.",
+  "body": [
+    "Scientists know it is there because of gravity. The gravity they measure is about five times more than ordinary matter can explain. In the 1970s, Vera Rubin of the Carnegie Institution found evidence for dark matter while studying how galaxies rotate.",
+    "No one yet knows what it is made of. Leading candidates include WIMPs, particles 1 to 1,000 times heavier than a proton, and axions, with about a ten-trillionth of an electron's mass."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "85 percent unseen",
+      "text": "Dark matter makes up about 85 percent of the total matter in the universe.",
+      "source": 0
+    },
+    {
+      "headline": "Five times the gravity",
+      "text": "Measured gravity in the universe is about five times what ordinary matter can explain.",
+      "source": 0
+    },
+    {
+      "headline": "Vera Rubin's galaxies",
+      "text": "In the 1970s, Vera Rubin found evidence for dark matter by studying galaxy rotation.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we know dark matter exists?",
+      "a": "Its gravity: measured gravity far exceeds what ordinary matter can explain, by about five times.",
+      "source": 0
+    },
+    {
+      "q": "What could dark matter be made of?",
+      "a": "Candidates include WIMPs and axions; it has not yet been identified.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Dark matter is just ordinary matter we can't see, like dust.\" It interacts very weakly or not at all with ordinary matter.",
+  "visual": {
+    "controls": [
+      "Matter",
+      "Gravity"
+    ],
+    "notes": [
+      "About 85 percent of matter is dark matter; about 15 percent is ordinary matter.",
+      "Measured gravity is about five times what ordinary matter can explain."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Share of all matter (%)",
+          "data": [
+            {
+              "label": "Dark matter",
+              "value": 85,
+              "display": "~85%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Ordinary",
+              "value": 15,
+              "display": "~15%",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Gravity (ordinary matter = 1)",
+          "data": [
+            {
+              "label": "Expected",
+              "value": 1,
+              "display": "1×",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Measured",
+              "value": 5,
+              "display": "~5×",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart of dark matter's share of all matter.",
+    "brief": "Most matter is dark."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsdark-matter",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Dark Matter",
+      "accessed": "2026-12-27",
+      "supports": [
+        "interacts very weakly or not at all with ordinary matter; gravitational",
+        "about 85 percent of total matter",
+        "measured gravity about five times what ordinary matter explains",
+        "Vera Rubin 1970s galaxy rotation",
+        "WIMPs 1 to 1,000 times proton mass",
+        "axions ten-trillionth of electron mass"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-galaxy",
+      "how-old-is-the-universe",
+      "what-are-neutrinos"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Ordinary 15%",
+      "resolution": "Remainder of DOE's 85 percent figure."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

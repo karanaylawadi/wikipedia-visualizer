@@ -325,6 +325,29 @@ import raw123 from "../../content/guides/batch-06/20-what-are-straight-line-wind
 import raw124 from "../../content/guides/batch-06/21-how-much-water-is-on-earth.json" with { type: "json" };
 import raw125 from "../../content/guides/batch-06/22-what-is-a-watershed.json" with { type: "json" };
 
+import raw126 from "../../content/guides/batch-07/01-how-big-is-a-blue-whale.json" with { type: "json" };
+import raw127 from "../../content/guides/batch-07/02-why-do-humpback-whales-migrate.json" with { type: "json" };
+import raw128 from "../../content/guides/batch-07/03-how-big-do-great-white-sharks-get.json" with { type: "json" };
+import raw129 from "../../content/guides/batch-07/04-are-orcas-dolphins.json" with { type: "json" };
+import raw130 from "../../content/guides/batch-07/05-why-are-green-sea-turtles-called-green.json" with { type: "json" };
+import raw131 from "../../content/guides/batch-07/06-how-deep-do-leatherback-turtles-dive.json" with { type: "json" };
+import raw132 from "../../content/guides/batch-07/07-how-deep-do-sperm-whales-dive.json" with { type: "json" };
+import raw133 from "../../content/guides/batch-07/08-how-long-do-bottlenose-dolphins-live.json" with { type: "json" };
+import raw134 from "../../content/guides/batch-07/09-how-far-do-gray-whales-migrate.json" with { type: "json" };
+import raw135 from "../../content/guides/batch-07/10-why-are-beluga-whales-white.json" with { type: "json" };
+import raw136 from "../../content/guides/batch-07/11-how-many-north-atlantic-right-whales-are-left.json" with { type: "json" };
+import raw137 from "../../content/guides/batch-07/12-how-do-batteries-work.json" with { type: "json" };
+import raw138 from "../../content/guides/batch-07/13-what-is-nuclear-fusion.json" with { type: "json" };
+import raw139 from "../../content/guides/batch-07/14-what-is-dark-matter.json" with { type: "json" };
+import raw140 from "../../content/guides/batch-07/15-what-is-quantum-computing.json" with { type: "json" };
+import raw141 from "../../content/guides/batch-07/16-what-are-neutrinos.json" with { type: "json" };
+import raw142 from "../../content/guides/batch-07/17-what-is-superconductivity.json" with { type: "json" };
+import raw143 from "../../content/guides/batch-07/18-what-is-the-higgs-boson.json" with { type: "json" };
+import raw144 from "../../content/guides/batch-07/19-what-is-antimatter.json" with { type: "json" };
+import raw145 from "../../content/guides/batch-07/20-what-are-isotopes.json" with { type: "json" };
+import raw146 from "../../content/guides/batch-07/21-how-do-particle-accelerators-work.json" with { type: "json" };
+import raw147 from "../../content/guides/batch-07/22-how-does-a-nuclear-reactor-work.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -482,6 +505,28 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw123 as unknown as RawBatchGuide,
   raw124 as unknown as RawBatchGuide,
   raw125 as unknown as RawBatchGuide,
+  raw126 as unknown as RawBatchGuide,
+  raw127 as unknown as RawBatchGuide,
+  raw128 as unknown as RawBatchGuide,
+  raw129 as unknown as RawBatchGuide,
+  raw130 as unknown as RawBatchGuide,
+  raw131 as unknown as RawBatchGuide,
+  raw132 as unknown as RawBatchGuide,
+  raw133 as unknown as RawBatchGuide,
+  raw134 as unknown as RawBatchGuide,
+  raw135 as unknown as RawBatchGuide,
+  raw136 as unknown as RawBatchGuide,
+  raw137 as unknown as RawBatchGuide,
+  raw138 as unknown as RawBatchGuide,
+  raw139 as unknown as RawBatchGuide,
+  raw140 as unknown as RawBatchGuide,
+  raw141 as unknown as RawBatchGuide,
+  raw142 as unknown as RawBatchGuide,
+  raw143 as unknown as RawBatchGuide,
+  raw144 as unknown as RawBatchGuide,
+  raw145 as unknown as RawBatchGuide,
+  raw146 as unknown as RawBatchGuide,
+  raw147 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -611,6 +656,28 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-are-straight-line-winds",
   "how-much-water-is-on-earth",
   "what-is-a-watershed",
+  "how-big-is-a-blue-whale",
+  "why-do-humpback-whales-migrate",
+  "how-big-do-great-white-sharks-get",
+  "are-orcas-dolphins",
+  "why-are-green-sea-turtles-called-green",
+  "how-deep-do-leatherback-turtles-dive",
+  "how-deep-do-sperm-whales-dive",
+  "how-long-do-bottlenose-dolphins-live",
+  "how-far-do-gray-whales-migrate",
+  "why-are-beluga-whales-white",
+  "how-many-north-atlantic-right-whales-are-left",
+  "how-do-batteries-work",
+  "what-is-nuclear-fusion",
+  "what-is-dark-matter",
+  "what-is-quantum-computing",
+  "what-are-neutrinos",
+  "what-is-superconductivity",
+  "what-is-the-higgs-boson",
+  "what-is-antimatter",
+  "what-are-isotopes",
+  "how-do-particle-accelerators-work",
+  "how-does-a-nuclear-reactor-work",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
