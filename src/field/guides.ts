@@ -302,6 +302,29 @@ import raw101 from "../../content/guides/batch-05/20-what-is-the-james-webb-spac
 import raw102 from "../../content/guides/batch-05/21-how-big-is-the-earth.json" with { type: "json" };
 import raw103 from "../../content/guides/batch-05/22-what-is-a-solar-flare.json" with { type: "json" };
 
+import raw104 from "../../content/guides/batch-06/01-what-is-an-exoplanet.json" with { type: "json" };
+import raw105 from "../../content/guides/batch-06/02-what-is-the-asteroid-belt.json" with { type: "json" };
+import raw106 from "../../content/guides/batch-06/03-what-is-the-largest-moon-in-the-solar-system.json" with { type: "json" };
+import raw107 from "../../content/guides/batch-06/04-what-is-enceladus.json" with { type: "json" };
+import raw108 from "../../content/guides/batch-06/05-where-is-voyager-1.json" with { type: "json" };
+import raw109 from "../../content/guides/batch-06/06-what-is-a-constellation.json" with { type: "json" };
+import raw110 from "../../content/guides/batch-06/07-when-will-halleys-comet-return.json" with { type: "json" };
+import raw111 from "../../content/guides/batch-06/08-what-is-the-oort-cloud.json" with { type: "json" };
+import raw112 from "../../content/guides/batch-06/09-how-much-oxygen-comes-from-the-ocean.json" with { type: "json" };
+import raw113 from "../../content/guides/batch-06/10-what-is-the-great-pacific-garbage-patch.json" with { type: "json" };
+import raw114 from "../../content/guides/batch-06/11-what-is-a-dead-zone.json" with { type: "json" };
+import raw115 from "../../content/guides/batch-06/12-what-is-a-kelp-forest.json" with { type: "json" };
+import raw116 from "../../content/guides/batch-06/13-what-is-ocean-acidification.json" with { type: "json" };
+import raw117 from "../../content/guides/batch-06/14-what-is-storm-surge.json" with { type: "json" };
+import raw118 from "../../content/guides/batch-06/15-what-is-an-estuary.json" with { type: "json" };
+import raw119 from "../../content/guides/batch-06/16-what-is-a-seiche.json" with { type: "json" };
+import raw120 from "../../content/guides/batch-06/17-what-is-an-ocean-gyre.json" with { type: "json" };
+import raw121 from "../../content/guides/batch-06/18-what-is-the-polar-vortex.json" with { type: "json" };
+import raw122 from "../../content/guides/batch-06/19-how-do-thunderstorms-form.json" with { type: "json" };
+import raw123 from "../../content/guides/batch-06/20-what-are-straight-line-winds.json" with { type: "json" };
+import raw124 from "../../content/guides/batch-06/21-how-much-water-is-on-earth.json" with { type: "json" };
+import raw125 from "../../content/guides/batch-06/22-what-is-a-watershed.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -437,6 +460,28 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw101 as unknown as RawBatchGuide,
   raw102 as unknown as RawBatchGuide,
   raw103 as unknown as RawBatchGuide,
+  raw104 as unknown as RawBatchGuide,
+  raw105 as unknown as RawBatchGuide,
+  raw106 as unknown as RawBatchGuide,
+  raw107 as unknown as RawBatchGuide,
+  raw108 as unknown as RawBatchGuide,
+  raw109 as unknown as RawBatchGuide,
+  raw110 as unknown as RawBatchGuide,
+  raw111 as unknown as RawBatchGuide,
+  raw112 as unknown as RawBatchGuide,
+  raw113 as unknown as RawBatchGuide,
+  raw114 as unknown as RawBatchGuide,
+  raw115 as unknown as RawBatchGuide,
+  raw116 as unknown as RawBatchGuide,
+  raw117 as unknown as RawBatchGuide,
+  raw118 as unknown as RawBatchGuide,
+  raw119 as unknown as RawBatchGuide,
+  raw120 as unknown as RawBatchGuide,
+  raw121 as unknown as RawBatchGuide,
+  raw122 as unknown as RawBatchGuide,
+  raw123 as unknown as RawBatchGuide,
+  raw124 as unknown as RawBatchGuide,
+  raw125 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -544,6 +589,28 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-the-james-webb-space-telescope",
   "how-big-is-the-earth",
   "what-is-a-solar-flare",
+  "what-is-an-exoplanet",
+  "what-is-the-asteroid-belt",
+  "what-is-the-largest-moon-in-the-solar-system",
+  "what-is-enceladus",
+  "where-is-voyager-1",
+  "what-is-a-constellation",
+  "when-will-halleys-comet-return",
+  "what-is-the-oort-cloud",
+  "how-much-oxygen-comes-from-the-ocean",
+  "what-is-the-great-pacific-garbage-patch",
+  "what-is-a-dead-zone",
+  "what-is-a-kelp-forest",
+  "what-is-ocean-acidification",
+  "what-is-storm-surge",
+  "what-is-an-estuary",
+  "what-is-a-seiche",
+  "what-is-an-ocean-gyre",
+  "what-is-the-polar-vortex",
+  "how-do-thunderstorms-form",
+  "what-are-straight-line-winds",
+  "how-much-water-is-on-earth",
+  "what-is-a-watershed",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
