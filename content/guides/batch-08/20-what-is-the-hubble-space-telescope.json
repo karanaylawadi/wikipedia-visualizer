@@ -1,0 +1,165 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-hubble-space-telescope",
+  "topic": "Hubble Space Telescope",
+  "wikipediaTitle": "Hubble Space Telescope",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is the Hubble Space Telescope?",
+  "seoTitle": "What Is the Hubble Space Telescope? Facts Since 1990",
+  "metaDescription": "Hubble, launched by the space shuttle Discovery in 1990, orbits 300 miles up. It has made over 1.7 million observations, seeing 13.4 billion light-years.",
+  "primaryQuery": "what is the hubble space telescope",
+  "relatedQueries": [
+    "when was hubble launched",
+    "how far can hubble see",
+    "how big is hubble",
+    "hubble vs james webb"
+  ],
+  "answer": "The Hubble Space Telescope is a space observatory named after the astronomer Edwin Hubble. The space shuttle Discovery launched and deployed it in 1990, and it orbits about 300 miles (483 km) above Earth.",
+  "body": [
+    "Hubble circles Earth about every 95 minutes, travelling at about 17,000 mph. It is 43.5 feet long, and its main mirror is 2.4 metres across.",
+    "It has made more than 1.7 million observations and looked at objects more than 13.4 billion light-years away. Over 23,000 peer-reviewed science papers have been published on its discoveries. Space shuttle crews visited Hubble five times to repair and upgrade it."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "1.7 million looks",
+      "text": "Hubble has made more than 1.7 million observations during its lifetime.",
+      "source": 0
+    },
+    {
+      "headline": "Five house calls",
+      "text": "Space shuttle crews made five trips to service Hubble.",
+      "source": 0
+    },
+    {
+      "headline": "13.4 billion light-years",
+      "text": "Hubble has looked at locations more than 13.4 billion light-years from Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "When was Hubble launched?",
+      "a": "In 1990, by the space shuttle Discovery.",
+      "source": 0
+    },
+    {
+      "q": "How high does Hubble orbit?",
+      "a": "About 300 miles (483 km) above Earth's surface.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Webb replaced Hubble.\" Webb orbits the Sun 1.5 million km away and studies infrared light; Hubble still orbits Earth.",
+  "visual": {
+    "controls": [
+      "Hubble",
+      "Webb"
+    ],
+    "notes": [
+      "Hubble orbits Earth 300 miles up and launched in 1990.",
+      "Webb orbits the Sun 1.5 million km from Earth and launched in 2021."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Hubble",
+          "leftValue": "Launched 1990",
+          "leftPoints": [
+            "Orbits Earth",
+            "300 miles up",
+            "Serviced 5 times"
+          ],
+          "rightTitle": "Webb",
+          "rightValue": "Launched 2021",
+          "rightPoints": [
+            "Orbits the Sun",
+            "1.5 million km away",
+            "Infrared telescope"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Hubble",
+          "leftValue": "Launched 1990",
+          "leftPoints": [
+            "Orbits Earth",
+            "300 miles up",
+            "Serviced 5 times"
+          ],
+          "rightTitle": "Webb",
+          "rightValue": "Launched 2021",
+          "rightPoints": [
+            "Orbits the Sun",
+            "1.5 million km away",
+            "Infrared telescope"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Hubble and Webb space telescopes.",
+    "brief": "Two great telescopes."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+      "publisher": "NASA Science",
+      "title": "About Hubble",
+      "accessed": "2026-12-27",
+      "supports": [
+        "named for Edwin Hubble",
+        "launched and deployed by Discovery in 1990",
+        "300 miles (483 km)",
+        "about 95 minutes, 17,000 mph",
+        "43.5 feet long",
+        "primary mirror 2.4 m",
+        "more than 1.7 million observations",
+        "five servicing trips",
+        "over 23,000 papers",
+        "more than 13.4 billion light-years"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/webb/",
+      "publisher": "NASA Science",
+      "title": "James Webb Space Telescope",
+      "accessed": "2026-12-27",
+      "supports": [
+        "launched Dec 25, 2021",
+        "orbits the Sun 1.5 million km from Earth",
+        "infrared"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-james-webb-space-telescope",
+      "what-is-a-galaxy",
+      "how-old-is-the-universe"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Still orbits Earth'",
+      "resolution": "NASA's About Hubble page describes Hubble in the present tense as orbiting 300 miles above Earth."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

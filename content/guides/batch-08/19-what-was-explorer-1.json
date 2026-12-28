@@ -1,0 +1,148 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-was-explorer-1",
+  "topic": "Explorer 1",
+  "wikipediaTitle": "Explorer 1",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "What was America's first satellite?",
+  "seoTitle": "What Was America's First Satellite? Explorer 1, 1958",
+  "metaDescription": "Explorer 1, launched on 31 January 1958, was America's first satellite. The 14-kg craft discovered the Van Allen radiation belts around Earth.",
+  "primaryQuery": "what was america's first satellite",
+  "relatedQueries": [
+    "when was explorer 1 launched",
+    "what did explorer 1 discover",
+    "what are the van allen belts",
+    "explorer 1 vs sputnik"
+  ],
+  "answer": "America's first satellite was Explorer 1, launched from Cape Canaveral on 31 January 1958. It weighed 14 kilograms and carried a small scientific payload.",
+  "body": [
+    "That payload made a major discovery. It showed that Earth is surrounded by belts of radiation trapped by its magnetic field, named the Van Allen belts after the mission's principal investigator, James Van Allen.",
+    "Explorer 1 was America's answer to the Soviet Sputnik, launched almost four months earlier. Unlike Sputnik, which carried no scientific instruments, Explorer 1 made science its job from the start."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "First US satellite",
+      "text": "Explorer 1, launched on 31 January 1958, was America's first satellite.",
+      "source": 0
+    },
+    {
+      "headline": "Van Allen belts",
+      "text": "Explorer 1 discovered the Van Allen radiation belts surrounding Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What did Explorer 1 discover?",
+      "a": "The Van Allen radiation belts, regions of radiation trapped by Earth's magnetic field.",
+      "source": 0
+    },
+    {
+      "q": "How heavy was Explorer 1?",
+      "a": "14 kilograms.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"America's first satellite was just a copy of Sputnik.\" Explorer 1 carried science instruments and discovered the Van Allen belts.",
+  "visual": {
+    "controls": [
+      "Sputnik",
+      "Explorer 1"
+    ],
+    "notes": [
+      "Sputnik (4 Oct 1957) carried no scientific instruments.",
+      "Explorer 1 (31 Jan 1958) carried a science payload and found the Van Allen belts."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Sputnik",
+          "leftValue": "4 Oct 1957",
+          "leftPoints": [
+            "Soviet Union",
+            "184 pounds",
+            "No science payload"
+          ],
+          "rightTitle": "Explorer 1",
+          "rightValue": "31 Jan 1958",
+          "rightPoints": [
+            "United States",
+            "14 kilograms",
+            "Found Van Allen belts"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Sputnik",
+          "leftValue": "4 Oct 1957",
+          "leftPoints": [
+            "Soviet Union",
+            "184 pounds",
+            "No science payload"
+          ],
+          "rightTitle": "Explorer 1",
+          "rightValue": "31 Jan 1958",
+          "rightPoints": [
+            "United States",
+            "14 kilograms",
+            "Found Van Allen belts"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Sputnik and Explorer 1.",
+    "brief": "The first two satellites."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+      "publisher": "NASA",
+      "title": "Dawn of the Space Age",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Explorer 1 January 31, 1958, America's first satellite",
+        "14 kg",
+        "small scientific payload showed magnetic radiation belts",
+        "named after principal investigator James Van Allen"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+      "publisher": "NASA",
+      "title": "65 Years Ago: Sputnik Ushers in the Space Age",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Sputnik Oct. 4, 1957, 184 pounds, no scientific instruments",
+        "Explorer 1 launched from Cape Canaveral Jan. 31, 1958"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-was-sputnik",
+      "what-causes-the-northern-lights",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

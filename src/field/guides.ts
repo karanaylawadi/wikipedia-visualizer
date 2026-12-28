@@ -348,6 +348,29 @@ import raw145 from "../../content/guides/batch-07/20-what-are-isotopes.json" wit
 import raw146 from "../../content/guides/batch-07/21-how-do-particle-accelerators-work.json" with { type: "json" };
 import raw147 from "../../content/guides/batch-07/22-how-does-a-nuclear-reactor-work.json" with { type: "json" };
 
+import raw148 from "../../content/guides/batch-08/01-are-mermaids-real.json" with { type: "json" };
+import raw149 from "../../content/guides/batch-08/02-what-causes-sea-foam.json" with { type: "json" };
+import raw150 from "../../content/guides/batch-08/03-what-are-mangroves.json" with { type: "json" };
+import raw151 from "../../content/guides/batch-08/04-is-sea-level-rising.json" with { type: "json" };
+import raw152 from "../../content/guides/batch-08/05-what-are-hydrothermal-vents.json" with { type: "json" };
+import raw153 from "../../content/guides/batch-08/06-what-is-plasma.json" with { type: "json" };
+import raw154 from "../../content/guides/batch-08/07-what-are-quarks.json" with { type: "json" };
+import raw155 from "../../content/guides/batch-08/08-what-is-the-standard-model.json" with { type: "json" };
+import raw156 from "../../content/guides/batch-08/09-what-are-muons.json" with { type: "json" };
+import raw157 from "../../content/guides/batch-08/10-what-is-the-smallest-sea-turtle.json" with { type: "json" };
+import raw158 from "../../content/guides/batch-08/11-how-big-is-a-manta-ray.json" with { type: "json" };
+import raw159 from "../../content/guides/batch-08/12-how-many-hawaiian-monk-seals-are-left.json" with { type: "json" };
+import raw160 from "../../content/guides/batch-08/13-how-did-the-hawksbill-turtle-get-its-name.json" with { type: "json" };
+import raw161 from "../../content/guides/batch-08/14-how-big-is-a-steller-sea-lion.json" with { type: "json" };
+import raw162 from "../../content/guides/batch-08/15-what-are-sawfish.json" with { type: "json" };
+import raw163 from "../../content/guides/batch-08/16-who-was-the-first-person-in-space.json" with { type: "json" };
+import raw164 from "../../content/guides/batch-08/17-who-was-the-first-american-in-space.json" with { type: "json" };
+import raw165 from "../../content/guides/batch-08/18-what-was-sputnik.json" with { type: "json" };
+import raw166 from "../../content/guides/batch-08/19-what-was-explorer-1.json" with { type: "json" };
+import raw167 from "../../content/guides/batch-08/20-what-is-the-hubble-space-telescope.json" with { type: "json" };
+import raw168 from "../../content/guides/batch-08/21-what-is-the-perseverance-rover.json" with { type: "json" };
+import raw169 from "../../content/guides/batch-08/22-how-are-hurricanes-named.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -527,6 +550,28 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw145 as unknown as RawBatchGuide,
   raw146 as unknown as RawBatchGuide,
   raw147 as unknown as RawBatchGuide,
+  raw148 as unknown as RawBatchGuide,
+  raw149 as unknown as RawBatchGuide,
+  raw150 as unknown as RawBatchGuide,
+  raw151 as unknown as RawBatchGuide,
+  raw152 as unknown as RawBatchGuide,
+  raw153 as unknown as RawBatchGuide,
+  raw154 as unknown as RawBatchGuide,
+  raw155 as unknown as RawBatchGuide,
+  raw156 as unknown as RawBatchGuide,
+  raw157 as unknown as RawBatchGuide,
+  raw158 as unknown as RawBatchGuide,
+  raw159 as unknown as RawBatchGuide,
+  raw160 as unknown as RawBatchGuide,
+  raw161 as unknown as RawBatchGuide,
+  raw162 as unknown as RawBatchGuide,
+  raw163 as unknown as RawBatchGuide,
+  raw164 as unknown as RawBatchGuide,
+  raw165 as unknown as RawBatchGuide,
+  raw166 as unknown as RawBatchGuide,
+  raw167 as unknown as RawBatchGuide,
+  raw168 as unknown as RawBatchGuide,
+  raw169 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -678,6 +723,28 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-are-isotopes",
   "how-do-particle-accelerators-work",
   "how-does-a-nuclear-reactor-work",
+  "are-mermaids-real",
+  "what-causes-sea-foam",
+  "what-are-mangroves",
+  "is-sea-level-rising",
+  "what-are-hydrothermal-vents",
+  "what-is-plasma",
+  "what-are-quarks",
+  "what-is-the-standard-model",
+  "what-are-muons",
+  "what-is-the-smallest-sea-turtle",
+  "how-big-is-a-manta-ray",
+  "how-many-hawaiian-monk-seals-are-left",
+  "how-did-the-hawksbill-turtle-get-its-name",
+  "how-big-is-a-steller-sea-lion",
+  "what-are-sawfish",
+  "who-was-the-first-person-in-space",
+  "who-was-the-first-american-in-space",
+  "what-was-sputnik",
+  "what-was-explorer-1",
+  "what-is-the-hubble-space-telescope",
+  "what-is-the-perseverance-rover",
+  "how-are-hurricanes-named",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {

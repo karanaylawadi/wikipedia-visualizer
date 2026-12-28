@@ -1,0 +1,129 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-mangroves",
+  "topic": "Mangrove",
+  "wikipediaTitle": "Mangrove",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What are mangroves?",
+  "seoTitle": "What Are Mangroves? Trees That Stand on Stilts in the Sea",
+  "metaDescription": "Mangroves are trees and shrubs that grow in tropical coastal tides on stilt-like roots. About 80 species exist, and their forests protect coasts from storms.",
+  "primaryQuery": "what are mangroves",
+  "relatedQueries": [
+    "where do mangroves grow",
+    "why are mangroves important",
+    "how many species of mangroves are there",
+    "what are prop roots"
+  ],
+  "answer": "Mangroves are a group of trees and shrubs that live in the coastal intertidal zone, where the tide rises and falls. Their dense tangle of prop roots makes the trees look as if they are standing on stilts above the water.",
+  "body": [
+    "Mangrove forests only grow at tropical and subtropical latitudes near the equator. There are about 80 different species of mangrove trees.",
+    "Their roots let the trees cope with the daily rise and fall of the tides. The same tangle stabilises the coastline, reducing erosion from storm surges, currents, waves and tides. The roots also attract fish and other animals looking for food and shelter from predators."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Trees on stilts",
+      "text": "Mangroves' dense prop roots make the trees look like they stand on stilts above the water.",
+      "source": 0
+    },
+    {
+      "headline": "80 species",
+      "text": "There are about 80 different species of mangrove trees.",
+      "source": 0
+    },
+    {
+      "headline": "Living sea walls",
+      "text": "Mangrove forests reduce coastal erosion from storm surges, currents, waves and tides.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do mangroves grow?",
+      "a": "Only at tropical and subtropical latitudes near the equator.",
+      "source": 0
+    },
+    {
+      "q": "Why are mangroves important?",
+      "a": "They stabilise coastlines against storm surge and erosion and shelter fish and other animals.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mangroves are a single kind of tree.\" There are about 80 mangrove species.",
+  "visual": {
+    "controls": [
+      "Roots",
+      "Coast",
+      "Wildlife"
+    ],
+    "notes": [
+      "Prop roots hold the trees above the tides.",
+      "They stabilise the coast and reduce erosion from storms.",
+      "Fish shelter among the roots."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Prop roots",
+          "sublabel": "Above the tide",
+          "accent": "sage"
+        },
+        {
+          "label": "Coast",
+          "sublabel": "Less erosion",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Wildlife",
+          "sublabel": "Food, shelter",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how mangroves protect coasts and wildlife.",
+    "brief": "How mangroves help."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/mangroves.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Mangrove Forest?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "trees and shrubs in coastal intertidal zone",
+        "dense tangle of prop roots, stilts",
+        "roots handle rise and fall of tides",
+        "only tropical and subtropical latitudes near equator",
+        "about 80 species",
+        "stabilize coastline, reduce erosion from storm surges, currents, waves, tides",
+        "roots attract fish seeking food and shelter"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-an-estuary",
+      "what-is-storm-surge",
+      "is-sea-level-rising"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

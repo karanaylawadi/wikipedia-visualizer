@@ -1,0 +1,129 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-was-the-first-person-in-space",
+  "topic": "Yuri Gagarin",
+  "wikipediaTitle": "Yuri Gagarin",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "Who was the first person in space?",
+  "seoTitle": "Who Was the First Person in Space? Yuri Gagarin, 1961",
+  "metaDescription": "Soviet cosmonaut Yuri Gagarin became the first human in space on 12 April 1961, making a single orbit of Earth after shouting 'Poyekhali!', or 'Let's go!'",
+  "primaryQuery": "who was the first person in space",
+  "relatedQueries": [
+    "when did yuri gagarin go to space",
+    "what did gagarin say",
+    "where did gagarin launch from",
+    "how did yuri gagarin die"
+  ],
+  "answer": "Soviet cosmonaut Yuri Gagarin was the first person in space. On 12 April 1961 he blasted off from the Baikonur Cosmodrome in Kazakhstan and made a single orbit of Earth.",
+  "body": [
+    "As his rocket lifted off, Gagarin called out one word: 'Poyekhali!', Russian for 'Let's go!'. Less than a month later, on 5 May 1961, Alan Shepard became the first American in space on a shorter, suborbital flight.",
+    "Gagarin later became deputy training director at the cosmonaut training centre. He died on 27 March 1968, at age 34, when his MiG-15UTI jet crashed on a training flight."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "'Let's go!'",
+      "text": "As he launched on 12 April 1961, Yuri Gagarin called out 'Poyekhali!', meaning 'Let's go!'.",
+      "source": 0
+    },
+    {
+      "headline": "One orbit",
+      "text": "Gagarin's historic flight made a single orbit of Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where did Yuri Gagarin launch from?",
+      "a": "The Baikonur Cosmodrome in Kazakhstan.",
+      "source": 0
+    },
+    {
+      "q": "How did Yuri Gagarin die?",
+      "a": "In a MiG-15UTI crash during a training flight on 27 March 1968; he was 34.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"An American was the first person in space.\" Yuri Gagarin of the Soviet Union flew first, on 12 April 1961.",
+  "visual": {
+    "controls": [
+      "Gagarin",
+      "Shepard"
+    ],
+    "notes": [
+      "12 April 1961: Yuri Gagarin becomes the first human in space.",
+      "5 May 1961: Alan Shepard becomes the first American in space."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "12 Apr 1961",
+          "title": "Gagarin",
+          "detail": "One orbit",
+          "accent": "terracotta"
+        },
+        {
+          "date": "5 May 1961",
+          "title": "Shepard",
+          "detail": "Suborbital",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline of the first human and first American in space.",
+    "brief": "The first two spaceflights by people."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/",
+      "publisher": "NASA",
+      "title": "Remembering Yuri Gagarin 50 Years Later",
+      "accessed": "2026-12-27",
+      "supports": [
+        "April 12, 1961, Baikonur Cosmodrome, Kazakhstan",
+        "Poyekhali!! Let's go!",
+        "single orbit of Earth",
+        "first human to travel in space",
+        "deputy training director",
+        "March 27, 1968 MiG-15UTI crash; age 34"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/may-5-1961-alan-shepard-becomes-the-first-american-in-space/",
+      "publisher": "NASA",
+      "title": "May 5, 1961: Alan Shepard Becomes the First American in Space",
+      "accessed": "2026-12-27",
+      "supports": [
+        "May 5, 1961",
+        "suborbital flight"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "who-was-the-first-american-in-space",
+      "what-was-sputnik",
+      "first-moon-landing"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

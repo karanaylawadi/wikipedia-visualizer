@@ -1,0 +1,129 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-muons",
+  "topic": "Muon",
+  "wikipediaTitle": "Muon",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What are muons?",
+  "seoTitle": "What Are Muons? Heavy Electrons That Rain From the Sky",
+  "metaDescription": "Muons are fundamental particles like electrons but over 207 times heavier. Made by cosmic rays, about one hits each square centimetre a minute.",
+  "primaryQuery": "what are muons",
+  "relatedQueries": [
+    "how long do muons live",
+    "where do muons come from",
+    "muons and the pyramids",
+    "what is the muon g-2 experiment"
+  ],
+  "answer": "Muons are fundamental subatomic particles in the lepton family. They are similar to electrons but weigh more than 207 times as much, and they exist for only 2.2 microseconds before decaying.",
+  "body": [
+    "The muons that reach the ground are made high in the atmosphere, when cosmic rays, high-energy protons and atomic nuclei from space, collide with particles in the air. At sea level, about one muon hits every square centimetre of Earth every minute.",
+    "Because muons can pass through rock, scientists use them to peer inside large, dense objects such as the pyramids of Egypt. Fermilab's Muon g-2 experiment studies them in detail."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One per minute",
+      "text": "At sea level, about one muon hits every square centimetre of Earth every minute.",
+      "source": 0
+    },
+    {
+      "headline": "Scanning pyramids",
+      "text": "Scientists use muons to see inside large, dense objects such as Egypt's pyramids.",
+      "source": 0
+    },
+    {
+      "headline": "2.2 microseconds",
+      "text": "A muon exists for only 2.2 microseconds before decaying into an electron and two kinds of neutrinos.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do muons come from?",
+      "a": "From cosmic rays colliding with particles in Earth's atmosphere.",
+      "source": 0
+    },
+    {
+      "q": "How heavy is a muon?",
+      "a": "More than 207 times as heavy as an electron.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Particle physics only happens in labs.\" Muons from cosmic rays pass through us all the time.",
+  "visual": {
+    "controls": [
+      "Cosmic ray hits",
+      "Muons rain down",
+      "Decay"
+    ],
+    "notes": [
+      "Cosmic rays collide with particles in the upper atmosphere.",
+      "Muons stream down; about one per square centimetre each minute at sea level.",
+      "Each muon decays after about 2.2 microseconds."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Cosmic ray",
+          "sublabel": "Hits the air",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Muons fall",
+          "sublabel": "1 / cm² / min",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Decay",
+          "sublabel": "2.2 μs",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how cosmic rays make muons.",
+    "brief": "Muons from the sky."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsmuons",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Muons",
+      "accessed": "2026-12-27",
+      "supports": [
+        "fundamental subatomic particle, lepton",
+        "more than 207 times electron mass",
+        "2.2 microseconds, decay into electron and two neutrinos",
+        "cosmic rays colliding with atmosphere particles; high-energy protons and nuclei",
+        "about one per square centimeter per minute at sea level",
+        "used to peer inside pyramids",
+        "Muon g-2 at Fermilab"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-neutrinos",
+      "what-is-the-standard-model",
+      "how-do-particle-accelerators-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
