@@ -1,0 +1,132 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-far-away-is-the-moon",
+  "topic": "Lunar distance",
+  "wikipediaTitle": "Lunar distance",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "How far away is the Moon?",
+  "seoTitle": "How Far Away Is the Moon? 384,400 km on Average",
+  "metaDescription": "The Moon is on average 384,400 km (238,855 miles) from Earth, and it drifts about an inch farther away every year. It orbits Earth once every 27 days.",
+  "primaryQuery": "how far away is the moon",
+  "relatedQueries": [
+    "distance from earth to moon in miles",
+    "is the moon moving away from earth",
+    "how big is the moon",
+    "how long does the moon take to orbit earth"
+  ],
+  "answer": "The Moon is an average of 384,400 kilometres (238,855 miles) from Earth. Its orbit is not a perfect circle, so the distance changes a little through the month. It is also slowly drifting away, by about an inch a year.",
+  "body": [
+    "The Moon makes a complete orbit around Earth in 27 days. It is less than a third of Earth's width, with a radius of about 1,740 kilometres.",
+    "The slow drift means the Moon was closer in the distant past. At an inch a year, the change is far too small to notice in a lifetime."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An inch a year",
+      "text": "The Moon is moving away from Earth by about an inch each year.",
+      "source": 0
+    },
+    {
+      "headline": "Under a third of Earth",
+      "text": "With a radius of about 1,740 kilometres, the Moon is less than a third the width of Earth.",
+      "source": 0
+    },
+    {
+      "headline": "27-day lap",
+      "text": "The Moon completes one orbit of Earth in 27 days.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How far is the Moon in miles?",
+      "a": "About 238,855 miles on average.",
+      "source": 0
+    },
+    {
+      "q": "Is the Moon moving away from Earth?",
+      "a": "Yes, slowly, by about an inch farther each year.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Moon is always the same distance away.\" The distance varies along its orbit, and the Moon is slowly drifting farther away.",
+  "visual": {
+    "controls": [
+      "Distance",
+      "Drift"
+    ],
+    "notes": [
+      "The Moon averages 384,400 km from Earth.",
+      "It drifts about an inch (2.5 cm) farther away each year."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Average distance",
+          "causeDetail": "384,400 km",
+          "bridge": "27-day orbit",
+          "effect": "238,855 miles",
+          "effectDetail": "From Earth",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Slow drift",
+          "causeDetail": "About 1 inch a year",
+          "bridge": "Adds up slowly",
+          "effect": "Farther away",
+          "effectDetail": "Too small to notice",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the Moon's average distance and its slow drift away.",
+    "brief": "How far, and getting farther."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/moon/facts/",
+      "publisher": "NASA Science",
+      "title": "Earth's Moon: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "average 238,855 miles (384,400 km)",
+        "about an inch farther each year",
+        "radius about 1,080 miles (1,740 km), less than a third of Earth's width",
+        "complete orbit in 27 days"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "first-moon-landing",
+      "supermoon-vs-full-moon",
+      "what-causes-tides"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Inferences",
+      "resolution": "'The orbit is not a perfect circle' rests on Space Place's 'all orbits are elliptical' (cited in batch 03); 'closer in the distant past' and 'too small to notice' follow from the inch-a-year drift. 2.5 cm is the unit conversion of one inch."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

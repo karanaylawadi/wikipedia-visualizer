@@ -1,0 +1,152 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-fog",
+  "topic": "Fog",
+  "wikipediaTitle": "Fog",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is fog?",
+  "seoTitle": "What Is Fog? A Cloud That Touches the Ground",
+  "metaDescription": "Fog is a cloud at ground level. It forms when air near the ground cools enough for its water vapour to condense into tiny droplets or freeze into ice crystals.",
+  "primaryQuery": "what is fog",
+  "relatedQueries": [
+    "how does fog form",
+    "what is freezing fog",
+    "what is ice fog",
+    "difference between fog and clouds"
+  ],
+  "answer": "Fog is a kind of cloud that touches the ground. It forms when the air near the ground cools enough to turn its water vapour into tiny droplets of liquid water or ice. Fog forms only at low altitudes.",
+  "body": [
+    "Fog and clouds form in the same way. Water vapour condenses or freezes into tiny droplets or crystals in the air; fog is simply that process happening at ground level.",
+    "Some fogs are more dangerous than others. Freezing fog is made of supercooled water that instantly forms an icy layer when it touches cold roads and sidewalks.",
+    "Ice fog forms only at extremely cold temperatures and is common in parts of Alaska and Canada. Super fog forms when wildfire smoke mixes with water vapour, making fog so dense you could not see your own hand."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Super fog",
+      "text": "When wildfire smoke and water vapour combine, they can form super fog, so dense you could not see your hand in front of your face.",
+      "source": 0
+    },
+    {
+      "headline": "Thousands of crashes",
+      "text": "Thousands of driving accidents happen each year because of fog.",
+      "source": 0
+    },
+    {
+      "headline": "Ice in the air",
+      "text": "Ice fog forms only at extremely cold temperatures and is common in parts of Alaska and Canada.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between fog and a cloud?",
+      "a": "Fog is a cloud that touches the ground; both form when water vapour condenses or freezes into tiny droplets or crystals.",
+      "source": 0
+    },
+    {
+      "q": "What is freezing fog?",
+      "a": "Fog made of supercooled water that forms an icy layer as soon as it touches cold surfaces such as roads.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Fog is smoke or mist rising from the ground.\" Ordinary fog is a cloud of tiny water droplets or ice crystals at ground level.",
+  "visual": {
+    "controls": [
+      "Fog",
+      "Cloud"
+    ],
+    "notes": [
+      "Fog forms when air at ground level cools enough for its water vapour to condense.",
+      "Clouds form the same way, but higher up in the sky."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Fog",
+          "leftValue": "At ground level",
+          "leftPoints": [
+            "Water vapour condenses",
+            "Tiny droplets or ice",
+            "Low altitudes only"
+          ],
+          "rightTitle": "Cloud",
+          "rightValue": "Up in the sky",
+          "rightPoints": [
+            "Same condensation",
+            "Tiny droplets or ice",
+            "Forms at height"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Fog",
+          "leftValue": "At ground level",
+          "leftPoints": [
+            "Water vapour condenses",
+            "Tiny droplets or ice",
+            "Low altitudes only"
+          ],
+          "rightTitle": "Cloud",
+          "rightValue": "Up in the sky",
+          "rightPoints": [
+            "Same condensation",
+            "Tiny droplets or ice",
+            "Forms at height"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of fog and a cloud.",
+    "brief": "Fog is a cloud on the ground."
+  },
+  "sources": [
+    {
+      "url": "https://scijinks.gov/fog/",
+      "publisher": "NOAA SciJinks",
+      "title": "What Is Fog?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "fog is a kind of cloud that touches the ground",
+        "forms when air near ground cools enough to turn water vapour into liquid or ice",
+        "fog and clouds form when water vapour condenses or freezes",
+        "forms only at low altitudes",
+        "freezing fog, supercooled, icy layer on roads",
+        "ice fog extremely cold; Alaska and Canada",
+        "super fog: wildfire smoke and water vapour; can't see hand",
+        "thousands of driving accidents each year"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "how-does-dew-form",
+      "how-does-hail-form",
+      "what-is-the-water-cycle"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "asteroid-vs-comet",
+  "topic": "Asteroid and comet",
+  "wikipediaTitle": "Asteroid",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Asteroid vs. comet: what is the difference?",
+  "seoTitle": "Asteroid vs Comet: What Is the Difference?",
+  "metaDescription": "Asteroids are small rocky objects orbiting the Sun, mostly between Mars and Jupiter. Comets are made of ice and dust, and grow glowing tails near the Sun.",
+  "primaryQuery": "asteroid vs comet",
+  "relatedQueries": [
+    "what is the difference between an asteroid and a comet",
+    "where is the asteroid belt",
+    "why do comets have tails",
+    "what is a meteoroid"
+  ],
+  "answer": "Asteroids and comets both orbit the Sun, but they are made of different stuff. An asteroid is a small rocky object. A comet is made of ice and dust, and when it nears the Sun the ice vaporises into a glowing tail.",
+  "body": [
+    "Most asteroids in our solar system are in the main asteroid belt, between Mars and Jupiter. Some follow orbits that bring them near Earth.",
+    "When a comet's orbit brings it close to the Sun, it heats up. Its ice and dust vaporise, and that material becomes the comet's tail.",
+    "Small pieces that break off asteroids are called meteoroids. Meteoroids can also come from comets."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Rock vs. ice",
+      "text": "Asteroids are rocky; comets are made of ice and dust, not rock.",
+      "source": 0
+    },
+    {
+      "headline": "Between Mars and Jupiter",
+      "text": "Most asteroids are found in the main asteroid belt, between the orbits of Mars and Jupiter.",
+      "source": 0
+    },
+    {
+      "headline": "Shooting-star seeds",
+      "text": "Meteoroids, the bits that become meteors, can come from asteroids or comets.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do comets have tails?",
+      "a": "Near the Sun a comet heats up, and its vaporised ice and dust form the tail.",
+      "source": 0
+    },
+    {
+      "q": "Where are most asteroids?",
+      "a": "In the main asteroid belt between Mars and Jupiter.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Asteroids and comets are the same thing.\" Asteroids are rocky; comets are icy and grow tails near the Sun.",
+  "visual": {
+    "controls": [
+      "Asteroid",
+      "Comet"
+    ],
+    "notes": [
+      "An asteroid is a small rocky object orbiting the Sun, mostly in the belt between Mars and Jupiter.",
+      "A comet is made of ice and dust; near the Sun its ice vaporises into a tail."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Asteroid",
+          "leftValue": "Rocky",
+          "leftPoints": [
+            "Orbits the Sun",
+            "Mostly Mars–Jupiter belt",
+            "No tail"
+          ],
+          "rightTitle": "Comet",
+          "rightValue": "Ice and dust",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Ice vaporises near Sun",
+            "Grows a tail"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Asteroid",
+          "leftValue": "Rocky",
+          "leftPoints": [
+            "Orbits the Sun",
+            "Mostly Mars–Jupiter belt",
+            "No tail"
+          ],
+          "rightTitle": "Comet",
+          "rightValue": "Ice and dust",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Ice vaporises near Sun",
+            "Grows a tail"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of an asteroid and a comet.",
+    "brief": "Rock versus ice."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/asteroid-or-meteor/en/",
+      "publisher": "NASA Space Place",
+      "title": "What's the Difference Between an Asteroid, Comet, Meteoroid, Meteor and Meteorite?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "asteroid small rocky object orbiting the Sun",
+        "comets orbit the Sun; made of ice and dust, not rock",
+        "vaporised ice and dust become the tail",
+        "most asteroids in main belt between Mars and Jupiter",
+        "some asteroids orbit near Earth",
+        "pieces are meteoroids; meteoroids also from comets"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "meteor-vs-meteorite",
+      "what-is-the-kuiper-belt",
+      "what-causes-meteor-showers"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

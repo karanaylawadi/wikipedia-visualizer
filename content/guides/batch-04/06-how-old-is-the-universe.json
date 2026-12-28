@@ -1,0 +1,138 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-old-is-the-universe",
+  "topic": "Age of the universe",
+  "wikipediaTitle": "Age of the universe",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "How old is the universe?",
+  "seoTitle": "How Old Is the Universe? About 13.8 Billion Years",
+  "metaDescription": "The universe is about 13.8 billion years old. Its oldest visible light, the cosmic microwave background, was released about 380,000 years after the big bang.",
+  "primaryQuery": "how old is the universe",
+  "relatedQueries": [
+    "what is the cosmic microwave background",
+    "what was the big bang",
+    "is the universe still expanding",
+    "what is dark energy"
+  ],
+  "answer": "The universe is about 13.8 billion years old. That figure comes from cosmologists' current theories, backed by measurements of the oldest light we can see, the cosmic microwave background.",
+  "body": [
+    "About 380,000 years after the big bang, the universe had cooled enough for atomic nuclei to capture electrons. Light could then travel freely, and that glow is still detectable today as the cosmic microwave background. Scientists used nine years of data from NASA's Wilkinson Microwave Anisotropy Probe to map tiny temperature differences in that 13.8-billion-year-old light.",
+    "The universe is still expanding, and the expansion is speeding up. In 1998 astronomers found that certain supernovae were fainter than expected, and scientists suspect dark energy is behind the acceleration."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The oldest light",
+      "text": "The cosmic microwave background is the oldest light we can observe in the universe.",
+      "source": 0
+    },
+    {
+      "headline": "Faster and faster",
+      "text": "In 1998 astronomers found that distant supernovae were fainter than expected, revealing that cosmic expansion is speeding up.",
+      "source": 0
+    },
+    {
+      "headline": "380,000 years in",
+      "text": "About 380,000 years after the big bang, atoms formed and light began to travel freely.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the cosmic microwave background?",
+      "a": "A glow left from about 380,000 years after the big bang, when the universe cooled enough for atoms to form. It is the oldest light we can observe.",
+      "source": 0
+    },
+    {
+      "q": "Is the universe still expanding?",
+      "a": "Yes, and the expansion is speeding up; scientists suspect dark energy is responsible.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The big bang was an explosion in empty space.\" NASA describes the early universe expanding and cooling everywhere at once, not a blast from one point.",
+  "visual": {
+    "controls": [
+      "Big bang",
+      "First light",
+      "Today"
+    ],
+    "notes": [
+      "About 13.8 billion years ago the universe began expanding.",
+      "About 380,000 years later atoms formed and light travelled freely: the cosmic microwave background.",
+      "Today the expansion is speeding up."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "13.8 bn yrs ago",
+          "title": "Big bang",
+          "detail": "Expansion begins",
+          "accent": "terracotta"
+        },
+        {
+          "date": "+380,000 yrs",
+          "title": "First light",
+          "detail": "Atoms form",
+          "accent": "cobalt"
+        },
+        {
+          "date": "Today",
+          "title": "Speeding up",
+          "detail": "Dark energy?",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Timeline from the big bang to the cosmic microwave background to today.",
+    "brief": "The universe's story in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/universe/overview/",
+      "publisher": "NASA Science",
+      "title": "Universe: Overview",
+      "accessed": "2026-12-27",
+      "supports": [
+        "around 13.8 billion years ago",
+        "inflation; big bang",
+        "around 380,000 years after the big bang nuclei capture electrons",
+        "cosmic microwave background, oldest light we can observe",
+        "nine years of WMAP data; 13.8-billion-year-old temperature fluctuations",
+        "expansion speeding up; 1998 supernovae fainter than expected",
+        "dark energy suspected"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-galaxy",
+      "what-is-a-light-year",
+      "what-is-a-supernova"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "NASA's overview describes inflation and expansion of the whole universe rather than an explosion from a point; the line restates that framing without adding numbers."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

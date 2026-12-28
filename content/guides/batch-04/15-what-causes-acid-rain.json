@@ -1,0 +1,134 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-acid-rain",
+  "topic": "Acid rain",
+  "wikipediaTitle": "Acid rain",
+  "category": "Earth",
+  "cluster": "H. Air and climate",
+  "title": "What causes acid rain?",
+  "seoTitle": "What Causes Acid Rain? Sulfur Dioxide and Nitrogen Oxides",
+  "metaDescription": "Acid rain forms when sulfur dioxide and nitrogen oxides, mostly from burning fossil fuels, turn into acids in the air and fall with rain, snow, fog or hail.",
+  "primaryQuery": "what causes acid rain",
+  "relatedQueries": [
+    "what is acid rain",
+    "ph of acid rain",
+    "effects of acid rain",
+    "what is dry deposition"
+  ],
+  "answer": "Acid rain forms when sulfur dioxide and nitrogen oxides are released into the air, mostly by burning fossil fuels. They react to form sulfuric and nitric acids, which fall to the ground mixed with rain, snow, fog or hail.",
+  "body": [
+    "Electric power generators produce two thirds of the sulfur dioxide and a quarter of the nitrogen oxides in the atmosphere. Vehicles, heavy equipment, factories and oil refineries add more.",
+    "Winds can carry these gases over long distances and across borders. Acidic particles and gases can also settle out of dry air, which is called dry deposition.",
+    "Normal rain is slightly acidic, with a pH of about 5.6. Acid rain usually has a pH between 4.2 and 4.4, and it can harm soil, forests, streams and lakes."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Two thirds from power plants",
+      "text": "Electric power generators produce two thirds of the sulfur dioxide in the atmosphere.",
+      "source": 0
+    },
+    {
+      "headline": "Rain is already acidic",
+      "text": "Normal rain has a pH of about 5.6; acid rain is usually between 4.2 and 4.4.",
+      "source": 0
+    },
+    {
+      "headline": "Acid without rain",
+      "text": "Acidic particles and gases can settle even without moisture, a process called dry deposition.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the pH of acid rain?",
+      "a": "Usually between 4.2 and 4.4, compared with about 5.6 for normal rain.",
+      "source": 0
+    },
+    {
+      "q": "Can acid rain travel?",
+      "a": "Yes. Winds can blow sulfur dioxide and nitrogen oxides over long distances and across borders.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Acid rain only falls as rain.\" The acids can fall with snow, fog or hail, or settle as dry particles.",
+  "visual": {
+    "controls": [
+      "Normal rain",
+      "Acid rain"
+    ],
+    "notes": [
+      "Normal rain has a pH of about 5.6.",
+      "Acid rain usually has a pH between 4.2 and 4.4."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Clean air",
+          "causeDetail": "Little SO2 or NOx",
+          "bridge": "Mild acidity",
+          "effect": "Rain pH ~5.6",
+          "effectDetail": "Normal rain",
+          "tone": "sage"
+        },
+        {
+          "cause": "Fossil fuels",
+          "causeDetail": "SO2 and NOx",
+          "bridge": "Acids form",
+          "effect": "Rain pH 4.2–4.4",
+          "effectDetail": "Harms lakes",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram contrasting normal rain and acid rain.",
+    "brief": "From smokestack to acid rain."
+  },
+  "sources": [
+    {
+      "url": "https://www.epa.gov/acidrain/what-acid-rain",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "What Is Acid Rain?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "precipitation with acidic components",
+        "SO2 and NOx emitted",
+        "most from burning fossil fuels",
+        "two thirds SO2, one fourth NOx from power generators",
+        "vehicles, heavy equipment, manufacturing, refineries",
+        "sulfuric and nitric acids fall with rain, snow, fog, hail",
+        "dry deposition",
+        "winds carry over long distances and borders",
+        "normal rain pH about 5.6; acid rain 4.2-4.4",
+        "harms soil, forests, streams, lakes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-water-cycle",
+      "what-is-the-ozone-layer",
+      "why-is-the-ocean-salty"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
