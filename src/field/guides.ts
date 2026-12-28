@@ -256,6 +256,98 @@ import raw57 from "../../content/guides/batch-03/18-what-is-el-nino.json" with {
 import raw58 from "../../content/guides/batch-03/19-what-is-the-ozone-layer.json" with { type: "json" };
 import raw59 from "../../content/guides/batch-03/20-what-is-dna.json" with { type: "json" };
 
+import raw60 from "../../content/guides/batch-04/01-how-does-hail-form.json" with { type: "json" };
+import raw61 from "../../content/guides/batch-04/02-what-is-fog.json" with { type: "json" };
+import raw62 from "../../content/guides/batch-04/03-how-is-earthquake-magnitude-measured.json" with { type: "json" };
+import raw63 from "../../content/guides/batch-04/04-asteroid-vs-comet.json" with { type: "json" };
+import raw64 from "../../content/guides/batch-04/05-what-is-a-galaxy.json" with { type: "json" };
+import raw65 from "../../content/guides/batch-04/06-how-old-is-the-universe.json" with { type: "json" };
+import raw66 from "../../content/guides/batch-04/07-what-is-a-nebula.json" with { type: "json" };
+import raw67 from "../../content/guides/batch-04/08-what-is-a-supernova.json" with { type: "json" };
+import raw68 from "../../content/guides/batch-04/09-how-hot-is-the-sun.json" with { type: "json" };
+import raw69 from "../../content/guides/batch-04/10-what-is-jupiters-great-red-spot.json" with { type: "json" };
+import raw70 from "../../content/guides/batch-04/11-how-do-rockets-work.json" with { type: "json" };
+import raw71 from "../../content/guides/batch-04/12-how-do-airplanes-fly.json" with { type: "json" };
+import raw72 from "../../content/guides/batch-04/13-what-is-the-water-cycle.json" with { type: "json" };
+import raw73 from "../../content/guides/batch-04/14-what-is-groundwater.json" with { type: "json" };
+import raw74 from "../../content/guides/batch-04/15-what-causes-acid-rain.json" with { type: "json" };
+import raw75 from "../../content/guides/batch-04/16-first-moon-landing.json" with { type: "json" };
+import raw76 from "../../content/guides/batch-04/17-first-airplane-flight.json" with { type: "json" };
+import raw77 from "../../content/guides/batch-04/18-what-causes-meteor-showers.json" with { type: "json" };
+import raw78 from "../../content/guides/batch-04/19-what-is-the-kuiper-belt.json" with { type: "json" };
+import raw79 from "../../content/guides/batch-04/20-how-far-away-is-the-moon.json" with { type: "json" };
+import raw80 from "../../content/guides/batch-04/21-what-are-sunspots.json" with { type: "json" };
+import raw81 from "../../content/guides/batch-04/22-what-is-the-international-space-station.json" with { type: "json" };
+
+import raw82 from "../../content/guides/batch-05/01-what-causes-sinkholes.json" with { type: "json" };
+import raw83 from "../../content/guides/batch-05/02-how-was-the-grand-canyon-formed.json" with { type: "json" };
+import raw84 from "../../content/guides/batch-05/03-what-is-the-ring-of-fire.json" with { type: "json" };
+import raw85 from "../../content/guides/batch-05/04-how-old-is-the-earth.json" with { type: "json" };
+import raw86 from "../../content/guides/batch-05/05-what-is-a-flash-flood.json" with { type: "json" };
+import raw87 from "../../content/guides/batch-05/06-what-is-the-heat-index.json" with { type: "json" };
+import raw88 from "../../content/guides/batch-05/07-how-big-is-mars.json" with { type: "json" };
+import raw89 from "../../content/guides/batch-05/08-why-does-uranus-spin-on-its-side.json" with { type: "json" };
+import raw90 from "../../content/guides/batch-05/09-why-is-neptune-blue.json" with { type: "json" };
+import raw91 from "../../content/guides/batch-05/10-why-is-mercury-day-so-long.json" with { type: "json" };
+import raw92 from "../../content/guides/batch-05/11-what-is-a-rip-current.json" with { type: "json" };
+import raw93 from "../../content/guides/batch-05/12-how-much-of-the-ocean-has-been-explored.json" with { type: "json" };
+import raw94 from "../../content/guides/batch-05/13-what-is-titan.json" with { type: "json" };
+import raw95 from "../../content/guides/batch-05/14-what-is-io.json" with { type: "json" };
+import raw96 from "../../content/guides/batch-05/15-what-causes-red-tide.json" with { type: "json" };
+import raw97 from "../../content/guides/batch-05/16-does-europa-have-an-ocean.json" with { type: "json" };
+import raw98 from "../../content/guides/batch-05/17-what-causes-ocean-waves.json" with { type: "json" };
+import raw99 from "../../content/guides/batch-05/18-what-is-a-king-tide.json" with { type: "json" };
+import raw100 from "../../content/guides/batch-05/19-what-is-upwelling.json" with { type: "json" };
+import raw101 from "../../content/guides/batch-05/20-what-is-the-james-webb-space-telescope.json" with { type: "json" };
+import raw102 from "../../content/guides/batch-05/21-how-big-is-the-earth.json" with { type: "json" };
+import raw103 from "../../content/guides/batch-05/22-what-is-a-solar-flare.json" with { type: "json" };
+
+import raw104 from "../../content/guides/batch-06/01-what-is-an-exoplanet.json" with { type: "json" };
+import raw105 from "../../content/guides/batch-06/02-what-is-the-asteroid-belt.json" with { type: "json" };
+import raw106 from "../../content/guides/batch-06/03-what-is-the-largest-moon-in-the-solar-system.json" with { type: "json" };
+import raw107 from "../../content/guides/batch-06/04-what-is-enceladus.json" with { type: "json" };
+import raw108 from "../../content/guides/batch-06/05-where-is-voyager-1.json" with { type: "json" };
+import raw109 from "../../content/guides/batch-06/06-what-is-a-constellation.json" with { type: "json" };
+import raw110 from "../../content/guides/batch-06/07-when-will-halleys-comet-return.json" with { type: "json" };
+import raw111 from "../../content/guides/batch-06/08-what-is-the-oort-cloud.json" with { type: "json" };
+import raw112 from "../../content/guides/batch-06/09-how-much-oxygen-comes-from-the-ocean.json" with { type: "json" };
+import raw113 from "../../content/guides/batch-06/10-what-is-the-great-pacific-garbage-patch.json" with { type: "json" };
+import raw114 from "../../content/guides/batch-06/11-what-is-a-dead-zone.json" with { type: "json" };
+import raw115 from "../../content/guides/batch-06/12-what-is-a-kelp-forest.json" with { type: "json" };
+import raw116 from "../../content/guides/batch-06/13-what-is-ocean-acidification.json" with { type: "json" };
+import raw117 from "../../content/guides/batch-06/14-what-is-storm-surge.json" with { type: "json" };
+import raw118 from "../../content/guides/batch-06/15-what-is-an-estuary.json" with { type: "json" };
+import raw119 from "../../content/guides/batch-06/16-what-is-a-seiche.json" with { type: "json" };
+import raw120 from "../../content/guides/batch-06/17-what-is-an-ocean-gyre.json" with { type: "json" };
+import raw121 from "../../content/guides/batch-06/18-what-is-the-polar-vortex.json" with { type: "json" };
+import raw122 from "../../content/guides/batch-06/19-how-do-thunderstorms-form.json" with { type: "json" };
+import raw123 from "../../content/guides/batch-06/20-what-are-straight-line-winds.json" with { type: "json" };
+import raw124 from "../../content/guides/batch-06/21-how-much-water-is-on-earth.json" with { type: "json" };
+import raw125 from "../../content/guides/batch-06/22-what-is-a-watershed.json" with { type: "json" };
+
+import raw126 from "../../content/guides/batch-07/01-how-big-is-a-blue-whale.json" with { type: "json" };
+import raw127 from "../../content/guides/batch-07/02-why-do-humpback-whales-migrate.json" with { type: "json" };
+import raw128 from "../../content/guides/batch-07/03-how-big-do-great-white-sharks-get.json" with { type: "json" };
+import raw129 from "../../content/guides/batch-07/04-are-orcas-dolphins.json" with { type: "json" };
+import raw130 from "../../content/guides/batch-07/05-why-are-green-sea-turtles-called-green.json" with { type: "json" };
+import raw131 from "../../content/guides/batch-07/06-how-deep-do-leatherback-turtles-dive.json" with { type: "json" };
+import raw132 from "../../content/guides/batch-07/07-how-deep-do-sperm-whales-dive.json" with { type: "json" };
+import raw133 from "../../content/guides/batch-07/08-how-long-do-bottlenose-dolphins-live.json" with { type: "json" };
+import raw134 from "../../content/guides/batch-07/09-how-far-do-gray-whales-migrate.json" with { type: "json" };
+import raw135 from "../../content/guides/batch-07/10-why-are-beluga-whales-white.json" with { type: "json" };
+import raw136 from "../../content/guides/batch-07/11-how-many-north-atlantic-right-whales-are-left.json" with { type: "json" };
+import raw137 from "../../content/guides/batch-07/12-how-do-batteries-work.json" with { type: "json" };
+import raw138 from "../../content/guides/batch-07/13-what-is-nuclear-fusion.json" with { type: "json" };
+import raw139 from "../../content/guides/batch-07/14-what-is-dark-matter.json" with { type: "json" };
+import raw140 from "../../content/guides/batch-07/15-what-is-quantum-computing.json" with { type: "json" };
+import raw141 from "../../content/guides/batch-07/16-what-are-neutrinos.json" with { type: "json" };
+import raw142 from "../../content/guides/batch-07/17-what-is-superconductivity.json" with { type: "json" };
+import raw143 from "../../content/guides/batch-07/18-what-is-the-higgs-boson.json" with { type: "json" };
+import raw144 from "../../content/guides/batch-07/19-what-is-antimatter.json" with { type: "json" };
+import raw145 from "../../content/guides/batch-07/20-what-are-isotopes.json" with { type: "json" };
+import raw146 from "../../content/guides/batch-07/21-how-do-particle-accelerators-work.json" with { type: "json" };
+import raw147 from "../../content/guides/batch-07/22-how-does-a-nuclear-reactor-work.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -347,6 +439,94 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw57 as unknown as RawBatchGuide,
   raw58 as unknown as RawBatchGuide,
   raw59 as unknown as RawBatchGuide,
+  raw60 as unknown as RawBatchGuide,
+  raw61 as unknown as RawBatchGuide,
+  raw62 as unknown as RawBatchGuide,
+  raw63 as unknown as RawBatchGuide,
+  raw64 as unknown as RawBatchGuide,
+  raw65 as unknown as RawBatchGuide,
+  raw66 as unknown as RawBatchGuide,
+  raw67 as unknown as RawBatchGuide,
+  raw68 as unknown as RawBatchGuide,
+  raw69 as unknown as RawBatchGuide,
+  raw70 as unknown as RawBatchGuide,
+  raw71 as unknown as RawBatchGuide,
+  raw72 as unknown as RawBatchGuide,
+  raw73 as unknown as RawBatchGuide,
+  raw74 as unknown as RawBatchGuide,
+  raw75 as unknown as RawBatchGuide,
+  raw76 as unknown as RawBatchGuide,
+  raw77 as unknown as RawBatchGuide,
+  raw78 as unknown as RawBatchGuide,
+  raw79 as unknown as RawBatchGuide,
+  raw80 as unknown as RawBatchGuide,
+  raw81 as unknown as RawBatchGuide,
+  raw82 as unknown as RawBatchGuide,
+  raw83 as unknown as RawBatchGuide,
+  raw84 as unknown as RawBatchGuide,
+  raw85 as unknown as RawBatchGuide,
+  raw86 as unknown as RawBatchGuide,
+  raw87 as unknown as RawBatchGuide,
+  raw88 as unknown as RawBatchGuide,
+  raw89 as unknown as RawBatchGuide,
+  raw90 as unknown as RawBatchGuide,
+  raw91 as unknown as RawBatchGuide,
+  raw92 as unknown as RawBatchGuide,
+  raw93 as unknown as RawBatchGuide,
+  raw94 as unknown as RawBatchGuide,
+  raw95 as unknown as RawBatchGuide,
+  raw96 as unknown as RawBatchGuide,
+  raw97 as unknown as RawBatchGuide,
+  raw98 as unknown as RawBatchGuide,
+  raw99 as unknown as RawBatchGuide,
+  raw100 as unknown as RawBatchGuide,
+  raw101 as unknown as RawBatchGuide,
+  raw102 as unknown as RawBatchGuide,
+  raw103 as unknown as RawBatchGuide,
+  raw104 as unknown as RawBatchGuide,
+  raw105 as unknown as RawBatchGuide,
+  raw106 as unknown as RawBatchGuide,
+  raw107 as unknown as RawBatchGuide,
+  raw108 as unknown as RawBatchGuide,
+  raw109 as unknown as RawBatchGuide,
+  raw110 as unknown as RawBatchGuide,
+  raw111 as unknown as RawBatchGuide,
+  raw112 as unknown as RawBatchGuide,
+  raw113 as unknown as RawBatchGuide,
+  raw114 as unknown as RawBatchGuide,
+  raw115 as unknown as RawBatchGuide,
+  raw116 as unknown as RawBatchGuide,
+  raw117 as unknown as RawBatchGuide,
+  raw118 as unknown as RawBatchGuide,
+  raw119 as unknown as RawBatchGuide,
+  raw120 as unknown as RawBatchGuide,
+  raw121 as unknown as RawBatchGuide,
+  raw122 as unknown as RawBatchGuide,
+  raw123 as unknown as RawBatchGuide,
+  raw124 as unknown as RawBatchGuide,
+  raw125 as unknown as RawBatchGuide,
+  raw126 as unknown as RawBatchGuide,
+  raw127 as unknown as RawBatchGuide,
+  raw128 as unknown as RawBatchGuide,
+  raw129 as unknown as RawBatchGuide,
+  raw130 as unknown as RawBatchGuide,
+  raw131 as unknown as RawBatchGuide,
+  raw132 as unknown as RawBatchGuide,
+  raw133 as unknown as RawBatchGuide,
+  raw134 as unknown as RawBatchGuide,
+  raw135 as unknown as RawBatchGuide,
+  raw136 as unknown as RawBatchGuide,
+  raw137 as unknown as RawBatchGuide,
+  raw138 as unknown as RawBatchGuide,
+  raw139 as unknown as RawBatchGuide,
+  raw140 as unknown as RawBatchGuide,
+  raw141 as unknown as RawBatchGuide,
+  raw142 as unknown as RawBatchGuide,
+  raw143 as unknown as RawBatchGuide,
+  raw144 as unknown as RawBatchGuide,
+  raw145 as unknown as RawBatchGuide,
+  raw146 as unknown as RawBatchGuide,
+  raw147 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -410,6 +590,94 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-el-nino",
   "what-is-the-ozone-layer",
   "what-is-dna",
+  "how-does-hail-form",
+  "what-is-fog",
+  "how-is-earthquake-magnitude-measured",
+  "asteroid-vs-comet",
+  "what-is-a-galaxy",
+  "how-old-is-the-universe",
+  "what-is-a-nebula",
+  "what-is-a-supernova",
+  "how-hot-is-the-sun",
+  "what-is-jupiters-great-red-spot",
+  "how-do-rockets-work",
+  "how-do-airplanes-fly",
+  "what-is-the-water-cycle",
+  "what-is-groundwater",
+  "what-causes-acid-rain",
+  "first-moon-landing",
+  "first-airplane-flight",
+  "what-causes-meteor-showers",
+  "what-is-the-kuiper-belt",
+  "how-far-away-is-the-moon",
+  "what-are-sunspots",
+  "what-is-the-international-space-station",
+  "what-causes-sinkholes",
+  "how-was-the-grand-canyon-formed",
+  "what-is-the-ring-of-fire",
+  "how-old-is-the-earth",
+  "what-is-a-flash-flood",
+  "what-is-the-heat-index",
+  "how-big-is-mars",
+  "why-does-uranus-spin-on-its-side",
+  "why-is-neptune-blue",
+  "why-is-mercury-day-so-long",
+  "what-is-a-rip-current",
+  "how-much-of-the-ocean-has-been-explored",
+  "what-is-titan",
+  "what-is-io",
+  "what-causes-red-tide",
+  "does-europa-have-an-ocean",
+  "what-causes-ocean-waves",
+  "what-is-a-king-tide",
+  "what-is-upwelling",
+  "what-is-the-james-webb-space-telescope",
+  "how-big-is-the-earth",
+  "what-is-a-solar-flare",
+  "what-is-an-exoplanet",
+  "what-is-the-asteroid-belt",
+  "what-is-the-largest-moon-in-the-solar-system",
+  "what-is-enceladus",
+  "where-is-voyager-1",
+  "what-is-a-constellation",
+  "when-will-halleys-comet-return",
+  "what-is-the-oort-cloud",
+  "how-much-oxygen-comes-from-the-ocean",
+  "what-is-the-great-pacific-garbage-patch",
+  "what-is-a-dead-zone",
+  "what-is-a-kelp-forest",
+  "what-is-ocean-acidification",
+  "what-is-storm-surge",
+  "what-is-an-estuary",
+  "what-is-a-seiche",
+  "what-is-an-ocean-gyre",
+  "what-is-the-polar-vortex",
+  "how-do-thunderstorms-form",
+  "what-are-straight-line-winds",
+  "how-much-water-is-on-earth",
+  "what-is-a-watershed",
+  "how-big-is-a-blue-whale",
+  "why-do-humpback-whales-migrate",
+  "how-big-do-great-white-sharks-get",
+  "are-orcas-dolphins",
+  "why-are-green-sea-turtles-called-green",
+  "how-deep-do-leatherback-turtles-dive",
+  "how-deep-do-sperm-whales-dive",
+  "how-long-do-bottlenose-dolphins-live",
+  "how-far-do-gray-whales-migrate",
+  "why-are-beluga-whales-white",
+  "how-many-north-atlantic-right-whales-are-left",
+  "how-do-batteries-work",
+  "what-is-nuclear-fusion",
+  "what-is-dark-matter",
+  "what-is-quantum-computing",
+  "what-are-neutrinos",
+  "what-is-superconductivity",
+  "what-is-the-higgs-boson",
+  "what-is-antimatter",
+  "what-are-isotopes",
+  "how-do-particle-accelerators-work",
+  "how-does-a-nuclear-reactor-work",
 ]);
 
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
