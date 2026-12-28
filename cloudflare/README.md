@@ -21,3 +21,21 @@ No production DNS changes are authorized by this configuration.
 - Worker: `visualizer-v27-staging`; repository: `karanaylawadi/wikipedia-visualizer`; production branch of this isolated Worker: `feat/v27-cloudflare-workers`.
 - Build: `npm run cf:build`; deploy: `npm run cf:deploy:staging`; root: `/`; preview builds disabled. The initial dashboard default-branch build was canceled before deployment. No custom domains or production DNS changes.
 - Dashboard branch settings were explicitly saved after the initial setup. The staging URL is `https://visualizer-v27-staging.karan-aylawadi.workers.dev`; treat it as unverified until the V27 branch build succeeds and all release gates above pass. The previous default-branch build was canceled; verify the next build commit before testing.
+
+## Production Worker & DNS Cutover / Rollback Plan (2026-12-28)
+
+- **Production Worker config:** `wrangler.production.jsonc` (`name: "visualizer-prod"`, `main: ".open-next/worker.js"`, `workers_dev: false`, `preview_urls: false`, `observability.enabled: true`, no `staging-worker.mjs` `noindex` wrapper).
+- **GA4 build-time config:** `npm run cf:build` defaults `NEXT_PUBLIC_GA_MEASUREMENT_ID` to `G-GKMLXZ8TZB` if unset in the build environment; `src/lib/gtag.ts` (`isAnalyticsHost`) restricts event emission to `www.visualizer.wiki` and `visualizer.wiki`.
+- **Current DNS inventory (2026-12-28):**
+  - Registrar nameservers: `ns61.domaincontrol.com.`, `ns62.domaincontrol.com.` (Cloudflare currently has `0` zones in account `a395a767977954902cf998e0f54eca7d`).
+  - Apex `visualizer.wiki`: `A` -> `216.198.79.1` (returns `HTTP 308` -> `https://www.visualizer.wiki/`).
+  - `www.visualizer.wiki`: `CNAME` -> `867287730fca0b05.vercel-dns-017.com.` (`64.29.17.1`, `216.198.79.1`).
+  - Apex `TXT` / `MX`: none.
+- **Cutover steps (only after all gates pass):**
+  1. Onboard `visualizer.wiki` as a Cloudflare zone (or configure DNS records) and lower DNS TTL to 60–300s at GoDaddy/DomainControl. Keep Vercel project, custom domain, and known-good deployment intact.
+  2. Deploy production Worker: `npm run cf:build && npx wrangler deploy --config wrangler.production.jsonc`.
+  3. Attach `www.visualizer.wiki` custom domain to `visualizer-prod`, verify TLS issuance, and add a Cloudflare Redirect Rule for `https://visualizer.wiki/*` -> `https://www.visualizer.wiki/$1` (`308`).
+  4. Verify `https://www.visualizer.wiki/` (`200`, no `X-Robots-Tag: noindex`, `G-GKMLXZ8TZB` active), `https://visualizer.wiki/` (`308` -> `www`), `sitemap.xml`, `robots.txt`, `ads.txt`, `/results?topic=Marie%20Curie`, Search Console, and AdSense.
+- **Rollback steps:**
+  1. Restore `www.visualizer.wiki` `CNAME` -> `867287730fca0b05.vercel-dns-017.com.` and apex `visualizer.wiki` `A` -> `216.198.79.1` (DNS-only / unproxied, or revert nameservers to `ns61/ns62.domaincontrol.com`).
+  2. Confirm `curl -sI https://www.visualizer.wiki/` returns `server: Vercel` (`HTTP 200`) and `https://visualizer.wiki/` returns `308` -> `https://www.visualizer.wiki/`.
