@@ -1,0 +1,128 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-nebula",
+  "topic": "Nebula",
+  "wikipediaTitle": "Nebula",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is a nebula?",
+  "seoTitle": "What Is a Nebula? The Clouds Where Stars Are Born",
+  "metaDescription": "A nebula is a giant cloud of dust and gas in space, mostly hydrogen and helium. Some are left by dying stars; others are star nurseries where new stars form.",
+  "primaryQuery": "what is a nebula",
+  "relatedQueries": [
+    "how are stars born",
+    "what are the pillars of creation",
+    "what is a nebula made of",
+    "how does a nebula form"
+  ],
+  "answer": "A nebula is a giant cloud of dust and gas in space, made mostly of hydrogen and helium. Some nebulae come from the material thrown out when a dying star explodes. Others are regions where new stars are beginning to form.",
+  "body": [
+    "Inside a nebula, gravity can slowly pull clumps of dust and gas together. As a clump grows, it eventually collapses under its own gravity, and its hot core is the beginning of a star.",
+    "Because stars are born there, some nebulae are called star nurseries. The famous Pillars of Creation are towers of dust and gas in the Eagle Nebula, part of an active star-forming region."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Pillars of Creation",
+      "text": "The Pillars of Creation are towers of cosmic dust and gas in the Eagle Nebula, where stars are forming.",
+      "source": 0
+    },
+    {
+      "headline": "Made of the simplest stuff",
+      "text": "Nebulae are made of dust and gases, mostly hydrogen and helium.",
+      "source": 0
+    },
+    {
+      "headline": "Star nurseries",
+      "text": "Some nebulae are called star nurseries because new stars form inside them.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does a star form in a nebula?",
+      "a": "Gravity pulls clumps of dust and gas together until a clump collapses under its own gravity; its hot core is the beginning of a star.",
+      "source": 0
+    },
+    {
+      "q": "Where do nebulae come from?",
+      "a": "Some form from material thrown out by exploding dying stars; others are regions where new stars are forming.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A nebula is a galaxy.\" A nebula is a cloud of dust and gas; a galaxy holds billions of stars.",
+  "visual": {
+    "controls": [
+      "Cloud",
+      "Clump",
+      "New star"
+    ],
+    "notes": [
+      "A nebula is a giant cloud of dust and gas.",
+      "Gravity pulls clumps of dust and gas together.",
+      "A clump collapses under its own gravity; its hot core becomes a star."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Cloud",
+          "sublabel": "Dust and gas",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Clump",
+          "sublabel": "Gravity pulls",
+          "accent": "sage"
+        },
+        {
+          "label": "New star",
+          "sublabel": "Core collapses",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a star forming inside a nebula.",
+    "brief": "How a nebula makes a star."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/nebula/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Nebula?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "giant cloud of dust and gas",
+        "some from dying star explosions",
+        "regions where new stars form; star nurseries",
+        "mostly hydrogen and helium",
+        "gravity pulls clumps together; collapses; hot core beginning of a star",
+        "Eagle Nebula; Pillars of Creation, active star-forming region"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-supernova",
+      "what-is-a-galaxy",
+      "what-color-is-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

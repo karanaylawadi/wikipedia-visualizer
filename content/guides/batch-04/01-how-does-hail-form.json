@@ -1,0 +1,135 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-does-hail-form",
+  "topic": "Hail",
+  "wikipediaTitle": "Hail",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How does hail form?",
+  "seoTitle": "How Does Hail Form? Updrafts, Ice Layers and Record Stones",
+  "metaDescription": "Hail forms when thunderstorm updrafts carry raindrops into freezing air. Water freezes onto them layer by layer until the stones grow too heavy and fall.",
+  "primaryQuery": "how does hail form",
+  "relatedQueries": [
+    "what causes hail",
+    "biggest hailstone ever",
+    "how fast does hail fall",
+    "where does hail happen most"
+  ],
+  "answer": "Hail forms inside thunderstorms. Strong updrafts carry raindrops high into extremely cold air, where they freeze. The ice grows as liquid water drops collide with it and freeze on, until the hailstone is too heavy for the updraft and falls.",
+  "body": [
+    "A hailstone needs liquid water to grow. As it moves through parts of the storm with different temperatures and amounts of water, it builds up layers of clear and cloudy ice.",
+    "Fall speed depends on size. Hailstones 1 to 1.75 inches across fall at roughly 25 to 40 mph, and stones more than 4 inches across can fall at over 100 mph.",
+    "In the United States, Nebraska, Colorado and Wyoming usually have the most hailstorms. Florida has the most thunderstorms, yet hail is more common elsewhere."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An 8-inch hailstone",
+      "text": "The largest hailstone recovered in the United States fell in Vivian, South Dakota, on 23 June 2010. It was 8 inches across and weighed 1 pound 15 ounces.",
+      "source": 0
+    },
+    {
+      "headline": "Over 100 mph",
+      "text": "Very large hailstones, more than 4 inches across, can fall at over 100 mph.",
+      "source": 0
+    },
+    {
+      "headline": "Rings like an onion",
+      "text": "Hailstones can have layers of clear and cloudy ice, built up as they pass through different parts of the storm.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where does hail fall most often in the United States?",
+      "a": "Nebraska, Colorado and Wyoming usually have the most hailstorms.",
+      "source": 0
+    },
+    {
+      "q": "How fast does hail fall?",
+      "a": "Stones 1 to 1.75 inches across fall at about 25 to 40 mph; very large stones can top 100 mph.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Hail is frozen rain that falls straight down.\" Hailstones grow inside the storm, adding layers of ice before they fall.",
+  "visual": {
+    "controls": [
+      "Updraft",
+      "Growing",
+      "Falling"
+    ],
+    "notes": [
+      "A strong updraft lifts raindrops into freezing air.",
+      "Liquid water drops freeze onto the ice, adding layers.",
+      "When the stone is too heavy for the updraft, it falls."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Updraft",
+          "sublabel": "Drops lifted",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Growing",
+          "sublabel": "Ice layers",
+          "accent": "sage"
+        },
+        {
+          "label": "Falling",
+          "sublabel": "Too heavy",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a hailstone being lifted, growing and falling.",
+    "brief": "The life of a hailstone."
+  },
+  "sources": [
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Hail",
+      "accessed": "2026-12-27",
+      "supports": [
+        "updrafts carry raindrops into extremely cold areas, where they freeze",
+        "grow by colliding with liquid water drops that freeze on",
+        "layers of clear and cloudy ice",
+        "needs liquid water to grow",
+        "largest U.S. hailstone: Vivian, SD, 23 June 2010, 8 in, 1 lb 15 oz",
+        "1-1.75 in fall at 25-40 mph; >4 in over 100 mph",
+        "Nebraska, Colorado, Wyoming most hailstorms; Florida most thunderstorms"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "how-do-tornadoes-form",
+      "why-do-we-see-lightning-before-thunder",
+      "what-is-fog"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

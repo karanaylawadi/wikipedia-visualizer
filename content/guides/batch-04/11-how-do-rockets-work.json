@@ -1,0 +1,129 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-rockets-work",
+  "topic": "Rocket",
+  "wikipediaTitle": "Rocket engine",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do rockets work?",
+  "seoTitle": "How Do Rockets Work? Newton's Third Law and Thrust",
+  "metaDescription": "A rocket burns fuel and oxidizer to make hot, high-pressure exhaust and blasts it out of a nozzle. By Newton's third law, the rocket is pushed the other way.",
+  "primaryQuery": "how do rockets work",
+  "relatedQueries": [
+    "how do rockets work in space",
+    "what is thrust",
+    "why do rockets carry oxygen",
+    "newton's third law rockets"
+  ],
+  "answer": "A rocket burns fuel with an oxidizer it carries, making huge amounts of hot, high-pressure exhaust gas. A nozzle speeds that gas up and shoots it out the back. By Newton's third law, pushing the exhaust backward pushes the rocket forward.",
+  "body": [
+    "Fuel and oxidizer are ignited in a combustion chamber. The hot exhaust passes through a nozzle, which accelerates the flow. How much thrust a rocket makes depends on how much exhaust flows through the engine each second and how fast it leaves the nozzle.",
+    "Because a rocket carries its own oxidizer, it does not need outside air. That is why rockets can make thrust in a vacuum, where there is no other source of oxygen."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "No air needed",
+      "text": "Rockets bring no outside air on board, so they can generate thrust in the vacuum of space.",
+      "source": 0
+    },
+    {
+      "headline": "Action and reaction",
+      "text": "Rocket thrust is produced according to Newton's third law of motion.",
+      "source": 0
+    },
+    {
+      "headline": "Mass flow matters",
+      "text": "The thrust a rocket produces depends on the mass of exhaust flowing through the engine and its exit speed.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do rockets work in space with no air?",
+      "a": "They carry their own oxidizer, so they can burn fuel and make thrust in a vacuum.",
+      "source": 0
+    },
+    {
+      "q": "What is thrust?",
+      "a": "The force that moves the rocket, produced by pushing exhaust out of the nozzle.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Rockets push against the air.\" They push against their own exhaust, which is why they work in a vacuum.",
+  "visual": {
+    "controls": [
+      "Burn",
+      "Nozzle",
+      "Thrust"
+    ],
+    "notes": [
+      "Fuel and oxidizer burn in the combustion chamber, making hot exhaust.",
+      "The nozzle accelerates the exhaust out of the back.",
+      "Pushing exhaust backward pushes the rocket forward."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Burn",
+          "sublabel": "Fuel + oxidizer",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Nozzle",
+          "sublabel": "Exhaust speeds up",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Thrust",
+          "sublabel": "Rocket pushed",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a rocket engine makes thrust.",
+    "brief": "Inside a rocket engine."
+  },
+  "sources": [
+    {
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/",
+      "publisher": "NASA Glenn Research Center",
+      "title": "Rocket Thrust",
+      "accessed": "2026-12-27",
+      "supports": [
+        "thrust from Newton's third law",
+        "fuel and oxidizer ignited in combustion chamber",
+        "hot exhaust at high temperature and pressure",
+        "nozzle accelerates the flow",
+        "thrust depends on mass flow rate and exit velocity",
+        "no external air brought on board",
+        "thrust in a vacuum"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-airplanes-fly",
+      "how-do-satellites-stay-in-orbit",
+      "what-is-the-international-space-station"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

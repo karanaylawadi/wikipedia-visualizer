@@ -1,0 +1,139 @@
+{
+  "number": 22,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-international-space-station",
+  "topic": "International Space Station",
+  "wikipediaTitle": "International Space Station",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is the International Space Station?",
+  "seoTitle": "What Is the International Space Station? Facts and Figures",
+  "metaDescription": "The ISS is a crewed lab circling Earth every 90 minutes at five miles a second. International crews have lived aboard continuously since November 2000.",
+  "primaryQuery": "what is the international space station",
+  "relatedQueries": [
+    "how fast does the iss travel",
+    "how many times does the iss orbit earth a day",
+    "how big is the iss",
+    "how long has the iss been occupied"
+  ],
+  "answer": "The International Space Station is a laboratory in orbit around Earth where crews live and work. It is run by five space agencies from 15 countries and has been continuously occupied since November 2000.",
+  "body": [
+    "The station travels at about five miles a second and circles Earth about every 90 minutes. In 24 hours it makes 16 orbits, passing through 16 sunrises and sunsets.",
+    "It is huge for a spacecraft. The station is one yard shy of the length of an American football field including the end zones, and its mass is about 420,000 kilograms.",
+    "A crew of seven usually lives on board. Research done there involves scientists from more than 108 countries."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "16 sunrises a day",
+      "text": "In 24 hours, the space station makes 16 orbits of Earth, passing through 16 sunrises and sunsets.",
+      "source": 0
+    },
+    {
+      "headline": "Almost a football field",
+      "text": "The ISS is one yard shy of the full length of an American football field, including the end zones.",
+      "source": 0
+    },
+    {
+      "headline": "Occupied since 2000",
+      "text": "People have lived on the station continuously since November 2000.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How fast does the ISS travel?",
+      "a": "About five miles per second, circling Earth about every 90 minutes.",
+      "source": 0
+    },
+    {
+      "q": "Who runs the ISS?",
+      "a": "An international partnership of five space agencies from 15 countries.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Astronauts float because there is no gravity up there.\" The station is in orbit, continually falling around Earth, as explained in our satellite guide.",
+  "visual": {
+    "controls": [
+      "One orbit",
+      "One day"
+    ],
+    "notes": [
+      "One orbit of Earth takes about 90 minutes.",
+      "In 24 hours, the station makes 16 orbits and sees 16 sunrises."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "5 miles a second",
+          "causeDetail": "Orbital speed",
+          "bridge": "Circles Earth",
+          "effect": "~90 min per orbit",
+          "effectDetail": "One lap",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "24 hours",
+          "causeDetail": "One Earth day",
+          "bridge": "16 laps",
+          "effect": "16 sunrises",
+          "effectDetail": "And 16 sunsets",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the ISS's speed, orbit time and daily sunrises.",
+    "brief": "Life at five miles a second."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+      "publisher": "NASA",
+      "title": "Space Station Facts and Figures",
+      "accessed": "2026-12-27",
+      "supports": [
+        "five miles per second",
+        "orbits about every 90 minutes",
+        "16 orbits, 16 sunrises and sunsets in 24 hours",
+        "one yard shy of a football field including end zones",
+        "mass 925,335 lb (419,725 kg)",
+        "continuously occupied since November 2000",
+        "five space agencies from 15 countries",
+        "crew of seven",
+        "researchers in more than 108 countries"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-satellites-stay-in-orbit",
+      "how-do-rockets-work",
+      "first-moon-landing"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "Links to the batch 03 satellite-orbit guide, whose NASA Space Place source explains that orbiting objects keep falling toward Earth while moving sideways."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

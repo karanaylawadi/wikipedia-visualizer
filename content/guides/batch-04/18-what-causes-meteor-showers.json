@@ -1,0 +1,129 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-meteor-showers",
+  "topic": "Meteor shower",
+  "wikipediaTitle": "Meteor shower",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What causes meteor showers?",
+  "seoTitle": "What Causes Meteor Showers? Comet Dust and the Perseids",
+  "metaDescription": "Meteor showers happen when Earth passes through the trail of debris left by a comet or asteroid. The Perseids, from Comet Swift-Tuttle, peak every August.",
+  "primaryQuery": "what causes meteor showers",
+  "relatedQueries": [
+    "when is the perseid meteor shower",
+    "how are meteor showers named",
+    "how many meteors per hour",
+    "where do perseids come from"
+  ],
+  "answer": "A meteor shower happens when Earth passes through the trail of dusty debris left by a comet or asteroid. The bits burn up in the atmosphere as meteors. Because Earth crosses the same trails each year, showers repeat on a regular schedule.",
+  "body": [
+    "On any given night, you can usually see several meteors per hour. During a shower, that number rises sharply.",
+    "Showers are usually named after a star or constellation near where the meteors appear. The Perseids, perhaps the most famous, peak in August every year. Every Perseid meteor is a tiny piece of Comet Swift-Tuttle, which swings by the Sun every 133 years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Pieces of Swift-Tuttle",
+      "text": "Every Perseid meteor is a tiny piece of Comet Swift-Tuttle, which passes the Sun every 133 years.",
+      "source": 0
+    },
+    {
+      "headline": "Tons a day",
+      "text": "NASA estimates about 48.5 tons of meteoritic material hits Earth every day, nearly all of it vaporised in the atmosphere.",
+      "source": 0
+    },
+    {
+      "headline": "Named for the sky",
+      "text": "Meteor showers are usually named after a star or constellation near where their meteors appear.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "When is the Perseid meteor shower?",
+      "a": "It peaks in August every year.",
+      "source": 0
+    },
+    {
+      "q": "How many meteors can you see on a normal night?",
+      "a": "Usually several per hour; during a shower the number increases dramatically.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Meteor showers are stars falling.\" They are bits of comet or asteroid debris burning up in our atmosphere.",
+  "visual": {
+    "controls": [
+      "Debris trail",
+      "Earth crosses",
+      "Shower"
+    ],
+    "notes": [
+      "A comet or asteroid leaves a trail of dusty debris along its orbit.",
+      "Each year Earth passes through the same trail.",
+      "The debris burns up as meteors, a meteor shower."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Debris trail",
+          "sublabel": "Comet dust",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Earth crosses",
+          "sublabel": "Same time yearly",
+          "accent": "sage"
+        },
+        {
+          "label": "Shower",
+          "sublabel": "Meteors burn",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a meteor shower happens.",
+    "brief": "From comet dust to a meteor shower."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+      "publisher": "NASA Science",
+      "title": "Meteors and Meteorites",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Earth passes through debris trail of a comet or asteroid",
+        "occur annually or at regular intervals",
+        "named after a star or constellation",
+        "Perseids peak in August",
+        "every Perseid a piece of comet Swift-Tuttle, every 133 years",
+        "several meteors per hour any night; increases dramatically in showers",
+        "about 48.5 tons daily, nearly all vaporised"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "meteor-vs-meteorite",
+      "asteroid-vs-comet",
+      "what-is-the-kuiper-belt"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

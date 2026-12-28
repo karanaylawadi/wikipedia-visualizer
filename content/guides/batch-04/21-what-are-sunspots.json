@@ -1,0 +1,145 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-sunspots",
+  "topic": "Sunspot",
+  "wikipediaTitle": "Sunspot",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What are sunspots?",
+  "seoTitle": "What Are Sunspots? Dark Spots and the 11-Year Solar Cycle",
+  "metaDescription": "Sunspots are dark, cooler patches on the Sun where intense magnetic fields push up from inside. Their numbers rise and fall in a cycle of about 11 years.",
+  "primaryQuery": "what are sunspots",
+  "relatedQueries": [
+    "why are sunspots dark",
+    "what is the solar cycle",
+    "what is solar maximum",
+    "do sunspots cause solar flares"
+  ],
+  "answer": "Sunspots are dark areas on the Sun's visible surface. They form where intense magnetic fields push up from inside the Sun, leaving patches that are cooler, less dense and darker than their surroundings. Their numbers rise and fall over a cycle of about 11 years.",
+  "body": [
+    "A sunspot is still extremely hot, around 7,000 °F, but it is cooler than the surface around it. That contrast makes it look dark.",
+    "The peak of sunspot activity is called solar maximum, and the lull is called solar minimum. Sunspots can be many times the size of Earth. Sunspot regions are the most likely sources of big space weather events, such as solar flares and coronal mass ejections."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Bigger than Earth",
+      "text": "A single sunspot can be many times the size of Earth.",
+      "source": 0
+    },
+    {
+      "headline": "Cool, for the Sun",
+      "text": "Sunspots are about 7,000 °F, cooler than the surface around them, which is why they look dark.",
+      "source": 0
+    },
+    {
+      "headline": "An 11-year rhythm",
+      "text": "Sunspot numbers vary in a cycle that repeats roughly every 11 years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are sunspots dark?",
+      "a": "Strong magnetic fields make them cooler and less dense than the surrounding surface, so they look darker.",
+      "source": 0
+    },
+    {
+      "q": "What is solar maximum?",
+      "a": "The peak of sunspot activity in the roughly 11-year solar cycle.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Sunspots are holes or cold spots on the Sun.\" They are still around 7,000 °F, just cooler than their surroundings.",
+  "visual": {
+    "controls": [
+      "Solar minimum",
+      "Solar maximum"
+    ],
+    "notes": [
+      "At solar minimum, few sunspots appear.",
+      "At solar maximum, sunspots are most common, and flares and CMEs are more likely."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Solar minimum",
+          "leftValue": "Few sunspots",
+          "leftPoints": [
+            "Activity lull",
+            "Fewer flares",
+            "Part of ~11-yr cycle"
+          ],
+          "rightTitle": "Solar maximum",
+          "rightValue": "Many sunspots",
+          "rightPoints": [
+            "Activity peak",
+            "Flares and CMEs likelier",
+            "Part of ~11-yr cycle"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Solar minimum",
+          "leftValue": "Few sunspots",
+          "leftPoints": [
+            "Activity lull",
+            "Fewer flares",
+            "Part of ~11-yr cycle"
+          ],
+          "rightTitle": "Solar maximum",
+          "rightValue": "Many sunspots",
+          "rightPoints": [
+            "Activity peak",
+            "Flares and CMEs likelier",
+            "Part of ~11-yr cycle"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Sun at solar minimum and solar maximum.",
+    "brief": "Two ends of the solar cycle."
+  },
+  "sources": [
+    {
+      "url": "https://www.spaceweather.gov/phenomena/sunspotssolar-cycle",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Sunspots/Solar Cycle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "dark areas at the photosphere",
+        "intense magnetic flux from interior",
+        "cooler (7000 F), less dense, darker",
+        "approximately 11-year solar cycle",
+        "solar maximum and minimum",
+        "many times the size of Earth",
+        "most likely sources of flares, CMEs"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-hot-is-the-sun",
+      "what-causes-the-northern-lights",
+      "what-color-is-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

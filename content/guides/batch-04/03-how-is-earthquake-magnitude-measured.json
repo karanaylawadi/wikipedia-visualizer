@@ -1,0 +1,168 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-is-earthquake-magnitude-measured",
+  "topic": "Earthquake magnitude",
+  "wikipediaTitle": "Moment magnitude scale",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How is earthquake magnitude measured?",
+  "seoTitle": "How Is Earthquake Magnitude Measured? Magnitude vs Intensity",
+  "metaDescription": "Magnitude is one number for an earthquake's size. Each whole step means 10 times the measured amplitude and about 32 times the energy released.",
+  "primaryQuery": "how is earthquake magnitude measured",
+  "relatedQueries": [
+    "what does earthquake magnitude mean",
+    "is the richter scale still used",
+    "magnitude vs intensity",
+    "how much stronger is a magnitude 7"
+  ],
+  "answer": "Earthquake magnitude is a single number for the size of an earthquake. Scientists today mostly use moment magnitude, worked out from how stiff the rock is, how large the fault area is and how far it slipped. Each whole-number step means about 32 times more energy.",
+  "body": [
+    "The scale is logarithmic. Each whole-number increase means a tenfold increase in measured amplitude and about 32 times more energy released.",
+    "Magnitude is not the same as intensity. An earthquake has one magnitude, but many intensity values, because shaking varies from place to place, mostly with distance from the fault.",
+    "In the United States, intensity is described with the Modified Mercalli Intensity Scale. The Richter scale is the name most people know, but in practice it is not commonly used anymore."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Made for California",
+      "text": "Charles Richter's original magnitude definition held only for California earthquakes.",
+      "source": 0
+    },
+    {
+      "headline": "32 times the energy",
+      "text": "A magnitude 7 earthquake releases about 32 times more energy than a magnitude 6.",
+      "source": 0
+    },
+    {
+      "headline": "Many intensities, one magnitude",
+      "text": "One earthquake has a single magnitude but many intensity values, which vary with distance from the fault.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Richter scale still used?",
+      "a": "Rarely. The USGS says it is not commonly used anymore; moment magnitude is used instead.",
+      "source": 0
+    },
+    {
+      "q": "What is the difference between magnitude and intensity?",
+      "a": "Magnitude describes the size of the earthquake; intensity describes how strongly the shaking is felt at a particular place.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A magnitude 6 is just a bit stronger than a magnitude 5.\" Each whole step means about 32 times more energy released.",
+  "visual": {
+    "controls": [
+      "Amplitude",
+      "Energy"
+    ],
+    "notes": [
+      "Each whole step up in magnitude means 10 times the measured amplitude.",
+      "Each whole step up means about 32 times the energy released."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Measured amplitude (× magnitude 5)",
+          "data": [
+            {
+              "label": "M5",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "M6",
+              "value": 10,
+              "display": "10×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "M7",
+              "value": 100,
+              "display": "100×",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Energy released (× magnitude 5)",
+          "data": [
+            {
+              "label": "M5",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "M6",
+              "value": 32,
+              "display": "32×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "M7",
+              "value": 1024,
+              "display": "~1,000×",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts showing amplitude and energy growing with each step in earthquake magnitude.",
+    "brief": "How fast magnitude grows."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+      "publisher": "USGS",
+      "title": "Earthquake Magnitude, Energy Release, and Shaking Intensity",
+      "accessed": "2026-12-27",
+      "supports": [
+        "magnitude is the size of the earthquake, one value",
+        "each whole number = tenfold amplitude, 32 times energy",
+        "moment magnitude from rigidity, fault area and slip",
+        "many intensity values; varies with distance",
+        "Modified Mercalli Intensity Scale",
+        "Richter scale not commonly used anymore",
+        "original definition only for California earthquakes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-earthquakes",
+      "what-causes-a-tsunami",
+      "how-do-geysers-work"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Chart arithmetic",
+      "resolution": "Magnitude 7 energy is 32 × 32 = 1,024 times magnitude 5, from USGS's 32-times-per-step figure; shown as ~1,000×."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

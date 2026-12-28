@@ -1,0 +1,145 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-jupiters-great-red-spot",
+  "topic": "Great Red Spot",
+  "wikipediaTitle": "Great Red Spot",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Jupiter's Great Red Spot?",
+  "seoTitle": "What Is Jupiter's Great Red Spot? A Storm Bigger Than Earth",
+  "metaDescription": "Jupiter's Great Red Spot is a giant storm twice as wide as Earth. It has been observed for more than 300 years and reaches about 500 km below the cloud tops.",
+  "primaryQuery": "what is the great red spot",
+  "relatedQueries": [
+    "how big is the great red spot",
+    "how old is jupiter's great red spot",
+    "how deep is the great red spot",
+    "how big is jupiter"
+  ],
+  "answer": "The Great Red Spot is a giant storm on Jupiter, a swirling oval of clouds twice as wide as Earth. It has been raging for hundreds of years, and astronomers have watched it for more than 300.",
+  "body": [
+    "Gravity measurements from NASA's Juno spacecraft suggest the storm extends to about 500 kilometres (300 miles) below Jupiter's cloud tops. Elsewhere on the planet, winds reach up to 539 kilometres per hour at the equator.",
+    "The planet hosting it is enormous. If Jupiter were a hollow shell, 1,000 Earths could fit inside, yet one Jovian day lasts only 9.9 hours."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Twice Earth's width",
+      "text": "The Great Red Spot is a swirling oval of clouds twice as wide as Earth.",
+      "source": 0
+    },
+    {
+      "headline": "Watched for 300 years",
+      "text": "The storm has been observed on Jupiter for more than 300 years.",
+      "source": 0
+    },
+    {
+      "headline": "A 9.9-hour day",
+      "text": "Jupiter spins so fast that one day there lasts just 9.9 hours.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big is the Great Red Spot?",
+      "a": "About twice as wide as Earth.",
+      "source": 0
+    },
+    {
+      "q": "How deep does the Great Red Spot go?",
+      "a": "Juno's gravity data suggest about 500 kilometres below the cloud tops.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Great Red Spot is a mountain or a feature on Jupiter's surface.\" It is a storm in Jupiter's clouds.",
+  "visual": {
+    "controls": [
+      "Great Red Spot",
+      "Jupiter"
+    ],
+    "notes": [
+      "The Great Red Spot is a storm twice as wide as Earth, watched for more than 300 years.",
+      "Jupiter itself could hold 1,000 Earths, and spins once every 9.9 hours."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Great Red Spot",
+          "leftValue": "2× Earth's width",
+          "leftPoints": [
+            "Giant storm",
+            "Seen for 300+ years",
+            "~500 km deep"
+          ],
+          "rightTitle": "Jupiter",
+          "rightValue": "1,000 Earths inside",
+          "rightPoints": [
+            "Gas giant",
+            "9.9-hour day",
+            "Hosts the storm"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Great Red Spot",
+          "leftValue": "2× Earth's width",
+          "leftPoints": [
+            "Giant storm",
+            "Seen for 300+ years",
+            "~500 km deep"
+          ],
+          "rightTitle": "Jupiter",
+          "rightValue": "1,000 Earths inside",
+          "rightPoints": [
+            "Gas giant",
+            "9.9-hour day",
+            "Hosts the storm"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Great Red Spot and Jupiter.",
+    "brief": "A storm bigger than Earth on a planet bigger still."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/facts/",
+      "publisher": "NASA Science",
+      "title": "Jupiter: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "prevailing winds up to 335 mph (539 km/h) at the equator",
+        "giant storm bigger than Earth, raged for hundreds of years",
+        "swirling oval twice as wide as Earth",
+        "observed for more than 300 years",
+        "Juno: about 300 miles (500 km) below cloud tops",
+        "1,000 Earths could fit inside",
+        "day 9.9 hours"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-hurricanes-form",
+      "why-does-saturn-have-rings",
+      "what-is-the-kuiper-belt"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
