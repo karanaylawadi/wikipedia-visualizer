@@ -1,0 +1,127 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-kelp-forest",
+  "topic": "Kelp forest",
+  "wikipediaTitle": "Kelp forest",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a kelp forest?",
+  "seoTitle": "What Is a Kelp Forest? Underwater Towers Growing 18 Inches a Day",
+  "metaDescription": "Kelp forests are dense stands of large brown algae in cool, shallow coastal water. Kelp can grow 45 cm a day and shelters thousands of species.",
+  "primaryQuery": "what is a kelp forest",
+  "relatedQueries": [
+    "how fast does kelp grow",
+    "is kelp a plant",
+    "where do kelp forests grow",
+    "what animals live in kelp forests"
+  ],
+  "answer": "A kelp forest is a dense underwater stand of kelp, large brown algae that live in cool, relatively shallow water close to the shore. In ideal conditions, kelp can grow up to 45 centimetres (18 inches) a day.",
+  "body": [
+    "Kelp forests usually grow in cold, nutrient-rich water. They form in shallow open water and are rarely found deeper than 15 to 40 metres.",
+    "These underwater towers provide food and shelter for thousands of species of fish, invertebrates and marine mammals. Seals, sea lions, whales, sea otters, gulls and cormorants all visit or feed in them."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "18 inches a day",
+      "text": "In ideal conditions, kelp can grow up to 18 inches (45 centimetres) per day.",
+      "source": 0
+    },
+    {
+      "headline": "Shelter for thousands",
+      "text": "Kelp forests provide food and shelter for thousands of species of fish, invertebrates and marine mammals.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is kelp a plant?",
+      "a": "Kelp is a large brown alga, not a land plant.",
+      "source": 0
+    },
+    {
+      "q": "How deep do kelp forests grow?",
+      "a": "They are rarely found deeper than 15 to 40 metres.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Kelp forests grow in warm tropical seas.\" They grow in cold, nutrient-rich water.",
+  "visual": {
+    "controls": [
+      "Kelp forest",
+      "Who lives there"
+    ],
+    "notes": [
+      "Kelp grows in cool, shallow, nutrient-rich water, up to 45 cm a day.",
+      "Thousands of fish, invertebrate and mammal species find food and shelter."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Cold, rich water",
+          "causeDetail": "Shallow coasts",
+          "bridge": "Kelp grows fast",
+          "effect": "Tall canopy",
+          "effectDetail": "Up to 45 cm a day",
+          "tone": "sage"
+        },
+        {
+          "cause": "Kelp canopy",
+          "causeDetail": "Food and shelter",
+          "bridge": "Draws animals",
+          "effect": "Thousands of species",
+          "effectDetail": "Otters to gulls",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of how kelp forests grow and support wildlife.",
+    "brief": "An underwater forest."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/kelp.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Kelp Forest?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "large brown algae in cool, relatively shallow waters close to shore",
+        "up to 18 inches (45 cm) per day",
+        "cold, nutrient-rich waters",
+        "rarely deeper than 15-40 m",
+        "food and shelter for thousands of fish, invertebrates, marine mammals",
+        "seals, sea lions, whales, sea otters, gulls, cormorants"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-upwelling",
+      "how-much-oxygen-comes-from-the-ocean",
+      "how-do-coral-reefs-form"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Not a land plant'",
+      "resolution": "NOAA calls kelp 'large brown algae'; the FAQ restates that classification."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
