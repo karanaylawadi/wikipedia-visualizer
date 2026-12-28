@@ -1,0 +1,123 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-did-the-hawksbill-turtle-get-its-name",
+  "topic": "Hawksbill sea turtle",
+  "wikipediaTitle": "Hawksbill sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How did the hawksbill turtle get its name?",
+  "seoTitle": "How Did the Hawksbill Turtle Get Its Name? A Hawk-Like Beak",
+  "metaDescription": "Hawksbills are named for their hawk-like beak. They are the only sea turtle that can live mainly on sponges, and the shell trade nearly wiped them out.",
+  "primaryQuery": "how did the hawksbill turtle get its name",
+  "relatedQueries": [
+    "what do hawksbill turtles eat",
+    "why are hawksbill turtles endangered",
+    "what is tortoiseshell",
+    "where do hawksbill turtles live"
+  ],
+  "answer": "Hawksbill sea turtles are named for their narrow, beak-like mouth, which resembles a hawk's beak. The beak helps them reach food hidden in cracks in coral reefs.",
+  "body": [
+    "Hawksbills are the only sea turtle species that can survive on a diet made up mainly of sponges. They also eat algae, corals and other animals, foraging especially on healthy coral reefs.",
+    "Their beautiful shell, sold as 'tortoiseshell' for jewellery and trinkets, nearly drove them to extinction. International trade in sea turtle products is now banned, though illegal hunting continues, and the species is endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Sponge eaters",
+      "text": "Hawksbills are the only sea turtles that can survive on a diet mainly of sponges.",
+      "source": 0
+    },
+    {
+      "headline": "The tortoiseshell trade",
+      "text": "Hunting for hawksbill shell, sold as tortoiseshell, nearly drove the species to extinction.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do hawksbill turtles eat?",
+      "a": "Mainly sponges, plus algae, corals and other animals.",
+      "source": 0
+    },
+    {
+      "q": "How big are hawksbill turtles?",
+      "a": "Adults are about 2 to 3.5 feet long and 100 to 150 pounds.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Tortoiseshell comes from tortoises.\" Traditional tortoiseshell came from hawksbill sea turtles.",
+  "visual": {
+    "controls": [
+      "Beak",
+      "Diet"
+    ],
+    "notes": [
+      "A narrow, hawk-like beak reaches into reef crevices.",
+      "Hawksbills live mainly on sponges."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Hawk-like beak",
+          "causeDetail": "Narrow and pointed",
+          "bridge": "Reaches crevices",
+          "effect": "Feeds on reefs",
+          "effectDetail": "Mainly sponges",
+          "tone": "sage"
+        },
+        {
+          "cause": "Beautiful shell",
+          "causeDetail": "Tortoiseshell",
+          "bridge": "Hunted",
+          "effect": "Near extinction",
+          "effectDetail": "Now endangered",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the hawksbill's beak and shell.",
+    "brief": "Beak and shell."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Hawksbill Turtle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "named for beak-like mouth resembling a hawk",
+        "beak reaches food in crevices",
+        "only sea turtle surviving mainly on sponges; also algae, corals",
+        "forage on healthy coral reefs",
+        "tortoise shell jewelry; hunting nearly drove extinction",
+        "CITES bans trade; illegal hunting continues",
+        "2 to 3.5 feet, 100 to 150 pounds",
+        "endangered"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-coral-reefs-form",
+      "what-is-the-smallest-sea-turtle",
+      "how-deep-do-leatherback-turtles-dive"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

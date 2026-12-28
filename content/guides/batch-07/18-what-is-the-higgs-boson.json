@@ -1,0 +1,146 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-higgs-boson",
+  "topic": "Higgs boson",
+  "wikipediaTitle": "Higgs boson",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is the Higgs boson?",
+  "seoTitle": "What Is the Higgs Boson? The Particle Behind Mass",
+  "metaDescription": "The Higgs boson is the particle tied to the Higgs field, which gives mass to fundamental particles. Predicted in 1964, it was confirmed at CERN in 2012.",
+  "primaryQuery": "what is the higgs boson",
+  "relatedQueries": [
+    "what does the higgs field do",
+    "when was the higgs boson discovered",
+    "who predicted the higgs boson",
+    "why is it called the god particle"
+  ],
+  "answer": "The Higgs boson is the fundamental particle associated with the Higgs field. That field gives mass to other fundamental particles, such as electrons and quarks.",
+  "body": [
+    "Peter Higgs, François Englert and four other theorists proposed the particle in 1964. Confirming it required the Large Hadron Collider at CERN, the largest particle accelerator in the world.",
+    "Nearly 50 years later, in 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider confirmed it. Higgs and Englert shared the 2013 Nobel Prize in Physics."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "48 years to find",
+      "text": "The Higgs boson was proposed in 1964 and confirmed at CERN in 2012.",
+      "source": 0
+    },
+    {
+      "headline": "Mass maker",
+      "text": "The Higgs field gives mass to fundamental particles such as electrons and quarks.",
+      "source": 0
+    },
+    {
+      "headline": "A Nobel in 2013",
+      "text": "Peter Higgs and François Englert shared the 2013 Nobel Prize in Physics.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where was the Higgs boson discovered?",
+      "a": "At CERN's Large Hadron Collider, through the ATLAS and CMS experiments, in 2012.",
+      "source": 0
+    },
+    {
+      "q": "What does the Higgs field do?",
+      "a": "It gives mass to fundamental particles such as electrons and quarks.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Higgs boson gives everything all of its mass.\" The Higgs field gives mass to fundamental particles such as electrons and quarks.",
+  "visual": {
+    "controls": [
+      "Predicted",
+      "Confirmed",
+      "Nobel"
+    ],
+    "notes": [
+      "Higgs, Englert and others propose the particle in 1964.",
+      "ATLAS and CMS at CERN confirm it in 2012.",
+      "Higgs and Englert share the Nobel Prize in 2013."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1964",
+          "title": "Predicted",
+          "detail": "Six theorists",
+          "accent": "cobalt"
+        },
+        {
+          "date": "2012",
+          "title": "Confirmed",
+          "detail": "CERN's LHC",
+          "accent": "sage"
+        },
+        {
+          "date": "2013",
+          "title": "Nobel Prize",
+          "detail": "Higgs, Englert",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of the Higgs boson from prediction to Nobel Prize.",
+    "brief": "The Higgs boson in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsthe-higgs-boson",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...the Higgs Boson",
+      "accessed": "2026-12-27",
+      "supports": [
+        "fundamental particle associated with the Higgs field",
+        "field gives mass to fundamental particles such as electrons and quarks",
+        "proposed 1964 by Higgs, Englert and four others",
+        "confirmed 2012 by ATLAS and CMS at CERN LHC",
+        "2013 Nobel Prize in Physics to Higgs and Englert"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/science/doe-explainsparticle-accelerators",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Particle Accelerators",
+      "accessed": "2026-12-27",
+      "supports": [
+        "CERN's LHC largest particle accelerator in the world"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-particle-accelerators-work",
+      "what-is-antimatter",
+      "what-are-neutrinos"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "Restates DOE's scope ('mass to other fundamental particles'); does not add the composite-mass figure."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

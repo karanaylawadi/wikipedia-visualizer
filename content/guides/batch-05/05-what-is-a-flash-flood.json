@@ -1,0 +1,136 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-flash-flood",
+  "topic": "Flash flood",
+  "wikipediaTitle": "Flash flood",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is a flash flood?",
+  "seoTitle": "What Is a Flash Flood? Why Floods Are So Deadly",
+  "metaDescription": "A flash flood can start within minutes of heavy rain, when water overwhelms ground or streams. In the US, floods kill more people than tornadoes or lightning.",
+  "primaryQuery": "what is a flash flood",
+  "relatedQueries": [
+    "what causes flash floods",
+    "how fast can a flash flood happen",
+    "turn around don't drown",
+    "how deadly are floods"
+  ],
+  "answer": "A flash flood is a fast, dangerous flood that can begin within minutes of heavy rain. It happens when rain falls faster than the ground can absorb it, or when dry creeks and streams suddenly overflow their banks.",
+  "body": [
+    "Flooding is water overflowing onto land that is normally dry. Floods can follow heavy rain, quickly melting snow, waves coming ashore, or dam and levee failures.",
+    "Flash floods are the most dangerous kind. A creek only six inches deep can swell into a ten-foot river in less than an hour, carrying fast-moving debris.",
+    "In the United States, most flash-flood deaths happen when people drive into flooded roads. That is why the National Weather Service's advice is short: turn around, don't drown."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Deadlier than tornadoes",
+      "text": "In the United States, floods kill more people each year than tornadoes, hurricanes or lightning.",
+      "source": 0
+    },
+    {
+      "headline": "6 inches to 10 feet",
+      "text": "A creek only six inches deep can swell to a ten-foot river in less than an hour.",
+      "source": 0
+    },
+    {
+      "headline": "Johnstown, 1889",
+      "text": "The 1889 Johnstown dam break released a 30- to 40-foot wall of water that killed 2,200 people within minutes.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How quickly can a flash flood start?",
+      "a": "Within minutes of the rainfall that causes it.",
+      "source": 0
+    },
+    {
+      "q": "Where do floods happen?",
+      "a": "In every US state and territory, especially cities, low spots such as underpasses, areas near rivers and steep mountain terrain.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A few inches of water on the road is safe to drive through.\" Damaging floods can happen with only a few inches of water, and most flash-flood deaths involve vehicles.",
+  "visual": {
+    "controls": [
+      "Heavy rain",
+      "Overflow",
+      "Danger"
+    ],
+    "notes": [
+      "Rain falls faster than the ground can absorb it.",
+      "Dry creeks fill and streams overtop their banks within minutes.",
+      "Fast water and debris sweep across roads; turn around, don't drown."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Heavy rain",
+          "sublabel": "Ground saturated",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Overflow",
+          "sublabel": "Within minutes",
+          "accent": "sage"
+        },
+        {
+          "label": "Danger",
+          "sublabel": "Turn around",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a flash flood develops.",
+    "brief": "How a flash flood happens."
+  },
+  "sources": [
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/floods/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Floods",
+      "accessed": "2026-12-27",
+      "supports": [
+        "overflowing of water onto land normally dry",
+        "heavy rain, waves on shore, snowmelt, dam or levee failure",
+        "flash floods most dangerous, within minutes",
+        "rain exceeds ground's ability to absorb",
+        "six-inch creek to ten-foot river in under an hour",
+        "few inches of water can cause damage",
+        "floods kill more than tornadoes, hurricanes or lightning",
+        "Johnstown 1889, 30-40 ft wall, 2200 killed",
+        "every state and territory",
+        "most fatalities from vehicles; turn around don't drown"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-hurricanes-form",
+      "what-is-the-heat-index",
+      "how-does-hail-form"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

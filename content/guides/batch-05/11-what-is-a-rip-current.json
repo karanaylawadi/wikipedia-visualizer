@@ -1,0 +1,149 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-rip-current",
+  "topic": "Rip current",
+  "wikipediaTitle": "Rip current",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a rip current?",
+  "seoTitle": "What Is a Rip Current? How to Escape One Safely",
+  "metaDescription": "Rip currents are narrow channels of fast water flowing away from shore at up to 8 feet a second. Escape by swimming parallel to the beach, not against it.",
+  "primaryQuery": "what is a rip current",
+  "relatedQueries": [
+    "how to escape a rip current",
+    "rip current vs rip tide",
+    "how fast are rip currents",
+    "how many people die from rip currents"
+  ],
+  "answer": "A rip current is a powerful, narrow channel of fast-moving water flowing away from the shore. Rip currents can move at up to eight feet per second, faster than an Olympic swimmer. They form along ocean coasts and on the shores of the Great Lakes.",
+  "body": [
+    "If you are caught in one, do not fight it. Swim parallel to the shore until you are out of the current, then swim back to land at an angle.",
+    "Swimmers who panic and try to swim straight back to shore can drown from exhaustion. In the United States, lifeguards rescue tens of thousands of people from rip currents each year, and an estimated 100 are killed.",
+    "A rip current is not the same as a rip tide. Rip tides are tidal currents flowing through inlets and the mouths of estuaries."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Faster than an Olympian",
+      "text": "Rip currents can flow at up to eight feet per second, faster than an Olympic swimmer.",
+      "source": 0
+    },
+    {
+      "headline": "Tens of thousands rescued",
+      "text": "Lifeguards in the United States rescue tens of thousands of people from rip currents every year.",
+      "source": 0
+    },
+    {
+      "headline": "Great Lakes too",
+      "text": "Rip currents occur on the shores of the Great Lakes as well as on ocean coasts.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you escape a rip current?",
+      "a": "Don't fight it. Swim parallel to the shore, then swim back to land at an angle.",
+      "source": 0
+    },
+    {
+      "q": "Is a rip current the same as a rip tide?",
+      "a": "No. Rip tides are tidal currents through inlets and estuary mouths.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Rip currents pull you under.\" They pull you away from shore; the danger comes from exhaustion while fighting them.",
+  "visual": {
+    "controls": [
+      "Fight it",
+      "Swim parallel"
+    ],
+    "notes": [
+      "Swimming straight back to shore against the current leads to exhaustion.",
+      "Swimming parallel to the beach takes you out of the narrow channel."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Fight it",
+          "leftValue": "Straight to shore",
+          "leftPoints": [
+            "Against the current",
+            "Exhaustion",
+            "Risk of drowning"
+          ],
+          "rightTitle": "Swim parallel",
+          "rightValue": "Along the beach",
+          "rightPoints": [
+            "Out of the channel",
+            "Then angle to shore",
+            "Recommended"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Fight it",
+          "leftValue": "Straight to shore",
+          "leftPoints": [
+            "Against the current",
+            "Exhaustion",
+            "Risk of drowning"
+          ],
+          "rightTitle": "Swim parallel",
+          "rightValue": "Along the beach",
+          "rightPoints": [
+            "Out of the channel",
+            "Then angle to shore",
+            "Recommended"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of fighting a rip current and swimming parallel to shore.",
+    "brief": "How to escape a rip current."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Rip Current?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "powerful, narrow channels of fast-moving water",
+        "up to eight feet per second, faster than an Olympic swimmer",
+        "East, Gulf, West coasts and Great Lakes",
+        "don't fight; swim parallel then at an angle",
+        "panicked swimmers swimming straight back risk drowning from fatigue",
+        "tens of thousands rescued yearly; about 100 killed",
+        "rip tides are tidal currents through inlets and estuary mouths"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-ocean-waves",
+      "what-causes-tides",
+      "what-is-a-king-tide"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-batteries-work",
+  "topic": "Battery",
+  "wikipediaTitle": "Electric battery",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do batteries work?",
+  "seoTitle": "How Do Batteries Work? Anodes, Cathodes and Electrolytes",
+  "metaDescription": "A battery has two terminals, an anode and a cathode, separated by an electrolyte. Electrons flow through your device while ions move through the electrolyte.",
+  "primaryQuery": "how do batteries work",
+  "relatedQueries": [
+    "what is an anode and cathode",
+    "how do rechargeable batteries work",
+    "who invented lithium ion batteries",
+    "when were batteries invented"
+  ],
+  "answer": "A battery has two electrical terminals, the cathode and the anode, separated by a chemical material called an electrolyte. When you connect a device, electrons flow through the circuit while ions move through the electrolyte, and that flow powers the device.",
+  "body": [
+    "In a rechargeable battery, electrons and ions can move in either direction. Charging pushes them back, so the battery can be used again.",
+    "Batteries were invented in 1800, but scientists are still studying their complex chemistry. The 2019 Nobel Prize in Chemistry went to John Goodenough, Stanley Whittingham and Akira Yoshino for developing lithium-ion batteries."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Invented in 1800",
+      "text": "Batteries were invented in 1800, yet their chemistry is still being studied.",
+      "source": 0
+    },
+    {
+      "headline": "A Nobel battery",
+      "text": "The 2019 Nobel Prize in Chemistry honoured the development of lithium-ion batteries.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do rechargeable batteries work?",
+      "a": "Electrons and ions can move either direction, so charging reverses the flow.",
+      "source": 0
+    },
+    {
+      "q": "What are the parts of a battery?",
+      "a": "A cathode and an anode, separated by an electrolyte.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Batteries store electricity like a tank stores water.\" They store chemical energy, released as electrons and ions move.",
+  "visual": {
+    "controls": [
+      "Anode",
+      "Electrolyte",
+      "Cathode"
+    ],
+    "notes": [
+      "One terminal is the anode.",
+      "Between them, ions move through the electrolyte.",
+      "Electrons travel through the circuit to the cathode."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Anode",
+          "sublabel": "Terminal",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Electrolyte",
+          "sublabel": "Ions move",
+          "accent": "sage"
+        },
+        {
+          "label": "Cathode",
+          "sublabel": "Terminal",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Diagram of a battery's anode, electrolyte and cathode.",
+    "brief": "Inside a battery."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsbatteries",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Batteries",
+      "accessed": "2026-12-27",
+      "supports": [
+        "two terminals, cathode and anode, separated by electrolyte",
+        "electrons move through the circuit while ions move through electrolyte",
+        "rechargeable: electrons and ions can move either direction",
+        "invented in 1800; still being studied",
+        "2019 Nobel Prize in Chemistry, Goodenough, Whittingham, Yoshino, lithium-ion"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-solar-panels-work",
+      "what-is-superconductivity",
+      "how-do-led-lights-work"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "'Chemical energy' rests on DOE's description of batteries' chemical processes and electrolyte; no further figures added."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

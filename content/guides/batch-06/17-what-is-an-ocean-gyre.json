@@ -1,0 +1,122 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-an-ocean-gyre",
+  "topic": "Ocean gyre",
+  "wikipediaTitle": "Ocean gyre",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is an ocean gyre?",
+  "seoTitle": "What Is an Ocean Gyre? The Five Great Rotating Currents",
+  "metaDescription": "A gyre is a large system of rotating ocean currents. There are five major ones, in the North and South Pacific, North and South Atlantic and Indian oceans.",
+  "primaryQuery": "what is an ocean gyre",
+  "relatedQueries": [
+    "how many ocean gyres are there",
+    "what causes ocean gyres",
+    "names of the five gyres",
+    "gyres and plastic"
+  ],
+  "answer": "A gyre is a large system of rotating ocean currents. There are five major gyres: the North and South Pacific, the North and South Atlantic, and the Indian Ocean subtropical gyres.",
+  "body": [
+    "Ocean currents, and the gyres they form, are driven by wind, tides, and differences in water temperature and salinity. Each major gyre sits in one of the big ocean basins.",
+    "Sometimes the word 'gyre' is used for collections of plastic waste and other debris found in high concentrations in certain parts of the ocean. Traditionally, though, it simply means a large, rotating system of currents."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Five great gyres",
+      "text": "There are five major ocean gyres: North and South Pacific, North and South Atlantic, and Indian Ocean.",
+      "source": 0
+    },
+    {
+      "headline": "Not just plastic",
+      "text": "'Gyre' traditionally means a rotating system of currents, though it is now also used for areas where plastic debris gathers.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many ocean gyres are there?",
+      "a": "Five major ones.",
+      "source": 0
+    },
+    {
+      "q": "What drives ocean gyres?",
+      "a": "Wind, tides, and differences in water temperature and salinity drive the currents that form them.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A gyre is a pile of floating rubbish.\" It is a huge rotating current system; debris sometimes collects in it.",
+  "visual": {
+    "controls": [
+      "Pacific",
+      "Atlantic",
+      "Indian"
+    ],
+    "notes": [
+      "The North and South Pacific gyres.",
+      "The North and South Atlantic gyres.",
+      "The Indian Ocean gyre."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Pacific",
+          "sublabel": "North and South",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Atlantic",
+          "sublabel": "North and South",
+          "accent": "sage"
+        },
+        {
+          "label": "Indian",
+          "sublabel": "One gyre",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Diagram of the five major ocean gyres by ocean.",
+    "brief": "Five gyres, three oceans."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/gyre.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Gyre?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "large system of rotating ocean currents",
+        "five major gyres: N and S Pacific, N and S Atlantic, Indian Ocean subtropical",
+        "wind, tides, temperature and salinity drive currents",
+        "sometimes refers to collections of plastic waste and debris",
+        "traditionally simply large rotating currents"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-great-pacific-garbage-patch",
+      "how-many-oceans-are-there",
+      "what-is-upwelling"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

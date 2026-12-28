@@ -1,0 +1,140 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-plankton",
+  "topic": "Plankton",
+  "wikipediaTitle": "Plankton",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What are plankton?",
+  "seoTitle": "What Are Plankton? The Ocean's Drifters",
+  "metaDescription": "Plankton are drifters carried by tides and currents. Phytoplankton make oxygen, and the nightly rise of zooplankton is considered Earth's largest migration.",
+  "primaryQuery": "what are plankton",
+  "relatedQueries": [
+    "phytoplankton vs zooplankton",
+    "what is the largest migration on earth",
+    "what does plankton mean",
+    "do whales eat plankton"
+  ],
+  "answer": "Plankton are marine drifters: organisms carried along by tides and currents because they cannot swim well enough to move against them. The word comes from the Greek for 'drifter' or 'wanderer'.",
+  "body": [
+    "There are two main groups. Phytoplankton are microscopic plants that use sunlight to make food and oxygen, so they stay near the surface; zooplankton are animals, from microscopic creatures and young fish to weak swimmers such as jellyfish.",
+    "Many zooplankton drift in deeper water by day and rise to feed at night. This daily trip is considered the largest migration on Earth. Krill, a type of zooplankton, are a major food for humpback, right and blue whales."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Largest migration",
+      "text": "Zooplankton's daily rise to feed at night is considered the largest migration on Earth.",
+      "source": 0
+    },
+    {
+      "headline": "Whale food",
+      "text": "Krill are a major part of the diet of humpback, right and blue whales.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between phytoplankton and zooplankton?",
+      "a": "Phytoplankton are plant-like and photosynthesise; zooplankton are animals.",
+      "source": 0
+    },
+    {
+      "q": "Are all plankton microscopic?",
+      "a": "Usually, but some, like certain crustaceans and jellyfish, are larger.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Plankton is one kind of creature.\" It is any organism that drifts with currents, plant or animal.",
+  "visual": {
+    "controls": [
+      "Phytoplankton",
+      "Zooplankton"
+    ],
+    "notes": [
+      "Phytoplankton photosynthesise near the surface.",
+      "Zooplankton are animals that rise at night to feed."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Phytoplankton",
+          "leftValue": "Plants",
+          "leftPoints": [
+            "Microscopic",
+            "Make oxygen",
+            "Stay near surface"
+          ],
+          "rightTitle": "Zooplankton",
+          "rightValue": "Animals",
+          "rightPoints": [
+            "Krill, jellyfish",
+            "Rise at night",
+            "Feed whales"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Phytoplankton",
+          "leftValue": "Plants",
+          "leftPoints": [
+            "Microscopic",
+            "Make oxygen",
+            "Stay near surface"
+          ],
+          "rightTitle": "Zooplankton",
+          "rightValue": "Animals",
+          "rightPoints": [
+            "Krill, jellyfish",
+            "Rise at night",
+            "Feed whales"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of phytoplankton and zooplankton.",
+    "brief": "Two kinds of drifters."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/plankton.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are Plankton?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "marine drifters carried by tides and currents",
+        "Greek drifter or wanderer",
+        "usually microscopic; some crustaceans and jellyfish larger",
+        "phytoplankton photosynthesize, produce oxygen, near surface",
+        "zooplankton include young fish, jellyfish",
+        "krill major part of humpback, right, blue whale diets",
+        "daily vertical migration largest on Earth"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-marine-snow",
+      "how-much-oxygen-comes-from-the-ocean",
+      "how-big-is-a-blue-whale"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

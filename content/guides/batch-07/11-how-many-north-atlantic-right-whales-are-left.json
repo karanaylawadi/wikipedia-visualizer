@@ -1,0 +1,132 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-north-atlantic-right-whales-are-left",
+  "topic": "North Atlantic right whale",
+  "wikipediaTitle": "North Atlantic right whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How many North Atlantic right whales are left?",
+  "seoTitle": "How Many North Atlantic Right Whales Are Left? About 380",
+  "metaDescription": "Only about 380 North Atlantic right whales remain, with about 70 breeding females. Fishing gear and ship strikes are the two leading causes of death.",
+  "primaryQuery": "how many north atlantic right whales are left",
+  "relatedQueries": [
+    "why are they called right whales",
+    "what threatens right whales",
+    "where do right whales give birth",
+    "what are callosities"
+  ],
+  "answer": "About 380 North Atlantic right whales are left, according to NOAA's latest estimate. Only about 70 of them are females able to reproduce.",
+  "body": [
+    "The two leading causes of death are entanglement in fishing gear and collisions with ships. NOAA estimates that more than 85 percent of right whales have been entangled at least once.",
+    "Whalers called them the 'right' whales to hunt because they floated after being killed. The species has been listed as endangered since 1970.",
+    "Each whale has rough white patches on its head called callosities, which look white because whale lice cover them. Scientists use their patterns to identify individual whales."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Only 70 mothers",
+      "text": "Of roughly 380 North Atlantic right whales, only about 70 are reproductively active females.",
+      "source": 0
+    },
+    {
+      "headline": "85 percent entangled",
+      "text": "More than 85 percent of North Atlantic right whales have been entangled in fishing gear at least once.",
+      "source": 0
+    },
+    {
+      "headline": "The 'right' whale",
+      "text": "Whalers named them right whales because they floated when killed, making them the 'right' whale to hunt.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do right whales give birth?",
+      "a": "Pregnant females travel to shallow coastal waters off North Carolina, South Carolina, Georgia and Florida.",
+      "source": 0
+    },
+    {
+      "q": "What are callosities?",
+      "a": "Rough patches of skin on the head, made white by whale lice, that help scientists identify individual whales.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Whaling is still the main threat to right whales.\" Today the leading killers are fishing-gear entanglement and ship strikes.",
+  "visual": {
+    "controls": [
+      "Entanglement",
+      "Ship strikes"
+    ],
+    "notes": [
+      "Fishing gear entangles right whales; over 85 percent have been caught at least once.",
+      "Collisions with vessels are the other leading cause of death."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Fishing gear",
+          "causeDetail": "Ropes and lines",
+          "bridge": "Entanglement",
+          "effect": "Injury or death",
+          "effectDetail": "85%+ entangled",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Ship traffic",
+          "causeDetail": "Busy coasts",
+          "bridge": "Vessel strikes",
+          "effect": "Injury or death",
+          "effectDetail": "Leading cause",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the two leading threats to right whales.",
+    "brief": "Two main threats."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "North Atlantic Right Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "approximately 380 whales",
+        "about 70 reproductively active females",
+        "right whale because floated when killed",
+        "callosities white due to whale lice; identify individuals",
+        "entanglement and vessel strikes leading causes of death",
+        "over 85 percent entangled at least once",
+        "calving off NC, SC, Georgia, Florida",
+        "endangered since 1970"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-far-do-gray-whales-migrate",
+      "how-big-is-a-blue-whale",
+      "why-do-humpback-whales-migrate"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-polar-vortex",
+  "topic": "Polar vortex",
+  "wikipediaTitle": "Polar vortex",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is the polar vortex?",
+  "seoTitle": "What Is the Polar Vortex? Why Arctic Air Sometimes Escapes South",
+  "metaDescription": "The polar vortex is a wide area of swirling cold air and low pressure over the poles. When it weakens, the jet stream gets wavy and Arctic air can spill south.",
+  "primaryQuery": "what is the polar vortex",
+  "relatedQueries": [
+    "is the polar vortex new",
+    "how does the polar vortex bring cold weather",
+    "polar vortex and jet stream",
+    "where is the polar vortex"
+  ],
+  "answer": "The polar vortex is an area of low pressure, a wide expanse of swirling cold air, that is parked over the polar regions. It is always there; it only makes news when some of its cold air breaks off and moves south.",
+  "body": [
+    "In winter, the polar vortex at the North Pole expands. When it weakens, some of the cold Arctic air can break away and migrate south.",
+    "The jet stream, a band of reliably strong wind, normally helps keep colder air in the north and warmer air in the south. When the vortex weakens, the jet stream loses force and becomes wavy, letting frigid air dip much farther south than usual."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Always overhead",
+      "text": "The polar vortex is normally parked over the polar regions; it is not a new or rare event.",
+      "source": 0
+    },
+    {
+      "headline": "A wavy jet stream",
+      "text": "When the polar vortex weakens, the jet stream becomes wavy and can let Arctic air dip south.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the polar vortex new?",
+      "a": "No. It normally sits over the poles; only unusual conditions let its cold air move far south.",
+      "source": 0
+    },
+    {
+      "q": "How does it bring cold weather south?",
+      "a": "When it weakens, cold Arctic air breaks away and the jet stream turns wavy, letting the cold dip south.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A polar vortex is a storm that sweeps across the country.\" It is a persistent area of cold air over the poles; pieces of its air are what reach us.",
+  "visual": {
+    "controls": [
+      "Strong vortex",
+      "Weak vortex"
+    ],
+    "notes": [
+      "A strong vortex and jet stream keep cold air near the pole.",
+      "A weak vortex lets the jet stream wander and cold air spill south."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Strong vortex",
+          "leftValue": "Cold air held in",
+          "leftPoints": [
+            "Jet stream strong",
+            "Steady band",
+            "Cold stays north"
+          ],
+          "rightTitle": "Weak vortex",
+          "rightValue": "Cold air escapes",
+          "rightPoints": [
+            "Jet stream weak",
+            "Wavy band",
+            "Arctic air dips"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Strong vortex",
+          "leftValue": "Cold air held in",
+          "leftPoints": [
+            "Jet stream strong",
+            "Steady band",
+            "Cold stays north"
+          ],
+          "rightTitle": "Weak vortex",
+          "rightValue": "Cold air escapes",
+          "rightPoints": [
+            "Jet stream weak",
+            "Wavy band",
+            "Arctic air dips"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of a strong and a weak polar vortex.",
+    "brief": "When the vortex weakens."
+  },
+  "sources": [
+    {
+      "url": "https://scijinks.gov/polar-vortex/",
+      "publisher": "NOAA SciJinks",
+      "title": "What Is the Polar Vortex?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "area of low pressure, wide expanse of swirling cold air, parked in polar regions",
+        "in winter expands, sending cold air south",
+        "weakens: cold arctic air breaks off and migrates south",
+        "jet stream reliably strong wind keeps cold north and warm south",
+        "weakened vortex: jet stream loses force, wavy"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-jet-stream",
+      "what-causes-wind",
+      "what-are-straight-line-winds"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

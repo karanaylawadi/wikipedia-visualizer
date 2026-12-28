@@ -1,0 +1,133 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-green-sea-turtles-called-green",
+  "topic": "Green sea turtle",
+  "wikipediaTitle": "Green sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are green sea turtles called green?",
+  "seoTitle": "Why Are Green Sea Turtles Called Green? It's Their Fat",
+  "metaDescription": "Green sea turtles are named for the colour of their fat, not their shells. They are the only plant-eating sea turtle and can live 70 years or more.",
+  "primaryQuery": "why are green sea turtles called green",
+  "relatedQueries": [
+    "what do green sea turtles eat",
+    "how long do green sea turtles live",
+    "how is a sea turtle's sex determined",
+    "do sea turtles return to where they were born"
+  ],
+  "answer": "Green sea turtles are named for the greenish colour of their fat, not their shells. They are the largest hard-shelled sea turtle, typically 3 to 4 feet long.",
+  "body": [
+    "Green turtles are the only sea turtle species that is mainly herbivorous. Adults eat mostly algae and seagrasses.",
+    "Females usually return to nest on beaches in the general area where they hatched. They may travel hundreds to thousands of miles between feeding grounds and nesting beaches.",
+    "The temperature of the sand decides whether hatchlings are male or female, so warmer sand can change the ratio. Green turtles may live 70 years or more, and females mature at about 25 to 35 years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Named for their fat",
+      "text": "Green sea turtles get their name from the greenish colour of their fat, not their shells.",
+      "source": 0
+    },
+    {
+      "headline": "The vegetarian turtle",
+      "text": "The green turtle is the only sea turtle species that is mainly herbivorous.",
+      "source": 0
+    },
+    {
+      "headline": "Sand sets the sex",
+      "text": "The temperature of the sand determines whether green turtle hatchlings are male or female.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do green sea turtles eat?",
+      "a": "Mostly algae and seagrasses.",
+      "source": 0
+    },
+    {
+      "q": "How long do green sea turtles live?",
+      "a": "They may live 70 years or more.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Green sea turtles have green shells.\" The name refers to the colour of their fat.",
+  "visual": {
+    "controls": [
+      "Hatch",
+      "Feed",
+      "Return"
+    ],
+    "notes": [
+      "Hatchlings emerge from nests on sandy beaches.",
+      "Adults graze on algae and seagrass far away.",
+      "Females return to nest near where they hatched."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Hatch",
+          "sublabel": "Sandy beach",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Feed",
+          "sublabel": "Algae, seagrass",
+          "accent": "sage"
+        },
+        {
+          "label": "Return",
+          "sublabel": "Nest near home",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a green sea turtle's life journey.",
+    "brief": "A green turtle's journey."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/green-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Green Turtle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest hard-shelled sea turtle; 3 to 4 feet",
+        "named for color of fat, not shell",
+        "only herbivorous sea turtle; algae and seagrasses",
+        "females return to nest in general area where they hatched",
+        "migrate hundreds to thousands of miles",
+        "sand temperature determines sex ratio",
+        "70 years or more; mature 25-35 years"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-deep-do-leatherback-turtles-dive",
+      "how-do-coral-reefs-form",
+      "why-do-birds-migrate"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

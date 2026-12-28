@@ -1,0 +1,129 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-red-tide",
+  "topic": "Red tide",
+  "wikipediaTitle": "Red tide",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is red tide?",
+  "seoTitle": "What Is Red Tide? Harmful Algal Blooms Explained",
+  "metaDescription": "Red tide is a common name for a harmful algal bloom, when microscopic algae grow out of control and make toxins that can kill fish, birds and marine mammals.",
+  "primaryQuery": "what is red tide",
+  "relatedQueries": [
+    "what causes red tide",
+    "is red tide dangerous to humans",
+    "where does red tide happen",
+    "what is a harmful algal bloom"
+  ],
+  "answer": "Red tide is a common name for a harmful algal bloom. It happens when microscopic algae grow out of control while producing toxins or other harmful effects. The bloom often turns the water red, which gives it its name.",
+  "body": [
+    "Some of these algae make powerful toxins that can kill fish, shellfish, marine mammals and birds. Human illnesses caused by harmful algal blooms are rare, but they can be debilitating or even fatal.",
+    "One of the best-known blooms occurs nearly every summer along Florida's Gulf Coast. Harmful algal blooms have been reported in every coastal state in the United States."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not about tides",
+      "text": "Despite the name, red tide is a harmful algal bloom, named because the algae often turn the water red.",
+      "source": 0
+    },
+    {
+      "headline": "Every coastal state",
+      "text": "Harmful algal blooms have been reported in every coastal state in the United States.",
+      "source": 0
+    },
+    {
+      "headline": "Rare but serious",
+      "text": "Human illnesses from harmful algal blooms are rare but can be debilitating or even fatal.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is red tide dangerous to people?",
+      "a": "Illnesses are rare, but they can be debilitating or even fatal.",
+      "source": 0
+    },
+    {
+      "q": "Where does red tide happen?",
+      "a": "One of the best-known blooms recurs nearly every summer on Florida's Gulf Coast; harmful blooms occur in every US coastal state.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Red tide is caused by tides.\" It is a bloom of microscopic algae; the name comes from the water's colour.",
+  "visual": {
+    "controls": [
+      "Algae multiply",
+      "Toxins form",
+      "Wildlife harmed"
+    ],
+    "notes": [
+      "Microscopic algae grow out of control, often turning the water red.",
+      "Some species produce powerful toxins.",
+      "The toxins can kill fish, shellfish, marine mammals and birds."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Algae multiply",
+          "sublabel": "Water turns red",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Toxins form",
+          "sublabel": "Some species",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Harm",
+          "sublabel": "Fish and birds",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a harmful algal bloom causes harm.",
+    "brief": "How a red tide does damage."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/redtide.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Is Red Tide Harmful?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "red tide common term for harmful algal bloom",
+        "algae grow out of control producing toxic or harmful effects",
+        "toxins can kill fish, shellfish, mammals, birds",
+        "human illnesses rare but debilitating or fatal",
+        "Florida Gulf Coast nearly every summer",
+        "reported in every US coastal state",
+        "bloom often turns water red"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-upwelling",
+      "what-is-bioluminescence",
+      "what-causes-coral-bleaching"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

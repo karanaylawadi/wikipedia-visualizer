@@ -1,0 +1,134 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-sargasso-sea",
+  "topic": "Sargasso Sea",
+  "wikipediaTitle": "Sargasso Sea",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "Why does the Sargasso Sea have no coastline?",
+  "seoTitle": "What Is the Sargasso Sea? The Only Sea With No Coastline",
+  "metaDescription": "The Sargasso Sea is the only sea without a land boundary. Four Atlantic currents form its edges, and its floating sargassum seaweed shelters young sea turtles.",
+  "primaryQuery": "what is the sargasso sea",
+  "relatedQueries": [
+    "why does the sargasso sea have no coast",
+    "what is sargassum",
+    "where is the sargasso sea",
+    "what lives in the sargasso sea"
+  ],
+  "answer": "The Sargasso Sea is a region of the North Atlantic Ocean and the only sea without a land boundary. Instead of coastlines, four ocean currents form its edges.",
+  "body": [
+    "The Gulf Stream bounds it to the west, the North Atlantic Current to the north, the Canary Current to the east and the North Atlantic Equatorial Current to the south. Because currents set the borders, they shift from season to season.",
+    "The sea is named for Sargassum, a seaweed that floats freely and reproduces on the open ocean. Sea turtles use its floating mats as nurseries, and eels, white marlin, porbeagle sharks and dolphinfish spawn there."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "No coastline",
+      "text": "The Sargasso Sea is the only sea without a land boundary.",
+      "source": 0
+    },
+    {
+      "headline": "Floating nursery",
+      "text": "Sea turtles use the Sargasso Sea's floating sargassum mats as nurseries.",
+      "source": 0
+    },
+    {
+      "headline": "Moving borders",
+      "text": "Because ocean currents form its edges, the Sargasso Sea's boundaries shift with the seasons.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is sargassum?",
+      "a": "A genus of seaweed that floats freely and reproduces on the high seas.",
+      "source": 0
+    },
+    {
+      "q": "Which currents surround the Sargasso Sea?",
+      "a": "The Gulf Stream, North Atlantic Current, Canary Current and North Atlantic Equatorial Current.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Every sea is bordered by land.\" The Sargasso Sea is bounded only by ocean currents.",
+  "visual": {
+    "controls": [
+      "West",
+      "North",
+      "East",
+      "South"
+    ],
+    "notes": [
+      "The Gulf Stream forms the western edge.",
+      "The North Atlantic Current forms the northern edge.",
+      "The Canary Current forms the eastern edge.",
+      "The North Atlantic Equatorial Current forms the southern edge."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Gulf Stream",
+          "sublabel": "West",
+          "accent": "cobalt"
+        },
+        {
+          "label": "N. Atlantic",
+          "sublabel": "North",
+          "accent": "sage"
+        },
+        {
+          "label": "Canary",
+          "sublabel": "East",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Equatorial",
+          "sublabel": "South",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Diagram of the four currents bounding the Sargasso Sea.",
+    "brief": "A sea bounded by currents."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/sargassosea.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Where Is the Sargasso Sea?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "only sea without a land boundary",
+        "named for Sargassum, holopelagic, reproduces on high seas",
+        "Gulf Stream west, North Atlantic Current north, Canary Current east, North Atlantic Equatorial Current south",
+        "boundaries shift",
+        "sea turtles use as nurseries; eels, white marlin, porbeagle shark, dolphinfish spawn"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-fast-is-the-gulf-stream",
+      "why-are-loggerhead-turtles-called-loggerheads",
+      "what-is-the-global-ocean-conveyor-belt"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

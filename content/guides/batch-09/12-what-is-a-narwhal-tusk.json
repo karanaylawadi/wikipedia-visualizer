@@ -1,0 +1,150 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-narwhal-tusk",
+  "topic": "Narwhal",
+  "wikipediaTitle": "Narwhal",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What is a narwhal's tusk?",
+  "seoTitle": "What Is a Narwhal Tusk? A Tooth up to 9.8 Feet Long",
+  "metaDescription": "A narwhal's tusk is a tooth, usually the male's left upper tooth, which spirals forward and can reach 9.8 feet. Narwhals live in the Arctic and dive deep.",
+  "primaryQuery": "what is a narwhal tusk",
+  "relatedQueries": [
+    "is a narwhal tusk a tooth",
+    "how long is a narwhal tusk",
+    "where do narwhals live",
+    "how deep do narwhals dive"
+  ],
+  "answer": "A narwhal's tusk is a tooth. It is usually the left upper tooth of a male, which starts growing forward through the lip when he is about 2 to 3 years old.",
+  "body": [
+    "The tusk grows in a spiral and can reach 9.8 feet long and weigh more than 20 pounds. Male narwhals grow up to 15.7 feet long, and females up to 13.8 feet.",
+    "Narwhals live in the Arctic Ocean, mainly its Atlantic sector, from central Canada to Greenland and eastern Russia. They feed near the bottom on Arctic fish, squid and shrimp and can dive to 3,937 feet."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A tooth, not a horn",
+      "text": "A narwhal's tusk is usually the male's left upper tooth, growing forward in a spiral.",
+      "source": 0
+    },
+    {
+      "headline": "9.8 feet",
+      "text": "A narwhal tusk can reach 9.8 feet long and weigh over 20 pounds.",
+      "source": 0
+    },
+    {
+      "headline": "Deep divers",
+      "text": "Narwhals can dive to 3,937 feet to feed near the seafloor.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do narwhals live?",
+      "a": "In the Arctic Ocean, mainly its Atlantic sector, from central Canada to Greenland and eastern Russia.",
+      "source": 0
+    },
+    {
+      "q": "What do narwhals eat?",
+      "a": "Arctic fish such as Arctic cod and turbot, plus squid and shrimp.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A narwhal's tusk is a horn.\" It is a tooth that grows through the upper lip.",
+  "visual": {
+    "controls": [
+      "Tusk",
+      "Body"
+    ],
+    "notes": [
+      "The tusk can reach 9.8 feet.",
+      "Males reach 15.7 feet; females 13.8 feet."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Tusk",
+              "value": 9.8,
+              "display": "9.8",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Female body",
+              "value": 13.8,
+              "display": "13.8",
+              "accent": "sage"
+            },
+            {
+              "label": "Male body",
+              "value": 15.7,
+              "display": "15.7",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Tusk",
+              "value": 9.8,
+              "display": "9.8",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Male body",
+              "value": 15.7,
+              "display": "15.7",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart comparing narwhal tusk and body length.",
+    "brief": "A tooth over half a body long."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/narwhal",
+      "publisher": "NOAA Fisheries",
+      "title": "Narwhal",
+      "accessed": "2026-12-27",
+      "supports": [
+        "tusk usually left upper tooth in males, grows forward from about 2-3 years",
+        "spiraled; up to 9.8 feet, over 20 pounds",
+        "females up to 13.8 ft; males up to 15.7 ft",
+        "Arctic Ocean, Atlantic sector, central Canada to Greenland to eastern Russia",
+        "Arctic cod, polar cod, turbot, squid, shrimp; feed near bottom; dive to 3,937 feet"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-are-beluga-whales-white",
+      "how-deep-do-sperm-whales-dive",
+      "what-is-the-polar-vortex"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

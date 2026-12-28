@@ -1,0 +1,128 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-neutrinos",
+  "topic": "Neutrino",
+  "wikipediaTitle": "Neutrino",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What are neutrinos?",
+  "seoTitle": "What Are Neutrinos? The Ghost Particles Passing Through You",
+  "metaDescription": "Neutrinos are tiny, neutral particles so light their mass has never been measured. Tens of trillions from the Sun pass through your body every second.",
+  "primaryQuery": "what are neutrinos",
+  "relatedQueries": [
+    "how many neutrinos pass through you",
+    "where do neutrinos come from",
+    "types of neutrinos",
+    "why are neutrinos called ghost particles"
+  ],
+  "answer": "Neutrinos are tiny, electrically neutral particles that weigh so little no one has yet measured their mass. They are the most abundant particles with mass in the universe.",
+  "body": [
+    "Tens of trillions of neutrinos from the Sun stream through your body every second, but you cannot feel them. Once made, these 'ghostly' particles almost never interact with other matter.",
+    "There are three known types: the electron, muon and tau neutrino. Neutrinos switch between these types as they travel, a process called neutrino oscillation.",
+    "They come from nuclear fusion in the Sun, nuclear reactors, particle accelerators and natural radioactivity. Even a banana gives off neutrinos, from its potassium."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Trillions per second",
+      "text": "Tens of trillions of neutrinos from the Sun pass through your body every second.",
+      "source": 0
+    },
+    {
+      "headline": "Banana neutrinos",
+      "text": "Bananas give off neutrinos from the potassium they contain.",
+      "source": 0
+    },
+    {
+      "headline": "26-year hunt",
+      "text": "Neutrinos were predicted in 1930, and it took experimenters 26 years to find one.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are neutrinos called ghost particles?",
+      "a": "Once produced, they almost never interact with other matter.",
+      "source": 0
+    },
+    {
+      "q": "How many types of neutrinos are there?",
+      "a": "Three known types: electron, muon and tau neutrinos.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Particles from space would be stopped by our bodies.\" Neutrinos pass straight through you by the trillions every second.",
+  "visual": {
+    "controls": [
+      "1930",
+      "Detected"
+    ],
+    "notes": [
+      "Theorists predicted the neutrino in 1930.",
+      "Experimenters found it 26 years later."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1930",
+          "title": "Predicted",
+          "detail": "On paper",
+          "accent": "cobalt"
+        },
+        {
+          "date": "26 years later",
+          "title": "Detected",
+          "detail": "In experiments",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline from the prediction to the detection of neutrinos.",
+    "brief": "From theory to detection."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsneutrinos",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Neutrinos",
+      "accessed": "2026-12-27",
+      "supports": [
+        "tiny, neutral, mass not measured",
+        "most abundant particles with mass",
+        "tens of trillions from the sun through your body every second",
+        "almost never interact with matter",
+        "electron, muon, tau; oscillation",
+        "sources: fusion in sun, reactors, accelerators, radioactivity; banana potassium",
+        "predicted 1930; 26 years to find"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-nuclear-fusion",
+      "what-is-dark-matter",
+      "what-is-antimatter"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

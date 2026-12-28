@@ -1,0 +1,124 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-largest-pacific-salmon",
+  "topic": "Chinook salmon",
+  "wikipediaTitle": "Chinook salmon",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What is the largest Pacific salmon?",
+  "seoTitle": "What Is the Largest Pacific Salmon? The Chinook, or King",
+  "metaDescription": "Chinook are the largest Pacific salmon, so they are called king salmon. They can reach 4.9 feet and 129 pounds and return to their home rivers to spawn.",
+  "primaryQuery": "what is the largest pacific salmon",
+  "relatedQueries": [
+    "why are chinook called king salmon",
+    "how big do chinook salmon get",
+    "do salmon return to where they were born",
+    "do salmon die after spawning"
+  ],
+  "answer": "Chinook salmon are the largest of the Pacific salmon, which is why they are also called king salmon. They can grow to about 4.9 feet long and 129 pounds.",
+  "body": [
+    "Most mature Chinook are smaller, about 3 feet long and 30 pounds. In North America they range from the Monterey Bay area of California to the Chukchi Sea off Alaska.",
+    "Chinook hatch in fresh water, migrate to the ocean to feed and grow, and then return to the streams or rivers where they were born to spawn. They usually spawn at age 3 or 4, and all of them die afterwards."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Back to their birthplace",
+      "text": "Chinook salmon return to the streams or rivers where they were born to spawn.",
+      "source": 0
+    },
+    {
+      "headline": "One spawning only",
+      "text": "All Chinook salmon die after they spawn.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are Chinook called king salmon?",
+      "a": "Because they are the largest of the Pacific salmon.",
+      "source": 0
+    },
+    {
+      "q": "Are Chinook salmon endangered?",
+      "a": "On the US West Coast, two populations are endangered and seven are threatened; none in Alaska are listed.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Salmon spawn many times.\" Every Chinook dies after spawning.",
+  "visual": {
+    "controls": [
+      "Hatch",
+      "Ocean",
+      "Return"
+    ],
+    "notes": [
+      "Chinook hatch in fresh water.",
+      "They migrate to the ocean to feed and grow.",
+      "At age 3 or 4 they return to their home river to spawn, then die."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Hatch",
+          "sublabel": "Fresh water",
+          "accent": "sage"
+        },
+        {
+          "label": "Ocean",
+          "sublabel": "Feed, grow",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Return",
+          "sublabel": "Spawn, then die",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of the Chinook salmon life cycle.",
+    "brief": "A one-way round trip."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+      "publisher": "NOAA Fisheries",
+      "title": "Chinook Salmon",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest of the Pacific salmon, king salmon",
+        "maximum about 4.9 feet, 129 pounds; typical 3 feet, 30 pounds",
+        "anadromous: hatch in freshwater, migrate to ocean, return to spawn",
+        "return to natal streams or rivers",
+        "spawn at age 3 or 4; all die after spawning",
+        "Monterey Bay to Chukchi Sea",
+        "West Coast: two endangered, seven threatened; none in Alaska listed"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-an-estuary",
+      "what-is-a-watershed",
+      "how-big-do-atlantic-sturgeon-get"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

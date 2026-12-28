@@ -1,0 +1,127 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-ocean-acidification",
+  "topic": "Ocean acidification",
+  "wikipediaTitle": "Ocean acidification",
+  "category": "Ocean",
+  "cluster": "H. Air and climate",
+  "title": "What is ocean acidification?",
+  "seoTitle": "What Is Ocean Acidification? CO2 and the Ocean's Falling pH",
+  "metaDescription": "Ocean acidification is a drop in seawater pH as the ocean absorbs about 30% of the CO2 released into the air. It makes shell-building harder for sea life.",
+  "primaryQuery": "what is ocean acidification",
+  "relatedQueries": [
+    "what causes ocean acidification",
+    "how does ocean acidification affect shells",
+    "how much co2 does the ocean absorb",
+    "ocean acidification and coral"
+  ],
+  "answer": "Ocean acidification is a reduction in the pH of the ocean over an extended period of time. It is caused mainly by the ocean taking up carbon dioxide from the atmosphere. The ocean absorbs about 30 percent of the carbon dioxide released into the air.",
+  "body": [
+    "Since the industrial revolution, the amount of carbon dioxide in the atmosphere has risen. As levels in the air rise, so do levels in the ocean.",
+    "That chemistry lowers the amount of carbonate ions in seawater. Fewer carbonate ions make it harder for oysters, clams, sea urchins and corals to build and maintain their shells and skeletons."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A third of our CO2",
+      "text": "The ocean absorbs about 30 percent of the carbon dioxide released into the atmosphere.",
+      "source": 0
+    },
+    {
+      "headline": "Harder to build shells",
+      "text": "Fewer carbonate ions make it harder for oysters, clams, sea urchins and corals to build calcium carbonate structures.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes ocean acidification?",
+      "a": "Mainly the ocean absorbing carbon dioxide from the atmosphere.",
+      "source": 0
+    },
+    {
+      "q": "Which sea life is affected?",
+      "a": "Shell- and skeleton-building organisms such as oysters, clams, sea urchins and shallow and deep-sea corals.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Acidification means the ocean is turning into acid.\" It means the ocean's pH is falling over time, not that seawater is becoming acidic like vinegar.",
+  "visual": {
+    "controls": [
+      "CO2 in the air",
+      "In the ocean"
+    ],
+    "notes": [
+      "Carbon dioxide released into the air rises.",
+      "The ocean absorbs about 30 percent, lowering its pH and its carbonate ions."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "More CO2 in air",
+          "causeDetail": "Since industry",
+          "bridge": "Ocean absorbs ~30%",
+          "effect": "Lower pH",
+          "effectDetail": "Over decades",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Fewer carbonate ions",
+          "causeDetail": "In seawater",
+          "bridge": "Shell-building harder",
+          "effect": "Oysters, corals",
+          "effectDetail": "Clams, urchins",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of ocean acidification.",
+    "brief": "From the air to the shells."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is Ocean Acidification?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "reduction in pH over an extended period",
+        "caused primarily by uptake of CO2 from atmosphere",
+        "absorbs about 30 percent of CO2 released",
+        "since industrial revolution CO2 increased; ocean levels rise too",
+        "decreases in carbonate ions make shells and calcium carbonate structures difficult",
+        "oysters, clams, sea urchins, shallow and deep-sea corals"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-coral-bleaching",
+      "how-much-oxygen-comes-from-the-ocean",
+      "what-causes-acid-rain"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "NOAA defines acidification as a reduction in pH over time; the misconception line restates that definition. 'Like vinegar' is illustrative and makes no numeric claim."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

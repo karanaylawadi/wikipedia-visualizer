@@ -1,0 +1,134 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-much-of-the-ocean-has-been-explored",
+  "topic": "Ocean exploration",
+  "wikipediaTitle": "Ocean exploration",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How much of the ocean has been explored?",
+  "seoTitle": "How Much of the Ocean Has Been Explored? Mapping in 2026",
+  "metaDescription": "As of April 2026, 28.7% of the seafloor had been mapped in high resolution, and people have seen less than 0.001% of the deep-ocean floor, NOAA says.",
+  "primaryQuery": "how much of the ocean has been explored",
+  "relatedQueries": [
+    "how much of the ocean floor is mapped",
+    "how much of the deep sea has been seen",
+    "how many ocean species are undiscovered",
+    "how much of earth is ocean"
+  ],
+  "answer": "Very little. As of April 2026, only 28.7 percent of the global seafloor had been mapped with modern high-resolution sonar. Explorers have seen less than 0.001 percent of the deep-ocean floor with their own eyes or cameras, an area about the size of Rhode Island.",
+  "body": [
+    "The ocean covers about 70 percent of Earth's surface, and more than 90 percent of it is deep ocean, below 200 metres. Satellites give only a rough picture of the seafloor, so features such as seamounts and shipwrecks can go unseen.",
+    "Mapping comes first because it shows explorers where to send remotely operated vehicles. About 56 percent of the seafloor in United States waters has been mapped to modern standards.",
+    "Much of the ocean's life is still unknown. Scientists estimate there are 700,000 to 1 million ocean species, and about two thirds have not yet been discovered or described."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A Rhode Island's worth",
+      "text": "Explorers have seen less than 0.001 percent of the deep-ocean seafloor, an area roughly the size of Rhode Island.",
+      "source": 0
+    },
+    {
+      "headline": "2,000 new species a year",
+      "text": "Almost 2,000 new ocean species are formally accepted each year.",
+      "source": 0
+    },
+    {
+      "headline": "Two thirds unknown",
+      "text": "About two thirds of ocean species have not yet been discovered or formally described.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much of the seafloor is mapped?",
+      "a": "28.7 percent, as of April 2026, using modern high-resolution multibeam sonar.",
+      "source": 0
+    },
+    {
+      "q": "How much of the ocean is deep ocean?",
+      "a": "More than 90 percent, meaning deeper than 200 metres (656 feet).",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Satellites have already mapped the whole seafloor.\" Satellite data give only a general picture; high-resolution maps cover under a third.",
+  "visual": {
+    "controls": [
+      "Mapped",
+      "Seen"
+    ],
+    "notes": [
+      "28.7 percent of the global seafloor has been mapped in high resolution.",
+      "Less than 0.001 percent of the deep-ocean floor has been seen directly."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Sonar mapping",
+          "causeDetail": "High resolution",
+          "bridge": "As of April 2026",
+          "effect": "28.7% mapped",
+          "effectDetail": "Global seafloor",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Direct viewing",
+          "causeDetail": "People and cameras",
+          "bridge": "Deep ocean",
+          "effect": "<0.001% seen",
+          "effectDetail": "Rhode Island size",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of how much of the ocean has been mapped and seen.",
+    "brief": "Mapped versus seen."
+  },
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "How Much of the Ocean Have We Explored?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "as of April 2026, 28.7% of global seafloor mapped with multibeam sonar",
+        "about 56% of US waters mapped",
+        "less than 0.001% of deep-ocean seafloor seen, about the size of Rhode Island",
+        "more than 90% is deep ocean, deeper than 200 m (656 ft)",
+        "ocean covers about 70%",
+        "700,000 to 1 million species; two-thirds undescribed; almost 2,000 new accepted yearly",
+        "satellites give a general picture; seamounts and shipwrecks unseen",
+        "map before exploring; where to deploy ROVs"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-ocean-blue"
+    ],
+    "batch": [
+      "how-deep-is-the-ocean",
+      "how-many-oceans-are-there",
+      "what-causes-red-tide"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

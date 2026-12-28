@@ -1,0 +1,131 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-ocean-waves",
+  "topic": "Ocean wave",
+  "wikipediaTitle": "Wind wave",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes ocean waves?",
+  "seoTitle": "What Causes Ocean Waves? Wind, Storms, Quakes and the Moon",
+  "metaDescription": "Most ocean waves are made by wind rubbing against the water. Storms push storm surge, undersea quakes launch tsunamis, and the Moon and Sun make tides.",
+  "primaryQuery": "what causes ocean waves",
+  "relatedQueries": [
+    "how does wind make waves",
+    "do waves move water",
+    "what makes a tsunami",
+    "are tides waves"
+  ],
+  "answer": "Waves are energy passing through water, which makes the water move in a circular motion. Most ocean waves are caused by wind, through friction between the moving air and the water's surface.",
+  "body": [
+    "Wind is not the only wave maker. The strong winds and low pressure of a severe storm can cause a storm surge.",
+    "Underwater earthquakes, landslides and eruptions can displace large amounts of water very quickly, creating tsunamis. Even tides are waves, caused by the gravitational pull of the Moon and Sun."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Energy, not water",
+      "text": "A wave is energy passing through water, which makes the water itself move in a circular motion.",
+      "source": 0
+    },
+    {
+      "headline": "Tides are waves too",
+      "text": "The gravitational pull of the Moon and Sun on Earth creates waves we know as tides.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does wind make waves?",
+      "a": "Friction between the wind and the water's surface transfers energy to the water.",
+      "source": 0
+    },
+    {
+      "q": "What other forces make waves?",
+      "a": "Severe storms (storm surge), underwater disturbances (tsunamis) and the pull of the Moon and Sun (tides).",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Waves carry water across the ocean.\" Waves carry energy; the water mostly moves in circles.",
+  "visual": {
+    "controls": [
+      "Wind",
+      "Storms",
+      "Quakes",
+      "Moon and Sun"
+    ],
+    "notes": [
+      "Wind rubbing on the water makes most waves.",
+      "Severe storms push up storm surge.",
+      "Undersea disturbances launch tsunamis.",
+      "The Moon and Sun's gravity makes tides."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Wind",
+          "sublabel": "Most waves",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Storms",
+          "sublabel": "Storm surge",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Quakes",
+          "sublabel": "Tsunamis",
+          "accent": "sage"
+        },
+        {
+          "label": "Moon & Sun",
+          "sublabel": "Tides",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Diagram of four causes of ocean waves.",
+    "brief": "Four ways to make a wave."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Causes Ocean Waves?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "energy passing through water, circular motion",
+        "most commonly caused by wind; friction between wind and surface water",
+        "severe storms cause storm surge",
+        "underwater disturbances displace water, tsunamis",
+        "gravitational pull of sun and moon causes tides"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides"
+    ],
+    "batch": [
+      "what-causes-a-tsunami",
+      "what-is-a-rip-current",
+      "what-is-a-king-tide"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

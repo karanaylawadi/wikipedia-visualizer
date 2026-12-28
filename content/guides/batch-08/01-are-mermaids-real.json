@@ -1,0 +1,149 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "are-mermaids-real",
+  "topic": "Mermaid",
+  "wikipediaTitle": "Mermaid",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "Are mermaids real?",
+  "seoTitle": "Are Mermaids Real? What NOAA Says About Sea Legends",
+  "metaDescription": "No evidence of mermaids has ever been found, NOAA says. But mermaid legends appear in maritime cultures worldwide, from Homer's Odyssey to Aboriginal stories.",
+  "primaryQuery": "are mermaids real",
+  "relatedQueries": [
+    "where did mermaid legends come from",
+    "mermaids in the odyssey",
+    "what are yawkyawks",
+    "oldest mermaid stories"
+  ],
+  "answer": "No. NOAA says no evidence of aquatic humanoids has ever been found. Mermaids are legendary sea creatures that have appeared in the stories of maritime cultures for thousands of years.",
+  "body": [
+    "Mermaid-like beings show up around the world. Homer wrote of them in the Odyssey, and in parts of the Far East mermaids were said to be the wives of powerful sea dragons who carried messages to emperors.",
+    "Aboriginal Australians call mermaids yawkyawks, a name that may refer to their mesmerising songs. Images of magical female figures appear in cave paintings from about 30,000 years ago.",
+    "Mermaids belong to a wider family of half-human creatures in myth. Centaurs, satyrs and minotaurs are other examples."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "No evidence",
+      "text": "NOAA states that no evidence of aquatic humanoids has ever been found.",
+      "source": 0
+    },
+    {
+      "headline": "Yawkyawks",
+      "text": "Aboriginal Australians call mermaids yawkyawks, possibly after their mesmerising songs.",
+      "source": 0
+    },
+    {
+      "headline": "30,000-year-old roots",
+      "text": "Magical female figures appear in late Paleolithic cave paintings about 30,000 years old.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where did mermaid legends come from?",
+      "a": "They appear in maritime cultures worldwide, from Homer's Odyssey to Far Eastern and Aboriginal Australian stories.",
+      "source": 0
+    },
+    {
+      "q": "Has science found any mermaids?",
+      "a": "No. No evidence of aquatic humanoids has ever been found.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Unexplored oceans mean mermaids could be hiding there.\" No evidence of aquatic humanoids has ever been found.",
+  "visual": {
+    "controls": [
+      "Legend",
+      "Evidence"
+    ],
+    "notes": [
+      "Mermaid stories appear in cultures around the world.",
+      "Scientists have found no evidence of aquatic humanoids."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Legend",
+          "leftValue": "Worldwide stories",
+          "leftPoints": [
+            "Homer's Odyssey",
+            "Far East sea dragons",
+            "Aboriginal yawkyawks"
+          ],
+          "rightTitle": "Evidence",
+          "rightValue": "None found",
+          "rightPoints": [
+            "No aquatic humanoids",
+            "Myth, not biology",
+            "Like centaurs"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Legend",
+          "leftValue": "Worldwide stories",
+          "leftPoints": [
+            "Homer's Odyssey",
+            "Far East sea dragons",
+            "Aboriginal yawkyawks"
+          ],
+          "rightTitle": "Evidence",
+          "rightValue": "None found",
+          "rightPoints": [
+            "No aquatic humanoids",
+            "Myth, not biology",
+            "Like centaurs"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of mermaid legends and scientific evidence.",
+    "brief": "Legend versus evidence."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/mermaids.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Are Mermaids Real?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "no evidence of aquatic humanoids has ever been found",
+        "legendary sea creatures chronicled in maritime cultures",
+        "Homer's Odyssey",
+        "Far East: wives of sea-dragons, messengers to emperors",
+        "Aboriginal yawkyawks, mesmerizing songs",
+        "cave paintings some 30,000 years ago",
+        "centaurs, satyrs, minotaurs"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-much-of-the-ocean-has-been-explored",
+      "what-causes-sea-foam",
+      "what-is-bioluminescence"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

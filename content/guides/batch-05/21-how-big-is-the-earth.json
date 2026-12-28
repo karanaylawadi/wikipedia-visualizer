@@ -1,0 +1,168 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-the-earth",
+  "topic": "Earth",
+  "wikipediaTitle": "Earth",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How big is the Earth?",
+  "seoTitle": "How Big Is the Earth? Diameter, Orbit and Key Numbers",
+  "metaDescription": "Earth is 12,756 km (7,926 miles) wide at the equator, the fifth-largest planet. It orbits 150 million km from the Sun and is the only one with surface water.",
+  "primaryQuery": "how big is the earth",
+  "relatedQueries": [
+    "diameter of the earth",
+    "how far is earth from the sun",
+    "what is earth's atmosphere made of",
+    "how long does earth take to spin"
+  ],
+  "answer": "Earth is 12,756 kilometres (7,926 miles) across at the equator, making it the fifth-largest planet in the solar system. It orbits about 150 million kilometres from the Sun, a distance called one astronomical unit.",
+  "body": [
+    "Earth spins once every 23.9 hours and takes 365.25 days to circle the Sun. Its axis is tilted 23.4 degrees relative to the plane of its orbit.",
+    "Near the surface, the air is 78 percent nitrogen, 21 percent oxygen and 1 percent other gases. About 71 percent of the surface is covered by ocean, and Earth is the only planet in the solar system with liquid water on its surface.",
+    "Inside, Earth has four main layers: the inner core, outer core, mantle and crust. Its fast spin and molten nickel-iron core produce a magnetic field, which the solar wind stretches into a teardrop shape."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Fifth of eight",
+      "text": "At 12,756 kilometres across, Earth is the fifth-largest planet in the solar system.",
+      "source": 0
+    },
+    {
+      "headline": "A teardrop shield",
+      "text": "The solar wind distorts Earth's magnetic field into a teardrop shape.",
+      "source": 0
+    },
+    {
+      "headline": "Only surface water",
+      "text": "Earth is the only planet in our solar system with liquid water on its surface.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How far is Earth from the Sun?",
+      "a": "About 150 million kilometres (93 million miles) on average, one astronomical unit.",
+      "source": 0
+    },
+    {
+      "q": "What is Earth's atmosphere made of?",
+      "a": "Near the surface, 78 percent nitrogen, 21 percent oxygen and 1 percent other gases.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Earth is the biggest rocky world, so it must be the biggest planet.\" Four planets are larger; Earth is fifth.",
+  "visual": {
+    "controls": [
+      "Air",
+      "Surface"
+    ],
+    "notes": [
+      "Earth's air is 78% nitrogen, 21% oxygen and 1% other gases.",
+      "About 71% of the surface is ocean."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Air near the surface (%)",
+          "data": [
+            {
+              "label": "Nitrogen",
+              "value": 78,
+              "display": "78%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Oxygen",
+              "value": 21,
+              "display": "21%",
+              "accent": "sage"
+            },
+            {
+              "label": "Other",
+              "value": 1,
+              "display": "1%",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Earth's surface (%)",
+          "data": [
+            {
+              "label": "Ocean",
+              "value": 71,
+              "display": "71%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Land",
+              "value": 29,
+              "display": "29%",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "%"
+    },
+    "altText": "Bar charts of Earth's air composition and ocean coverage.",
+    "brief": "Earth by the numbers."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "publisher": "NASA Science",
+      "title": "Earth: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "equatorial diameter 7,926 miles (12,756 km), fifth largest",
+        "93 million miles (150 million km), 1 AU",
+        "23.9 hours",
+        "365.25 days",
+        "tilt 23.4 degrees",
+        "78% nitrogen, 21% oxygen, 1% other",
+        "about 71% covered by ocean",
+        "only planet with liquid water on surface",
+        "inner core, outer core, mantle, crust",
+        "magnetic field from rotation and molten nickel-iron core; solar wind teardrop"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "how-old-is-the-earth",
+      "how-big-is-mars",
+      "how-much-of-the-ocean-has-been-explored"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Land 29% and seasons",
+      "resolution": "Land share in the chart is 100 − 71."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

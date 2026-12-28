@@ -1,0 +1,127 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "does-europa-have-an-ocean",
+  "topic": "Europa",
+  "wikipediaTitle": "Europa (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Does Europa have an ocean?",
+  "seoTitle": "Does Europa Have an Ocean? Jupiter's Icy Moon and Clipper",
+  "metaDescription": "There is strong evidence that Jupiter's moon Europa hides a saltwater ocean under its icy crust. NASA's Europa Clipper launched in 2024 to study it.",
+  "primaryQuery": "does europa have an ocean",
+  "relatedQueries": [
+    "could there be life on europa",
+    "what is europa clipper",
+    "when did europa clipper launch",
+    "how many moons does jupiter have"
+  ],
+  "answer": "Very likely. NASA says there is strong evidence that Europa, a moon of Jupiter, has a saltwater ocean beneath its icy surface. That makes it one of the most promising places in the solar system to look for conditions suitable for life.",
+  "body": [
+    "Most of what we know about Europa comes from NASA's Galileo mission. Six robotic spacecraft have explored it so far, and Juno has made close flybys.",
+    "NASA's Europa Clipper launched on 14 October 2024 on a Falcon Heavy rocket from Kennedy Space Center. It will make dozens of flybys of Europa to find out whether places below its surface could support life."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A hidden saltwater sea",
+      "text": "There is strong evidence that Jupiter's moon Europa has a saltwater ocean beneath its icy crust.",
+      "source": 0
+    },
+    {
+      "headline": "Clipper is on its way",
+      "text": "NASA's Europa Clipper launched on 14 October 2024 to make dozens of flybys of Europa.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Could there be life on Europa?",
+      "a": "NASA calls Europa one of the most promising places to find environments suitable for some form of life beyond Earth; none has been found.",
+      "source": 0
+    },
+    {
+      "q": "When did Europa Clipper launch?",
+      "a": "On 14 October 2024, from Kennedy Space Center on a Falcon Heavy rocket.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Scientists have found life on Europa.\" They have found evidence of an ocean, not of life.",
+  "visual": {
+    "controls": [
+      "Ice shell",
+      "Ocean below"
+    ],
+    "notes": [
+      "Europa's surface is an icy shell.",
+      "Strong evidence suggests a saltwater ocean lies beneath it."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Icy surface",
+          "causeDetail": "Frozen crust",
+          "bridge": "Covers the moon",
+          "effect": "Ocean beneath",
+          "effectDetail": "Salt water",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Europa Clipper",
+          "causeDetail": "Launched 2024",
+          "bridge": "Dozens of flybys",
+          "effect": "Habitability",
+          "effectDetail": "Could it host life?",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of Europa's ice shell, hidden ocean and the Clipper mission.",
+    "brief": "An ocean under the ice."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/europa/",
+      "publisher": "NASA Science",
+      "title": "Europa",
+      "accessed": "2026-12-27",
+      "supports": [
+        "strong evidence of a saltwater ocean",
+        "one of most promising places for environments suitable for life",
+        "most knowledge from Galileo mission",
+        "six robotic spacecraft explored; Juno close flybys",
+        "Europa Clipper launched Oct 14, 2024, Falcon Heavy, Kennedy",
+        "dozens of flybys; determine whether places below surface could support life"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-io",
+      "what-is-titan",
+      "what-is-jupiters-great-red-spot"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Icy crust",
+      "resolution": "NASA's Europa page describes an ocean beneath the surface and calls Europa icy; no shell thickness is given, so none is stated."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

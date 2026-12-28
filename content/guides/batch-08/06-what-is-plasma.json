@@ -1,0 +1,154 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-plasma",
+  "topic": "Plasma (physics)",
+  "wikipediaTitle": "Plasma (physics)",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is plasma, the fourth state of matter?",
+  "seoTitle": "What Is Plasma? The Fourth State of Matter",
+  "metaDescription": "Plasma is one of the four states of matter, with solids, liquids and gases. It makes up 99 percent of the visible matter in the universe, including stars.",
+  "primaryQuery": "what is plasma",
+  "relatedQueries": [
+    "what is the fourth state of matter",
+    "examples of plasma",
+    "is the sun made of plasma",
+    "what is plasma used for"
+  ],
+  "answer": "Plasma is one of the four states of matter, along with solids, liquids and gases. It makes up 99 percent of the visible matter in the universe.",
+  "body": [
+    "Stars, including the Sun, contain plasma. Closer to home, ball lightning is a form of plasma, and plasma causes the aurora borealis.",
+    "Studying plasma helps scientists understand matter and work toward fusion energy. Plasma research has also improved how semiconductors are made for phones, computers and cars."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "99 percent",
+      "text": "Plasma makes up 99 percent of the visible matter in the universe.",
+      "source": 0
+    },
+    {
+      "headline": "Plasma in your phone",
+      "text": "Plasma research has improved the manufacturing of semiconductors used in phones, computers and cars.",
+      "source": 0
+    },
+    {
+      "headline": "Northern lights",
+      "text": "The aurora borealis is caused by plasma.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are examples of plasma?",
+      "a": "Stars including the Sun, ball lightning and the aurora borealis.",
+      "source": 0
+    },
+    {
+      "q": "Why do scientists study plasma?",
+      "a": "To understand matter, to work toward fusion energy and to improve semiconductor manufacturing.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"There are only three states of matter.\" Plasma is the fourth, and the most common in the visible universe.",
+  "visual": {
+    "controls": [
+      "Visible matter",
+      "Examples"
+    ],
+    "notes": [
+      "About 99 percent of visible matter is plasma.",
+      "Stars, ball lightning and auroras are all plasma."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Visible matter in the universe (%)",
+          "data": [
+            {
+              "label": "Plasma",
+              "value": 99,
+              "display": "99%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Everything else",
+              "value": 1,
+              "display": "1%",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Visible matter in the universe (%)",
+          "data": [
+            {
+              "label": "Plasma",
+              "value": 99,
+              "display": "99%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Everything else",
+              "value": 1,
+              "display": "1%",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ],
+      "unit": "%"
+    },
+    "altText": "Bar chart of plasma's share of visible matter.",
+    "brief": "The most common state of matter."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsplasma",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Plasma",
+      "accessed": "2026-12-27",
+      "supports": [
+        "one of four states of matter with gases, liquids, solids",
+        "99% of visible matter in the universe",
+        "contained within stars including the Sun",
+        "ball lightning is plasma",
+        "aurora borealis caused by plasma",
+        "helps understand matter; progress toward fusion energy",
+        "improved semiconductor manufacturing for phones, computers, cars"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-nuclear-fusion",
+      "what-causes-the-northern-lights",
+      "what-are-quarks",
+      "what-is-a-coronal-mass-ejection"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Chart remainder",
+      "resolution": "'Everything else 1%' is the remainder of DOE's 99 percent."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

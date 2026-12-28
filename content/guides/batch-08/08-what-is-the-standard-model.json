@@ -1,0 +1,146 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-standard-model",
+  "topic": "Standard Model",
+  "wikipediaTitle": "Standard Model",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is the Standard Model of particle physics?",
+  "seoTitle": "What Is the Standard Model? Physics' Best Theory of Matter",
+  "metaDescription": "The Standard Model is physicists' best theory of the universe's basic building blocks. It covers three of the four forces but leaves gravity unexplained.",
+  "primaryQuery": "what is the standard model",
+  "relatedQueries": [
+    "what does the standard model explain",
+    "why doesn't the standard model include gravity",
+    "what is ordinary matter made of",
+    "what completed the standard model"
+  ],
+  "answer": "The Standard Model is scientists' current best theory of the most basic building blocks of the universe. It describes the particles that make up all known matter and three of the four fundamental forces.",
+  "body": [
+    "All known matter is made of quarks and leptons. Ordinary matter needs only three of them: up quarks, down quarks and electrons.",
+    "The Standard Model explains electromagnetism, the strong force and the weak force, using force-carrying particles called bosons. Gravity, the fourth force, is not adequately explained by it. The final piece of the puzzle, the Higgs boson, was found at the Large Hadron Collider in 2012."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Three ingredients",
+      "text": "Ordinary matter is made of just three types of particle: up quarks, down quarks and electrons.",
+      "source": 0
+    },
+    {
+      "headline": "Gravity left out",
+      "text": "Gravity is not adequately explained by the Standard Model.",
+      "source": 0
+    },
+    {
+      "headline": "Last piece in 2012",
+      "text": "The Higgs boson, found in 2012, was the final piece of the Standard Model puzzle.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which forces does the Standard Model explain?",
+      "a": "Electromagnetism, the strong force and the weak force.",
+      "source": 0
+    },
+    {
+      "q": "Does the Standard Model include gravity?",
+      "a": "No. Gravity is not adequately explained by it.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Standard Model explains everything.\" It does not adequately explain gravity.",
+  "visual": {
+    "controls": [
+      "Explained",
+      "Not explained"
+    ],
+    "notes": [
+      "The Standard Model covers electromagnetism, the strong force and the weak force.",
+      "Gravity is not adequately explained."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Explained",
+          "leftValue": "Three forces",
+          "leftPoints": [
+            "Electromagnetism",
+            "Strong force",
+            "Weak force"
+          ],
+          "rightTitle": "Not explained",
+          "rightValue": "Gravity",
+          "rightPoints": [
+            "Fourth force",
+            "Outside the model",
+            "Open question"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Explained",
+          "leftValue": "Three forces",
+          "leftPoints": [
+            "Electromagnetism",
+            "Strong force",
+            "Weak force"
+          ],
+          "rightTitle": "Not explained",
+          "rightValue": "Gravity",
+          "rightPoints": [
+            "Fourth force",
+            "Outside the model",
+            "Open question"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of forces explained and not explained by the Standard Model.",
+    "brief": "What the Standard Model covers."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsthe-standard-model-particle-physics",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...the Standard Model of Particle Physics",
+      "accessed": "2026-12-27",
+      "supports": [
+        "current best theory of basic building blocks",
+        "quarks and leptons make up all known matter",
+        "ordinary matter: up and down quarks and electrons",
+        "bosons force-carrying",
+        "electromagnetism, strong, weak",
+        "gravity not adequately explained",
+        "Higgs boson final piece, 2012, LHC"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-higgs-boson",
+      "what-are-quarks",
+      "what-are-muons",
+      "bosons-vs-fermions"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

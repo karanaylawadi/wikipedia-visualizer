@@ -1,0 +1,153 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-asteroid-belt",
+  "topic": "Asteroid belt",
+  "wikipediaTitle": "Asteroid belt",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is the asteroid belt?",
+  "seoTitle": "What Is the Asteroid Belt? Leftovers Between Mars and Jupiter",
+  "metaDescription": "The asteroid belt lies between Mars and Jupiter. Its rocky leftovers date from about 4.6 billion years ago, yet together they weigh less than our Moon.",
+  "primaryQuery": "what is the asteroid belt",
+  "relatedQueries": [
+    "where is the asteroid belt",
+    "largest asteroid",
+    "what is ceres",
+    "how much do all asteroids weigh"
+  ],
+  "answer": "The asteroid belt is the region between Mars and Jupiter where most of the solar system's asteroids orbit the Sun. Asteroids are rocky, airless leftovers from the formation of the solar system about 4.6 billion years ago.",
+  "body": [
+    "Asteroids range from Vesta, about 530 kilometres across, to rocks smaller than 10 metres. Even so, all the asteroids combined have less mass than Earth's Moon.",
+    "The largest object in the belt is Ceres. Giuseppe Piazzi spotted it in 1801, the first member of the belt to be discovered, and it was called an asteroid for many years.",
+    "In 2006, scientists reclassified Ceres as a dwarf planet. NASA's Dawn spacecraft went into orbit around it on 6 March 2015, the first time a spacecraft orbited a dwarf planet."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Lighter than the Moon",
+      "text": "All the asteroids combined have less mass than Earth's Moon.",
+      "source": 0
+    },
+    {
+      "headline": "From asteroid to dwarf planet",
+      "text": "Ceres, found in 1801 and long called an asteroid, was reclassified as a dwarf planet in 2006.",
+      "source": 1
+    },
+    {
+      "headline": "Dawn's first",
+      "text": "NASA's Dawn became the first spacecraft to orbit a dwarf planet when it reached Ceres on 6 March 2015.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the largest object in the asteroid belt?",
+      "a": "Ceres, now classified as a dwarf planet.",
+      "source": 1
+    },
+    {
+      "q": "How big are asteroids?",
+      "a": "From about 530 kilometres across (Vesta) to less than 10 metres.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The asteroid belt is packed with rocks, like in films.\" All the asteroids together weigh less than our Moon, spread over a vast region.",
+  "visual": {
+    "controls": [
+      "1801",
+      "2006",
+      "2015"
+    ],
+    "notes": [
+      "Giuseppe Piazzi discovers Ceres, the first known member of the asteroid belt.",
+      "Scientists reclassify Ceres as a dwarf planet.",
+      "NASA's Dawn enters orbit around Ceres."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1801",
+          "title": "Ceres found",
+          "detail": "Giuseppe Piazzi",
+          "accent": "cobalt"
+        },
+        {
+          "date": "2006",
+          "title": "Dwarf planet",
+          "detail": "Reclassified",
+          "accent": "sage"
+        },
+        {
+          "date": "6 Mar 2015",
+          "title": "Dawn arrives",
+          "detail": "First orbit",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of Ceres from discovery to the Dawn mission.",
+    "brief": "The belt's biggest member."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/asteroids/",
+      "publisher": "NASA Science",
+      "title": "Asteroids",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rocky airless leftovers from formation about 4.6 billion years ago",
+        "most orbit in main belt between Mars and Jupiter",
+        "Vesta largest at about 530 km",
+        "some smaller than 10 m",
+        "total mass less than Earth's Moon"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+      "publisher": "NASA Science",
+      "title": "Ceres",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest object in the asteroid belt",
+        "first member discovered, Piazzi 1801",
+        "called an asteroid for many years",
+        "dwarf planet in 2006",
+        "Dawn orbit March 6, 2015, first dwarf planet orbited"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "asteroid-vs-comet",
+      "what-is-the-kuiper-belt",
+      "how-big-is-mars"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Vesta and Ceres",
+      "resolution": "NASA's asteroid page calls Vesta the largest asteroid; its Ceres page calls Ceres the largest object in the belt (now a dwarf planet). Both are stated as their pages put them."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

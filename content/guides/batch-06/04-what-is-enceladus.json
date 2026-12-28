@@ -1,0 +1,133 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-enceladus",
+  "topic": "Enceladus",
+  "wikipediaTitle": "Enceladus",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Enceladus?",
+  "seoTitle": "What Is Enceladus? Saturn's Icy Moon With Ocean Geysers",
+  "metaDescription": "Enceladus is a small, icy moon of Saturn that sprays water vapour and ice into space from a global ocean. It is the most reflective body in the solar system.",
+  "primaryQuery": "what is enceladus",
+  "relatedQueries": [
+    "does enceladus have an ocean",
+    "enceladus geysers",
+    "could there be life on enceladus",
+    "how big is enceladus"
+  ],
+  "answer": "Enceladus is a small, icy moon of Saturn, only about 500 kilometres across. Geyser-like jets spray water vapour and ice particles into space, and scientists found they are fed by a global ocean inside the moon.",
+  "body": [
+    "NASA's Cassini spacecraft found that the jets shoot icy particles and gas from the surface at about 800 miles per hour. Scientists determined the jets are supplied by a global ocean inside the moon.",
+    "Enceladus has most of the chemical ingredients needed for life. It is also the most reflective body in the solar system."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Brightest in the solar system",
+      "text": "Enceladus is the most reflective body in the solar system.",
+      "source": 0
+    },
+    {
+      "headline": "800 mph jets",
+      "text": "Icy particles and gas gush from Enceladus at about 800 miles per hour.",
+      "source": 0
+    },
+    {
+      "headline": "Life's ingredients",
+      "text": "Enceladus has most of the chemical ingredients needed for life.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Enceladus have an ocean?",
+      "a": "Yes. Scientists determined that its jets are supplied by a global ocean inside the moon.",
+      "source": 0
+    },
+    {
+      "q": "How big is Enceladus?",
+      "a": "About 500 kilometres (310 miles) across.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Small moons are frozen solid and inactive.\" Enceladus is tiny yet has a global ocean and active jets.",
+  "visual": {
+    "controls": [
+      "Ocean",
+      "Jets"
+    ],
+    "notes": [
+      "A global ocean lies inside the moon.",
+      "Jets spray water vapour and ice into space at about 800 mph."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Global ocean",
+          "causeDetail": "Inside the moon",
+          "bridge": "Supplies jets",
+          "effect": "Geysers",
+          "effectDetail": "Vapour and ice",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Jets",
+          "causeDetail": "About 800 mph",
+          "bridge": "Into space",
+          "effect": "Icy spray",
+          "effectDetail": "Studied by Cassini",
+          "tone": "sage"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of Enceladus's hidden ocean feeding its jets.",
+    "brief": "From hidden ocean to space."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "publisher": "NASA Science",
+      "title": "Enceladus",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 310 miles (500 km) across",
+        "geyser-like jets of water vapor and ice",
+        "jets supplied by a global ocean",
+        "about 800 mph",
+        "most reflective body in solar system",
+        "E ring mostly ice droplets",
+        "most chemical ingredients for life"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-titan",
+      "why-does-saturn-have-rings",
+      "what-is-the-largest-moon-in-the-solar-system"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Re-read",
+      "resolution": "South-pole location of the jets and E-ring feeding were removed because NASA's Enceladus page does not state them."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

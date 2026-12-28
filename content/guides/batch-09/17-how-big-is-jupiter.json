@@ -1,0 +1,151 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-jupiter",
+  "topic": "Jupiter",
+  "wikipediaTitle": "Jupiter",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "How big is Jupiter?",
+  "seoTitle": "How Big Is Jupiter? About 11 Times Wider Than Earth",
+  "metaDescription": "Jupiter is about 11 times wider than Earth, and about 1,000 Earths could fit inside it. It also has the solar system's shortest day, about 9.9 hours.",
+  "primaryQuery": "how big is jupiter",
+  "relatedQueries": [
+    "how many earths fit in jupiter",
+    "how long is a day on jupiter",
+    "how many moons does jupiter have",
+    "does jupiter have rings"
+  ],
+  "answer": "Jupiter is the largest planet, with a radius of 43,440.7 miles (69,911 kilometres), about 11 times wider than Earth. If Jupiter were a hollow shell, about 1,000 Earths could fit inside.",
+  "body": [
+    "Despite its size, Jupiter spins faster than any other planet. One rotation takes about 9.9 hours, the shortest day in the solar system, while one orbit of the Sun takes about 12 Earth years.",
+    "Jupiter is made mostly of hydrogen and helium, much like the Sun. It orbits about 484 million miles (778 million kilometres) from the Sun, so sunlight takes about 43 minutes to reach it.",
+    "The International Astronomical Union recognises 115 moons of Jupiter, led by Io, Europa, Ganymede and Callisto. Jupiter also has faint rings of small, dark particles, discovered by Voyager 1 in 1979."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "1,000 Earths",
+      "text": "About 1,000 Earths could fit inside Jupiter if it were a hollow shell.",
+      "source": 0
+    },
+    {
+      "headline": "Shortest day",
+      "text": "A day on Jupiter lasts about 9.9 hours, the shortest in the solar system.",
+      "source": 0
+    },
+    {
+      "headline": "Hidden rings",
+      "text": "Jupiter's faint rings were discovered by Voyager 1 in 1979.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many moons does Jupiter have?",
+      "a": "The International Astronomical Union officially recognises 115.",
+      "source": 0
+    },
+    {
+      "q": "How long is a year on Jupiter?",
+      "a": "About 12 Earth years (4,333 Earth days).",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Only Saturn has rings.\" Jupiter has faint rings too, found by Voyager 1 in 1979.",
+  "visual": {
+    "controls": [
+      "Width",
+      "Day length"
+    ],
+    "notes": [
+      "Jupiter is about 11 times wider than Earth.",
+      "Jupiter's day is about 9.9 hours, versus Earth's 24."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Width (Earth = 1)",
+          "data": [
+            {
+              "label": "Earth",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "Jupiter",
+              "value": 11,
+              "display": "~11×",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Length of day (hours)",
+          "data": [
+            {
+              "label": "Jupiter",
+              "value": 9.9,
+              "display": "~9.9 h",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Earth",
+              "value": 24,
+              "display": "24 h",
+              "accent": "sage"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing Jupiter and Earth.",
+    "brief": "The giant with the shortest day."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "publisher": "NASA Science",
+      "title": "Jupiter Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "radius 43,440.7 miles (69,911 km), 11 times wider than Earth",
+        "1,000 Earths could fit inside",
+        "rotation about 10 hours (9.9), shortest day",
+        "orbit about 12 Earth years (4,333 days)",
+        "115 moons recognized by IAU; Io, Europa, Ganymede, Callisto",
+        "484 million miles (778 million km), 5.2 AU; sunlight 43 minutes",
+        "mostly hydrogen and helium",
+        "rings discovered by Voyager 1 in 1979, small dark particles"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-jupiters-great-red-spot",
+      "what-is-the-largest-moon-in-the-solar-system",
+      "how-many-moons-does-saturn-have"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
