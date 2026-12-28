@@ -12,7 +12,14 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",
-    "run_worker_first": true,
+    "run_worker_first": [
+      "!/_next/static/*",
+      "!/favicon.ico",
+      "!/icon.png",
+      "!/apple-icon.png",
+      "!/manifest.json",
+      "/*"
+    ],
     "html_handling": "none",
     "not_found_handling": "none"
   },

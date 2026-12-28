@@ -84,42 +84,113 @@ export async function wiki(params: Record<string, string>) {
 function cacheQueryKey(q: string) {
   return createHash("sha256").update(JSON.stringify(q), "utf8").digest("hex");
 }
-export const suggest = (q: string) => unstable_cache(
-  async () =>
-    singleFlight(`suggest:${q.toLowerCase()}`, () =>
-      wiki({
-        generator: "prefixsearch",
-        gpssearch: q,
-        gpslimit: "7",
-        prop: "description",
+
+// In Cloudflare Workers without R2/KV, Next's staticAssetsIncrementalCache is
+// read-only. Use a bounded per-isolate TTL cache plus the free Edge Cache API
+// (caches.default) when running in Workers so repeat lookups skip upstream
+// fetches and reduce CPU. Cold Node tests keep `caches` undefined.
+const WORKER_CACHE_LIMIT = 128;
+const workerIsolateCache = new Map<string, { value: unknown; expiresAt: number }>();
+
+async function withWorkerCache<T>(
+  prefix: string,
+  q: string,
+  ttlSeconds: number,
+  compute: () => Promise<T>,
+): Promise<T> {
+  const cachesObj = (globalThis as { caches?: { default?: Cache } }).caches;
+  if (!cachesObj?.default) return compute();
+
+  const key = `${prefix}:${cacheQueryKey(q)}`;
+  const now = Date.now();
+  const mem = workerIsolateCache.get(key);
+  if (mem && mem.expiresAt > now) {
+    workerIsolateCache.delete(key);
+    workerIsolateCache.set(key, mem);
+    return mem.value as T;
+  }
+
+  const cacheUrl = `https://cache.visualizer.wiki/${prefix}/${cacheQueryKey(q)}`;
+  try {
+    const hit = await cachesObj.default.match(cacheUrl);
+    if (hit) {
+      const value = (await hit.json()) as T;
+      if (workerIsolateCache.size >= WORKER_CACHE_LIMIT) {
+        const oldest = workerIsolateCache.keys().next().value;
+        if (oldest) workerIsolateCache.delete(oldest);
+      }
+      workerIsolateCache.set(key, { value, expiresAt: now + ttlSeconds * 1000 });
+      return value;
+    }
+  } catch {
+    // Fall through to compute on cache read failure.
+  }
+
+  const value = await compute();
+  if (workerIsolateCache.size >= WORKER_CACHE_LIMIT) {
+    const oldest = workerIsolateCache.keys().next().value;
+    if (oldest) workerIsolateCache.delete(oldest);
+  }
+  workerIsolateCache.set(key, { value, expiresAt: now + ttlSeconds * 1000 });
+  try {
+    await cachesObj.default.put(
+      cacheUrl,
+      new Response(JSON.stringify(value), {
+        headers: {
+          "content-type": "application/json",
+          "cache-control": `public, max-age=${ttlSeconds}`,
+        },
       }),
-    ),
-  ["prefix-v21-r3", cacheQueryKey(q)],
-  { revalidate: 3600 },
-)();
-export const lookup = (q: string) => unstable_cache(
-  async () =>
-    singleFlight(`lookup:${q.toLowerCase()}`, async () => {
-      const pages = await wiki({
-        generator: "search",
-        gsrsearch: q,
-        gsrlimit: "5",
-        prop: "extracts|description|pageprops",
-        ppprop: "disambiguation",
-        exintro: "1",
-        explaintext: "1",
-        exlimit: "5",
-      });
-      const match = pages.findIndex(
-        (p) => p.title.toLowerCase() === q.toLowerCase(),
-      );
-      if (match > 0) pages.unshift(...pages.splice(match, 1));
-      const [first, ...others] = pages;
-      return { first, others: others.map((p) => p.title) };
-    }),
-  ["read-v21-r3", cacheQueryKey(q)],
-  { revalidate: 21600 },
-)();
+    );
+  } catch {
+    // Ignore cache write errors on workers.dev or quota edge cases.
+  }
+  return value;
+}
+
+export const suggest = (q: string) =>
+  withWorkerCache("prefix-v21-r3", q, 3600, () =>
+    unstable_cache(
+      async () =>
+        singleFlight(`suggest:${q.toLowerCase()}`, () =>
+          wiki({
+            generator: "prefixsearch",
+            gpssearch: q,
+            gpslimit: "7",
+            prop: "description",
+          }),
+        ),
+      ["prefix-v21-r3", cacheQueryKey(q)],
+      { revalidate: 3600 },
+    )(),
+  );
+
+export const lookup = (q: string) =>
+  withWorkerCache("read-v21-r3", q, 21600, () =>
+    unstable_cache(
+      async () =>
+        singleFlight(`lookup:${q.toLowerCase()}`, async () => {
+          const pages = await wiki({
+            generator: "search",
+            gsrsearch: q,
+            gsrlimit: "5",
+            prop: "extracts|description|pageprops",
+            ppprop: "disambiguation",
+            exintro: "1",
+            explaintext: "1",
+            exlimit: "5",
+          });
+          const match = pages.findIndex(
+            (p) => p.title.toLowerCase() === q.toLowerCase(),
+          );
+          if (match > 0) pages.unshift(...pages.splice(match, 1));
+          const [first, ...others] = pages;
+          return { first, others: others.map((p) => p.title) };
+        }),
+      ["read-v21-r3", cacheQueryKey(q)],
+      { revalidate: 21600 },
+    )(),
+  );
 export function excerpt(raw: string) {
   const paragraphs = raw
     .split("\n")
