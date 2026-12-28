@@ -1,0 +1,134 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-vaquitas-are-left",
+  "topic": "Vaquita",
+  "wikipediaTitle": "Vaquita",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How many vaquitas are left?",
+  "seoTitle": "How Many Vaquitas Are Left? Fewer Than 20 in the Wild",
+  "metaDescription": "Fewer than 20 vaquitas may remain, NOAA says. This small porpoise lives only in Mexico's northern Gulf of California, and gillnets are its only known threat.",
+  "primaryQuery": "how many vaquitas are left",
+  "relatedQueries": [
+    "where do vaquitas live",
+    "why are vaquitas endangered",
+    "what is a vaquita",
+    "how big is a vaquita"
+  ],
+  "answer": "NOAA Fisheries says fewer than 20 vaquitas remain in the wild, possibly as few as ten. The vaquita, a small member of the porpoise family, is the most endangered marine mammal in the world.",
+  "body": [
+    "Vaquitas live only in the northern Gulf of California in Mexico, the smallest range of any marine mammal. Adults are 4 to 5 feet long and weigh 65 to 120 pounds.",
+    "The only known threat to the vaquita is getting caught in fishing gear, especially gillnets. Illegal gillnet fishing for totoaba, a fish whose swim bladders are sold in China, has driven deaths up since about 2011."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Smallest range",
+      "text": "The vaquita has the smallest range of any marine mammal, in the northern Gulf of California.",
+      "source": 0
+    },
+    {
+      "headline": "One known threat",
+      "text": "The only known threat to vaquitas is getting caught in fishing gear, especially gillnets.",
+      "source": 0
+    },
+    {
+      "headline": "Most endangered",
+      "text": "The vaquita is the most endangered of the world's marine mammals.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do vaquitas live?",
+      "a": "Only in the northern Gulf of California, Mexico, mostly east of San Felipe.",
+      "source": 0
+    },
+    {
+      "q": "Is the vaquita protected?",
+      "a": "Yes. It has been listed as endangered under the US Endangered Species Act since 1985.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Vaquitas are dolphins.\" The vaquita is a porpoise.",
+  "visual": {
+    "controls": [
+      "Range",
+      "Threat"
+    ],
+    "notes": [
+      "Vaquitas live only in the northern Gulf of California.",
+      "Gillnets, especially illegal totoaba nets, are the only known threat."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Tiny range",
+          "causeDetail": "N. Gulf of California",
+          "bridge": "Nowhere else",
+          "effect": "Fewer than 20",
+          "effectDetail": "Possibly ten",
+          "tone": "sage"
+        },
+        {
+          "cause": "Gillnets",
+          "causeDetail": "Illegal totoaba fishing",
+          "bridge": "Entanglement",
+          "effect": "Deaths rise",
+          "effectDetail": "Since ~2011",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of why vaquitas are so rare.",
+    "brief": "Why so few remain."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/vaquita",
+      "publisher": "NOAA Fisheries",
+      "title": "Vaquita",
+      "accessed": "2026-12-27",
+      "supports": [
+        "less than 20 remain; as few as ten",
+        "65 to 120 pounds; 4 to 5 feet",
+        "smallest range of any marine mammal; northern Gulf of California, east of San Felipe",
+        "only known threat: fishing gear, especially gillnets",
+        "illegal totoaba fishing, swim bladders sold in China, since about 2011",
+        "endangered under ESA since 1985",
+        "member of the porpoise family",
+        "most endangered of the world's marine mammals"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-do-atlantic-sturgeon-get",
+      "how-many-north-atlantic-right-whales-are-left",
+      "what-is-a-narwhal-tusk"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Population figure",
+      "resolution": "NOAA's overview says fewer than 30, its About section fewer than 20 and as few as ten; the guide uses the lower, more specific figures."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

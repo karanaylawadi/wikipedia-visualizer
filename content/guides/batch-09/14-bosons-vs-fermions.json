@@ -1,0 +1,139 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "bosons-vs-fermions",
+  "topic": "Fermion",
+  "wikipediaTitle": "Fermion",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is the difference between bosons and fermions?",
+  "seoTitle": "Bosons vs Fermions: What Is the Difference?",
+  "metaDescription": "Every fundamental particle is a boson or a fermion, depending on its spin. Fermions such as electrons can't share a quantum state; bosons such as photons can.",
+  "primaryQuery": "bosons vs fermions",
+  "relatedQueries": [
+    "what is a boson",
+    "what is a fermion",
+    "what is particle spin",
+    "what is the pauli exclusion principle"
+  ],
+  "answer": "All fundamental particles fall into two groups based on spin, a quantum property that behaves like angular momentum. Bosons have whole-number spin (0, 1, 2), while fermions have half-number spin (1/2, 3/2, 5/2).",
+  "body": [
+    "Fermions include electrons, neutrinos and quarks, along with protons and neutrons. Bosons include photons, gluons, the W and Z bosons and the Higgs boson.",
+    "The key difference is how they share space. Under the Pauli exclusion principle, no two fermions can occupy the same quantum state, but bosons can pile into the same state and form a Bose-Einstein condensate."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Helium is a boson",
+      "text": "A helium nucleus has a total spin of 0, which makes it a boson.",
+      "source": 0
+    },
+    {
+      "headline": "No sharing",
+      "text": "No two fermions can occupy the same quantum state.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Higgs a boson or a fermion?",
+      "a": "A boson.",
+      "source": 0
+    },
+    {
+      "q": "Are electrons bosons or fermions?",
+      "a": "Fermions.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Only fundamental particles can be bosons.\" A helium nucleus, made of several particles, is a boson.",
+  "visual": {
+    "controls": [
+      "Fermions",
+      "Bosons"
+    ],
+    "notes": [
+      "Fermions have half-number spin and cannot share a quantum state.",
+      "Bosons have whole-number spin and can share one."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Fermions",
+          "leftValue": "Spin 1/2, 3/2...",
+          "leftPoints": [
+            "Electrons, quarks",
+            "Protons, neutrons",
+            "Can't share a state"
+          ],
+          "rightTitle": "Bosons",
+          "rightValue": "Spin 0, 1, 2...",
+          "rightPoints": [
+            "Photons, gluons",
+            "Higgs, W, Z",
+            "Can share a state"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Fermions",
+          "leftValue": "Spin 1/2, 3/2...",
+          "leftPoints": [
+            "Electrons, quarks",
+            "Protons, neutrons",
+            "Can't share a state"
+          ],
+          "rightTitle": "Bosons",
+          "rightValue": "Spin 0, 1, 2...",
+          "rightPoints": [
+            "Photons, gluons",
+            "Higgs, W, Z",
+            "Can share a state"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of fermions and bosons.",
+    "brief": "Two families of particles."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsbosons-and-fermions",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Bosons and Fermions",
+      "accessed": "2026-12-27",
+      "supports": [
+        "all fundamental particles bosons or fermions by spin",
+        "spin like angular momentum",
+        "bosons integer spin 0,1,2: photons, gluons, Higgs, W and Z",
+        "fermions half-integer 1/2, 3/2, 5/2: protons, neutrons, electrons, neutrinos, quarks",
+        "helium nucleus total spin 0, boson",
+        "Pauli exclusion: no two fermions same state; bosons can form Bose-Einstein condensate"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-standard-model",
+      "what-are-quarks",
+      "what-is-the-higgs-boson"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-moons-does-saturn-have",
+  "topic": "Moons of Saturn",
+  "wikipediaTitle": "Moons of Saturn",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "How many moons does Saturn have?",
+  "seoTitle": "How Many Moons Does Saturn Have? 274 and Counting",
+  "metaDescription": "Saturn had 274 confirmed moons as of March 2025, more than any other planet. It is also the only planet less dense than water, so it could float in a bathtub.",
+  "primaryQuery": "how many moons does saturn have",
+  "relatedQueries": [
+    "which planet has the most moons",
+    "could saturn float in water",
+    "how long is a day on saturn",
+    "how far is saturn from the sun"
+  ],
+  "answer": "As of March 2025, Saturn had 274 confirmed moons, more than any other planet in the solar system. More are waiting for confirmation and official names from the International Astronomical Union.",
+  "body": [
+    "Saturn is also the only planet whose average density is lower than water. If there were a bathtub big enough, Saturn could float in it.",
+    "Like Jupiter, Saturn is made mostly of hydrogen and helium. It is about nine times wider than Earth and spins once every 10.7 hours, the second-shortest day in the solar system.",
+    "Saturn orbits about 886 million miles (1.4 billion kilometres) from the Sun. One Saturn year lasts about 29.4 Earth years, and sunlight takes about 80 minutes to get there."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "274 moons",
+      "text": "As of March 2025, Saturn had 274 confirmed moons, the most of any planet.",
+      "source": 0
+    },
+    {
+      "headline": "It would float",
+      "text": "Saturn is less dense than water, so it could float in a big enough bathtub.",
+      "source": 0
+    },
+    {
+      "headline": "29-year year",
+      "text": "One orbit of the Sun takes Saturn about 29.4 Earth years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which planet has the most moons?",
+      "a": "Saturn, with 274 confirmed moons as of March 2025.",
+      "source": 0
+    },
+    {
+      "q": "How long is a day on Saturn?",
+      "a": "About 10.7 hours, the second-shortest day in the solar system.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Jupiter has the most moons.\" Saturn's 274 confirmed moons are the most of any planet.",
+  "visual": {
+    "controls": [
+      "Moons",
+      "Day length"
+    ],
+    "notes": [
+      "Saturn's confirmed moons compared with Jupiter's.",
+      "Saturn's day compared with Jupiter's."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Officially counted moons",
+          "data": [
+            {
+              "label": "Jupiter",
+              "value": 115,
+              "display": "115",
+              "accent": "sage"
+            },
+            {
+              "label": "Saturn",
+              "value": 274,
+              "display": "274",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Length of day (hours)",
+          "data": [
+            {
+              "label": "Jupiter",
+              "value": 9.9,
+              "display": "~9.9 h",
+              "accent": "sage"
+            },
+            {
+              "label": "Saturn",
+              "value": 10.7,
+              "display": "~10.7 h",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart comparing the moon counts of Saturn and Jupiter.",
+    "brief": "The planet with the most moons."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "publisher": "NASA Science",
+      "title": "Saturn Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "274 confirmed moons as of March 2025; more awaiting IAU confirmation",
+        "only planet with average density less than water; could float in a bathtub",
+        "about 74,897 miles diameter, 9 times wider than Earth",
+        "day about 10.7 hours, second shortest",
+        "29.4 Earth years",
+        "886 million miles (1.4 billion km); sunlight 80 minutes",
+        "mostly hydrogen and helium"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+      "publisher": "NASA Science",
+      "title": "Jupiter Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "115 moons recognized by IAU",
+        "day about 9.9 hours"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-jupiter",
+      "what-is-titan",
+      "how-many-moons-does-mars-have"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

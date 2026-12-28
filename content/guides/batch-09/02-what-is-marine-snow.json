@@ -1,0 +1,129 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-marine-snow",
+  "topic": "Marine snow",
+  "wikipediaTitle": "Marine snow",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is marine snow?",
+  "seoTitle": "What Is Marine Snow? The Ocean's Falling Food",
+  "metaDescription": "Marine snow is a shower of organic material sinking from the upper ocean to the deep sea. Some flakes fall for weeks, feeding deep-sea scavengers on the way.",
+  "primaryQuery": "what is marine snow",
+  "relatedQueries": [
+    "what is marine snow made of",
+    "how long does marine snow take to fall",
+    "what eats marine snow",
+    "what is deep sea ooze"
+  ],
+  "answer": "Marine snow is a shower of organic material falling from the upper ocean to the deep sea. It includes bits of dead animals and plants, fecal matter, sand, soot and other dust.",
+  "body": [
+    "The flakes grow as they fall, some reaching several centimetres across. Some fall for weeks before they reach the ocean floor.",
+    "Marine snow carries plenty of carbon and nitrogen, feeding many scavengers in the deep sea. What is left settles as a thick, smooth ooze that covers about three-quarters of the deep ocean floor and builds up by as much as six metres every million years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Weeks to fall",
+      "text": "Some flakes of marine snow fall for weeks before reaching the ocean floor.",
+      "source": 0
+    },
+    {
+      "headline": "Ooze everywhere",
+      "text": "About three-quarters of the deep ocean floor is covered in ooze built from marine snow.",
+      "source": 0
+    },
+    {
+      "headline": "Six metres per million years",
+      "text": "Seafloor ooze collects as much as six metres every million years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is marine snow made of?",
+      "a": "Dead animals and plants, fecal matter, sand, soot and other inorganic dust.",
+      "source": 0
+    },
+    {
+      "q": "Why does marine snow matter?",
+      "a": "It feeds many deep-sea scavengers with carbon and nitrogen.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Marine snow is frozen water.\" It is falling organic material, not ice.",
+  "visual": {
+    "controls": [
+      "Surface",
+      "Falling",
+      "Seafloor"
+    ],
+    "notes": [
+      "Organic debris forms near the surface.",
+      "Flakes grow as they sink, some for weeks.",
+      "Leftovers settle as ooze on the deep seafloor."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Surface",
+          "sublabel": "Debris forms",
+          "accent": "sage"
+        },
+        {
+          "label": "Falling",
+          "sublabel": "Flakes grow",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Seafloor",
+          "sublabel": "Ooze builds",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of marine snow sinking to the seafloor.",
+    "brief": "Snow in the deep sea."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/marinesnow.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is Marine Snow?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "shower of organic material falling to the deep ocean",
+        "dead animals, plants, fecal matter, sand, soot, inorganic dust",
+        "flakes grow, several centimeters",
+        "some fall for weeks",
+        "carbon and nitrogen feed deep-sea scavengers",
+        "three-quarters of deep floor covered in ooze",
+        "six meters every million years"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-plankton",
+      "what-are-microplastics",
+      "what-are-hydrothermal-vents"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

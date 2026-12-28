@@ -1,0 +1,156 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-coronal-mass-ejection",
+  "topic": "Coronal mass ejection",
+  "wikipediaTitle": "Coronal mass ejection",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "What is a coronal mass ejection?",
+  "seoTitle": "What Is a Coronal Mass Ejection? How the Sun Hurls Plasma",
+  "metaDescription": "A coronal mass ejection is a huge burst of plasma and magnetic field from the Sun. The fastest reach Earth in 15 to 18 hours and can drive geomagnetic storms.",
+  "primaryQuery": "what is a coronal mass ejection",
+  "relatedQueries": [
+    "how fast is a coronal mass ejection",
+    "how long does a cme take to reach earth",
+    "cme vs solar flare",
+    "what causes geomagnetic storms"
+  ],
+  "answer": "A coronal mass ejection, or CME, is a large expulsion of plasma and magnetic field from the Sun's outer atmosphere, the corona. A single CME can throw billions of tons of material into space.",
+  "body": [
+    "CMEs travel at speeds from under 250 to nearly 3,000 kilometres per second. The fastest ones aimed at Earth can arrive in as little as 15 to 18 hours, while slower ones take several days.",
+    "When a CME reaches Earth, it can drive a geomagnetic storm. Storms are stronger when the CME's magnetic field points south for a long time, and NOAA rates them on a five-level scale.",
+    "Explosive CMEs usually begin with magnetic reconnection on the Sun. That can also release energy as a solar flare, which then accompanies the CME's launch."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Billions of tons",
+      "text": "A coronal mass ejection can eject billions of tons of material from the Sun's corona.",
+      "source": 0
+    },
+    {
+      "headline": "15 hours to Earth",
+      "text": "The fastest Earth-directed CMEs can arrive in as little as 15 to 18 hours.",
+      "source": 0
+    },
+    {
+      "headline": "Early warning",
+      "text": "The DSCOVR satellite often detects an incoming CME shock 15 to 60 minutes before it reaches Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a CME the same as a solar flare?",
+      "a": "No. A CME is ejected plasma and magnetic field; a flare is a burst of energy that can accompany its launch.",
+      "source": 0
+    },
+    {
+      "q": "What makes a CME's storm stronger?",
+      "a": "A magnetic field pointing south for a prolonged period.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"CMEs and solar flares are the same thing.\" A flare is a burst of energy; a CME is a cloud of plasma thrown into space.",
+  "visual": {
+    "controls": [
+      "Slowest",
+      "Fastest"
+    ],
+    "notes": [
+      "Slow CMEs move under 250 km/s and take several days to reach Earth.",
+      "The fastest move near 3,000 km/s and can arrive in 15 to 18 hours."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Speed (km per second)",
+          "data": [
+            {
+              "label": "Slow CME",
+              "value": 250,
+              "display": "<250",
+              "accent": "sage"
+            },
+            {
+              "label": "Fast CME",
+              "value": 3000,
+              "display": "~3,000",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Travel time to Earth (hours)",
+          "data": [
+            {
+              "label": "Fastest CME",
+              "value": 15,
+              "display": "15–18",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Slow CME",
+              "value": 72,
+              "display": "Several days",
+              "accent": "sage"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of CME speed and travel time.",
+    "brief": "From the Sun to Earth."
+  },
+  "sources": [
+    {
+      "url": "https://www.spaceweather.gov/phenomena/coronal-mass-ejections",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Coronal Mass Ejections",
+      "accessed": "2026-12-27",
+      "supports": [
+        "large expulsions of plasma and magnetic field from the corona",
+        "billions of tons",
+        "slower than 250 km/s to near 3000 km/s",
+        "fastest arrive in as little as 15-18 hours; slower several days",
+        "DSCOVR detects shock 15-60 minutes ahead",
+        "stronger storms with prolonged southward field; five-level NOAA scale",
+        "magnetic reconnection; solar flare accompanies launch"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-solar-flare",
+      "what-causes-the-northern-lights",
+      "what-is-plasma"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Several days' bar",
+      "resolution": "Bar height 72 h is illustrative for NOAA's 'several days'; label shows the source wording."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-discovered-uranus",
+  "topic": "William Herschel",
+  "wikipediaTitle": "William Herschel",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "Who discovered Uranus?",
+  "seoTitle": "Who Discovered Uranus? William Herschel, 1781",
+  "metaDescription": "William Herschel discovered Uranus in 1781, the first planet found with a telescope. He first took it for a comet and wanted to name it after King George III.",
+  "primaryQuery": "who discovered uranus",
+  "relatedQueries": [
+    "when was uranus discovered",
+    "how did uranus get its name",
+    "what are uranus moons named after",
+    "how cold is uranus"
+  ],
+  "answer": "The astronomer William Herschel discovered Uranus in 1781, making it the first planet found with a telescope. At first he thought it was a comet or a star.",
+  "body": [
+    "Herschel tried to name the planet Georgium Sidus, after King George III. It was instead named Uranus, after the Greek god of the sky, as Johann Bode suggested.",
+    "Uranus has 28 known moons, named after characters from the works of William Shakespeare and Alexander Pope. The planet is about four times wider than Earth and takes about 84 Earth years to orbit the Sun. Its atmosphere can get extremely cold, with a minimum temperature of 49 kelvin (minus 224.2°C)."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "First by telescope",
+      "text": "Uranus, found by William Herschel in 1781, was the first planet discovered with a telescope.",
+      "source": 0
+    },
+    {
+      "headline": "Almost 'George'",
+      "text": "Herschel wanted to name Uranus Georgium Sidus, after King George III.",
+      "source": 0
+    },
+    {
+      "headline": "Shakespeare's moons",
+      "text": "Uranus's moons are named after characters from Shakespeare and Alexander Pope.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How did Uranus get its name?",
+      "a": "Johann Bode suggested naming it after Uranus, the Greek god of the sky.",
+      "source": 0
+    },
+    {
+      "q": "How many moons does Uranus have?",
+      "a": "28 known moons.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All the planets were known to ancient astronomers.\" Uranus was found by telescope in 1781.",
+  "visual": {
+    "controls": [
+      "Uranus",
+      "Neptune"
+    ],
+    "notes": [
+      "1781: William Herschel finds Uranus with a telescope.",
+      "1846: Johann Galle finds Neptune using Le Verrier's prediction."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1781",
+          "title": "Uranus found",
+          "detail": "Herschel, telescope",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1846",
+          "title": "Neptune found",
+          "detail": "Predicted by maths",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of the discoveries of Uranus and Neptune.",
+    "brief": "Two planets found in modern times."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "publisher": "NASA Science",
+      "title": "Uranus Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "first planet found with a telescope",
+        "discovered 1781 by William Herschel; thought comet or star",
+        "Georgium Sidus after King George III; named Uranus, Greek god of sky, per Johann Bode",
+        "28 known moons named for Shakespeare and Pope characters",
+        "about four times wider than Earth",
+        "84 Earth years",
+        "minimum 49 K (-224.2 C)"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "publisher": "NASA Science",
+      "title": "Neptune Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "discovered 1846; Le Verrier prediction; Galle"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-was-neptune-discovered",
+      "why-does-uranus-spin-on-its-side",
+      "how-big-is-jupiter"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

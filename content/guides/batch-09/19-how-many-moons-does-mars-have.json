@@ -1,0 +1,143 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-moons-does-mars-have",
+  "topic": "Moons of Mars",
+  "wikipediaTitle": "Moons of Mars",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "How many moons does Mars have?",
+  "seoTitle": "How Many Moons Does Mars Have? Phobos and Deimos",
+  "metaDescription": "Mars has two small moons, Phobos and Deimos, found by Asaph Hall in 1877. Phobos circles Mars three times a day and is slowly spiralling toward the planet.",
+  "primaryQuery": "how many moons does mars have",
+  "relatedQueries": [
+    "what are the moons of mars called",
+    "who discovered phobos and deimos",
+    "will phobos crash into mars",
+    "where did mars moons come from"
+  ],
+  "answer": "Mars has two moons, Phobos and Deimos. Both were discovered in August 1877 by the astronomer Asaph Hall.",
+  "body": [
+    "They are thought to be captured asteroids or debris left over from early in the solar system's formation. Phobos is the larger moon, while Deimos is small, lumpy and heavily cratered.",
+    "Phobos orbits so close to Mars that it goes around three times a day, and it cannot always be seen from some places on the surface. Deimos takes about 30 hours per orbit.",
+    "Phobos is moving closer to Mars by about six feet (1.8 metres) every hundred years. In about 50 million years it will either crash into Mars or break up into a ring."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Three orbits a day",
+      "text": "Phobos orbits Mars three times a day.",
+      "source": 0
+    },
+    {
+      "headline": "A doomed moon",
+      "text": "Phobos will crash into Mars or break into a ring in about 50 million years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who discovered the moons of Mars?",
+      "a": "Asaph Hall, in August 1877.",
+      "source": 0
+    },
+    {
+      "q": "Where did Phobos and Deimos come from?",
+      "a": "They are thought to be captured asteroids or debris from the early solar system.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mars's moons are like Earth's Moon.\" They are small, lumpy bodies thought to be captured asteroids or early debris.",
+  "visual": {
+    "controls": [
+      "Phobos",
+      "Deimos"
+    ],
+    "notes": [
+      "Phobos is larger and circles Mars three times a day.",
+      "Deimos is smaller and takes about 30 hours per orbit."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Phobos",
+          "leftValue": "3 orbits a day",
+          "leftPoints": [
+            "Larger moon",
+            "Spiralling inward",
+            "Fate in ~50 million yrs"
+          ],
+          "rightTitle": "Deimos",
+          "rightValue": "~30-hour orbit",
+          "rightPoints": [
+            "Smaller moon",
+            "Lumpy",
+            "Heavily cratered"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Phobos",
+          "leftValue": "3 orbits a day",
+          "leftPoints": [
+            "Larger moon",
+            "Spiralling inward",
+            "Fate in ~50 million yrs"
+          ],
+          "rightTitle": "Deimos",
+          "rightValue": "~30-hour orbit",
+          "rightPoints": [
+            "Smaller moon",
+            "Lumpy",
+            "Heavily cratered"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Phobos and Deimos.",
+    "brief": "Mars's two moons."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mars/moons/",
+      "publisher": "NASA Science",
+      "title": "Mars Moons",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Phobos and Deimos",
+        "discovered August 1877 by Asaph Hall",
+        "thought to be captured asteroids or early solar system debris",
+        "Phobos larger; orbits three times a day; cannot always be seen",
+        "nearing Mars six feet (1.8 m) every hundred years; crash or ring in 50 million years",
+        "Deimos orbits every 30 hours; small, lumpy, heavily cratered"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-mars",
+      "what-is-the-perseverance-rover",
+      "how-many-moons-does-saturn-have"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

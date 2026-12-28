@@ -1,0 +1,159 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-fast-is-the-gulf-stream",
+  "topic": "Gulf Stream",
+  "wikipediaTitle": "Gulf Stream",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How fast is the Gulf Stream?",
+  "seoTitle": "How Fast Is the Gulf Stream? About 4 Miles per Hour",
+  "metaDescription": "The Gulf Stream averages about four miles per hour (6.4 km/h) and can reach 5.6 mph. It slows to about one mile per hour as it widens to the north.",
+  "primaryQuery": "how fast is the gulf stream",
+  "relatedQueries": [
+    "gulf stream speed",
+    "where does the gulf stream go",
+    "what is the gulf stream",
+    "gulf stream and the ocean conveyor belt"
+  ],
+  "answer": "The Gulf Stream moves at an average of about four miles per hour (6.4 kilometres per hour). Its top speed is typically about 5.6 miles per hour (9 kilometres per hour).",
+  "body": [
+    "The Gulf Stream does not keep one speed along its path. It slows as it heads north and widens, dropping to about one mile per hour (1.6 kilometres per hour).",
+    "The Gulf Stream also feeds the global ocean conveyor belt. In the Norwegian Sea its water loses heat to the cold air and sinks, starting a deep current that flows south as far as Antarctica."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Four miles per hour",
+      "text": "The Gulf Stream averages about four miles per hour (6.4 km/h).",
+      "source": 0
+    },
+    {
+      "headline": "Slows as it widens",
+      "text": "Farther north, the Gulf Stream widens and slows to about one mile per hour.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the Gulf Stream's top speed?",
+      "a": "Typically about 5.6 miles per hour (9 km/h).",
+      "source": 0
+    },
+    {
+      "q": "How is the Gulf Stream linked to the deep ocean?",
+      "a": "Its water cools and sinks in the Norwegian Sea, starting the global conveyor belt.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The Gulf Stream flows at the same speed everywhere.\" It slows to about one mile per hour as it widens to the north.",
+  "visual": {
+    "controls": [
+      "Miles per hour",
+      "Kilometres per hour"
+    ],
+    "notes": [
+      "Gulf Stream speeds in miles per hour.",
+      "Gulf Stream speeds in kilometres per hour."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Speed (miles per hour)",
+          "data": [
+            {
+              "label": "Northern",
+              "value": 1,
+              "display": "~1",
+              "accent": "sage"
+            },
+            {
+              "label": "Average",
+              "value": 4,
+              "display": "~4",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Top",
+              "value": 5.6,
+              "display": "~5.6",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Speed (km per hour)",
+          "data": [
+            {
+              "label": "Northern",
+              "value": 1.6,
+              "display": "~1.6",
+              "accent": "sage"
+            },
+            {
+              "label": "Average",
+              "value": 6.4,
+              "display": "~6.4",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Top",
+              "value": 9,
+              "display": "~9",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart of Gulf Stream speeds.",
+    "brief": "How fast the Gulf Stream runs."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "How Fast Is the Gulf Stream?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "average four miles per hour (6.4 km/h)",
+        "maximum about nine km/h (5.6 mph)",
+        "slows to about 1.6 km/h (one mph) as it widens to the north"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is the Global Ocean Conveyor Belt?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Gulf Stream water loses heat in Norwegian Sea and sinks",
+        "flows south to Antarctica"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-global-ocean-conveyor-belt",
+      "what-is-the-sargasso-sea",
+      "what-are-rogue-waves"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
