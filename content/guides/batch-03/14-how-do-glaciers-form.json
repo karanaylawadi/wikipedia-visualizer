@@ -1,0 +1,144 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-glaciers-form",
+  "topic": "Glacier",
+  "wikipediaTitle": "Glacier",
+  "category": "Earth",
+  "cluster": "K. Ice and cold (new)",
+  "title": "How do glaciers form?",
+  "seoTitle": "How Do Glaciers Form? Snow, Firn and Flowing Ice",
+  "metaDescription": "Glaciers form where snow piles up faster than it melts. Over years it compresses into firn and then dense ice that flows downhill under its own weight.",
+  "primaryQuery": "how do glaciers form",
+  "relatedQueries": [
+    "how do glaciers move",
+    "what is firn",
+    "how much of the earth is covered by glaciers",
+    "how much fresh water is in glaciers"
+  ],
+  "answer": "A glacier forms where more snow falls each year than melts. Snow that survives a summer becomes firn, and the weight of later snow presses it into dense ice. Once thick enough, the ice begins to flow outward and downhill under its own weight.",
+  "body": [
+    "Snow that lasts through one melt season turns into a denser, more compressed layer called firn. As more snow piles on, the grains grow into ice crystals that can be several centimetres across, and most air is squeezed out.",
+    "A glacier gains snow in its upper accumulation area and loses ice lower down in its ablation area. If snowfall drops or melting rises, the glacier retreats.",
+    "Glaciers move by deforming inside and by sliding over rock and sediment at their base. Friction makes ice at the bottom move more slowly than ice at the top."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A tenth of all land",
+      "text": "Glacial ice covers about 10 percent of Earth's land area today, down from about 32 percent at the peak of the last ice age.",
+      "source": 1
+    },
+    {
+      "headline": "Most of our fresh water",
+      "text": "Glaciers and ice caps store about 68.7 percent of the world's fresh water.",
+      "source": 1
+    },
+    {
+      "headline": "112 metres a day",
+      "text": "In 1953 Pakistan's Kutiah Glacier surged more than 12 km in three months, about 112 metres a day.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do glaciers move?",
+      "a": "Under the pressure of their own weight, by internal deformation of the ice and by sliding over the rock and sediment beneath.",
+      "source": 0
+    },
+    {
+      "q": "How much would sea level rise if all glaciers melted?",
+      "a": "Melting all land ice would raise sea level by about 70 metres.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Glaciers are just frozen lakes.\" They are built from years of compressed snow, and they flow.",
+  "visual": {
+    "controls": [
+      "Snow",
+      "Firn",
+      "Glacier ice"
+    ],
+    "notes": [
+      "Snow piles up faster than it melts.",
+      "Snow that survives a summer compacts into firn.",
+      "Buried firn turns to dense ice that flows under its own weight."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Snow",
+          "sublabel": "Piles up",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Firn",
+          "sublabel": "Compressed",
+          "accent": "sage"
+        },
+        {
+          "label": "Ice",
+          "sublabel": "Flows downhill",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of snow turning into firn and then flowing glacier ice.",
+    "brief": "How snow becomes a glacier."
+  },
+  "sources": [
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/science-glaciers",
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Science of Glaciers",
+      "accessed": "2026-12-27",
+      "supports": [
+        "snow accumulates over time, turns to ice",
+        "snow surviving a melt season becomes firn",
+        "grains grow into ice crystals several cm across; air removed",
+        "accumulation area, ablation area; retreat when snowfall decreases or melt increases",
+        "flows under its own weight; internal deformation and basal sliding",
+        "base moves slower due to friction"
+      ]
+    },
+    {
+      "url": "https://nsidc.org/learn/parts-cryosphere/glaciers/glacier-quick-facts",
+      "publisher": "National Snow and Ice Data Center",
+      "title": "Glacier Quick Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "10% of land covered with glacial ice; ~32% at last ice age peak",
+        "68.7% of world's fresh water (USGS)",
+        "Kutiah Glacier 1953, 12 km in three months, ~112 m/day",
+        "all land ice ~70 m sea level"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-permafrost",
+      "why-is-snow-white",
+      "what-is-the-largest-desert-in-the-world"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

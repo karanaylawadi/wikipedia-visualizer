@@ -1,0 +1,148 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-coral-bleaching",
+  "topic": "Coral bleaching",
+  "wikipediaTitle": "Coral bleaching",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes coral bleaching?",
+  "seoTitle": "What Causes Coral Bleaching? Why Corals Turn White",
+  "metaDescription": "Stressed corals expel the algae living in their tissues and turn white. Warmer ocean water is the leading cause. A bleached coral is not dead, but it can die.",
+  "primaryQuery": "what causes coral bleaching",
+  "relatedQueries": [
+    "what is coral bleaching",
+    "is bleached coral dead",
+    "can coral recover from bleaching",
+    "why do corals turn white"
+  ],
+  "answer": "Coral bleaching happens when stressed corals expel the tiny algae, called zooxanthellae, that live in their tissues. Without the algae, the coral turns white. Rising ocean temperature is the leading cause.",
+  "body": [
+    "Corals and their algae live together. When water gets too warm, or light or nutrients change sharply, the coral pushes the algae out and loses its main food source.",
+    "Heat is not the only trigger. Heavy rain and polluted runoff near shore, strong sunlight during hot spells and exposure to air at very low tides can all bleach corals.",
+    "A bleached coral is not dead. If the stress eases, it can recover, but if the stress continues, the coral eventually dies."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Half in one year",
+      "text": "In 2005 the U.S. lost half of its Caribbean coral reefs in one year to a massive bleaching event.",
+      "source": 0
+    },
+    {
+      "headline": "Cold can bleach too",
+      "text": "In January 2010, unusually cold water bleached corals in the Florida Keys.",
+      "source": 0
+    },
+    {
+      "headline": "More often, more severe",
+      "text": "As oceans warm, episodes of coral bleaching are happening more frequently and with greater severity.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is bleached coral dead?",
+      "a": "No. It is under more stress and more likely to die, but it can recover if conditions improve.",
+      "source": 0
+    },
+    {
+      "q": "Why do corals turn white?",
+      "a": "They expel the colourful algae living in their tissues, leaving the polyps mostly clear over a white skeleton.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"White coral is dead coral.\" Bleached coral is still alive, and it can recover if the stress eases.",
+  "visual": {
+    "controls": [
+      "Healthy",
+      "Stressed",
+      "Bleached"
+    ],
+    "notes": [
+      "Healthy coral hosts algae in its tissues.",
+      "Warm water or other stress makes the coral expel the algae.",
+      "Without its algae the coral turns white; it can recover or die."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Healthy",
+          "sublabel": "Algae inside",
+          "accent": "sage"
+        },
+        {
+          "label": "Stressed",
+          "sublabel": "Algae expelled",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Bleached",
+          "sublabel": "White, at risk",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of coral going from healthy to bleached.",
+    "brief": "How heat stress turns coral white."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is coral bleaching?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "stressed corals expel symbiotic algae (zooxanthellae) and turn white",
+        "temperature, light or nutrient changes",
+        "warmer ocean temperature the leading cause",
+        "runoff, high sunlight, extreme low tides",
+        "bleached not dead; can recover; dies if stress continues",
+        "2005 lost half of U.S. Caribbean reefs",
+        "January 2010 cold-water bleaching in Florida Keys",
+        "loses main food source"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral08_climatechange.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "Corals Tutorial: Climate change",
+      "accessed": "2026-12-27",
+      "supports": [
+        "expel zooxanthellae, turn completely white",
+        "not dead; more likely to die if stress continues",
+        "polyps mostly clear showing white skeleton",
+        "bleaching more frequent and severe as oceans warm"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-coral-reefs-form",
+      "how-many-oceans-are-there",
+      "what-is-el-nino"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

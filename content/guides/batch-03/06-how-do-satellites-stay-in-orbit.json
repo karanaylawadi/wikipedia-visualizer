@@ -1,0 +1,152 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-satellites-stay-in-orbit",
+  "topic": "Satellite orbit",
+  "wikipediaTitle": "Orbit",
+  "category": "Space",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do satellites stay in orbit?",
+  "seoTitle": "How Do Satellites Stay in Orbit? Falling Without Landing",
+  "metaDescription": "A satellite is always falling toward Earth, but it moves sideways so fast that it keeps missing. Gravity and forward speed in balance make an orbit.",
+  "primaryQuery": "how do satellites stay in orbit",
+  "relatedQueries": [
+    "why don't satellites fall down",
+    "what is an orbit",
+    "what is geostationary orbit",
+    "how long does it take the iss to orbit earth"
+  ],
+  "answer": "A satellite stays up because it is moving sideways very fast while gravity pulls it toward Earth. It keeps falling, but its forward speed carries it around the curve of the planet, so it never hits the ground. Too slow and it would crash; too fast and it would fly off into space.",
+  "body": [
+    "Without gravity, a moving satellite would travel in a straight line. Gravity keeps bending its path back toward Earth, and the balance between the two makes a repeating loop called an orbit.",
+    "Low Earth orbit is the first 100 to 200 miles of space. A satellite there, such as the International Space Station, goes round in about 90 minutes.",
+    "Much higher, about 23,000 miles above the equator, a satellite takes exactly 24 hours to go round. It keeps pace with Earth's spin, so it stays over the same spot."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "You are in orbit",
+      "text": "Earth orbits the Sun, so everyone on the planet is in orbit right now.",
+      "source": 0
+    },
+    {
+      "headline": "All orbits are ellipses",
+      "text": "All orbits are elliptical. Planets' orbits are nearly circular, while comets' look more like thin ellipses.",
+      "source": 0
+    },
+    {
+      "headline": "Thousands up there",
+      "text": "Thousands of artificial satellites orbit Earth, doing jobs from weather forecasting to GPS navigation.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why don't satellites fall down?",
+      "a": "They do fall, but they move sideways fast enough that they never hit the planet.",
+      "source": 0
+    },
+    {
+      "q": "What is a geostationary orbit?",
+      "a": "An orbit about 23,000 miles above the equator that takes exactly 24 hours, so the satellite stays over the same spot.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"There is no gravity in orbit.\" Gravity is what keeps a satellite in orbit; without it, the satellite would fly off in a straight line.",
+  "visual": {
+    "controls": [
+      "Too slow",
+      "Too fast"
+    ],
+    "notes": [
+      "If forward speed is too low, gravity wins and the object falls back to Earth.",
+      "If forward speed is too high, the object speeds past and does not enter orbit."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Forward speed low",
+          "causeDetail": "Gravity wins",
+          "bridge": "Path bends down",
+          "effect": "Falls to Earth",
+          "effectDetail": "No orbit",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Forward speed high",
+          "causeDetail": "Speed wins",
+          "bridge": "Path escapes",
+          "effect": "Flies off",
+          "effectDetail": "No orbit",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of what happens to a satellite moving too slowly or too fast.",
+    "brief": "The two ways to miss an orbit; the balance in between is an orbit."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/orbits/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is an Orbit?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "orbit is a regular, repeating path",
+        "we are in orbit around the Sun",
+        "all orbits are elliptical",
+        "without gravity a satellite would move in a straight line",
+        "too fast speeds past; too slow falls; right balance keeps falling but never hits",
+        "LEO first 100-200 miles, ~90 minutes, ISS",
+        "GEO ~23,000 miles above equator, every 24 hours, stays over same spot"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/satellite/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is a Satellite?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "anything that orbits a planet or star",
+        "thousands of artificial satellites",
+        "uses: weather, communications, GPS",
+        "speed balanced by Earth's gravity"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "how-does-gps-work",
+      "why-do-we-only-see-one-side-of-the-moon",
+      "meteor-vs-meteorite"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Visual states",
+      "resolution": "The visual shows the two failure cases Space Place names; the correct balance is described in notes and body rather than as a third state."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

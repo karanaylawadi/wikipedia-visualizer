@@ -1,0 +1,162 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-solar-panels-work",
+  "topic": "Solar panel",
+  "wikipediaTitle": "Solar panel",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do solar panels work?",
+  "seoTitle": "How Do Solar Panels Work? From Sunlight to Electricity",
+  "metaDescription": "Solar cells are thin semiconductors. Sunlight knocks electrons loose, they flow as current, and an inverter turns the panel's direct current into household AC.",
+  "primaryQuery": "how do solar panels work",
+  "relatedQueries": [
+    "how do solar cells make electricity",
+    "what are solar panels made of",
+    "how efficient are solar panels",
+    "what does a solar inverter do"
+  ],
+  "answer": "A solar panel is a set of photovoltaic cells made from a semiconductor, usually silicon. Sunlight hitting a cell gives energy to electrons, which flow through the material as an electric current. An inverter then turns that direct current into the alternating current used in homes.",
+  "body": [
+    "Sunlight is made of photons. Some photons are reflected or pass through a cell, but the ones that are absorbed knock electrons loose. Those electrons build up a voltage, like the terminals of a battery, and current flows when the cell is connected to a circuit.",
+    "One cell makes only about 1 or 2 watts. Cells are wired together into weather-tight panels, and panels can be grouped into arrays of a few to hundreds.",
+    "Panels keep getting better. Commercial panels averaged under 10 percent efficiency in the mid-1980s, about 15 percent by 2015, and state-of-the-art modules are now approaching 25 percent."
+  ],
+  "bodySources": [
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Thinner than hair",
+      "text": "Solar cells are often less than the thickness of four human hairs.",
+      "source": 0
+    },
+    {
+      "headline": "Born in 1954",
+      "text": "The first practical solar cell was developed in 1954 by Bell Telephone researchers.",
+      "source": 1
+    },
+    {
+      "headline": "Built from a common element",
+      "text": "Silicon, by far the most common solar cell material, is the second most abundant element on Earth after oxygen.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are solar panels made of?",
+      "a": "Photovoltaic cells made of a semiconductor, most commonly silicon, sandwiched between protective glass or plastic.",
+      "source": 0
+    },
+    {
+      "q": "How long do solar panels last?",
+      "a": "Silicon modules are expected to last 25 years or more while still producing more than 80 percent of their original power.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Solar panels need heat to work.\" They run on light: absorbed photons knock electrons loose.",
+  "visual": {
+    "controls": [
+      "Sunlight",
+      "Electrons",
+      "Current"
+    ],
+    "notes": [
+      "Photons of sunlight reach the cell; only absorbed photons add energy.",
+      "Absorbed sunlight knocks electrons loose, building a voltage.",
+      "Electrons flow as direct current; an inverter turns it into AC for the home."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Sunlight",
+          "sublabel": "Photons arrive",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Electrons",
+          "sublabel": "Knocked loose",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Current",
+          "sublabel": "DC, then AC",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of a solar cell turning sunlight into electric current.",
+    "brief": "From photon to plug socket in three steps."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/eere/solar/solar-photovoltaic-technology-basics",
+      "publisher": "U.S. Department of Energy",
+      "title": "Solar Photovoltaic Technology Basics",
+      "accessed": "2026-12-27",
+      "supports": [
+        "PV cells convert sunlight into electricity",
+        "one cell about 1 or 2 watts",
+        "semiconductors, often thinner than four human hairs",
+        "sandwiched between glass and/or plastic",
+        "modules/panels and arrays",
+        "DC converted to AC"
+      ]
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Photovoltaics and electricity",
+      "accessed": "2026-12-27",
+      "supports": [
+        "photons; only absorbed photons provide energy",
+        "absorbed sunlight knocks electrons loose; voltage like battery terminals",
+        "1 or 2 watts per cell",
+        "panels and arrays of two to hundreds",
+        "inverters convert DC to AC",
+        "efficiency under 10% mid-1980s, ~15% by 2015, approaching 25%",
+        "first practical PV cell 1954, Bell Telephone researchers"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics",
+      "publisher": "U.S. Department of Energy",
+      "title": "Solar Photovoltaic Cell Basics",
+      "accessed": "2026-12-27",
+      "supports": [
+        "semiconductor absorbs light energy and transfers it to electrons",
+        "electrons flow as electrical current",
+        "silicon by far the most common",
+        "silicon second most abundant element after oxygen",
+        "silicon modules last 25+ years, >80% of original power"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-wind-turbines-work",
+      "how-do-led-lights-work",
+      "what-color-is-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

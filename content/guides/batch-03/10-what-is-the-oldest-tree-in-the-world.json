@@ -1,0 +1,169 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-oldest-tree-in-the-world",
+  "topic": "Bristlecone pine",
+  "wikipediaTitle": "Pinus longaeva",
+  "category": "Nature",
+  "cluster": "I. Living world",
+  "title": "What is the oldest tree in the world?",
+  "seoTitle": "What Is the Oldest Tree in the World? The Bristlecone Pine",
+  "metaDescription": "Great Basin bristlecone pines are the oldest non-clonal living things. One was dated at 5,065 years in 2012. Harsh, high, cold slopes help them live so long.",
+  "primaryQuery": "what is the oldest tree in the world",
+  "relatedQueries": [
+    "how old is the oldest tree",
+    "bristlecone pine age",
+    "prometheus tree",
+    "why do bristlecone pines live so long"
+  ],
+  "answer": "The oldest known trees are Great Basin bristlecone pines, the oldest non-clonal species on the planet. One bristlecone was dated at 5,065 years old in 2012. They grow only in California, Nevada and Utah.",
+  "body": [
+    "Bristlecones grow in isolated groves just below the tree line, where temperatures drop well below freezing and winds are strong. The short growing season makes them grow very slowly, and in some years they add no ring at all.",
+    "That slow growth produces very dense wood that resists insects, fungi, rot and erosion. Growing where little else survives also limits the damage a forest fire can do.",
+    "In the 1960s a geographer had a bristlecone known as Prometheus cut down for research. Its 4,862 rings put its age at about 4,900 years, since rings do not form every year."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Rings don't always form",
+      "text": "In very harsh years, bristlecone pines may not add a growth ring at all.",
+      "source": 0
+    },
+    {
+      "headline": "Needles in fives",
+      "text": "Bristlecone needles are about an inch long and grow in bunches of five.",
+      "source": 0
+    },
+    {
+      "headline": "A stump you can visit",
+      "text": "Prometheus's stump still stands in its grove, and a slab of the tree is on display at the Great Basin Visitor Center.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How old is the oldest tree?",
+      "a": "A Great Basin bristlecone pine was dated at 5,065 years old in 2012.",
+      "source": 0
+    },
+    {
+      "q": "What was the Prometheus tree?",
+      "a": "A bristlecone pine cut down for research in the 1960s. It had 4,862 rings and was estimated at about 4,900 years old.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The biggest trees are the oldest.\" Bristlecones live longest partly because harsh conditions keep them growing slowly.",
+  "visual": {
+    "controls": [
+      "Prometheus",
+      "Oldest dated"
+    ],
+    "notes": [
+      "Prometheus, cut down for research in the 1960s, had 4,862 rings and was estimated at about 4,900 years old.",
+      "A bristlecone from the same area was dated at 5,065 years old in 2012."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Prometheus",
+          "leftValue": "~4,900 years",
+          "leftPoints": [
+            "4,862 rings counted",
+            "Cut down for research",
+            "Stump still in grove"
+          ],
+          "rightTitle": "Oldest dated",
+          "rightValue": "5,065 years",
+          "rightPoints": [
+            "Dated in 2012",
+            "From the same area",
+            "Great Basin bristlecone"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Prometheus",
+          "leftValue": "~4,900 years",
+          "leftPoints": [
+            "4,862 rings counted",
+            "Cut down for research",
+            "Stump still in grove"
+          ],
+          "rightTitle": "Oldest dated",
+          "rightValue": "5,065 years",
+          "rightPoints": [
+            "Dated in 2012",
+            "From the same area",
+            "Great Basin bristlecone"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Prometheus bristlecone and the 5,065-year-old bristlecone dated in 2012.",
+    "brief": "How old the oldest bristlecones are."
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/grba/planyourvisit/identifying-bristlecone-pines.htm",
+      "publisher": "National Park Service (Great Basin)",
+      "title": "Bristlecone Pines",
+      "accessed": "2026-12-27",
+      "supports": [
+        "oldest non-clonal species",
+        "only in California, Nevada and Utah",
+        "isolated groves below tree line; well below freezing; high winds",
+        "grow very slowly; some years no ring",
+        "dense wood resists insects, fungi, rot, erosion",
+        "limits fire damage",
+        "Prometheus ~4,900 years, 4,862 rings",
+        "bristlecone dated 5,065 years in 2012",
+        "needles about an inch, in fives"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/grba/learn/historyculture/the-prometheus-story.htm",
+      "publisher": "National Park Service (Great Basin)",
+      "title": "The Prometheus Story",
+      "accessed": "2026-12-27",
+      "supports": [
+        "geographer Donald R. Currey, sampling in summer 1964, had Prometheus cut down",
+        "4,862 growth rings; about 4,900 years",
+        "stump remains; slab at Great Basin Visitor Center"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-leaves-change-color-in-fall",
+      "what-is-dna",
+      "why-do-birds-migrate"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Scope",
+      "resolution": "'Oldest known trees' is limited to non-clonal trees, as NPS states; clonal colonies are not compared."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

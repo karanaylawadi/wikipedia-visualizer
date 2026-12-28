@@ -1,0 +1,162 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-bioluminescence",
+  "topic": "Bioluminescence",
+  "wikipediaTitle": "Bioluminescence",
+  "category": "Nature",
+  "cluster": "I. Living world",
+  "title": "What is bioluminescence?",
+  "seoTitle": "What Is Bioluminescence? Why So Many Sea Creatures Glow",
+  "metaDescription": "Bioluminescence is light made by living things through a chemical reaction. About 80% of animals 200–1,000 m down glow, and the light is usually blue.",
+  "primaryQuery": "what is bioluminescence",
+  "relatedQueries": [
+    "why is bioluminescence blue",
+    "what animals are bioluminescent",
+    "how do animals glow",
+    "bioluminescence vs fluorescence"
+  ],
+  "answer": "Bioluminescence is light produced by a living thing through a chemical reaction. In the ocean it is common: about 80 percent of animals living between 200 and 1,000 metres deep make their own light.",
+  "body": [
+    "All bioluminescent organisms make light with a reaction between an enzyme and a substrate. Different species use different chemicals, which suggests the ability evolved many separate times.",
+    "Most ocean bioluminescence is blue, because blue light travels best through water. It can range from nearly violet to green-yellow, and very occasionally red.",
+    "Light may help deep-sea animals find food, attract mates and defend themselves in the dark. Scientists still do not know its main purpose."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A shrimp that spits light",
+      "text": "The deep-sea shrimp Heterocarpus ensifer appears to 'vomit' glowing fluid from glands near its mouth.",
+      "source": 0
+    },
+    {
+      "headline": "Fireflies too",
+      "text": "Fireflies glow by bioluminescence, a form of chemiluminescence: light from a chemical reaction.",
+      "source": 1
+    },
+    {
+      "headline": "Not the same as fluorescence",
+      "text": "Fluorescence absorbs light and re-emits it as another colour; bioluminescence needs no light going in.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is bioluminescence usually blue?",
+      "a": "Blue light travels best through water, so most marine bioluminescence is blue.",
+      "source": 0
+    },
+    {
+      "q": "What is the difference between bioluminescence and fluorescence?",
+      "a": "Bioluminescence comes from a chemical reaction. Fluorescence absorbs light and re-emits it as a different colour.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Glowing sea animals are reflecting light.\" They make their own light through a chemical reaction.",
+  "visual": {
+    "controls": [
+      "Bioluminescence",
+      "Fluorescence"
+    ],
+    "notes": [
+      "A chemical reaction inside the organism makes the light.",
+      "Light shining on it is absorbed and re-emitted as a different colour."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Bioluminescence",
+          "leftValue": "Chemical reaction",
+          "leftPoints": [
+            "Makes its own light",
+            "Usually blue in the sea",
+            "Fireflies glow this way"
+          ],
+          "rightTitle": "Fluorescence",
+          "rightValue": "Absorbs light",
+          "rightPoints": [
+            "Needs light going in",
+            "Re-emits another colour",
+            "Like a blacklight poster"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Bioluminescence",
+          "leftValue": "Chemical reaction",
+          "leftPoints": [
+            "Makes its own light",
+            "Usually blue in the sea",
+            "Fireflies glow this way"
+          ],
+          "rightTitle": "Fluorescence",
+          "rightValue": "Absorbs light",
+          "rightPoints": [
+            "Needs light going in",
+            "Re-emits another colour",
+            "Like a blacklight poster"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of bioluminescence and fluorescence.",
+    "brief": "Two kinds of living light side by side."
+  },
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What is bioluminescence?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "light produced by a chemical reaction in an organism",
+        "enzyme and substrate; different chemicals; evolved independently many times",
+        "about 80% of animals 200-1,000 m deep in the pelagic zone",
+        "usually blue, travels best through water; violet to green-yellow, occasionally red",
+        "may help find food, reproduce, defend; main purpose unknown",
+        "Heterocarpus ensifer vomits light"
+      ]
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/living-light/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "How do living organisms produce light?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "bioluminescence, fluorescence, phosphorescence",
+        "bioluminescence a form of chemiluminescence, no prior absorption of light",
+        "usually blue; violet to green-yellow, occasionally red",
+        "fluorescence absorbs and re-emits a different colour",
+        "fireflies, blacklight poster examples"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-deep-is-the-ocean",
+      "how-do-coral-reefs-form",
+      "what-causes-the-northern-lights"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

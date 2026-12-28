@@ -1,0 +1,174 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-birds-migrate",
+  "topic": "Bird migration",
+  "wikipediaTitle": "Bird migration",
+  "category": "Nature",
+  "cluster": "I. Living world",
+  "title": "Why do birds migrate?",
+  "seoTitle": "Why Do Birds Migrate? Food, Breeding and Navigation",
+  "metaDescription": "Birds migrate to follow seasonal food and raise more young. They find their way using the stars, the setting sun, Earth's magnetic field and landmarks.",
+  "primaryQuery": "why do birds migrate",
+  "relatedQueries": [
+    "how do birds know where to migrate",
+    "how far do birds migrate",
+    "why do birds migrate at night",
+    "which bird migrates the farthest"
+  ],
+  "answer": "Birds migrate to take advantage of food that is plentiful in one place for only part of the year. Migration also helps them raise more young than they would by staying put. Cold alone is not the main reason, since many birds tolerate cold if food is plentiful.",
+  "body": [
+    "Long-distance migrants have an internal clock that sets when they leave. Changes in the environment are thought to trigger hormones that prepare their bodies, and in autumn, changing day length may fine-tune the timing.",
+    "Birds find their way with several cues. Indigo buntings learn the star pattern around the North Star, and others use Earth's magnetic field, the setting sun, coastlines, mountain ranges and prevailing winds.",
+    "Most long-distance songbirds and shorebirds fly at night, when the air is cooler and calmer. Hawks and vultures travel by day, riding rising warm air."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "30,000 kilometres a year",
+      "text": "The Arctic tern makes a round trip of about 30,000 kilometres each year between Arctic and Antarctic waters.",
+      "source": 1
+    },
+    {
+      "headline": "Non-stop over the Atlantic",
+      "text": "The tiny blackpoll warbler can fly 80 to 90 hours without stopping on its over-water flight to South America.",
+      "source": 1
+    },
+    {
+      "headline": "Fat as fuel",
+      "text": "Fat supplies twice as much energy as carbohydrate or protein, so migrants fatten up before long flights.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do birds know which way to go?",
+      "a": "They use the stars, Earth's magnetic field, the setting sun, landmarks and prevailing winds. The first migration is under genetic control.",
+      "source": 0
+    },
+    {
+      "q": "How fast do migrating birds fly?",
+      "a": "Ninety percent of migrating birds fly at airspeeds between 15 and 45 miles per hour.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Birds fly south just to escape the cold.\" Many birds cope with cold if food is plentiful; food and breeding success drive migration.",
+  "visual": {
+    "controls": [
+      "Distance",
+      "Non-stop hours"
+    ],
+    "notes": [
+      "The Arctic tern's yearly round trip is about 30,000 km; many Neotropical migrants travel up to 22,000 km.",
+      "Non-stop flights: about 24 hours for a hummingbird crossing the Gulf of Mexico, 80 to 90 for the blackpoll warbler, over 100 for the Pacific golden-plover."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "km",
+      "states": [
+        {
+          "subtitle": "Round trip per year (km)",
+          "data": [
+            {
+              "label": "Arctic tern",
+              "value": 30000,
+              "display": "~30,000",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Long migrants",
+              "value": 22000,
+              "display": "up to 22,000",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "Non-stop flight (hours)",
+          "data": [
+            {
+              "label": "Hummingbird",
+              "value": 24,
+              "display": "~24",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Blackpoll",
+              "value": 90,
+              "display": "80–90",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Golden-plover",
+              "value": 100,
+              "display": "100+",
+              "accent": "sage"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of migration distances and non-stop flight times for several birds.",
+    "brief": "How far and how long migrating birds fly."
+  },
+  "sources": [
+    {
+      "url": "https://nationalzoo.si.edu/migratory-birds/neotropical-migratory-bird-faqs",
+      "publisher": "Smithsonian's National Zoo",
+      "title": "Neotropical Migratory Bird FAQs",
+      "accessed": "2026-12-27",
+      "supports": [
+        "seasonally abundant food; breeding success",
+        "cold alone not the main reason",
+        "internal clock; hormones; day length fine-tunes southbound timing",
+        "indigo buntings learn stars around the North Star",
+        "magnetic field, setting sun, landmarks, winds",
+        "first migrations largely genetic",
+        "most songbirds and shorebirds migrate at night, cooler and calmer air; hawks and vultures by day on rising air",
+        "round trips up to 13,600 miles (22,000 km)",
+        "90% fly at 15-45 mph"
+      ]
+    },
+    {
+      "url": "https://nationalzoo.si.edu/migratory-birds/news/have-wings-will-travel-avian-adaptations-migration",
+      "publisher": "Smithsonian's National Zoo",
+      "title": "Have Wings, Will Travel: Avian Adaptations for Migration",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Arctic tern round trip about 30,000 km",
+        "Pacific golden-plover flies more than 100 hours",
+        "blackpoll warbler 80-90 continuous hours",
+        "ruby-throated hummingbird ~24-hour Gulf crossing",
+        "fat supplies twice the energy"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "magnetic-north-vs-true-north",
+      "why-do-leaves-change-color-in-fall",
+      "what-is-the-oldest-tree-in-the-world"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
