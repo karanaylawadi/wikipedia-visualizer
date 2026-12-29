@@ -1,0 +1,128 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-microplastics",
+  "topic": "Microplastics",
+  "wikipediaTitle": "Microplastics",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What are microplastics?",
+  "seoTitle": "What Are Microplastics? Plastic Smaller Than a Pencil Eraser",
+  "metaDescription": "Microplastics are plastic bits under five millimetres long, about the size of a pencil eraser. They come from broken-down debris, resin pellets and microbeads.",
+  "primaryQuery": "what are microplastics",
+  "relatedQueries": [
+    "where do microplastics come from",
+    "how small are microplastics",
+    "what are microbeads",
+    "are microbeads banned"
+  ],
+  "answer": "Microplastics are small plastic pieces less than five millimetres long, about the size of a pencil eraser. Plastic is the most common type of marine debris in the ocean and the Great Lakes.",
+  "body": [
+    "Microplastics come from several sources. Larger plastic debris breaks into smaller and smaller pieces, resin pellets used in plastic manufacturing escape, and tiny microbeads are added to products such as some cleansers and toothpastes.",
+    "Microbeads can pass through water filtration systems and end up in the ocean and Great Lakes. Fish, other aquatic life and birds can mistake microplastics for food. In the United States, the Microbead-Free Waters Act, signed on 28 December 2015, banned plastic microbeads in cosmetics and personal care products."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Pencil-eraser sized",
+      "text": "Microplastics are plastic pieces under five millimetres long, about the size of a pencil eraser.",
+      "source": 0
+    },
+    {
+      "headline": "Through the filters",
+      "text": "Microbeads can slip through water filtration systems into the ocean and Great Lakes.",
+      "source": 0
+    },
+    {
+      "headline": "Banned in 2015",
+      "text": "The US Microbead-Free Waters Act of 2015 banned plastic microbeads in cosmetics.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do microplastics come from?",
+      "a": "From larger debris breaking down, manufacturing resin pellets and microbeads in personal care products.",
+      "source": 0
+    },
+    {
+      "q": "Why are microplastics a problem?",
+      "a": "Aquatic life and birds can mistake them for food.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Microplastics only come from bottles and bags.\" They also come from resin pellets and microbeads.",
+  "visual": {
+    "controls": [
+      "Debris",
+      "Pellets",
+      "Microbeads"
+    ],
+    "notes": [
+      "Large plastic debris breaks into smaller pieces.",
+      "Resin pellets from manufacturing escape.",
+      "Microbeads in products wash down drains."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Debris",
+          "sublabel": "Breaks down",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Pellets",
+          "sublabel": "From factories",
+          "accent": "sage"
+        },
+        {
+          "label": "Microbeads",
+          "sublabel": "From products",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Diagram of three sources of microplastics.",
+    "brief": "Where microplastics come from."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/microplastics.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are Microplastics?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "less than five millimeters, size of a pencil eraser",
+        "plastic most prevalent marine debris in ocean and Great Lakes",
+        "larger debris degrades; resin pellets; microbeads in cleansers and toothpastes",
+        "microbeads pass through water filtration",
+        "aquatic life and birds mistake for food",
+        "Microbead-Free Waters Act signed December 28, 2015"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-great-pacific-garbage-patch",
+      "what-are-plankton",
+      "what-is-marine-snow"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

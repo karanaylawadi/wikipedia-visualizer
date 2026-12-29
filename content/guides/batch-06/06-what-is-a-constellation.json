@@ -1,0 +1,139 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-constellation",
+  "topic": "Constellation",
+  "wikipediaTitle": "Constellation",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is a constellation?",
+  "seoTitle": "What Is a Constellation? 88 Star Patterns Explained",
+  "metaDescription": "A constellation is a named group of stars that forms a shape in the sky. There are 88 officially recognised, and which ones you see depends on the season.",
+  "primaryQuery": "what is a constellation",
+  "relatedQueries": [
+    "how many constellations are there",
+    "why do constellations change with the seasons",
+    "are stars in a constellation close together",
+    "is the big dipper a constellation"
+  ],
+  "answer": "A constellation is a group of stars that looks like a particular shape in the sky and has been given a name. Today there are 88 officially recognised constellations.",
+  "body": [
+    "The stars in a constellation only look close together. They are not connected and are often at very different distances from Earth.",
+    "The constellations you can see at night depend on the time of year. As Earth orbits the Sun, the night side of the planet faces different parts of space, so some star patterns are lost in the Sun's glare."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "88 official patterns",
+      "text": "There are 88 officially recognised constellations.",
+      "source": 0
+    },
+    {
+      "headline": "Not really neighbours",
+      "text": "The stars in a constellation are not connected and are often at very different distances from Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do constellations change with the seasons?",
+      "a": "As Earth orbits the Sun, the night sky faces different directions, so some constellations are hidden in the Sun's glare.",
+      "source": 0
+    },
+    {
+      "q": "How many constellations are there?",
+      "a": "88 are officially recognised.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Stars in a constellation are close to each other.\" They only line up from our point of view.",
+  "visual": {
+    "controls": [
+      "From Earth",
+      "In space"
+    ],
+    "notes": [
+      "From Earth, the stars seem to form a flat pattern.",
+      "In space, the same stars are at very different distances."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "From Earth",
+          "leftValue": "A flat pattern",
+          "leftPoints": [
+            "Looks like a shape",
+            "Given a name",
+            "One of 88"
+          ],
+          "rightTitle": "In space",
+          "rightValue": "Far apart",
+          "rightPoints": [
+            "Not connected",
+            "Different distances",
+            "Chance alignment"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "From Earth",
+          "leftValue": "A flat pattern",
+          "leftPoints": [
+            "Looks like a shape",
+            "Given a name",
+            "One of 88"
+          ],
+          "rightTitle": "In space",
+          "rightValue": "Far apart",
+          "rightPoints": [
+            "Not connected",
+            "Different distances",
+            "Chance alignment"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of how a constellation looks from Earth and how its stars are spread in space.",
+    "brief": "Patterns from our point of view."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/constellations/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Are Constellations?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "group of stars that looks like a shape and has been given a name",
+        "88 officially recognized",
+        "not connected; different distances",
+        "visible constellations depend on time of year",
+        "as Earth orbits, night sky shifts; some lost in Sun's glare",
+        "Big Dipper, Orion"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-meteor-showers",
+      "what-is-an-exoplanet",
+      "what-is-a-galaxy"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-was-the-first-american-in-space",
+  "topic": "Alan Shepard",
+  "wikipediaTitle": "Alan Shepard",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "Who was the first American in space?",
+  "seoTitle": "Who Was the First American in Space? Alan Shepard, 1961",
+  "metaDescription": "Alan Shepard became the first American in space on 5 May 1961, riding the Mercury capsule Freedom 7 on a 15-minute suborbital flight to 116 miles high.",
+  "primaryQuery": "who was the first american in space",
+  "relatedQueries": [
+    "what was freedom 7",
+    "how long was alan shepard's flight",
+    "how high did freedom 7 go",
+    "where did freedom 7 land"
+  ],
+  "answer": "Alan Shepard was the first American in space. On 5 May 1961 he flew a suborbital flight aboard the Mercury capsule Freedom 7.",
+  "body": [
+    "The flight lasted 15 minutes and 22 seconds and reached a peak altitude of 116 miles. Freedom 7 splashed down in the Atlantic Ocean north of the Bahamas, about 300 miles southeast of Cape Canaveral.",
+    "Shepard's flight came less than a month after the Soviet cosmonaut Yuri Gagarin became the first human in space on 12 April 1961. Gagarin made a full orbit of Earth, while Shepard's flight was suborbital."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "15 minutes 22 seconds",
+      "text": "Alan Shepard's Freedom 7 flight lasted 15 minutes and 22 seconds.",
+      "source": 0
+    },
+    {
+      "headline": "116 miles up",
+      "text": "Freedom 7 reached a peak altitude of 116 miles.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was Freedom 7?",
+      "a": "The Mercury capsule Alan Shepard flew on America's first human spaceflight.",
+      "source": 0
+    },
+    {
+      "q": "Where did Freedom 7 land?",
+      "a": "In the Atlantic Ocean north of the Bahamas, about 300 miles southeast of Cape Canaveral.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Shepard orbited Earth.\" His flight was suborbital; Gagarin had already made the first orbit.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Peak",
+      "Splashdown"
+    ],
+    "notes": [
+      "Freedom 7 launches on 5 May 1961.",
+      "It reaches 116 miles at its highest point.",
+      "It splashes down in the Atlantic after 15 minutes 22 seconds."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Launch",
+          "sublabel": "5 May 1961",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Peak",
+          "sublabel": "116 miles",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Splashdown",
+          "sublabel": "After 15m 22s",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of Alan Shepard's Freedom 7 flight.",
+    "brief": "America's first spaceflight."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/may-5-1961-alan-shepard-becomes-the-first-american-in-space/",
+      "publisher": "NASA",
+      "title": "May 5, 1961: Alan Shepard Becomes the First American in Space",
+      "accessed": "2026-12-27",
+      "supports": [
+        "first American in space, May 5, 1961",
+        "suborbital flight aboard Mercury capsule Freedom 7",
+        "15 minutes 22 seconds",
+        "highest point 116 miles",
+        "splashed down in Atlantic north of Bahamas, 300 miles southeast of Cape Canaveral"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/",
+      "publisher": "NASA",
+      "title": "Remembering Yuri Gagarin 50 Years Later",
+      "accessed": "2026-12-27",
+      "supports": [
+        "April 12, 1961, single orbit, first human in space"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "who-was-the-first-person-in-space",
+      "how-do-rockets-work",
+      "what-was-explorer-1"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -50,8 +50,8 @@ export default async function Page(props: Props) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
-              headline: g.seoTitle ?? g.title,
-              description: g.metaDescription ?? g.answer,
+              headline: g.title,
+              description: g.answer,
               mainEntityOfPage: origin + "/guide/" + g.slug,
               author: {
                 "@type": "Organization",

@@ -1,0 +1,169 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-is-neptune-blue",
+  "topic": "Neptune",
+  "wikipediaTitle": "Neptune",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Why is Neptune blue?",
+  "seoTitle": "Why Is Neptune Blue? Methane, Winds and a Planet Found by Maths",
+  "metaDescription": "Neptune looks blue because methane in its atmosphere absorbs other colours and reflects blue. It also has the fastest winds in the solar system at 2,000 km/h.",
+  "primaryQuery": "why is neptune blue",
+  "relatedQueries": [
+    "how was neptune discovered",
+    "how fast are winds on neptune",
+    "how long is a year on neptune",
+    "what is triton"
+  ],
+  "answer": "Neptune looks blue because methane in its atmosphere absorbs other colours of sunlight but reflects blue. Famous Voyager 2 images from 1989 were processed to look a deeper blue than the planet may actually appear.",
+  "body": [
+    "Neptune is a windy world. Its winds can top 2,000 kilometres per hour, about three times stronger than Jupiter's and nine times stronger than Earth's.",
+    "It was the first planet found by mathematical prediction rather than by scanning the sky. Urbain Le Verrier worked out where it should be, and Johann Galle found it in 1846 on his first night of searching.",
+    "Neptune orbits about 4.5 billion kilometres from the Sun, so one Neptunian year lasts about 165 Earth years. Its largest moon, Triton, orbits backwards, opposite to the planet's rotation."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Found with maths",
+      "text": "Neptune was the first planet located by mathematical prediction; Johann Galle found it in 1846 on his first night of searching.",
+      "source": 0
+    },
+    {
+      "headline": "2,000 km/h winds",
+      "text": "Winds on Neptune can reach more than 2,000 kilometres per hour.",
+      "source": 0
+    },
+    {
+      "headline": "A backwards moon",
+      "text": "Neptune's largest moon, Triton, travels in a retrograde orbit, opposite to the planet's rotation.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long is a year on Neptune?",
+      "a": "About 165 Earth years.",
+      "source": 0
+    },
+    {
+      "q": "Who discovered Neptune?",
+      "a": "Johann Galle in 1846, using a position predicted by Urbain Le Verrier.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Neptune is blue because it is covered in water.\" Its colour comes from methane gas in the atmosphere.",
+  "visual": {
+    "controls": [
+      "Neptune winds",
+      "Compared"
+    ],
+    "notes": [
+      "Neptune's winds top 2,000 km/h.",
+      "That is about three times Jupiter's strongest winds and nine times Earth's."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Wind strength (Earth = 1)",
+          "data": [
+            {
+              "label": "Earth",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "Jupiter",
+              "value": 3,
+              "display": "~3×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Neptune",
+              "value": 9,
+              "display": "~9×",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Wind strength (Earth = 1)",
+          "data": [
+            {
+              "label": "Earth",
+              "value": 1,
+              "display": "1×",
+              "accent": "sage"
+            },
+            {
+              "label": "Jupiter",
+              "value": 3,
+              "display": "~3×",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Neptune",
+              "value": 9,
+              "display": "~9×",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart comparing wind strength on Earth, Jupiter and Neptune.",
+    "brief": "The windiest planet."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/neptune/facts/",
+      "publisher": "NASA Science",
+      "title": "Neptune: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "methane absorbs other colors, reflects blue",
+        "Voyager images processed deeper blue",
+        "winds more than 2,000 km/h; three times Jupiter, nine times Earth",
+        "first planet found by mathematical prediction; Le Verrier, Galle 1846, first night",
+        "4.5 billion km; year about 165 Earth years",
+        "Triton retrograde orbit"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "why-does-uranus-spin-on-its-side",
+      "what-is-the-kuiper-belt",
+      "what-is-jupiters-great-red-spot"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Jupiter bar",
+      "resolution": "NASA gives Neptune's winds as about 3× Jupiter's and 9× Earth's; Jupiter's bar is therefore 9 ÷ 3 = 3× Earth, derived from those two ratios."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-titan",
+  "topic": "Titan",
+  "wikipediaTitle": "Titan (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Titan?",
+  "seoTitle": "What Is Titan? Saturn's Moon With Rain, Rivers and Seas",
+  "metaDescription": "Titan is Saturn's largest moon and the only moon with a substantial atmosphere. Like Earth, it has rain, rivers, lakes and seas on its surface.",
+  "primaryQuery": "what is titan",
+  "relatedQueries": [
+    "does titan have lakes",
+    "what is titan's atmosphere like",
+    "what is the dragonfly mission",
+    "biggest moon of saturn"
+  ],
+  "answer": "Titan is Saturn's largest moon. It is the only moon in the solar system known to have a substantial atmosphere, and the only place besides Earth known to have liquid on its surface.",
+  "body": [
+    "Titan has clouds, rain, rivers, lakes and seas, but they are not water. They are made of liquid hydrocarbons such as methane and ethane.",
+    "NASA plans to explore it with Dragonfly, a rotorcraft due to launch in 2028. It will spend three years flying to many sites to study chemistry that may resemble the steps that led to life."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Seas of methane",
+      "text": "Titan's lakes and seas are filled with liquid hydrocarbons such as methane and ethane.",
+      "source": 0
+    },
+    {
+      "headline": "A moon with weather",
+      "text": "Titan is the only moon in the solar system known to have a substantial atmosphere.",
+      "source": 0
+    },
+    {
+      "headline": "A drone for Titan",
+      "text": "NASA's Dragonfly rotorcraft is due to launch to Titan in 2028 and make multiple landings over three years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Titan have lakes?",
+      "a": "Yes, lakes and seas of liquid methane and ethane.",
+      "source": 0
+    },
+    {
+      "q": "What is the Dragonfly mission?",
+      "a": "A NASA rotorcraft due to launch in 2028 that will fly between sites on Titan for three years.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Titan's lakes are water.\" They hold liquid methane and ethane.",
+  "visual": {
+    "controls": [
+      "Earth",
+      "Titan"
+    ],
+    "notes": [
+      "On Earth, rain, rivers and seas are made of water.",
+      "On Titan, they are made of liquid methane and ethane."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Earth",
+          "leftValue": "Water world",
+          "leftPoints": [
+            "Rain and rivers",
+            "Seas of water",
+            "Has an atmosphere"
+          ],
+          "rightTitle": "Titan",
+          "rightValue": "Methane world",
+          "rightPoints": [
+            "Rain and rivers",
+            "Seas of methane",
+            "Has an atmosphere"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Earth",
+          "leftValue": "Water world",
+          "leftPoints": [
+            "Rain and rivers",
+            "Seas of water",
+            "Has an atmosphere"
+          ],
+          "rightTitle": "Titan",
+          "rightValue": "Methane world",
+          "rightPoints": [
+            "Rain and rivers",
+            "Seas of methane",
+            "Has an atmosphere"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of surface liquids on Earth and Titan.",
+    "brief": "Earth-like, but with methane."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/moons/titan/",
+      "publisher": "NASA Science",
+      "title": "Titan",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Saturn's largest moon",
+        "only moon with substantial atmosphere",
+        "only place besides Earth known to have liquids on surface",
+        "clouds, rain, rivers, lakes, seas of liquid hydrocarbons like methane and ethane",
+        "Dragonfly launch 2028, three years, multiple landings, prebiotic chemistry"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-does-saturn-have-rings",
+      "does-europa-have-an-ocean",
+      "what-is-io"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

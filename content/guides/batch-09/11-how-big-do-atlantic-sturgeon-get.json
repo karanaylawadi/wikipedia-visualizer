@@ -1,0 +1,143 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-do-atlantic-sturgeon-get",
+  "topic": "Atlantic sturgeon",
+  "wikipediaTitle": "Atlantic sturgeon",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big do Atlantic sturgeon get?",
+  "seoTitle": "How Big Do Atlantic Sturgeon Get? Up to 14 Feet",
+  "metaDescription": "Atlantic sturgeon can grow about 14 feet long, weigh up to 800 pounds and live 60 years. Instead of scales, they carry five rows of bony plates called scutes.",
+  "primaryQuery": "how big do atlantic sturgeon get",
+  "relatedQueries": [
+    "how long do sturgeon live",
+    "what are sturgeon scutes",
+    "where do atlantic sturgeon live",
+    "are atlantic sturgeon endangered"
+  ],
+  "answer": "Atlantic sturgeon can grow to about 14 feet long and weigh up to 800 pounds. They can live up to 60 years.",
+  "body": [
+    "Instead of ordinary scales, they have five major rows of bony plates, called scutes, running along the body. Fish in colder water grow more slowly and live longer.",
+    "They live in rivers and coastal waters of the US East Coast, from Maine to Florida. Four populations are listed as endangered and the Gulf of Maine population as threatened."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "800 pounds",
+      "text": "Atlantic sturgeon can weigh up to 800 pounds.",
+      "source": 0
+    },
+    {
+      "headline": "Armoured fish",
+      "text": "Atlantic sturgeon have five major rows of bony plates called scutes.",
+      "source": 0
+    },
+    {
+      "headline": "60 years",
+      "text": "Atlantic sturgeon can live up to 60 years; colder water means slower growth and longer life.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do Atlantic sturgeon live?",
+      "a": "In rivers and coastal waters from Maine to Florida.",
+      "source": 0
+    },
+    {
+      "q": "Are Atlantic sturgeon endangered?",
+      "a": "Four US populations are endangered and the Gulf of Maine population is threatened.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All fish are covered in scales.\" Atlantic sturgeon carry rows of bony plates called scutes.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Lifespan"
+    ],
+    "notes": [
+      "Atlantic sturgeon reach about 14 feet and up to 800 pounds.",
+      "They can live up to 60 years, longer in colder water."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Size",
+          "leftValue": "Up to ~14 ft",
+          "leftPoints": [
+            "Up to 800 pounds",
+            "Five rows of scutes",
+            "Bony plates"
+          ],
+          "rightTitle": "Lifespan",
+          "rightValue": "Up to 60 years",
+          "rightPoints": [
+            "Cold water: slower growth",
+            "Cold water: longer life",
+            "Maine to Florida"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Size",
+          "leftValue": "Up to ~14 ft",
+          "leftPoints": [
+            "Up to 800 pounds",
+            "Five rows of scutes",
+            "Bony plates"
+          ],
+          "rightTitle": "Lifespan",
+          "rightValue": "Up to 60 years",
+          "rightPoints": [
+            "Cold water: slower growth",
+            "Cold water: longer life",
+            "Maine to Florida"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Atlantic sturgeon size and lifespan.",
+    "brief": "A giant, long-lived fish."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-sturgeon",
+      "publisher": "NOAA Fisheries",
+      "title": "Atlantic Sturgeon",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 14 feet, up to 800 pounds",
+        "live up to 60 years; colder water slower growth, longer life",
+        "five major rows of dermal scutes",
+        "rivers and coastal waters from Maine to Florida",
+        "Carolina, Chesapeake Bay, New York Bight, South Atlantic endangered; Gulf of Maine threatened"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-largest-pacific-salmon",
+      "how-many-vaquitas-are-left",
+      "what-is-an-estuary"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

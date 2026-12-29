@@ -1,0 +1,145 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-heat-index",
+  "topic": "Heat index",
+  "wikipediaTitle": "Heat index",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is the heat index?",
+  "seoTitle": "What Is the Heat Index? Why Humid Days Feel Hotter",
+  "metaDescription": "The heat index measures how hot it really feels when humidity is added to the air temperature. At 96°F and 65% humidity, it feels like 121°F in the shade.",
+  "primaryQuery": "what is the heat index",
+  "relatedQueries": [
+    "why does humidity make it feel hotter",
+    "heat index vs temperature",
+    "does the heat index assume shade",
+    "what is a dangerous heat index"
+  ],
+  "answer": "The heat index is a measure of how hot it really feels when relative humidity is combined with the actual air temperature. Humid air makes the 'feels like' temperature climb well above the thermometer reading.",
+  "body": [
+    "The numbers can jump quickly. At an air temperature of 96°F with 65 percent relative humidity, the heat index is 121°F.",
+    "Heat index values were worked out for shady, light-wind conditions. Standing in full sunshine can raise the heat index by up to 15°F."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "96 feels like 121",
+      "text": "At 96°F and 65 percent relative humidity, the heat index, or how hot it feels, is 121°F.",
+      "source": 0
+    },
+    {
+      "headline": "Sun adds 15 degrees",
+      "text": "Full sunshine can raise heat index values by up to 15°F above the shaded figure.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the heat index assume shade?",
+      "a": "Yes. It was devised for shady, light-wind conditions; full sun can add up to 15°F.",
+      "source": 0
+    },
+    {
+      "q": "Why does humidity make it feel hotter?",
+      "a": "The heat index adds the effect of humidity to the air temperature, so humid days feel hotter than the thermometer shows.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The heat index is the real temperature.\" It is how hot it feels; the thermometer reading is lower.",
+  "visual": {
+    "controls": [
+      "In the shade",
+      "In full sun"
+    ],
+    "notes": [
+      "At 96°F and 65 percent humidity, it feels like 121°F in the shade.",
+      "In full sunshine, the heat index can rise by up to 15°F more."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Shade (°F)",
+          "data": [
+            {
+              "label": "Air temp",
+              "value": 96,
+              "display": "96°F",
+              "accent": "sage"
+            },
+            {
+              "label": "Feels like",
+              "value": 121,
+              "display": "121°F",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Full sun (°F)",
+          "data": [
+            {
+              "label": "Air temp",
+              "value": 96,
+              "display": "96°F",
+              "accent": "sage"
+            },
+            {
+              "label": "Up to",
+              "value": 136,
+              "display": "136°F",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "°F"
+    },
+    "altText": "Bar charts comparing air temperature and heat index in shade and full sun.",
+    "brief": "How hot 96°F can feel."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/safety/heat-index",
+      "publisher": "National Weather Service",
+      "title": "What Is the Heat Index?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "how hot it really feels when relative humidity is factored in with air temperature",
+        "96°F and 65% relative humidity gives heat index 121°F",
+        "devised for shady, light wind conditions",
+        "full sunshine can increase values by up to 15°F"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-the-equator-hotter-than-the-poles",
+      "what-is-a-flash-flood",
+      "what-is-fog"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Full-sun bar",
+      "resolution": "136°F is the NWS example (121°F) plus its stated maximum full-sun increase (15°F), labelled 'Up to'."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

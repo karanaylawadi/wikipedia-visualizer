@@ -1,0 +1,145 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-a-steller-sea-lion",
+  "topic": "Steller sea lion",
+  "wikipediaTitle": "Steller sea lion",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big is a Steller sea lion?",
+  "seoTitle": "How Big Is a Steller Sea Lion? The Largest Eared Seal",
+  "metaDescription": "Steller sea lions are the largest eared seals: males reach 11 feet and 2,500 pounds. They live around the North Pacific rim, from Japan to California.",
+  "primaryQuery": "how big is a steller sea lion",
+  "relatedQueries": [
+    "largest sea lion",
+    "where do steller sea lions live",
+    "what do steller sea lions eat",
+    "are steller sea lions endangered"
+  ],
+  "answer": "The Steller sea lion is the largest member of the eared seal family. Adult males grow up to 11 feet long and 2,500 pounds, while females reach 7.5 to 9.5 feet and up to 800 pounds.",
+  "body": [
+    "They are named after Georg Wilhelm Steller, a German naturalist on the Bering expedition who first described the species in 1742. They live around the North Pacific rim, from northern Japan through the Aleutian Islands and Alaska down to central California. Steller sea lions eat more than a hundred kinds of fish, plus squid and octopus, mostly hunting at night.",
+    "The eastern population recovered and was removed from the endangered list in 2013. The western population is still listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "2,500-pound males",
+      "text": "Adult male Steller sea lions can reach 11 feet and 2,500 pounds.",
+      "source": 0
+    },
+    {
+      "headline": "Named in 1742",
+      "text": "The species is named for naturalist Georg Wilhelm Steller, who described it in 1742.",
+      "source": 0
+    },
+    {
+      "headline": "Night hunters",
+      "text": "Steller sea lions forage mostly at night.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do Steller sea lions live?",
+      "a": "Around the North Pacific rim, from northern Japan and the Aleutians to Alaska and central California.",
+      "source": 0
+    },
+    {
+      "q": "Are Steller sea lions endangered?",
+      "a": "The western population is endangered; the eastern population recovered and was delisted in 2013.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Male and female sea lions are about the same size.\" Male Stellers can weigh three times as much as females.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Weight"
+    ],
+    "notes": [
+      "Males reach 11 feet; females 7.5 to 9.5 feet.",
+      "Males reach 2,500 pounds; females up to 800."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Female",
+              "value": 9.5,
+              "display": "up to 9.5",
+              "accent": "sage"
+            },
+            {
+              "label": "Male",
+              "value": 11,
+              "display": "up to 11",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Weight (pounds)",
+          "data": [
+            {
+              "label": "Female",
+              "value": 800,
+              "display": "up to 800",
+              "accent": "sage"
+            },
+            {
+              "label": "Male",
+              "value": 2500,
+              "display": "up to 2,500",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing male and female Steller sea lions.",
+    "brief": "Males are giants."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/steller-sea-lion",
+      "publisher": "NOAA Fisheries",
+      "title": "Steller Sea Lion",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest member of Otariidae, eared seals",
+        "males up to 11 feet, 2,500 pounds; females 7.5-9.5 feet, up to 800",
+        "named for Georg Wilhelm Steller, described 1742",
+        "North Pacific rim: Hokkaido, Kurils, Aleutians, Bering Sea, Alaska, central California",
+        "over a hundred fish species, squid, octopus; forage at night",
+        "western DPS endangered; eastern delisted 2013"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-many-hawaiian-monk-seals-are-left",
+      "are-orcas-dolphins",
+      "what-is-a-kelp-forest"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

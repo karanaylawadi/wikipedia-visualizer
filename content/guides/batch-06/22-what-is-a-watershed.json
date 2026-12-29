@@ -1,0 +1,127 @@
+{
+  "number": 22,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-watershed",
+  "topic": "Drainage basin",
+  "wikipediaTitle": "Drainage basin",
+  "category": "Earth",
+  "cluster": "E. Ocean and water",
+  "title": "What is a watershed?",
+  "seoTitle": "What Is a Watershed? How Land Drains to Rivers and Bays",
+  "metaDescription": "A watershed is an area of land where all streams and rain drain to a common outlet, such as a river mouth or bay. Ridges called divides separate watersheds.",
+  "primaryQuery": "what is a watershed",
+  "relatedQueries": [
+    "watershed vs drainage basin",
+    "what is a drainage divide",
+    "why are watersheds important",
+    "how big is a watershed"
+  ],
+  "answer": "A watershed is an area of land that drains all its streams and rainfall to a common outlet, such as a point on a river, the mouth of a bay or a reservoir. It is also called a drainage basin or catchment.",
+  "body": [
+    "Ridges and hills separate one watershed from the next. These high points form the drainage divide.",
+    "Watersheds can be as small as a footprint or large enough to contain many smaller watersheds. The Chesapeake Bay watershed, for example, drains many rivers into the bay before the water reaches the Atlantic Ocean.",
+    "What happens upslope matters downstream. Anything that affects the land in a watershed, natural or human-made, can change the flow and quality of the water in its rivers."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "As small as a footprint",
+      "text": "A watershed can be as small as a footprint or big enough to hold many smaller watersheds.",
+      "source": 0
+    },
+    {
+      "headline": "Upstream affects downstream",
+      "text": "The flow and water quality of a river are affected by what happens upslope in its watershed.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a watershed the same as a drainage basin?",
+      "a": "Yes. The terms watershed, drainage basin and catchment are often used interchangeably.",
+      "source": 0
+    },
+    {
+      "q": "What is a drainage divide?",
+      "a": "The ridges and hills that separate two watersheds.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A watershed is a building that stores water.\" It is the land area that drains to a common outlet.",
+  "visual": {
+    "controls": [
+      "Divide",
+      "Streams",
+      "Outlet"
+    ],
+    "notes": [
+      "Ridges and hills form the divide at the watershed's edge.",
+      "Rain and streams flow downhill across the land.",
+      "All the water drains to one common outlet."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Divide",
+          "sublabel": "Ridges, hills",
+          "accent": "sage"
+        },
+        {
+          "label": "Streams",
+          "sublabel": "Flow downhill",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Outlet",
+          "sublabel": "One exit",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a watershed drains to one outlet.",
+    "brief": "How a watershed works."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/watersheds-and-drainage-basins",
+      "publisher": "USGS",
+      "title": "Watersheds and Drainage Basins",
+      "accessed": "2026-12-27",
+      "supports": [
+        "area of land draining all streams and rainfall to common outlet",
+        "drainage basin or catchment",
+        "ridges and hills form the drainage divide",
+        "as small as a footprint; large contain smaller watersheds",
+        "Chesapeake Bay watershed",
+        "streamflow and water quality affected by things upslope"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-an-estuary",
+      "what-is-the-water-cycle",
+      "how-much-water-is-on-earth"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

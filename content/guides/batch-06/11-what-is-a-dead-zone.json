@@ -1,0 +1,129 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-dead-zone",
+  "topic": "Dead zone (ecology)",
+  "wikipediaTitle": "Dead zone (ecology)",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a dead zone in the ocean?",
+  "seoTitle": "What Is a Dead Zone? Low-Oxygen Water and Nutrient Pollution",
+  "metaDescription": "A dead zone is an area of water with so little oxygen that most sea life leaves or dies. Nutrient pollution feeds algae whose decay uses up the oxygen.",
+  "primaryQuery": "what is a dead zone in the ocean",
+  "relatedQueries": [
+    "what causes dead zones",
+    "what is hypoxia",
+    "where is the largest dead zone",
+    "gulf dead zone size"
+  ],
+  "answer": "A dead zone is an area of water with so little oxygen that most marine life either leaves or dies. Scientists call this low-oxygen condition hypoxia, and it can turn habitats into biological deserts.",
+  "body": [
+    "Nutrient pollution is the main cause of human-made dead zones. Extra nutrients from runoff and wastewater make algae grow out of control, and when the algae sink and decompose, the process uses up oxygen.",
+    "The second-largest dead zone in the world is in the northern Gulf of America, formerly known as the Gulf of Mexico. In 2026 it measured 1,332 square miles, the second smallest in its 40-year record."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Second largest on Earth",
+      "text": "The northern Gulf of America has the second-largest dead zone in the world.",
+      "source": 0
+    },
+    {
+      "headline": "2026 measurement",
+      "text": "The 2026 Gulf hypoxic zone covered 1,332 square miles, the second smallest in 40 years of records.",
+      "source": 0
+    },
+    {
+      "headline": "Decay steals oxygen",
+      "text": "When algae fed by nutrient pollution sink and decompose, they use up the oxygen in the water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is hypoxia?",
+      "a": "A reduced level of oxygen in the water; in the Gulf, 2 milligrams per litre or less at the seafloor.",
+      "source": 0
+    },
+    {
+      "q": "What causes dead zones?",
+      "a": "Mainly nutrient pollution from runoff and wastewater, which feeds algae whose decay consumes oxygen.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Dead zones are caused by toxic chemicals.\" Most human-made dead zones are caused by too many nutrients, which lead to oxygen loss.",
+  "visual": {
+    "controls": [
+      "Nutrients",
+      "Algae bloom",
+      "Oxygen lost"
+    ],
+    "notes": [
+      "Runoff and wastewater carry extra nutrients into the water.",
+      "The nutrients make algae grow out of control.",
+      "Algae sink and decompose, using up oxygen."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Nutrients",
+          "sublabel": "From runoff",
+          "accent": "sage"
+        },
+        {
+          "label": "Algae bloom",
+          "sublabel": "Overgrowth",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Oxygen lost",
+          "sublabel": "Decay uses it",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how nutrient pollution creates a dead zone.",
+    "brief": "How a dead zone forms."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/deadzone.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Dead Zone?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "dead zone common term for hypoxia, reduced oxygen",
+        "most marine life leaves or dies; biological deserts",
+        "nutrient pollution primary cause of human-made zones",
+        "excess nutrients from runoff or wastewater; algae sink and decompose, consuming oxygen",
+        "2026 Gulf hypoxic zone 1,332 sq mi, 2nd smallest in 40-year record",
+        "hypoxic = 2 mg/L or lower at seafloor",
+        "second largest dead zone in the world, northern Gulf of America"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-red-tide",
+      "how-much-oxygen-comes-from-the-ocean",
+      "what-is-a-watershed"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

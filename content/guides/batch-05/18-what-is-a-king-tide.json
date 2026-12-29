@@ -1,0 +1,141 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-king-tide",
+  "topic": "King tide",
+  "wikipediaTitle": "King tide",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a king tide?",
+  "seoTitle": "What Is a King Tide? Exceptionally High Tides Explained",
+  "metaDescription": "King tide is a non-scientific name for an exceptionally high tide. These tides often come with a new or full moon, or when the Moon is closest to Earth.",
+  "primaryQuery": "what is a king tide",
+  "relatedQueries": [
+    "when do king tides happen",
+    "what causes king tides",
+    "is king tide a scientific term",
+    "king tide vs spring tide"
+  ],
+  "answer": "'King tide' is a non-scientific term people use for exceptionally high tides. These higher-than-normal tides typically happen around a new or full moon, and when the Moon is at perigee, its closest point to Earth.",
+  "body": [
+    "Tides are very long waves that move across the ocean as the gravitational pull of the Moon and Sun changes. As the Moon and Earth move through their monthly and yearly orbits, those pulls line up more strongly at some times than others.",
+    "In some parts of the country, especially high tides also come in particular seasons. NOAA publishes a high-tide flooding outlook so coastal communities can see when to expect them."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not a science word",
+      "text": "'King tide' is a non-scientific term for exceptionally high tides.",
+      "source": 0
+    },
+    {
+      "headline": "Moon at perigee",
+      "text": "Unusually high tides often come when the Moon is at perigee, its closest point to Earth.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "When do king tides happen?",
+      "a": "Typically around a new or full moon, when the Moon is at perigee, or in certain seasons in some places.",
+      "source": 0
+    },
+    {
+      "q": "Is king tide a scientific term?",
+      "a": "No. It is a popular name for exceptionally high tides.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"King tides are caused by storms.\" They are astronomical tides, driven by the Moon and Sun; storms can add to them.",
+  "visual": {
+    "controls": [
+      "Normal tide",
+      "King tide"
+    ],
+    "notes": [
+      "An ordinary high tide follows the usual monthly pattern.",
+      "Exceptionally high tides come near new or full moon, or when the Moon is closest."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Normal high tide",
+          "leftValue": "Everyday",
+          "leftPoints": [
+            "Moon and Sun pull",
+            "Usual height",
+            "Monthly pattern"
+          ],
+          "rightTitle": "King tide",
+          "rightValue": "Exceptionally high",
+          "rightPoints": [
+            "New or full moon",
+            "Moon at perigee",
+            "Some seasons"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Normal high tide",
+          "leftValue": "Everyday",
+          "leftPoints": [
+            "Moon and Sun pull",
+            "Usual height",
+            "Monthly pattern"
+          ],
+          "rightTitle": "King tide",
+          "rightValue": "Exceptionally high",
+          "rightPoints": [
+            "New or full moon",
+            "Moon at perigee",
+            "Some seasons"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of a normal high tide and a king tide.",
+    "brief": "When high tide goes higher."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/kingtide.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a King Tide?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "non-scientific term for exceptionally high tides",
+        "typically during new or full moon",
+        "Moon at perigee",
+        "specific seasons in some places",
+        "tides are long-period waves from Moon and Sun gravity",
+        "monthly and yearly orbits"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides"
+    ],
+    "batch": [
+      "what-causes-tides",
+      "what-causes-ocean-waves",
+      "supermoon-vs-full-moon"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

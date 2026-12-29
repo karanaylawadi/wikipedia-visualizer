@@ -1,0 +1,121 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "is-sea-level-rising",
+  "topic": "Sea level rise",
+  "wikipediaTitle": "Sea level rise",
+  "category": "Ocean",
+  "cluster": "H. Air and climate",
+  "title": "Is sea level rising?",
+  "seoTitle": "Is Sea Level Rising? Yes, and the Rate Is Increasing",
+  "metaDescription": "Sea level is rising at an increasing rate, about an eighth of an inch a year, NOAA says. Warming water expands and melting land ice adds water to the sea.",
+  "primaryQuery": "is sea level rising",
+  "relatedQueries": [
+    "how fast is sea level rising",
+    "what causes sea level rise",
+    "how much has sea level risen",
+    "will sea level keep rising"
+  ],
+  "answer": "Yes. NOAA says sea level is rising at an increasing rate, currently about one-eighth of an inch (3.2 millimetres) a year. In 2014, global sea level was 2.6 inches above the 1993 average, the highest annual average in the satellite record.",
+  "body": [
+    "There are two main causes. Water expands as the ocean warms, and melting land ice, such as glaciers and ice sheets, adds more water to the sea.",
+    "The ocean absorbs more than 90 percent of the extra heat trapped in the atmosphere by human emissions. Sea levels will likely keep rising for many centuries, at rates higher than this century's."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "3.2 mm a year",
+      "text": "Global sea level is rising about one-eighth of an inch (3.2 mm) per year.",
+      "source": 0
+    },
+    {
+      "headline": "90 percent of the heat",
+      "text": "The ocean absorbs more than 90 percent of the extra atmospheric heat from human emissions.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes sea level rise?",
+      "a": "Thermal expansion of warming seawater and melting land ice such as glaciers and ice sheets.",
+      "source": 0
+    },
+    {
+      "q": "Will sea level keep rising?",
+      "a": "Yes. NOAA says it will likely keep rising for many centuries.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Melting sea ice is the main cause of sea level rise.\" The main causes are warming water expanding and melting land ice.",
+  "visual": {
+    "controls": [
+      "Warming water",
+      "Melting land ice"
+    ],
+    "notes": [
+      "Warmer seawater expands and takes up more space.",
+      "Melting glaciers and ice sheets add water to the ocean."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Ocean warms",
+          "causeDetail": "Absorbs heat",
+          "bridge": "Water expands",
+          "effect": "Sea level rises",
+          "effectDetail": "~3.2 mm a year",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Land ice melts",
+          "causeDetail": "Glaciers, ice sheets",
+          "bridge": "Water added",
+          "effect": "Sea level rises",
+          "effectDetail": "Rate increasing",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the two main causes of sea level rise.",
+    "brief": "Why the sea is rising."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/sealevel.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Is Sea Level Rising?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rising at an increasing rate",
+        "about one-eighth of an inch per year (3.2 mm)",
+        "2014: 2.6 inches above 1993 average, highest in satellite record",
+        "thermal expansion and melting land-based ice",
+        "ocean absorbs more than 90 percent of increased heat",
+        "rise for many centuries at higher rates"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-glaciers-form",
+      "what-is-ocean-acidification",
+      "what-is-storm-surge"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

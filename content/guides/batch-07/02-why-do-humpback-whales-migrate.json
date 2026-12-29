@@ -1,0 +1,155 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-humpback-whales-migrate",
+  "topic": "Humpback whale",
+  "wikipediaTitle": "Humpback whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How far do humpback whales migrate?",
+  "seoTitle": "How Far Do Humpback Whales Migrate? Up to 5,000 Miles",
+  "metaDescription": "Humpback whales have one of the longest migrations of any mammal. Some swim 5,000 miles between cold feeding grounds and tropical breeding grounds.",
+  "primaryQuery": "how far do humpback whales migrate",
+  "relatedQueries": [
+    "why do humpback whales migrate",
+    "what is bubble net feeding",
+    "how big are humpback whales",
+    "how long do humpback whales live"
+  ],
+  "answer": "Humpback whales have one of the longest migrations of any mammal on the planet. Some populations swim about 5,000 miles between colder feeding grounds and tropical breeding grounds.",
+  "body": [
+    "Humpbacks grow up to about 60 feet long and weigh up to about 40 tons. Their very long flippers gave them their scientific name, Megaptera, meaning 'big-winged'.",
+    "They are famous for a group hunting trick called bubble-net feeding. Whales blow curtains of air bubbles to herd prey into a tight group, then lunge upward to swallow it.",
+    "Humpbacks can live about 80 to 90 years. Separate populations live in the North Pacific, the North Atlantic and the Southern Hemisphere."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Big-winged whale",
+      "text": "The humpback's scientific name, Megaptera, means 'big-winged', after its very long flippers.",
+      "source": 0
+    },
+    {
+      "headline": "Bubble nets",
+      "text": "Humpbacks blow curtains of bubbles to trap prey, then lunge up through them to feed.",
+      "source": 0
+    },
+    {
+      "headline": "5,000-mile journeys",
+      "text": "Some humpback populations migrate about 5,000 miles between feeding and breeding grounds.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do humpback whales migrate?",
+      "a": "To move between colder feeding grounds and warm tropical breeding grounds.",
+      "source": 0
+    },
+    {
+      "q": "How big are humpback whales?",
+      "a": "Up to about 60 feet long and about 40 tons.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Whales stay in one ocean region all year.\" Humpbacks travel thousands of miles between feeding and breeding grounds.",
+  "visual": {
+    "controls": [
+      "Feeding grounds",
+      "Breeding grounds"
+    ],
+    "notes": [
+      "In colder waters, humpbacks feed, often using bubble nets.",
+      "In tropical waters, they breed, up to 5,000 miles away."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Feeding grounds",
+          "leftValue": "Cold water",
+          "leftPoints": [
+            "Colder regions",
+            "Bubble-net feeding",
+            "Where they eat"
+          ],
+          "rightTitle": "Breeding grounds",
+          "rightValue": "Tropical water",
+          "rightPoints": [
+            "Up to 5,000 miles",
+            "Where they breed",
+            "Warm regions"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Feeding grounds",
+          "leftValue": "Cold water",
+          "leftPoints": [
+            "Colder regions",
+            "Bubble-net feeding",
+            "Where they eat"
+          ],
+          "rightTitle": "Breeding grounds",
+          "rightValue": "Tropical water",
+          "rightPoints": [
+            "Up to 5,000 miles",
+            "Where they breed",
+            "Warm regions"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of humpback feeding and breeding grounds.",
+    "brief": "A whale's two homes."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Humpback Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "one of the longest migrations of any mammal",
+        "some populations swim 5,000 miles between tropical breeding and colder feeding grounds",
+        "up to about 60 feet, about 40 tons",
+        "Megaptera means big-winged, long pectoral fins",
+        "bubble net feeding",
+        "80 to 90 years",
+        "populations in North Pacific, North Atlantic, Southern Hemisphere"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-far-do-gray-whales-migrate",
+      "how-big-is-a-blue-whale",
+      "why-do-birds-migrate"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Seasons in comparison",
+      "resolution": "NOAA's page describes feeding and breeding grounds; 'summer' and 'winter' labels were removed on re-read because the fetched text does not give seasons."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

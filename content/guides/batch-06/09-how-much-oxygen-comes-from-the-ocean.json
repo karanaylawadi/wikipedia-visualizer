@@ -1,0 +1,150 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-much-oxygen-comes-from-the-ocean",
+  "topic": "Ocean oxygen",
+  "wikipediaTitle": "Phytoplankton",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How much oxygen comes from the ocean?",
+  "seoTitle": "How Much Oxygen Comes From the Ocean? About Half",
+  "metaDescription": "About half of Earth's oxygen comes from the ocean, mostly from drifting phytoplankton. One tiny bacterium, Prochlorococcus, makes up to 20% of it.",
+  "primaryQuery": "how much oxygen comes from the ocean",
+  "relatedQueries": [
+    "what produces oxygen in the ocean",
+    "what is phytoplankton",
+    "what is prochlorococcus",
+    "does the ocean produce more oxygen than trees"
+  ],
+  "answer": "Scientists estimate that roughly half of the oxygen produced on Earth comes from the ocean. Most of it is made by phytoplankton: drifting plants, algae and some bacteria that photosynthesise.",
+  "body": [
+    "One of the most important producers is Prochlorococcus, the smallest photosynthetic organism on Earth. This tiny bacterium produces up to 20 percent of the oxygen in the entire biosphere.",
+    "The ocean does not keep all that oxygen for the air. Marine life consumes roughly the same amount the ocean produces, through breathing, cellular respiration and the decay of dead plants and animals."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Half from the sea",
+      "text": "Roughly half of the oxygen produced on Earth comes from the ocean.",
+      "source": 0
+    },
+    {
+      "headline": "A tiny giant",
+      "text": "Prochlorococcus, the smallest photosynthetic organism on Earth, produces up to 20 percent of the oxygen in the biosphere.",
+      "source": 0
+    },
+    {
+      "headline": "Made and used",
+      "text": "Marine life consumes about as much oxygen as the ocean produces.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What produces oxygen in the ocean?",
+      "a": "Mostly phytoplankton, drifting plants, algae and some bacteria that photosynthesise.",
+      "source": 0
+    },
+    {
+      "q": "What is Prochlorococcus?",
+      "a": "The smallest photosynthetic organism on Earth, a bacterium that produces up to 20 percent of the biosphere's oxygen.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Rainforests make most of the oxygen we breathe.\" Roughly half of Earth's oxygen production happens in the ocean.",
+  "visual": {
+    "controls": [
+      "Earth's oxygen",
+      "Prochlorococcus"
+    ],
+    "notes": [
+      "Roughly half of Earth's oxygen production comes from the ocean.",
+      "One tiny bacterium produces up to 20 percent of the biosphere's oxygen."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Share of Earth's oxygen production",
+          "data": [
+            {
+              "label": "Ocean",
+              "value": 50,
+              "display": "~50%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Land",
+              "value": 50,
+              "display": "~50%",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "Share of biosphere oxygen",
+          "data": [
+            {
+              "label": "Prochlorococcus",
+              "value": 20,
+              "display": "up to 20%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Everything else",
+              "value": 80,
+              "display": "~80%",
+              "accent": "sage"
+            }
+          ]
+        }
+      ],
+      "unit": "%"
+    },
+    "altText": "Bar charts of the ocean's share of oxygen and Prochlorococcus's share.",
+    "brief": "Where our oxygen comes from."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "How Much Oxygen Comes From the Ocean?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "roughly half of oxygen production comes from the ocean",
+        "phytoplankton: plants, algae, bacteria that photosynthesize",
+        "Prochlorococcus smallest photosynthetic organism; up to 20% of biosphere oxygen",
+        "marine life consumes roughly the same amount; respiration and decay"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-dead-zone",
+      "what-is-a-kelp-forest",
+      "what-is-ocean-acidification"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Chart remainders",
+      "resolution": "'Land ~50%' and 'Everything else ~80%' are the remainders of NOAA's 'roughly half' and 'up to 20%' figures."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

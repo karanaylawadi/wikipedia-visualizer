@@ -1,0 +1,155 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-beluga-whales-white",
+  "topic": "Beluga whale",
+  "wikipediaTitle": "Beluga whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are beluga whales white?",
+  "seoTitle": "Why Are Beluga Whales White? The Canaries of the Sea",
+  "metaDescription": "Beluga calves are born dark gray and turn white as they mature. Called canaries of the sea for their chirps and whistles, belugas live in the Arctic.",
+  "primaryQuery": "why are beluga whales white",
+  "relatedQueries": [
+    "are beluga whales born white",
+    "why are belugas called canaries of the sea",
+    "where do beluga whales live",
+    "how long do beluga whales live"
+  ],
+  "answer": "Beluga whales are not born white. Calves are dark gray and gradually lighten with age, becoming white when they reach maturity.",
+  "body": [
+    "Belugas are nicknamed the 'canaries of the sea' for their whistles, squeals, moos, chirps and clicks. Unlike most whales, their neck bones are not fused, so they can nod and turn their heads.",
+    "They live in the Arctic Ocean and nearby seas, around Alaska, Russia, Canada and Greenland. Adults grow up to 16 feet long and average about 3,150 pounds.",
+    "The Cook Inlet population in Alaska fell by nearly 80 percent between 1979 and 2018 and is listed as endangered. Belugas can live up to about 90 years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Born gray",
+      "text": "Beluga calves are dark gray and turn white only as they mature.",
+      "source": 0
+    },
+    {
+      "headline": "Canaries of the sea",
+      "text": "Belugas whistle, squeal, moo, chirp and click, earning the nickname 'canaries of the sea'.",
+      "source": 0
+    },
+    {
+      "headline": "A nodding whale",
+      "text": "Beluga neck bones are not fused, so they can nod and turn their heads.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do beluga whales live?",
+      "a": "In the Arctic Ocean and nearby seas around Alaska, Russia, Canada and Greenland.",
+      "source": 0
+    },
+    {
+      "q": "How long do beluga whales live?",
+      "a": "Up to about 90 years.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Belugas are white from birth.\" Calves are dark gray and whiten with age.",
+  "visual": {
+    "controls": [
+      "Calf",
+      "Adult"
+    ],
+    "notes": [
+      "Beluga calves are born dark gray.",
+      "Adults turn white at maturity."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Calf",
+          "leftValue": "Dark gray",
+          "leftPoints": [
+            "Born gray",
+            "Lightens with age",
+            "Not yet mature"
+          ],
+          "rightTitle": "Adult",
+          "rightValue": "White",
+          "rightPoints": [
+            "White at maturity",
+            "Up to 16 feet",
+            "Lives up to 90 years"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Calf",
+          "leftValue": "Dark gray",
+          "leftPoints": [
+            "Born gray",
+            "Lightens with age",
+            "Not yet mature"
+          ],
+          "rightTitle": "Adult",
+          "rightValue": "White",
+          "rightPoints": [
+            "White at maturity",
+            "Up to 16 feet",
+            "Lives up to 90 years"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of a beluga calf and adult.",
+    "brief": "From gray to white."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/beluga-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Beluga Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "calves dark gray, lighten with age, white at maturity",
+        "canaries of the sea: whistles, squeals, moos, chirps, clicks",
+        "neck vertebrae not fused; can nod and turn heads",
+        "Arctic Ocean; Alaska, Russia, Canada, Greenland",
+        "up to 16 feet; average 3,150 pounds",
+        "Cook Inlet endangered; declined nearly 80% 1979-2018",
+        "up to 90 years"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "what-is-permafrost",
+      "how-long-do-bottlenose-dolphins-live"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Stays with mother'",
+      "resolution": "Removed on re-read: NOAA's beluga page excerpt does not say this. Replaced with a sourced point."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

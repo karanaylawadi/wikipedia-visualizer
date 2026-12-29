@@ -1,0 +1,166 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-largest-moon-in-the-solar-system",
+  "topic": "Ganymede",
+  "wikipediaTitle": "Ganymede (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is the largest moon in the solar system?",
+  "seoTitle": "What Is the Largest Moon in the Solar System? Ganymede",
+  "metaDescription": "Jupiter's moon Ganymede is the largest moon in the solar system, bigger than Mercury. It is the only moon with its own magnetic field and may hide an ocean.",
+  "primaryQuery": "what is the largest moon in the solar system",
+  "relatedQueries": [
+    "is ganymede bigger than mercury",
+    "does ganymede have an ocean",
+    "which moon has a magnetic field",
+    "second largest moon"
+  ],
+  "answer": "Ganymede, a moon of Jupiter, is the largest moon in the solar system. It is even bigger than the planet Mercury.",
+  "body": [
+    "Ganymede is the only moon known to have its own magnetic field. There is also strong evidence that it has an underground saltwater ocean.",
+    "Spacecraft have studied it for decades. Pioneer 10 took the first close-up images in 1973, and NASA's Juno photographed it most recently, in June 2021.",
+    "Saturn's moon Titan is also larger than Mercury. NASA describes Titan as Saturn's giant moon, but Ganymede holds the overall record."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Bigger than a planet",
+      "text": "Ganymede, Jupiter's largest moon, is bigger than the planet Mercury.",
+      "source": 0
+    },
+    {
+      "headline": "A moon with a magnet",
+      "text": "Ganymede is the only moon known to have its own magnetic field.",
+      "source": 0
+    },
+    {
+      "headline": "A hidden ocean",
+      "text": "There is strong evidence that Ganymede has an underground saltwater ocean.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Ganymede bigger than Mercury?",
+      "a": "Yes. Ganymede is bigger than the planet Mercury.",
+      "source": 0
+    },
+    {
+      "q": "Which moon has its own magnetic field?",
+      "a": "Ganymede is the only moon known to have one.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Our Moon is one of the biggest because it looks so large.\" Ganymede and Titan are both larger than the planet Mercury.",
+  "visual": {
+    "controls": [
+      "Ganymede",
+      "Mercury"
+    ],
+    "notes": [
+      "Ganymede is the largest moon in the solar system.",
+      "Mercury, the smallest planet, is smaller than Ganymede."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Ganymede",
+          "leftValue": "Largest moon",
+          "leftPoints": [
+            "Orbits Jupiter",
+            "Own magnetic field",
+            "Likely hidden ocean"
+          ],
+          "rightTitle": "Mercury",
+          "rightValue": "Smallest planet",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Smaller than Ganymede",
+            "No moons"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Ganymede",
+          "leftValue": "Largest moon",
+          "leftPoints": [
+            "Orbits Jupiter",
+            "Own magnetic field",
+            "Likely hidden ocean"
+          ],
+          "rightTitle": "Mercury",
+          "rightValue": "Smallest planet",
+          "rightPoints": [
+            "Orbits the Sun",
+            "Smaller than Ganymede",
+            "No moons"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Ganymede and Mercury.",
+    "brief": "A moon bigger than a planet."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/ganymede/",
+      "publisher": "NASA Science",
+      "title": "Ganymede",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest moon in solar system, bigger than Mercury",
+        "only moon known to have its own magnetic field",
+        "strong evidence of underground saltwater ocean",
+        "Pioneer 10 first close-ups 1973",
+        "Juno most recent, June 2021"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/saturn/moons/",
+      "publisher": "NASA Science",
+      "title": "Saturn Moons",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Titan larger than the planet Mercury"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mercury/facts/",
+      "publisher": "NASA Science",
+      "title": "Mercury: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "smallest planet",
+        "no moons"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "does-europa-have-an-ocean",
+      "what-is-titan",
+      "what-is-enceladus"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

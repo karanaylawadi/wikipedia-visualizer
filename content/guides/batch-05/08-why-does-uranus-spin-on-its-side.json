@@ -1,0 +1,169 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-does-uranus-spin-on-its-side",
+  "topic": "Uranus",
+  "wikipediaTitle": "Uranus",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Why does Uranus spin on its side?",
+  "seoTitle": "Why Does Uranus Spin on Its Side? Tilt, Seasons and Colour",
+  "metaDescription": "Uranus is tilted almost 98 degrees, so it rolls around the Sun on its side. Each pole gets about 21 years of sunlight, then 21 years of darkness.",
+  "primaryQuery": "why does uranus spin on its side",
+  "relatedQueries": [
+    "how tilted is uranus",
+    "why is uranus blue green",
+    "how long is a year on uranus",
+    "who discovered uranus"
+  ],
+  "answer": "Uranus rotates at nearly a right angle to its orbit, with an axial tilt of about 98 degrees, so it appears to spin on its side. NASA's facts page does not say how it got that way; it records the extreme tilt and its effect on the seasons.",
+  "body": [
+    "The tilt gives Uranus the most extreme seasons of any planet. For nearly a quarter of each 84-year orbit, the Sun shines directly over one pole, while the other half of the planet has a 21-year dark winter.",
+    "Uranus looks blue-green because methane in its atmosphere absorbs red light. It is about four times wider than Earth and orbits about 2.9 billion kilometres from the Sun.",
+    "William Herschel discovered Uranus in 1781, at first thinking it was a comet or a star. Its 28 known moons are named after characters from Shakespeare and Alexander Pope."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "21-year winters",
+      "text": "Because Uranus spins on its side, parts of the planet go through a 21-year-long dark winter.",
+      "source": 0
+    },
+    {
+      "headline": "Shakespeare's moons",
+      "text": "Uranus's moons are named after characters from Shakespeare and Alexander Pope, not Greek or Roman myths.",
+      "source": 0
+    },
+    {
+      "headline": "Mistaken for a comet",
+      "text": "When William Herschel found Uranus in 1781, he first thought it was a comet or a star.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long is a year on Uranus?",
+      "a": "About 84 Earth years.",
+      "source": 0
+    },
+    {
+      "q": "Why is Uranus blue-green?",
+      "a": "Methane gas in its atmosphere absorbs red light, leaving a blue-green colour.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Uranus spins upright like the other planets.\" Its axis is tilted about 98 degrees, so it rolls around the Sun on its side.",
+  "visual": {
+    "controls": [
+      "Earth's tilt",
+      "Uranus's tilt"
+    ],
+    "notes": [
+      "Earth's axis is tilted 23.4 degrees.",
+      "Uranus's axis is tilted about 98 degrees, so it spins on its side."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Axial tilt (degrees)",
+          "data": [
+            {
+              "label": "Earth",
+              "value": 23.4,
+              "display": "23.4°",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Uranus",
+              "value": 97.77,
+              "display": "97.8°",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Axial tilt (degrees)",
+          "data": [
+            {
+              "label": "Earth",
+              "value": 23.4,
+              "display": "23.4°",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Uranus",
+              "value": 97.77,
+              "display": "97.8°",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "°"
+    },
+    "altText": "Bar chart comparing the axial tilt of Earth and Uranus.",
+    "brief": "How far Uranus leans."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "publisher": "NASA Science",
+      "title": "Uranus: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rotates at nearly 90-degree angle; tilt 97.77 degrees",
+        "Sun over each pole for nearly a quarter of a year; 21-year dark winter",
+        "methane absorbs red light, blue-green",
+        "about four times wider than Earth",
+        "2.9 billion km",
+        "84 Earth years",
+        "Herschel 1781; thought comet or star",
+        "28 moons named for Shakespeare and Pope"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "publisher": "NASA Science",
+      "title": "Earth: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "axial tilt 23.4 degrees"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "why-is-neptune-blue",
+      "why-does-saturn-have-rings",
+      "what-is-the-kuiper-belt"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Cause of tilt",
+      "resolution": "NASA's Uranus facts page does not explain the cause; the answer says so rather than repeating the collision hypothesis without a source."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}
