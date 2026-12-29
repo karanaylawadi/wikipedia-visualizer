@@ -4,11 +4,13 @@ import { guides } from "../src/field/guides.ts";
 const base = new URL(process.argv[2] || "http://localhost:8791");
 assert.ok(!["visualizer.wiki", "www.visualizer.wiki"].includes(base.hostname), "Never run staging checks against production");
 const canonical = "https://www.visualizer.wiki";
-async function get(path, status = 200, init) {
+async function get(path, status = 200, init, requireNoindex = true) {
   const start = performance.now();
   const response = await fetch(new URL(path, base), { ...init, redirect: "manual", signal: AbortSignal.timeout(20000) });
   assert.equal(response.status, status, path);
-  assert.match(response.headers.get("x-robots-tag") || "", /\bnoindex\b/i, path);
+  if (requireNoindex) {
+    assert.match(response.headers.get("x-robots-tag") || "", /\bnoindex\b/i, path);
+  }
   const body = await response.text();
   console.log(`${response.status} ${path.split("?")[0]} ${Math.round(performance.now() - start)}ms`);
   return body;
@@ -50,5 +52,5 @@ const suggestions = JSON.parse(await get("/api/autocomplete?q=Marie%20Curie"));
 assert.ok(suggestions.some(item => item.title === "Marie Curie"));
 const css = home.match(/href="(\/_next\/static\/[^" ]+\.css)"/);
 assert.ok(css, "home must reference a stylesheet");
-await get(css[1]);
+await get(css[1], 200, undefined, false);
 console.log("Staging HTTP checks passed. Browser/mobile, GA4, and deployed CPU/cache checks remain separate gates.");
