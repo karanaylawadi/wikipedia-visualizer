@@ -12,7 +12,6 @@
   "metaDescription": "Neptune looks blue because methane in its atmosphere absorbs other colours and reflects blue. It also has the fastest winds in the solar system at 2,000 km/h.",
   "primaryQuery": "why is neptune blue",
   "relatedQueries": [
-    "how was neptune discovered",
     "how fast are winds on neptune",
     "how long is a year on neptune",
     "what is triton"
@@ -149,9 +148,9 @@
       "why-is-the-sky-blue"
     ],
     "batch": [
+      "how-was-neptune-discovered",
       "why-does-uranus-spin-on-its-side",
-      "what-is-the-kuiper-belt",
-      "what-is-jupiters-great-red-spot"
+      "what-is-the-kuiper-belt"
     ]
   },
   "provenance": [

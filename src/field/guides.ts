@@ -7,15 +7,57 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Sky",
     category: "Light",
     title: "Why is the sky blue?",
-    answer:
-      "Air molecules scatter blue light more strongly than red light. Look away from the Sun and some of that scattered blue light reaches your eyes from every direction.",
-    body: "Sunlight contains many colors. When the Sun is low, its light travels through a longer stretch of air to reach you. Much of the blue has scattered away before the direct beam arrives. The light left in that beam looks warmer.",
+    answer: "Air molecules scatter blue light more strongly than red light. Look away from the Sun and some of that scattered blue light reaches your eyes from every direction.",
+    body: "This effect is called Rayleigh scattering, after the physicist Lord Rayleigh (John William Strutt). The shorter a color's wavelength, the more the air scatters it. Blue and violet have the shortest wavelengths, and red has the longest.\n\nSunlight contains many colors. When the Sun is low, its light travels through a longer stretch of air to reach you. Much of the blue has scattered away before the direct beam arrives. The light left in that beam looks warmer.",
+    paragraphs: [
+      "This effect is called Rayleigh scattering, after the physicist Lord Rayleigh (John William Strutt). The shorter a color's wavelength, the more the air scatters it. Blue and violet have the shortest wavelengths, and red has the longest.",
+      "Sunlight contains many colors. When the Sun is low, its light travels through a longer stretch of air to reach you. Much of the blue has scattered away before the direct beam arrives. The light left in that beam looks warmer."
+    ],
     facts: [
       "The blue sky and a red sunset are two views of the same scattering process.",
-      "From the Moon, the daytime sky looks black because there is almost no atmosphere to scatter sunlight.",
+      "From the Moon, the daytime sky looks black because there is almost no atmosphere to scatter sunlight."
+    ],
+    factItems: [
+      {
+        "text": "The blue sky and a red sunset are two views of the same scattering process.",
+        "source": 0
+      },
+      {
+        "text": "From the Moon, the daytime sky looks black because there is almost no atmosphere to scatter sunlight.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "Why isn't the sky violet?",
+        "a": "Violet scatters even more than blue, but sunlight reaching the atmosphere holds more blue than violet, and human eyes are more sensitive to blue. The mix looks blue to us.",
+        "source": 1
+      },
+      {
+        "q": "Why is the sky black on the Moon?",
+        "a": "The Moon has almost no atmosphere, so sunlight is not scattered and the sky looks black even in daytime. On Earth, air scatters blue light toward you from every direction.",
+        "source": 1
+      },
+      {
+        "q": "Why are sunsets red and orange?",
+        "a": "Low sunlight crosses far more air to reach you. Most of its blue scatters out of the beam on the way, so the light that arrives looks red and orange.",
+        "source": 0
+      }
     ],
     source: "https://spaceplace.nasa.gov/blue-sky/en/",
     publisher: "NASA Space Place",
+    sources: [
+      {
+        "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+        "publisher": "NASA Space Place",
+        "title": "Why Is the Sky Blue?"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+        "publisher": "Royal Observatory Greenwich",
+        "title": "Why is the sky blue?"
+      }
+    ],
     controls: ["Midday", "Sunset"],
     notes: [
       "A shorter route through air leaves most colors in the direct beam.",
@@ -28,15 +70,73 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Lunar phase",
     category: "Space",
     title: "Why does the Moon change shape?",
-    answer:
-      "The Sun always lights about half the Moon, except during an eclipse. As the Moon circles Earth, we see a different fraction of that bright half.",
-    body: "Hold a ball at arm’s length beside a lamp. Turn slowly with the ball and watch the bright patch grow and shrink. The lamp stays on the whole time. Your changing view creates the phases.",
-    facts: [
-      "A quarter Moon looks half lit. The word “quarter” describes how far it has traveled through its cycle.",
-      "The cycle from one new moon to the next takes about 29.5 days.",
+    answer: "The Moon itself never changes shape. The Sun always lights half of it, and as the Moon circles Earth we see a different share of that lit half. Earth's shadow does not cause the phases.",
+    body: "Hold a ball at arm's length beside a lamp. Turn slowly with the ball and watch the bright patch grow and shrink. The lamp stays on the whole time; only your view of the lit side changes.\n\nThe cycle has eight named phases: new Moon, waxing crescent, first quarter, waxing gibbous, full Moon, waning gibbous, third quarter and waning crescent. Waxing means the lit part is growing. Waning means it is shrinking.\n\nMany people think Earth's shadow makes the dark part of the Moon. In fact, Earth's shadow misses the Moon in most months and falls on it only during a lunar eclipse. The dark part of a crescent is simply the half of the Moon facing away from the Sun.\n\nThe phase also tells you when the Moon is up. A first-quarter Moon rises around noon and sets around midnight. A full Moon sits opposite the Sun, rising at sunset and setting at sunrise.",
+    paragraphs: [
+      "Hold a ball at arm's length beside a lamp. Turn slowly with the ball and watch the bright patch grow and shrink. The lamp stays on the whole time; only your view of the lit side changes.",
+      "The cycle has eight named phases: new Moon, waxing crescent, first quarter, waxing gibbous, full Moon, waning gibbous, third quarter and waning crescent. Waxing means the lit part is growing. Waning means it is shrinking.",
+      "Many people think Earth's shadow makes the dark part of the Moon. In fact, Earth's shadow misses the Moon in most months and falls on it only during a lunar eclipse. The dark part of a crescent is simply the half of the Moon facing away from the Sun.",
+      "The phase also tells you when the Moon is up. A first-quarter Moon rises around noon and sets around midnight. A full Moon sits opposite the Sun, rising at sunset and setting at sunrise."
     ],
+    facts: [
+      "The Moon orbits Earth in about 27.3 days, but it takes about 29.5 days to go from one new Moon to the next.",
+      "A quarter Moon looks half lit. The word \"quarter\" describes how far the Moon has traveled through its cycle.",
+      "The Moon makes no light of its own. Moonlight is sunlight reflected off the Moon's surface."
+    ],
+    factItems: [
+      {
+        "headline": "Two different months",
+        "text": "The Moon orbits Earth in about 27.3 days, but it takes about 29.5 days to go from one new Moon to the next.",
+        "source": 0
+      },
+      {
+        "headline": "A half-lit quarter",
+        "text": "A quarter Moon looks half lit. The word \"quarter\" describes how far the Moon has traveled through its cycle.",
+        "source": 0
+      },
+      {
+        "headline": "Borrowed light",
+        "text": "The Moon makes no light of its own. Moonlight is sunlight reflected off the Moon's surface.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "Does Earth's shadow cause the phases of the Moon?",
+        "a": "No. Phases come from our changing view of the Moon's sunlit half. Earth's shadow reaches the Moon only during a lunar eclipse.",
+        "source": 2
+      },
+      {
+        "q": "What are the 8 phases of the Moon?",
+        "a": "New Moon, waxing crescent, first quarter, waxing gibbous, full Moon, waning gibbous, third quarter and waning crescent.",
+        "source": 1
+      },
+      {
+        "q": "How long does the Moon take to go through all its phases?",
+        "a": "About 29.5 days from one new Moon to the next. That is a little longer than the Moon's 27.3-day orbit around Earth.",
+        "source": 0
+      }
+    ],
+    commonMistake: "\"Earth's shadow makes the Moon's phases.\" Earth's shadow touches the Moon only during a lunar eclipse. A crescent's dark side is the Moon's own night side.",
     source: "https://science.nasa.gov/moon/moon-phases/",
     publisher: "NASA Science",
+    sources: [
+      {
+        "url": "https://science.nasa.gov/moon/moon-phases/",
+        "publisher": "NASA Science",
+        "title": "Moon Phases"
+      },
+      {
+        "url": "https://spaceplace.nasa.gov/moon-phases/",
+        "publisher": "NASA Space Place",
+        "title": "What Are the Moon's Phases?"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy/pages/4-5-phases-and-motions-of-the-moon",
+        "publisher": "OpenStax Astronomy",
+        "title": "Phases and Motions of the Moon"
+      }
+    ],
     controls: ["New", "First quarter", "Full", "Last quarter"],
     notes: [
       "The lit side faces away from us.",
@@ -114,16 +214,73 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Rainbow",
     category: "Light",
     title: "How do double rainbows form?",
-    answer:
-      "Some sunlight bounces twice inside raindrops before coming back toward you. That extra reflection creates a second, fainter arc with its colors in reverse order.",
-    body: "A drop bends incoming sunlight by a slightly different amount for each color. One internal reflection sends a bright arc back toward you. Light that takes a second bounce reaches you at a wider angle, so the second bow appears outside the first.",
-    facts: [
-      "Red sits on the outside of the primary bow and the inside of the secondary bow.",
-      "The strip of sky between the arcs often looks darker than the sky on either side.",
+    answer: "Some sunlight reflects twice inside raindrops before coming back toward you. That extra reflection makes a second, fainter bow outside the first, with its colors reversed: red on the inside edge and violet on the outside.",
+    body: "Each raindrop bends sunlight as it enters, reflects it off the back of the drop and bends it again on the way out. Violet bends the most and red the least, so the colors fan apart. One reflection makes the bright primary bow, with red on top and violet underneath.\n\nSome light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. This is why the secondary bow always sits above the first.\n\nThe secondary bow is always fainter than the primary. Between the two arcs, the sky often looks darker than elsewhere. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.\n\nTo see either bow, the Sun must be behind you and rain must be falling in front of you. When the Sun is high, only a small part of the arc may show above the horizon.",
+    paragraphs: [
+      "Each raindrop bends sunlight as it enters, reflects it off the back of the drop and bends it again on the way out. Violet bends the most and red the least, so the colors fan apart. One reflection makes the bright primary bow, with red on top and violet underneath.",
+      "Some light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. This is why the secondary bow always sits above the first.",
+      "The secondary bow is always fainter than the primary. Between the two arcs, the sky often looks darker than elsewhere. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.",
+      "To see either bow, the Sun must be behind you and rain must be falling in front of you. When the Sun is high, only a small part of the arc may show above the horizon."
     ],
-    source:
-      "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+    facts: [
+      "Red sits on the outside of the primary bow and on the inside of the secondary bow, so the two red edges face each other across the dark band.",
+      "Red light leaves the drops at about 42 degrees in the primary bow and about 50 degrees in the secondary bow.",
+      "A rainbow is a full circle. The ground usually hides the lower half, but the whole ring can sometimes be seen from an airplane."
+    ],
+    factItems: [
+      {
+        "headline": "Red edges face each other",
+        "text": "Red sits on the outside of the primary bow and on the inside of the secondary bow, so the two red edges face each other across the dark band.",
+        "source": 0
+      },
+      {
+        "headline": "Two angles",
+        "text": "Red light leaves the drops at about 42 degrees in the primary bow and about 50 degrees in the secondary bow.",
+        "source": 1
+      },
+      {
+        "headline": "Really a circle",
+        "text": "A rainbow is a full circle. The ground usually hides the lower half, but the whole ring can sometimes be seen from an airplane.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "What is the color order of a double rainbow?",
+        "a": "The primary bow runs red, orange, yellow, green, blue, indigo and violet from the outside in. The secondary bow reverses that order, with violet on the outside.",
+        "source": 0
+      },
+      {
+        "q": "Why is the second rainbow upside down?",
+        "a": "Its colors are reversed, not the arc itself. Light reflects twice inside each drop instead of once, and the extra reflection flips the color order.",
+        "source": 1
+      },
+      {
+        "q": "Why is the sky darker between the two bows?",
+        "a": "That strip is Alexander's band. Raindrops in that part of the sky send no sunlight toward you, so it looks darker than the sky around it.",
+        "source": 0
+      },
+      {
+        "q": "Where do I look for a double rainbow?",
+        "a": "Stand with the Sun behind you and rain in front of you. Look for the main bow first, then search above it for a fainter arc.",
+        "source": 0
+      }
+    ],
+    commonMistake: "\"The second bow is a reflection of the first.\" It is made by different sunlight that reflects twice inside the raindrops, which is why it appears at a wider angle.",
+    source: "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
     publisher: "Met Office",
+    sources: [
+      {
+        "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
+        "publisher": "Met Office",
+        "title": "Rainbows: optical wonders"
+      },
+      {
+        "url": "https://scijinks.gov/rainbow",
+        "publisher": "NOAA SciJinks",
+        "title": "What causes a rainbow?"
+      }
+    ],
     controls: ["One reflection", "Two reflections"],
     notes: [
       "The inner bow has red along its outer edge.",
@@ -136,15 +293,73 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Cloud",
     category: "Light",
     title: "Why are clouds white — or grey?",
-    answer:
-      "Tiny water droplets in clouds scatter the colours of sunlight about equally, so the scattered light looks white. A thick cloud can look grey from below because less light reaches its base.",
-    body: "Imagine looking up at two clouds under the same midday Sun. Light can travel through the thinner one more easily. In a thicker cloud, repeated scattering sends much of the incoming light back upward or sideways, leaving the underside dimmer. Cloud thickness and lighting both affect how bright a cloud appears.",
-    facts: [
-      "The particles in a cloud are much larger than the air molecules responsible for the blue sky.",
-      "At sunset, clouds can look orange or red because they receive sunlight that has already lost much of its blue light.",
+    answer: "Tiny water droplets in clouds scatter the colours of sunlight about equally, so the scattered light looks white. A thick cloud can look grey from below because less light reaches its base.",
+    body: "Cloud droplets and ice crystals are much larger than the air molecules that make the sky blue. Particles this size scatter every colour of sunlight about equally. Water also absorbs very little light, so the colours bouncing between droplets still add up to white.\n\nA grey cloud base comes from the same scattering. Inside a thick cloud, most of the scattered light heads upward or sideways, so little sunlight reaches the underside. The base is made of the same droplets as the bright top; it just receives less light.\n\nRain clouds look darker still. Just before rain, droplets near the base grow larger, and a deep rain cloud reflects or absorbs most sunlight before it reaches the bottom. That is why a heavy, dark cloud base often comes just before rain.\n\nAt sunset, sunlight crosses a long path through the air, which scatters much of its blue away. Clouds reflect the red and orange light that is left. Low clouds turn red before sunset, while high clouds catch the colour shortly after.",
+    paragraphs: [
+      "Cloud droplets and ice crystals are much larger than the air molecules that make the sky blue. Particles this size scatter every colour of sunlight about equally. Water also absorbs very little light, so the colours bouncing between droplets still add up to white.",
+      "A grey cloud base comes from the same scattering. Inside a thick cloud, most of the scattered light heads upward or sideways, so little sunlight reaches the underside. The base is made of the same droplets as the bright top; it just receives less light.",
+      "Rain clouds look darker still. Just before rain, droplets near the base grow larger, and a deep rain cloud reflects or absorbs most sunlight before it reaches the bottom. That is why a heavy, dark cloud base often comes just before rain.",
+      "At sunset, sunlight crosses a long path through the air, which scatters much of its blue away. Clouds reflect the red and orange light that is left. Low clouds turn red before sunset, while high clouds catch the colour shortly after."
     ],
+    facts: [
+      "Air molecules scatter blue light most, which colours the sky. Cloud droplets scatter all colours about equally, which keeps clouds white.",
+      "Clouds have no colour of their own at sunset. They reflect reddened sunlight, much like a red spotlight on a white sheet.",
+      "Because Earth is curved, low clouds turn red before sunset and high clouds turn red shortly after it."
+    ],
+    factItems: [
+      {
+        "headline": "Different scattering",
+        "text": "Air molecules scatter blue light most, which colours the sky. Cloud droplets scatter all colours about equally, which keeps clouds white.",
+        "source": 1
+      },
+      {
+        "headline": "A spotlight on a sheet",
+        "text": "Clouds have no colour of their own at sunset. They reflect reddened sunlight, much like a red spotlight on a white sheet.",
+        "source": 1
+      },
+      {
+        "headline": "Low clouds first",
+        "text": "Because Earth is curved, low clouds turn red before sunset and high clouds turn red shortly after it.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "Why are some clouds darker than others?",
+        "a": "Thickness and droplet size. A thicker cloud lets less sunlight reach its base, and rain clouds have bigger droplets near the bottom, so less light comes out of the underside.",
+        "source": 0
+      },
+      {
+        "q": "What is a white cloud made of?",
+        "a": "Tiny water droplets or ice crystals. They are large enough to scatter all colours of sunlight strongly and absorb very little, so the scattered light looks white.",
+        "source": 1
+      },
+      {
+        "q": "Why do rain clouds look dark?",
+        "a": "A deep rain cloud reflects or absorbs most sunlight before it reaches the base. The larger droplets that form just before rain absorb more light too.",
+        "source": 1
+      },
+      {
+        "q": "Why do clouds turn orange or red at sunset?",
+        "a": "Low sunlight passes through so much air that most of its blue is scattered away. Clouds reflect the red and orange light that remains.",
+        "source": 1
+      }
+    ],
+    commonMistake: "\"Grey clouds are made of dirtier water.\" Grey bases are made of the same droplets as white tops. Less sunlight gets through to the underside, so it looks darker.",
     source: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
     publisher: "Met Office",
+    sources: [
+      {
+        "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
+        "publisher": "Met Office",
+        "title": "Why are clouds white?"
+      },
+      {
+        "url": "https://www.hko.gov.hk/en/education/earth-science/optical-phenomena/00349-colours-of-clouds.html",
+        "publisher": "Hong Kong Observatory",
+        "title": "Colours of Clouds"
+      }
+    ],
     controls: ["Thin cloud", "Thick cloud"],
     notes: [
       "More light escapes from the base, making the underside brighter.",
@@ -811,6 +1026,35 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "who-discovered-uranus",
 ]);
 
+// Slug-based related guides for legacy entries, so they can point at batch guides.
+// Resolved to indices at build time; unknown or unpublished slugs are skipped.
+const LEGACY_RELATED_SLUGS: Record<string, string[]> = {
+  "why-is-the-sky-blue": [
+    "why-are-clouds-white",
+    "why-are-sunsets-blue-on-mars",
+    "what-color-is-the-sun",
+    "why-is-the-ocean-blue",
+  ],
+  "why-does-the-moon-change-shape": [
+    "solar-vs-lunar-eclipses",
+    "why-can-you-see-the-moon-during-the-day",
+    "why-do-we-only-see-one-side-of-the-moon",
+    "spring-tides-vs-neap-tides",
+  ],
+  "how-do-double-rainbows-form": [
+    "what-causes-a-halo-around-the-sun",
+    "why-is-the-sky-blue",
+    "why-are-clouds-white",
+    "what-color-is-the-sun",
+  ],
+  "why-are-clouds-white": [
+    "why-is-the-sky-blue",
+    "how-do-thunderstorms-form",
+    "what-is-fog",
+    "what-is-the-water-cycle",
+  ],
+};
+
 export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWithVisual[] {
   const readyBatch = RAW_BATCH_GUIDES.filter(
     (raw) => PUBLISHED_BATCH_SLUGS.has(raw.slug) && raw.readiness?.status === "ready",
@@ -821,19 +1065,25 @@ export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWith
     ...readyBatch.map((r) => r.slug),
   ];
   const indexBySlug = new Map<string, number>(allSlugs.map((slug, idx) => [slug, idx]));
+  const resolveSlugs = (slugs: string[], self: string) =>
+    [
+      ...new Set(
+        slugs
+          .map((slug) => indexBySlug.get(slug))
+          .filter((idx): idx is number => idx !== undefined && allSlugs[idx] !== self),
+      ),
+    ].slice(0, 4);
+  const linkedLegacy = legacyGuides.map((g) => {
+    const related = resolveSlugs(LEGACY_RELATED_SLUGS[g.slug] ?? [], g.slug);
+    return related.length > 0 ? { ...g, links: related } : g;
+  });
 
   const mappedBatch: GuideWithVisual[] = readyBatch.map((raw) => {
     const candidateSlugs = [
       ...(raw.links?.live ?? []),
       ...(raw.links?.batch ?? []),
     ];
-    const resolvedLinks = [
-      ...new Set(
-        candidateSlugs
-          .map((slug) => indexBySlug.get(slug))
-          .filter((idx): idx is number => idx !== undefined && allSlugs[idx] !== raw.slug),
-      ),
-    ].slice(0, 4);
+    const resolvedLinks = resolveSlugs(candidateSlugs, raw.slug);
 
     return {
       slug: raw.slug,
@@ -862,7 +1112,7 @@ export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWith
     };
   });
 
-  return [...legacyGuides, ...mappedBatch];
+  return [...linkedLegacy, ...mappedBatch];
 }
 
 export { RAW_BATCH_GUIDES };

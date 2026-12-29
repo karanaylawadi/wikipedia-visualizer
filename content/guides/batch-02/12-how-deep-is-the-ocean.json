@@ -14,8 +14,7 @@
   "relatedQueries": [
     "deepest part of the ocean",
     "how deep is the mariana trench",
-    "average depth of the ocean",
-    "how much of the ocean floor is mapped"
+    "average depth of the ocean"
   ],
   "answer": "The ocean averages about 3,682 metres deep. Its deepest known point, Challenger Deep in the Pacific's Mariana Trench, reaches about 10,935 metres.",
   "body": [
@@ -155,9 +154,9 @@
       "spring-tides-vs-neap-tides"
     ],
     "batch": [
+      "how-much-of-the-ocean-has-been-explored",
       "how-many-oceans-are-there",
-      "what-is-the-tallest-mountain-on-earth",
-      "what-causes-a-tsunami"
+      "what-is-the-tallest-mountain-on-earth"
     ]
   },
   "provenance": [

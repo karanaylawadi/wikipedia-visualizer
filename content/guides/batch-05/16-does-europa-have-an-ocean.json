@@ -14,8 +14,7 @@
   "relatedQueries": [
     "could there be life on europa",
     "what is europa clipper",
-    "when did europa clipper launch",
-    "how many moons does jupiter have"
+    "when did europa clipper launch"
   ],
   "answer": "Very likely. NASA says there is strong evidence that Europa, a moon of Jupiter, has a saltwater ocean beneath its icy surface. That makes it one of the most promising places in the solar system to look for conditions suitable for life.",
   "body": [
@@ -107,6 +106,7 @@
   "links": {
     "live": [],
     "batch": [
+      "how-big-is-jupiter",
       "what-is-io",
       "what-is-titan",
       "what-is-jupiters-great-red-spot"
