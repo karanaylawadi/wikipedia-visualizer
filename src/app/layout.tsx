@@ -4,6 +4,7 @@ import { Baskervville, Lato } from "next/font/google";
 import { Surprise } from "@/field/Search";
 import { origin } from "@/field/guides";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import AnalyticsConsent from "@/components/AnalyticsConsent";
 import "./globals.css";
 
 const baskervville = Baskervville({
@@ -46,6 +47,7 @@ export default function RootLayout({
       <body>
         <Suspense>
           <GoogleAnalytics />
+          <AnalyticsConsent />
         </Suspense>
         <a href="#main-content" className="skip-link">
           Skip to content
