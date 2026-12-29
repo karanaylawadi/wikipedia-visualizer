@@ -374,16 +374,15 @@ const legacyGuides: GuideWithVisual[] = [
     category: "Light",
     title: "How do double rainbows form?",
     answer: "Some sunlight reflects twice inside raindrops before coming back toward you. That extra reflection makes a second, fainter bow outside the first, with its colors reversed: red on the inside edge and violet on the outside.",
-    body: "Each raindrop bends sunlight as it enters, reflects it off the back of the drop and bends it again on the way out. Violet bends the most and red the least, so the colors fan apart. One reflection makes the bright primary bow, with red on top and violet underneath.\n\nSome light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. This is why the secondary bow always sits above the first.\n\nThe secondary bow is always fainter than the primary. Between the two arcs, the sky often looks darker than elsewhere. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.\n\nTo see either bow, the Sun must be behind you and rain must be falling in front of you. When the Sun is high, only a small part of the arc may show above the horizon.",
+    body: "Each raindrop bends sunlight as it enters, reflects it off the back of the drop and bends it again on the way out. Violet bends the most and red the least, so the colors fan apart. One reflection makes the bright primary bow, with red on top and violet underneath.\n\nSome light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. So the secondary bow sits above the first.\n\nThe secondary bow is always fainter. Between the two arcs, the sky often looks darker. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.\n\nYou need the Sun behind you and falling rain in front of you. When the Sun is high, only a small part of the arc shows above the horizon.",
     paragraphs: [
       "Each raindrop bends sunlight as it enters, reflects it off the back of the drop and bends it again on the way out. Violet bends the most and red the least, so the colors fan apart. One reflection makes the bright primary bow, with red on top and violet underneath.",
-      "Some light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. This is why the secondary bow always sits above the first.",
-      "The secondary bow is always fainter than the primary. Between the two arcs, the sky often looks darker than elsewhere. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.",
-      "To see either bow, the Sun must be behind you and rain must be falling in front of you. When the Sun is high, only a small part of the arc may show above the horizon."
+      "Some light reflects a second time before it leaves the drop. That extra bounce flips the color order and sends the light out at a wider angle: about 50 degrees for red, compared with 42 degrees in the primary bow. So the secondary bow sits above the first.",
+      "The secondary bow is always fainter. Between the two arcs, the sky often looks darker. This strip is called Alexander's band, and it looks dark because the drops there send no sunlight toward you.",
+      "You need the Sun behind you and falling rain in front of you. When the Sun is high, only a small part of the arc shows above the horizon."
     ],
     facts: [
       "Red sits on the outside of the primary bow and on the inside of the secondary bow, so the two red edges face each other across the dark band.",
-      "Red light leaves the drops at about 42 degrees in the primary bow and about 50 degrees in the secondary bow.",
       "A rainbow is a full circle. The ground usually hides the lower half, but the whole ring can sometimes be seen from an airplane."
     ],
     factItems: [
@@ -391,11 +390,6 @@ const legacyGuides: GuideWithVisual[] = [
         "headline": "Red edges face each other",
         "text": "Red sits on the outside of the primary bow and on the inside of the secondary bow, so the two red edges face each other across the dark band.",
         "source": 0
-      },
-      {
-        "headline": "Two angles",
-        "text": "Red light leaves the drops at about 42 degrees in the primary bow and about 50 degrees in the secondary bow.",
-        "source": 1
       },
       {
         "headline": "Really a circle",
@@ -461,16 +455,10 @@ const legacyGuides: GuideWithVisual[] = [
       "At sunset, sunlight crosses a long path through the air, which scatters much of its blue away. Clouds reflect the red and orange light that is left. Low clouds turn red before sunset, while high clouds catch the colour shortly after."
     ],
     facts: [
-      "Air molecules scatter blue light most, which colours the sky. Cloud droplets scatter all colours about equally, which keeps clouds white.",
       "Clouds have no colour of their own at sunset. They reflect reddened sunlight, much like a red spotlight on a white sheet.",
       "Because Earth is curved, low clouds turn red before sunset and high clouds turn red shortly after it."
     ],
     factItems: [
-      {
-        "headline": "Different scattering",
-        "text": "Air molecules scatter blue light most, which colours the sky. Cloud droplets scatter all colours about equally, which keeps clouds white.",
-        "source": 1
-      },
       {
         "headline": "A spotlight on a sheet",
         "text": "Clouds have no colour of their own at sunset. They reflect reddened sunlight, much like a red spotlight on a white sheet.",
