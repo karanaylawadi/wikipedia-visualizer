@@ -20,9 +20,13 @@
   "answer": "The Ring of Fire is a string of volcanoes and earthquake sites around the edges of the Pacific Ocean. It stretches for nearly 40,250 kilometres (25,000 miles) and includes more than 450 volcanoes.",
   "body": [
     "Despite the name, it is shaped more like a horseshoe than a ring. It runs from the southern tip of South America up the west coast of North America, across the Bering Strait, down through Japan and on to New Zealand.",
-    "Most of its volcanoes sit along subduction zones, where one tectonic plate dives beneath another. These convergent boundaries are also where the deepest ocean trenches and deep earthquakes are found."
+    "The cause is plate tectonics. At subduction zones, a heavier plate slides beneath another, and melting there produces magma that rises and erupts. Many of these volcanoes are underwater, out of sight.",
+    "The same collisions create Earth's deepest ocean trenches, which form where the sinking plate bends downward. Earthquakes come from the plates scraping against each other and from that bending, so deep earthquakes cluster here too."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,75 +36,133 @@
   ],
   "facts": [
     {
-      "headline": "450-plus volcanoes",
+      "headline": "An eruption caught on camera",
+      "text": "In 2006, scientists watched an underwater eruption at the Brimstone vent on the NW Rota-1 volcano. NOAA describes it as the first ever witnessed in action.",
+      "source": 0
+    },
+    {
+      "headline": "More than 450 volcanoes",
       "text": "The Ring of Fire is made up of more than 450 volcanoes.",
-      "source": 0
-    },
-    {
-      "headline": "A horseshoe, really",
-      "text": "The Ring of Fire is shaped more like a horseshoe than a circle, running from South America to New Zealand.",
-      "source": 0
-    },
-    {
-      "headline": "25,000 miles long",
-      "text": "The Ring of Fire stretches for nearly 40,250 kilometres, or 25,000 miles.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "Where is the Ring of Fire?",
-      "a": "Around the edges of the Pacific Ocean, from South America and North America across the Bering Strait to Japan and New Zealand.",
+      "q": "Are all Ring of Fire volcanoes on land?",
+      "a": "No. Most of Earth's active volcanoes are underwater, along the Ring of Fire.",
       "source": 0
     },
     {
-      "q": "Why are there so many volcanoes there?",
-      "a": "Much of the Ring of Fire follows subduction zones, where one plate slides beneath another.",
+      "q": "Why does the Ring of Fire have so many earthquakes?",
+      "a": "At subduction zones the plates scrape against each other, and the sinking plate bends. Both movements cause earthquakes.",
       "source": 0
     }
   ],
   "commonMistake": "\"The Ring of Fire is a full circle.\" It is a horseshoe around the Pacific's edges.",
   "visual": {
     "controls": [
-      "Plates meet",
-      "One dives",
-      "Volcanoes"
+      "Trench",
+      "Sinking plate",
+      "Magma",
+      "Volcano"
     ],
     "notes": [
-      "Around the Pacific, tectonic plates converge.",
-      "At subduction zones, one plate dives beneath another, forming deep trenches.",
-      "Volcanoes and earthquakes cluster along these boundaries."
+      "A deep trench forms where the ocean plate bends down under its neighbour.",
+      "The heavier plate slides beneath the other. Scraping and bending here cause earthquakes.",
+      "Melting at depth produces magma, which rises through the overlying plate.",
+      "The magma erupts as a volcano, on land or under the sea."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Plates meet",
-          "sublabel": "Convergent",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 40,
+          "width": 250,
+          "height": 30,
+          "fill": "#7FB6DA"
         },
         {
-          "label": "One dives",
-          "sublabel": "Subduction",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M0 70 L232 70 L250 80 L338 176 L318 186 L234 94 L0 94 Z",
+          "fill": "#5B6B7A"
         },
         {
-          "label": "Volcanoes",
-          "sublabel": "450-plus",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M248 40 L430 36 L430 126 L350 126 L256 72 Z",
+          "fill": "#B79A6B"
+        },
+        {
+          "type": "path",
+          "d": "M224 70 L244 90 L252 72 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 338,
+          "cy": 134,
+          "r": 9,
+          "fill": "#E0703A"
+        },
+        {
+          "type": "path",
+          "d": "M338 126 L350 38",
+          "stroke": "#E0703A",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M330 37 L350 8 L370 37 Z",
+          "fill": "#A8411B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 242,
+          "y": 84,
+          "labelX": 200,
+          "labelY": 24,
+          "label": "Trench",
+          "anchor": "end"
+        },
+        {
+          "x": 284,
+          "y": 128,
+          "labelX": 230,
+          "labelY": 178,
+          "label": "Sinking plate",
+          "anchor": "end"
+        },
+        {
+          "x": 338,
+          "y": 134,
+          "labelX": 362,
+          "labelY": 168,
+          "label": "Magma",
+          "anchor": "start"
+        },
+        {
+          "x": 350,
+          "y": 12,
+          "labelX": 380,
+          "labelY": 20,
+          "label": "Volcano",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of how subduction builds the Ring of Fire.",
-    "brief": "Why the Pacific rim is fiery."
+    "altText": "Cross-section of a subduction zone: an ocean plate bends into a trench and slides beneath a continental plate, where melting feeds magma up to a volcano.",
+    "brief": "Shows the single process behind the Ring of Fire's trenches, earthquakes and volcanoes."
   },
   "sources": [
     {
       "url": "https://oceanexplorer.noaa.gov/facts/rof.html",
       "publisher": "NOAA Ocean Exploration",
       "title": "What Is the Ring of Fire?",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-29",
       "supports": [
         "string of underwater volcanoes and earthquake sites around edges of the Pacific",
         "nearly 40,250 km (25,000 miles)",
@@ -122,7 +184,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "blockers": []
   }
 }

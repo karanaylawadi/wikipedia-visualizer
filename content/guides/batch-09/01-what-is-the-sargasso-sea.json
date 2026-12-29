@@ -19,11 +19,16 @@
   ],
   "answer": "The Sargasso Sea is a region of the North Atlantic Ocean and the only sea without a land boundary. Instead of coastlines, four ocean currents form its edges.",
   "body": [
-    "The Gulf Stream bounds it to the west, the North Atlantic Current to the north, the Canary Current to the east and the North Atlantic Equatorial Current to the south. Because currents set the borders, they shift from season to season.",
-    "The sea is named for Sargassum, a seaweed that floats freely and reproduces on the open ocean. Sea turtles use its floating mats as nurseries, and eels, white marlin, porbeagle sharks and dolphinfish spawn there."
+    "The sea sits inside the North Atlantic Subtropical Gyre, a huge loop of currents. The Gulf Stream marks its western edge, the North Atlantic Current its northern edge, the Canary Current its eastern edge and the North Atlantic Equatorial Current its southern edge.",
+    "North of the equator, the Coriolis effect bends big surface currents to the right, so the loop turns clockwise. Because the currents set the borders, the edges move too, roughly following the Azores High pressure system from season to season.",
+    "The sea is named for sargassum, a seaweed that floats freely on the open ocean. Its mats act as nurseries where turtle hatchlings find food and shelter."
   ],
   "bodySources": [
     [
+      1
+    ],
+    [
+      2,
       0
     ],
     [
@@ -32,88 +37,210 @@
   ],
   "facts": [
     {
-      "headline": "No coastline",
-      "text": "The Sargasso Sea is the only sea without a land boundary.",
+      "headline": "Eels cross an ocean to spawn",
+      "text": "Threatened and endangered eels spawn in the Sargasso Sea, and so do white marlin and dolphinfish.",
+      "source": 1
+    },
+    {
+      "headline": "Whales pass through yearly",
+      "text": "Humpback whales migrate through the Sargasso Sea every year.",
       "source": 0
     },
     {
-      "headline": "Floating nursery",
-      "text": "Sea turtles use the Sargasso Sea's floating sargassum mats as nurseries.",
-      "source": 0
-    },
-    {
-      "headline": "Moving borders",
-      "text": "Because ocean currents form its edges, the Sargasso Sea's boundaries shift with the seasons.",
+      "headline": "A sea drawn by currents",
+      "text": "It is the only sea on Earth with no land boundary at all. Its edges are defined entirely by ocean currents.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "What is sargassum?",
-      "a": "A genus of seaweed that floats freely and reproduces on the high seas.",
-      "source": 0
+      "q": "What lives in sargassum mats?",
+      "a": "Shrimp, crab and fish use the floating seaweed as habitat, and young sea turtles shelter and feed in it.",
+      "source": 1
     },
     {
-      "q": "Which currents surround the Sargasso Sea?",
-      "a": "The Gulf Stream, North Atlantic Current, Canary Current and North Atlantic Equatorial Current.",
+      "q": "Why do the Sargasso Sea's borders move?",
+      "a": "Its edges are currents, not coastlines, and their position roughly follows the Azores High pressure system, which shifts with the seasons.",
       "source": 0
     }
   ],
   "commonMistake": "\"Every sea is bordered by land.\" The Sargasso Sea is bounded only by ocean currents.",
   "visual": {
     "controls": [
-      "West",
-      "North",
-      "East",
-      "South"
+      "Gulf Stream",
+      "North Atlantic Current",
+      "Canary Current",
+      "Equatorial Current"
     ],
     "notes": [
-      "The Gulf Stream forms the western edge.",
-      "The North Atlantic Current forms the northern edge.",
-      "The Canary Current forms the eastern edge.",
-      "The North Atlantic Equatorial Current forms the southern edge."
+      "The Gulf Stream flows north along the western edge of the Sargasso Sea.",
+      "The North Atlantic Current carries water east along the northern edge.",
+      "The Canary Current runs south along the eastern edge.",
+      "The North Atlantic Equatorial Current flows west along the southern edge, closing the loop."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
+          "type": "rect",
+          "x": 150,
+          "y": 58,
+          "width": 130,
+          "height": 98,
+          "rx": 42,
+          "fill": "#C9DDB5"
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 92,
+          "r": 5,
+          "fill": "#6F8F4E"
+        },
+        {
+          "type": "circle",
+          "cx": 232,
+          "cy": 118,
+          "r": 6,
+          "fill": "#6F8F4E"
+        },
+        {
+          "type": "circle",
+          "cx": 248,
+          "cy": 84,
+          "r": 4,
+          "fill": "#6F8F4E"
+        },
+        {
+          "type": "path",
+          "d": "M130 168 L130 54",
+          "stroke": "#A8411B",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M121 66 L130 50 L139 66",
+          "stroke": "#A8411B",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M142 40 L290 40",
+          "stroke": "#1C3D82",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M278 31 L294 40 L278 49",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 52 L300 166",
+          "stroke": "#1C3D82",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M291 154 L300 170 L309 154",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M288 178 L140 178",
+          "stroke": "#1C3D82",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M152 169 L136 178 L152 187",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 130,
+          "y": 110,
+          "labelX": 118,
+          "labelY": 114,
           "label": "Gulf Stream",
-          "sublabel": "West",
-          "accent": "cobalt"
+          "anchor": "end"
         },
         {
-          "label": "N. Atlantic",
-          "sublabel": "North",
-          "accent": "sage"
+          "x": 215,
+          "y": 40,
+          "labelX": 215,
+          "labelY": 24,
+          "label": "North Atlantic Current",
+          "anchor": "middle"
         },
         {
-          "label": "Canary",
-          "sublabel": "East",
-          "accent": "terracotta"
+          "x": 300,
+          "y": 110,
+          "labelX": 312,
+          "labelY": 114,
+          "label": "Canary Current",
+          "anchor": "start"
         },
         {
-          "label": "Equatorial",
-          "sublabel": "South",
-          "accent": "cobalt"
+          "x": 215,
+          "y": 178,
+          "labelX": 250,
+          "labelY": 200,
+          "label": "N. Atlantic Equatorial",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Diagram of the four currents bounding the Sargasso Sea.",
-    "brief": "A sea bounded by currents."
+    "altText": "Map-style diagram of the Sargasso Sea ringed by four currents that turn clockwise: the Gulf Stream on the west, the North Atlantic Current on the north, the Canary Current on the east and the North Atlantic Equatorial Current on the south.",
+    "brief": "A seaweed-green patch of ocean with no coastline, boxed in by four arrows that form one clockwise loop. The warm Gulf Stream is highlighted on the western side."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/sargassosea.html",
       "publisher": "NOAA National Ocean Service",
       "title": "Where Is the Sargasso Sea?",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-29",
       "supports": [
         "only sea without a land boundary",
         "named for Sargassum, holopelagic, reproduces on high seas",
         "Gulf Stream west, North Atlantic Current north, Canary Current east, North Atlantic Equatorial Current south",
         "boundaries shift",
         "sea turtles use as nurseries; eels, white marlin, porbeagle shark, dolphinfish spawn"
+      ]
+    },
+    {
+      "url": "https://noaa.gov/node/10623",
+      "publisher": "NOAA",
+      "title": "Marine Protected Areas (MPAs): Sargasso Sea",
+      "accessed": "2026-12-29",
+      "supports": [
+        "lies within the Northern Atlantic Subtropical Gyre",
+        "Gulf Stream west, North Atlantic Current north, Canary Current east, North Atlantic Equatorial Current south",
+        "spawning site for threatened and endangered eels, white marlin and dolphinfish",
+        "sargassum habitat for shrimp, crab and fish"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Currents: Coriolis Effect",
+      "accessed": "2026-12-29",
+      "supports": [
+        "Coriolis effect deflects surface currents to the right in the Northern Hemisphere, in a clockwise spiral",
+        "Gulf Stream and Canary Current flank the North Atlantic gyre"
       ]
     }
   ],
@@ -128,7 +255,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "blockers": []
   }
 }
