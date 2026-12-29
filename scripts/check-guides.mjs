@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict'
 import {readFileSync,readdirSync} from 'node:fs'
 import {join} from 'node:path'
+import {guides as sourceGuides} from '../src/field/guides.ts'
 const root='.next/server/app'
 const sitemap=readFileSync(join(root,'sitemap.xml.body'),'utf8')
 const guides=readdirSync(join(root,'guide')).filter(file=>file.endsWith('.html'))
+const sourceBySlug=new Map(sourceGuides.map(guide=>[guide.slug,guide]))
 assert(guides.length>=6)
 assert(!sitemap.includes('/results'))
 const catalogue=readFileSync(join(root,'featured.html'),'utf8')
@@ -18,11 +20,18 @@ for(const file of guides){
  const html=readFileSync(join(root,'guide',file),'utf8')
  const path='/guide/'+file.slice(0,-5)
  const url='https://www.visualizer.wiki'+path
+ const source=sourceBySlug.get(file.slice(0,-5))
+ assert(source,`Missing source guide: ${file}`)
  assert(html.includes('rel="canonical" href="'+url+'"'),file)
  assert(sitemap.includes('<loc>'+url+'</loc>'),file)
  assert(catalogue.includes('href="'+path+'"'),file)
  assert.equal((html.match(/<h1>/g)??[]).length,1)
  assert(html.includes('<p class="lead">'))
+ const structuredData=html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
+ assert(structuredData,`Missing Article JSON-LD: ${file}`)
+ const article=JSON.parse(structuredData[1])
+ assert.equal(article.headline,source.title,`${file} JSON-LD headline`)
+ assert.equal(article.description,source.answer,`${file} JSON-LD description`)
  assert(html.includes('aria-pressed="true"'))
  assert(html.includes('application/ld+json'))
  assert(!html.includes('adsbygoogle'))
