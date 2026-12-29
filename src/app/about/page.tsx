@@ -8,7 +8,7 @@ export default function About() {
       <article>
         <h1>About Visualizer.wiki</h1>
         <p>
-          Visualizer.wiki is an independent project by Karan Aylawadi. We make
+          Visualizer.wiki is an independent project by Team Visualizer.wiki. We make
           small visual experiments for people who learn by seeing what changes.
         </p>
         <h2>How it works</h2>
