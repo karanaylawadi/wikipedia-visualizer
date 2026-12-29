@@ -162,7 +162,6 @@ const legacyGuides: GuideWithVisual[] = [
     facts: [
       "Each lunar month has two sets of spring tides and two sets of neap tides.",
       "The Sun's tidal effect is about half the size of the Moon's.",
-      "It takes about a week to go from spring tides to neap tides."
     ],
     factItems: [
       {
@@ -174,11 +173,6 @@ const legacyGuides: GuideWithVisual[] = [
         "headline": "Half as strong",
         "text": "The Sun's tidal effect is about half the size of the Moon's.",
         "source": 1
-      },
-      {
-        "headline": "A week apart",
-        "text": "It takes about a week to go from spring tides to neap tides.",
-        "source": 0
       }
     ],
     faq: [
@@ -226,27 +220,21 @@ const legacyGuides: GuideWithVisual[] = [
     category: "Earth",
     title: "What causes the seasons?",
     answer: "Earth's axis is tilted about 23.5 degrees. As Earth orbits the Sun, each hemisphere takes a turn leaning toward the light, which gives it longer days and more direct sunlight. That is summer. Distance from the Sun is not the cause.",
-    body: "Shine a flashlight straight down on a table, then tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine reaches the ground at a shallower angle in the same way, and the same beam can cover more than twice the area it covers in summer.\n\nDay length adds to the effect. In much of the United States the Sun stays up for about 15 hours in June and about 9 hours in December. Longer days and steeper sunlight together give summer its heat.\n\nDistance matters very little. Earth's distance from the Sun changes by only about 3 percent, and Earth is closest to the Sun in early January, during northern winter. If distance caused the seasons, both hemispheres would have summer at the same time; instead their seasons are opposite.\n\nThe tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September, though the dates can shift by a day or two. The hottest northern weather usually comes in July and August, weeks after the June solstice.",
+    body: "Shine a flashlight straight down on a table, then tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine reaches the ground at a shallower angle in the same way, and the same beam can cover more than twice the area it covers in summer.\n\nDay length adds to the effect. In much of the United States the Sun stays up for about 15 hours in June and about 9 hours in December. Longer days and steeper sunlight together give summer its heat.\n\nDistance matters very little. Earth's distance from the Sun changes by only about 3 percent, and Earth is closest to the Sun in early January, during northern winter. If distance caused the seasons, both hemispheres would have summer at the same time; instead their seasons are opposite.\n\nThe tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September. The hottest northern weather usually comes in July and August, weeks after the June solstice.",
     paragraphs: [
       "Shine a flashlight straight down on a table, then tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine reaches the ground at a shallower angle in the same way, and the same beam can cover more than twice the area it covers in summer.",
       "Day length adds to the effect. In much of the United States the Sun stays up for about 15 hours in June and about 9 hours in December. Longer days and steeper sunlight together give summer its heat.",
       "Distance matters very little. Earth's distance from the Sun changes by only about 3 percent, and Earth is closest to the Sun in early January, during northern winter. If distance caused the seasons, both hemispheres would have summer at the same time; instead their seasons are opposite.",
-      "The tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September, though the dates can shift by a day or two. The hottest northern weather usually comes in July and August, weeks after the June solstice."
+      "The tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September. The hottest northern weather usually comes in July and August, weeks after the June solstice."
     ],
     facts: [
       "Earth is closest to the Sun in early January, during winter in the Northern Hemisphere.",
-      "When the North Pole tilts toward the Sun around June, it is summer in the Northern Hemisphere and winter in the Southern Hemisphere.",
       "Each pole gets about six months of sunshine and six months of darkness every year."
     ],
     factItems: [
       {
         "headline": "Closest in January",
         "text": "Earth is closest to the Sun in early January, during winter in the Northern Hemisphere.",
-        "source": 0
-      },
-      {
-        "headline": "Opposite hemispheres",
-        "text": "When the North Pole tilts toward the Sun around June, it is summer in the Northern Hemisphere and winter in the Southern Hemisphere.",
         "source": 0
       },
       {
