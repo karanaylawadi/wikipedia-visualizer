@@ -2,7 +2,11 @@ name: CI
 
 on:
   pull_request:
-    branches: [main]
+    branches:
+      - main
+      - feat/v27-200-guide-integration
+      - fix/ga4-privacy-consent-200-guides
+      - feat/v27-paid-readiness-and-ci
   push:
     branches: [main]
 
