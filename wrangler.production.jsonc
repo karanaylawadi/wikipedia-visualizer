@@ -26,6 +26,9 @@
   "vars": {
     "ENABLE_AI_ENRICHMENT": "0"
   },
+  "limits": {
+    "cpu_ms": 500
+  },
   "observability": {
     "enabled": true
   }

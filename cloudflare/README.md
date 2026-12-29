@@ -28,11 +28,17 @@ No production DNS changes are authorized by this configuration.
 - **GA4 build-time config:** `NEXT_PUBLIC_GA4_ENABLED` defaults to `false`; without an explicit production opt-in, no tag or analytics events load. When enabled, the public-host allowlist and explicit browser consent are both required. Search terms are never event values; every event uses a route category for page location/title and the site origin for referrer. Query strings and referrer paths are omitted. Revoking consent immediately sends denied consent state before tag cleanup. Staging hosts remain excluded.
 - **Browser privacy regression:** `npm run test:analytics:browser` uses a local production build, an installed Chrome browser, and a mocked Google tag/collector. It intercepts and aborts collector requests; it does not contact live Google Analytics.
 - **Before enabling GA4:** an owner must check the production GA4 stream and data-retention settings, disable Enhanced Measurement page-view/history and other automatic collection, confirm Google Signals and ad-personalization signals are off, then use DebugView to verify exactly one sanitized page view per navigation, no search terms/query strings or referrer paths, and no events before consent or after rejection. The code cannot verify account-side settings; leave the build flag off until those checks and consent/legal review are complete.
-- **Current DNS inventory (2026-12-28):**
-  - Registrar nameservers: `ns61.domaincontrol.com.`, `ns62.domaincontrol.com.` (Cloudflare currently has `0` zones in account `a395a767977954902cf998e0f54eca7d`).
-  - Apex `visualizer.wiki`: `A` -> `216.198.79.1` (returns `HTTP 308` -> `https://www.visualizer.wiki/`).
-  - `www.visualizer.wiki`: `CNAME` -> `867287730fca0b05.vercel-dns-017.com.` (`64.29.17.1`, `216.198.79.1`).
+- **Current DNS inventory (2026-12-29):**
+  - Cloudflare zone `0398ffde9935aea91f45bdbcd52cde6b` (`visualizer.wiki`, `Free Website` plan) is `active` on authoritative nameservers `harlan.ns.cloudflare.com.` and `laylah.ns.cloudflare.com.` (`worker_routes: []`).
+  - Apex `visualizer.wiki`: `A` -> `216.198.79.1` (DNS-only / Vercel, returns `HTTP 308` -> `https://www.visualizer.wiki/`).
+  - `www.visualizer.wiki`: `CNAME` -> `867287730fca0b05.vercel-dns-017.com.` (DNS-only / Vercel).
   - Apex `TXT` / `MX`: none.
+- **Workers Paid Readiness, Spending Controls & Bot Protection (do not activate until approved):**
+  - **Pricing (`Workers Paid` only; zone remains `Free Website`):** `$5.00 USD/month` base includes `10M` requests (`+$0.30/M` overage) and `30M` CPU-ms (`+$0.02/M` CPU-ms overage); duration and egress are free.
+  - **Observed 7-day staging usage (`visualizer-v27-staging`):** `4,336` requests, `0` errors, `cpuTimeP50 = 2.22 ms`, `P75 = 3.70 ms`, `P90 = 7.27 ms` (`~21,680` CPU-ms total).
+  - **Monthly cost scenarios (at ~4 ms blended CPU):** `100k` req/mo = `$5.00`; `1M` req/mo = `$5.00`; `5M` req/mo = `$5.00`; `10M` req/mo (`40M` CPU-ms) = `$5.20`; `15M` req/mo bot spike (`5 ms` avg = `75M` CPU-ms) = `$7.40` (under AED 50/month).
+  - **Hard Spending Controls:** Configure Cloudflare **Workers Spending Limit** (`Settings > Limits`) to `$8.00 USD` overage (`$13.00/mo` ~ AED 47.70/mo hard cap; blocks new invocations with HTTP `1103` if reached) plus email alerts at `$2` and `$5` overage.
+  - **Per-Request CPU & Bot Protection:** `wrangler.production.jsonc` sets `limits.cpu_ms: 500` (vs 30s default). Keep `/guide/*`, `/featured`, `/sitemap.xml`, `/robots.txt`, and `/ads.txt` unchallenged for Googlebot/AdSense; apply 1 Free WAF Rate Limiting rule on `/results*` and `/api/*` (`> 30 req / 10s` per IP -> Managed Challenge/429). Keep `ENABLE_AI_ENRICHMENT=0`.
 - **Cutover steps (only after all gates pass):**
   1. Onboard `visualizer.wiki` as a Cloudflare zone (or configure DNS records) and lower DNS TTL to 60–300s at GoDaddy/DomainControl. Keep Vercel project, custom domain, and known-good deployment intact.
   2. Deploy production Worker: `npm run cf:build && npx wrangler deploy --config wrangler.production.jsonc`.
