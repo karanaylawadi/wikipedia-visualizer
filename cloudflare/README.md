@@ -25,7 +25,8 @@ No production DNS changes are authorized by this configuration.
 ## Production Worker & DNS Cutover / Rollback Plan (2026-12-28)
 
 - **Production Worker config:** `wrangler.production.jsonc` (`name: "visualizer-prod"`, `main: ".open-next/worker.js"`, `workers_dev: false`, `preview_urls: false`, `observability.enabled: true`, no `staging-worker.mjs` `noindex` wrapper).
-- **GA4 build-time config:** `npm run cf:build` defaults `NEXT_PUBLIC_GA_MEASUREMENT_ID` to `G-GKMLXZ8TZB` if unset in the build environment; `src/lib/gtag.ts` (`isAnalyticsHost`) restricts event emission to `www.visualizer.wiki` and `visualizer.wiki`.
+- **GA4 build-time config:** `NEXT_PUBLIC_GA4_ENABLED` defaults to `false`; without an explicit production opt-in, no tag or analytics events load. When enabled, the public-host allowlist and explicit browser consent are both required. Search terms are never event values; page views use a route category, omit query strings, and replace referrer paths with the site origin. Staging hosts remain excluded.
+- **Before enabling GA4:** an owner must check the production GA4 stream and data-retention settings, disable Enhanced Measurement page-view/history and other automatic collection, confirm Google Signals and ad-personalization signals are off, then use DebugView to verify exactly one sanitized page view per navigation, no search terms/query strings or referrer paths, and no events before consent or after rejection. The code cannot verify account-side settings; leave the build flag off until those checks and consent/legal review are complete.
 - **Current DNS inventory (2026-12-28):**
   - Registrar nameservers: `ns61.domaincontrol.com.`, `ns62.domaincontrol.com.` (Cloudflare currently has `0` zones in account `a395a767977954902cf998e0f54eca7d`).
   - Apex `visualizer.wiki`: `A` -> `216.198.79.1` (returns `HTTP 308` -> `https://www.visualizer.wiki/`).
