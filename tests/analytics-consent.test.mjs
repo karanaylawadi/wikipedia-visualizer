@@ -14,6 +14,7 @@ function installWindow(hostname = "www.visualizer.wiki") {
     location: {
       hostname,
       origin: "https://www.visualizer.wiki",
+      pathname: "/results",
     },
     localStorage: {
       getItem: (key) => values.get(key) ?? null,
@@ -49,18 +50,28 @@ test("granted consent sends only sanitized page and interaction data", () => {
     analytics.trackPageView(`/results?topic=${encodeURIComponent(sensitiveText)}`);
     analytics.trackPageView(`/guide/${encodeURIComponent(sensitiveText)}?q=${encodeURIComponent(sensitiveText)}`);
 
-    assert.deepEqual(calls[0], ["event", "search", { event_category: "engagement" }]);
-    assert.deepEqual(calls[1], ["event", "topic_opened", { event_category: "engagement" }]);
-    assert.deepEqual(calls[2], [
+    const events = calls.filter(([command]) => command === "event");
+    const safeContext = {
+      page_location: "https://www.visualizer.wiki/results",
+      page_referrer: "https://www.visualizer.wiki",
+      page_title: "/results",
+    };
+    assert.deepEqual(events[0], [
+      "event",
+      "search",
+      { event_category: "engagement", ...safeContext },
+    ]);
+    assert.deepEqual(events[1], [
+      "event",
+      "topic_opened",
+      { event_category: "engagement", ...safeContext },
+    ]);
+    assert.deepEqual(events[2], [
       "event",
       "page_view",
-      {
-        page_location: "https://www.visualizer.wiki/results",
-        page_referrer: "https://www.visualizer.wiki",
-        page_title: "/results",
-      },
+      safeContext,
     ]);
-    assert.deepEqual(calls[3], [
+    assert.deepEqual(events[3], [
       "event",
       "page_view",
       {
@@ -83,7 +94,7 @@ test("rejecting consent immediately blocks event payloads", () => {
     assert.equal(analytics.saveAnalyticsConsent("denied"), true);
     analytics.trackSearch(sensitiveText);
     analytics.trackPageView(`/results?topic=${encodeURIComponent(sensitiveText)}`);
-    assert.equal(calls.length, 1);
+    assert.equal(calls.filter(([command]) => command === "event").length, 1);
   } finally {
     delete globalThis.window;
   }
@@ -103,7 +114,11 @@ test("staging host remains blocked even when a consent choice is granted", () =>
 
 test("GA4 config disables implicit page views and referrer-derived signals", () => {
   const calls = [];
-  analytics.configureAnalyticsTag((...args) => calls.push(args), "G-TESTONLY");
+  analytics.configureAnalyticsTag(
+    (...args) => calls.push(args),
+    "G-TESTONLY",
+    analytics.buildPageViewParams("/results?private=query", "https://www.visualizer.wiki"),
+  );
   assert.equal(calls[0][0], "js");
   assert.equal(calls[1][0], "config");
   assert.equal(calls[1][1], "G-TESTONLY");
@@ -112,6 +127,9 @@ test("GA4 config disables implicit page views and referrer-derived signals", () 
     ignore_referrer: true,
     allow_google_signals: false,
     allow_ad_personalization_signals: false,
+    page_location: "https://www.visualizer.wiki/results",
+    page_referrer: "https://www.visualizer.wiki",
+    page_title: "/results",
   });
   assert.equal(calls.some((call) => call[1] === "page_view"), false);
 });
@@ -159,6 +177,9 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
         ignore_referrer: true,
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
+        page_location: "https://www.visualizer.wiki/results",
+        page_referrer: "https://www.visualizer.wiki",
+        page_title: "/results",
       },
     ]);
 
@@ -166,7 +187,7 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
     assert.equal(loaded, true);
     analytics.trackPageView(`/results?topic=${encodeURIComponent(sensitiveText)}`);
     const payloads = globalThis.window.dataLayer;
-    assert.deepEqual(payloads[2], [
+    assert.deepEqual(payloads[3], [
       "event",
       "page_view",
       {
@@ -180,6 +201,19 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
     analytics.saveAnalyticsConsent("denied");
     stop();
     assert.equal(scripts.length, 0);
+    const revokeCommands = payloads.filter(
+      ([command, action]) => command === "consent" && action === "update",
+    );
+    assert.deepEqual(revokeCommands.at(-1), [
+      "consent",
+      "update",
+      {
+        analytics_storage: "denied",
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+      },
+    ]);
     assert.equal(globalThis.window.gtag, undefined);
   } finally {
     delete globalThis.window;
@@ -218,7 +252,7 @@ test("failed consent revocation removes a saved grant when possible and blocks t
     assert.equal(values.has("visualizer-analytics-consent-v1"), false);
     assert.equal(analytics.getAnalyticsConsent(), "denied");
     analytics.trackSearch(sensitiveText);
-    assert.equal(calls.length, 1);
+    assert.equal(calls.filter(([command]) => command === "event").length, 1);
   } finally {
     delete globalThis.window;
   }

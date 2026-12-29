@@ -43,14 +43,18 @@ try {
   for (const host of ["localhost", "visualizer-v27-staging.karan-aylawadi.workers.dev", "www.visualizer.wiki"]) {
     const stored = host === "www.visualizer.wiki" ? "granted" : null;
     globalThis.window = {
-      location: { hostname: host, origin: "https://www.visualizer.wiki" },
+      location: {
+        hostname: host,
+        origin: "https://www.visualizer.wiki",
+        pathname: "/results",
+      },
       localStorage: {
         getItem: () => stored,
         setItem: () => {},
       },
       dispatchEvent: () => true,
-      gtag: () => {
-        eventCount++;
+      gtag: (...args) => {
+        if (args[0] === "event") eventCount++;
       },
     };
     if (host === "www.visualizer.wiki") assert.equal(saveAnalyticsConsent("granted"), true);

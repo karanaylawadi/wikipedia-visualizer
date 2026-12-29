@@ -2,6 +2,12 @@ export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 export const GA4_ENABLED = process.env.NEXT_PUBLIC_GA4_ENABLED === "true";
 const CONSENT_STORAGE_KEY = "visualizer-analytics-consent-v1";
 const CONSENT_CHANGE_EVENT = "visualizer:analytics-consent-change";
+const REVOKED_CONSENT = {
+  analytics_storage: "denied",
+  ad_storage: "denied",
+  ad_user_data: "denied",
+  ad_personalization: "denied",
+} as const;
 let consentOverride: AnalyticsConsent | undefined;
 
 export type AnalyticsConsent = "granted" | "denied" | null;
@@ -27,6 +33,9 @@ export function getAnalyticsConsent(): AnalyticsConsent {
 
 export function saveAnalyticsConsent(consent: Exclude<AnalyticsConsent, null>): boolean {
   if (typeof window === "undefined") return false;
+  if (consent === "denied") {
+    window.gtag?.("consent", "update", REVOKED_CONSENT);
+  }
 
   try {
     window.localStorage.setItem(CONSENT_STORAGE_KEY, consent);
@@ -116,13 +125,23 @@ type EventParams = {
 export function configureAnalyticsTag(
   gtag: NonNullable<Window["gtag"]>,
   measurementId: string,
+  pageContext: ReturnType<typeof buildPageViewParams>,
 ) {
   gtag("js", new Date());
+  updateAnalyticsContext(gtag, measurementId, pageContext);
+}
+
+function updateAnalyticsContext(
+  gtag: NonNullable<Window["gtag"]>,
+  measurementId: string,
+  pageContext: ReturnType<typeof buildPageViewParams>,
+) {
   gtag("config", measurementId, {
     send_page_view: false,
     ignore_referrer: true,
     allow_google_signals: false,
     allow_ad_personalization_signals: false,
+    ...pageContext,
   });
 }
 
@@ -140,7 +159,11 @@ export function loadAnalyticsTag(onLoad: () => void): () => void {
   window.gtag = (...args: unknown[]) => {
     window.dataLayer?.push(args);
   };
-  configureAnalyticsTag(window.gtag, GA_MEASUREMENT_ID);
+  configureAnalyticsTag(
+    window.gtag,
+    GA_MEASUREMENT_ID,
+    buildPageViewParams(window.location.pathname, window.location.origin),
+  );
 
   let active = true;
   const script = document.createElement("script");
@@ -157,6 +180,7 @@ export function loadAnalyticsTag(onLoad: () => void): () => void {
 
   return () => {
     active = false;
+    window.gtag?.("consent", "update", REVOKED_CONSENT);
     script.remove();
     window.gtag = undefined;
     window.dataLayer = undefined;
@@ -166,23 +190,44 @@ export function loadAnalyticsTag(onLoad: () => void): () => void {
 export function trackEvent({ action, category }: EventParams) {
   if (
     typeof window === "undefined" ||
+    !GA_MEASUREMENT_ID ||
     !isAnalyticsPermitted()
   ) {
     return;
   }
 
-  window.gtag?.("event", action, {
+  const gtag = window.gtag;
+  if (!gtag) return;
+
+  const pageContext = buildPageViewParams(
+    window.location.pathname,
+    window.location.origin,
+  );
+  updateAnalyticsContext(gtag, GA_MEASUREMENT_ID, pageContext);
+  gtag("event", action, {
     event_category: category,
+    ...pageContext,
   });
 }
 
 export function trackPageView(pathname: string) {
-  if (typeof window === "undefined" || !isAnalyticsPermitted()) return;
+  if (
+    typeof window === "undefined" ||
+    !GA_MEASUREMENT_ID ||
+    !isAnalyticsPermitted()
+  ) {
+    return;
+  }
 
-  window.gtag?.(
+  const gtag = window.gtag;
+  if (!gtag) return;
+
+  const pageContext = buildPageViewParams(pathname, window.location.origin);
+  updateAnalyticsContext(gtag, GA_MEASUREMENT_ID, pageContext);
+  gtag(
     "event",
     "page_view",
-    buildPageViewParams(pathname, window.location.origin),
+    pageContext,
   );
 }
 

@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test:analytics:browser": "node scripts/test-analytics-browser.mjs",
     "cf:build": "NEXT_PUBLIC_GA4_ENABLED=${NEXT_PUBLIC_GA4_ENABLED:-false} NEXT_PUBLIC_GA_MEASUREMENT_ID=${NEXT_PUBLIC_GA_MEASUREMENT_ID:-G-GKMLXZ8TZB} opennextjs-cloudflare build",
     "cf:preview": "opennextjs-cloudflare preview",
     "cf:deploy:staging": "opennextjs-cloudflare deploy"
@@ -30,6 +31,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.5.2",
+    "playwright": "^1.66.1",
     "tailwindcss": "^4",
     "typescript": "^5",
     "wrangler": "4.177.0"

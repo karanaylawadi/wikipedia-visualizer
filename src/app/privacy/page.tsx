@@ -22,8 +22,11 @@ export default function Privacy() {
           site. Optional Google Analytics is off unless a deployment explicitly
           enables it, and then loads only after you allow it. The app sends
           broad page categories and fixed interaction names, not search terms,
-          full paths, or referrer paths. You can change your choice with Privacy
-          choices. Google Analytics may use cookies after consent. See{" "}
+          full paths, or referrer paths. These safe page details accompany
+          interaction events as well as page views. Revoking consent
+          immediately marks analytics as denied and stops app events. You can
+          change your choice with Privacy choices. Google Analytics may use
+          cookies after consent. See{" "}
           <a href="https://policies.google.com/technologies/partner-sites">
             Google’s data practices
           </a>{" "}
