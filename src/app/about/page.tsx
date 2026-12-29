@@ -8,7 +8,7 @@ export default function About() {
       <article>
         <h1>About Visualizer.wiki</h1>
         <p>
-          Visualizer.wiki is an independent project by Karan Aylawadi. We make
+          Visualizer.wiki is an independent project by Team Visualizer.wiki. We make
           small visual experiments for people who learn by seeing what changes.
         </p>
         <h2>How it works</h2>
@@ -32,11 +32,10 @@ export default function About() {
         </p>
         <h2>Corrections</h2>
         <p>
-          <a href="https://github.com/karanaylawadi/wikipedia-visualizer/issues">
-            Report an error on GitHub
-          </a>{" "}
-          with the guide link and a source for the correction. Reports are
-          public.
+          Email{" "}
+          <a href="mailto:contact@visualizer.wiki">contact@visualizer.wiki</a>{" "}
+          with the guide link and a source for the correction. Please avoid
+          including sensitive personal information.
         </p>
       </article>
     </main>

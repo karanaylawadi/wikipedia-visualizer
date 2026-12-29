@@ -37,8 +37,10 @@ export default function Privacy() {
           .
         </p>
         <p>
-          For questions, see <a href="/about">About & sources</a>. Keep personal
-          details out of public issues.
+          For questions, email{" "}
+          <a href="mailto:contact@visualizer.wiki">contact@visualizer.wiki</a>{" "}
+          or see <a href="/about">About & sources</a>. Avoid including sensitive
+          personal information in emails.
         </p>
       </article>
     </main>
