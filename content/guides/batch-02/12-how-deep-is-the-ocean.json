@@ -150,13 +150,12 @@
     }
   ],
   "links": {
-    "live": [
-      "spring-tides-vs-neap-tides"
-    ],
+    "live": [],
     "batch": [
       "how-much-of-the-ocean-has-been-explored",
       "how-many-oceans-are-there",
-      "what-is-the-tallest-mountain-on-earth"
+      "what-is-the-tallest-mountain-on-earth",
+      "what-causes-a-tsunami"
     ]
   },
   "provenance": [

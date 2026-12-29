@@ -151,15 +151,62 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Tide",
     category: "Ocean",
     title: "Spring tides vs. neap tides",
-    answer:
-      "Spring tides have a bigger gap between high and low water. Neap tides have a smaller one. The difference comes from how the Moon and Sun line up with Earth.",
-    body: "Around new and full moons, the tidal effects of the Moon and Sun reinforce each other. At first and last quarter they partly cancel. The shape of a bay and the depth of the water also affect what you see at a particular beach.",
-    facts: [
-      "Spring tides happen in every season.",
-      "It takes about a week to go from spring tides to neap tides.",
+    answer: "Spring tides have the biggest gap between high and low water, and neap tides have the smallest. Spring tides come near new and full Moon, when the Sun and Moon line up with Earth. Neap tides come near the quarter Moons, when the two pull at right angles.",
+    body: "The Moon raises the main tide, and the Sun adds a smaller one, about half as large. Around new and full Moon the two line up, so their effects add together. High water rises higher and low water falls lower.\n\nAbout seven days later, the Sun and Moon sit at right angles to each other as seen from Earth. The solar tide then partly cancels the lunar tide, giving moderate neap tides around the first and third quarter Moon.\n\nThe name has nothing to do with the season. \"Spring\" comes from the idea of the tide springing forth, and spring tides happen twice every lunar month all year round.\n\nDistance changes the size of tides too. The Moon's distance from Earth varies by about 31,000 miles over a month, and tidal ranges are above average when it is closest. Earth is also closest to the Sun around 2 January, which slightly enlarges the range. The shape of a bay and the depth of the water also affect what you see at a particular beach.",
+    paragraphs: [
+      "The Moon raises the main tide, and the Sun adds a smaller one, about half as large. Around new and full Moon the two line up, so their effects add together. High water rises higher and low water falls lower.",
+      "About seven days later, the Sun and Moon sit at right angles to each other as seen from Earth. The solar tide then partly cancels the lunar tide, giving moderate neap tides around the first and third quarter Moon.",
+      "The name has nothing to do with the season. \"Spring\" comes from the idea of the tide springing forth, and spring tides happen twice every lunar month all year round.",
+      "Distance changes the size of tides too. The Moon's distance from Earth varies by about 31,000 miles over a month, and tidal ranges are above average when it is closest. Earth is also closest to the Sun around 2 January, which slightly enlarges the range. The shape of a bay and the depth of the water also affect what you see at a particular beach."
     ],
+    facts: [
+      "Each lunar month has two sets of spring tides and two sets of neap tides.",
+      "The Sun's tidal effect is about half the size of the Moon's.",
+    ],
+    factItems: [
+      {
+        "headline": "Two of each",
+        "text": "Each lunar month has two sets of spring tides and two sets of neap tides.",
+        "source": 1
+      },
+      {
+        "headline": "Half as strong",
+        "text": "The Sun's tidal effect is about half the size of the Moon's.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "Do spring tides only happen in spring?",
+        "a": "No. The name comes from the tide \"springing forth\". Spring tides happen twice every lunar month in every season.",
+        "source": 0
+      },
+      {
+        "q": "When do neap tides happen?",
+        "a": "Around the first and third quarter Moon, when the Moon looks half full and the Sun and Moon pull at right angles to each other.",
+        "source": 0
+      },
+      {
+        "q": "Why are some spring tides bigger than others?",
+        "a": "Tidal ranges are larger than average when the Moon is closest to Earth in its orbit, and slightly larger again around early January, when Earth is closest to the Sun.",
+        "source": 1
+      }
+    ],
+    commonMistake: "\"Spring tides only happen in spring.\" They happen twice a month in every season.",
     source: "https://oceanservice.noaa.gov/facts/springtide.html",
     publisher: "NOAA Ocean Service",
+    sources: [
+      {
+        "url": "https://oceanservice.noaa.gov/facts/springtide.html",
+        "publisher": "NOAA Ocean Service",
+        "title": "What are spring and neap tides?"
+      },
+      {
+        "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html",
+        "publisher": "NOAA Ocean Service",
+        "title": "Tidal Variations: The Influence of Position and Distance"
+      }
+    ],
     controls: ["Spring", "Neap"],
     notes: [
       "Around new and full moon, high water rises higher and low water falls lower.",
@@ -172,15 +219,62 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Season",
     category: "Earth",
     title: "What causes the seasons?",
-    answer:
-      "Earth spins on a tilted axis. As Earth travels around the Sun, each hemisphere takes a turn leaning toward the light. That side gets longer days and more direct sunlight.",
-    body: "Shine a flashlight straight down on a table. Now tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine hits the ground at a shallower angle in much the same way.",
+    answer: "Earth's axis is tilted about 23.5 degrees. As Earth orbits the Sun, each hemisphere takes a turn leaning toward the light, which gives it longer days and more direct sunlight. That is summer. Distance from the Sun is not the cause.",
+    body: "Shine a flashlight straight down on a table, then tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine reaches the ground at a shallower angle in the same way, and the same beam can cover more than twice the area it covers in summer.\n\nDay length adds to the effect. In much of the United States the Sun stays up for about 15 hours in June and about 9 hours in December. Longer days and steeper sunlight together give summer its heat.\n\nDistance matters very little. Earth's distance from the Sun changes by only about 3 percent, and Earth is closest to the Sun in early January, during northern winter. If distance caused the seasons, both hemispheres would have summer at the same time; instead their seasons are opposite.\n\nThe tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September. The hottest northern weather usually comes in July and August, weeks after the June solstice.",
+    paragraphs: [
+      "Shine a flashlight straight down on a table, then tilt it. The spot spreads out, so each part of the table gets less light. Winter sunshine reaches the ground at a shallower angle in the same way, and the same beam can cover more than twice the area it covers in summer.",
+      "Day length adds to the effect. In much of the United States the Sun stays up for about 15 hours in June and about 9 hours in December. Longer days and steeper sunlight together give summer its heat.",
+      "Distance matters very little. Earth's distance from the Sun changes by only about 3 percent, and Earth is closest to the Sun in early January, during northern winter. If distance caused the seasons, both hemispheres would have summer at the same time; instead their seasons are opposite.",
+      "The tilt also sets the season markers. The solstices fall around 21 June and 21 December, and the equinoxes around 21 March and 21 September. The hottest northern weather usually comes in July and August, weeks after the June solstice."
+    ],
     facts: [
       "Earth is closest to the Sun in early January, during winter in the Northern Hemisphere.",
-      "When Canada has its longest day, Australia has its shortest.",
+      "Each pole gets about six months of sunshine and six months of darkness every year."
     ],
+    factItems: [
+      {
+        "headline": "Closest in January",
+        "text": "Earth is closest to the Sun in early January, during winter in the Northern Hemisphere.",
+        "source": 0
+      },
+      {
+        "headline": "Six months of daylight",
+        "text": "Each pole gets about six months of sunshine and six months of darkness every year.",
+        "source": 1
+      }
+    ],
+    faq: [
+      {
+        "q": "Is summer caused by Earth being closer to the Sun?",
+        "a": "No. Earth's distance from the Sun varies by only about 3 percent, and Earth is closest in January, during northern winter.",
+        "source": 1
+      },
+      {
+        "q": "How much is Earth's axis tilted?",
+        "a": "About 23.5 degrees. Because of that tilt, the noon Sun passes directly overhead at about 23 degrees north on the June solstice and 23 degrees south on the December solstice.",
+        "source": 1
+      },
+      {
+        "q": "Why are seasons weak near the equator?",
+        "a": "Near the equator, days and nights each last about 12 hours all year, so the amount of daylight barely changes from month to month.",
+        "source": 1
+      }
+    ],
+    commonMistake: "\"Summer happens when Earth is closest to the Sun.\" Earth is closest in January, in the middle of northern winter. The tilt of the axis causes the seasons.",
     source: "https://spaceplace.nasa.gov/seasons/en/",
     publisher: "NASA Space Place",
+    sources: [
+      {
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "publisher": "NASA Space Place",
+        "title": "What Causes the Seasons?"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy/pages/4-2-the-seasons",
+        "publisher": "OpenStax Astronomy",
+        "title": "The Seasons"
+      }
+    ],
     controls: ["June", "December"],
     notes: [
       "At the June solstice the Northern Hemisphere leans toward the Sun.",
@@ -193,15 +287,68 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Solar eclipse",
     category: "Space",
     title: "Why isn’t there a solar eclipse every month?",
-    answer:
-      "The Moon usually passes a little above or below the Sun in our sky at new moon. Its orbit tilts about five degrees relative to Earth’s path around the Sun.",
-    body: "Picture two hoops crossing at an angle. There are just two points where the hoops meet. For a solar eclipse, the new moon must pass near one of those crossings so that its shadow reaches Earth.",
+    answer: "The Moon's orbit is tilted about 5 degrees to Earth's path around the Sun. At most new Moons, the Moon passes a little above or below the Sun in our sky, so its shadow misses Earth.",
+    body: "Picture two hoops crossing at an angle. There are just two points where the hoops meet. For a solar eclipse, the new Moon must pass near one of those crossings so that its shadow reaches Earth.\n\nThe Sun lines up with those crossings twice a year. Astronomers call each window an eclipse season, and eclipses are possible only then. In all, the Sun, Earth and Moon line up well enough for an eclipse four to seven times a year.\n\nEven then, few people see a total solar eclipse. Totality is visible only along a narrow band, with a partial eclipse visible within about 3,000 kilometres on either side. At any one place, totality never lasts more than about 7 minutes.\n\nIf you do catch one, protect your eyes. While any part of the Sun's disk is uncovered, look only through safe eclipse glasses or watch a pinhole projection.",
+    paragraphs: [
+      "Picture two hoops crossing at an angle. There are just two points where the hoops meet. For a solar eclipse, the new Moon must pass near one of those crossings so that its shadow reaches Earth.",
+      "The Sun lines up with those crossings twice a year. Astronomers call each window an eclipse season, and eclipses are possible only then. In all, the Sun, Earth and Moon line up well enough for an eclipse four to seven times a year.",
+      "Even then, few people see a total solar eclipse. Totality is visible only along a narrow band, with a partial eclipse visible within about 3,000 kilometres on either side. At any one place, totality never lasts more than about 7 minutes.",
+      "If you do catch one, protect your eyes. While any part of the Sun's disk is uncovered, look only through safe eclipse glasses or watch a pinhole projection."
+    ],
     facts: [
       "A solar eclipse can only happen at new moon.",
       "A lunar eclipse can only happen at full moon.",
+      "The Sun, Earth and Moon line up well enough for a solar or lunar eclipse four to seven times a year."
     ],
+    factItems: [
+      {
+        "headline": "New Moon only",
+        "text": "A solar eclipse can only happen at new moon.",
+        "source": 0
+      },
+      {
+        "headline": "Full Moon only",
+        "text": "A lunar eclipse can only happen at full moon.",
+        "source": 0
+      },
+      {
+        "headline": "Four to seven a year",
+        "text": "The Sun, Earth and Moon line up well enough for a solar or lunar eclipse four to seven times a year.",
+        "source": 0
+      }
+    ],
+    faq: [
+      {
+        "q": "How often do eclipses happen?",
+        "a": "Four to seven times a year, the Sun, Earth and Moon line up closely enough for a solar or lunar eclipse.",
+        "source": 0
+      },
+      {
+        "q": "Why isn't there a lunar eclipse every full Moon?",
+        "a": "The same 5-degree tilt. At most full Moons, the Moon passes above or below Earth's shadow.",
+        "source": 0
+      },
+      {
+        "q": "How long can a total solar eclipse last?",
+        "a": "No more than about 7 minutes at any one place.",
+        "source": 1
+      }
+    ],
+    commonMistake: "\"The Moon orbits in the same flat plane as Earth.\" Its orbit is tilted about 5 degrees, which is why most new Moons pass without an eclipse.",
     source: "https://science.nasa.gov/moon/eclipses/",
     publisher: "NASA Science",
+    sources: [
+      {
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "publisher": "NASA Science",
+        "title": "Eclipses and the Moon"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy/pages/4-7-eclipses-of-the-sun-and-moon",
+        "publisher": "OpenStax Astronomy",
+        "title": "Eclipses of the Sun and Moon"
+      }
+    ],
     controls: ["Usual new moon", "Eclipse"],
     notes: [
       "The Moon’s shadow misses Earth. The offset is exaggerated here.",
@@ -360,15 +507,67 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Lunar eclipse",
     category: "Space",
     title: "How are solar and lunar eclipses different?",
-    answer:
-      "In a solar eclipse, the Moon blocks sunlight from reaching part of Earth. In a lunar eclipse, Earth blocks direct sunlight from reaching the Moon. The difference is which body sits in the middle.",
-    body: "Imagine a lamp and two balls in a straight line. Switch the order of the balls to change which one lies in shadow. A solar eclipse requires a new Moon; a lunar eclipse requires a full Moon. Most months the Moon passes above or below the alignment because its orbit is tilted.",
+    answer: "In a solar eclipse, the Moon blocks sunlight from reaching part of Earth. In a lunar eclipse, Earth blocks direct sunlight from reaching the Moon. The difference is which body sits in the middle.",
+    body: "Imagine a lamp and two balls in a straight line. Switch the order of the balls to change which one lies in shadow. A solar eclipse requires a new Moon; a lunar eclipse requires a full Moon. Most months the Moon passes above or below the alignment because its orbit is tilted.\n\nWho can see them differs a lot. People in the Moon's dark inner shadow see a total solar eclipse, while those in its fainter outer shadow see only a partial one. A lunar eclipse is visible from the whole night side of Earth.\n\nTheir length differs too. Totality during a solar eclipse never lasts more than about 7 minutes. A total lunar eclipse can last up to 1 hour and 40 minutes.\n\nWatching them is different as well. While any part of the Sun is uncovered, you must protect your eyes with safe eclipse glasses or use a pinhole projector.",
+    paragraphs: [
+      "Imagine a lamp and two balls in a straight line. Switch the order of the balls to change which one lies in shadow. A solar eclipse requires a new Moon; a lunar eclipse requires a full Moon. Most months the Moon passes above or below the alignment because its orbit is tilted.",
+      "Who can see them differs a lot. People in the Moon's dark inner shadow see a total solar eclipse, while those in its fainter outer shadow see only a partial one. A lunar eclipse is visible from the whole night side of Earth.",
+      "Their length differs too. Totality during a solar eclipse never lasts more than about 7 minutes. A total lunar eclipse can last up to 1 hour and 40 minutes.",
+      "Watching them is different as well. While any part of the Sun is uncovered, you must protect your eyes with safe eclipse glasses or use a pinhole projector."
+    ],
     facts: [
-      "A lunar eclipse can be seen from places on Earth where the Moon is above the horizon.",
+      "Each lunar eclipse is visible from half of Earth.",
       "During a total lunar eclipse, some sunlight filtered through Earth’s atmosphere illuminates the Moon with a reddish glow.",
+      "NASA describes the red eclipsed Moon as if all the world's sunrises and sunsets were projected onto it."
+    ],
+    factItems: [
+      {
+        "headline": "Half the world watches",
+        "text": "Each lunar eclipse is visible from half of Earth.",
+        "source": 0
+      },
+      {
+        "headline": "A reddish glow",
+        "text": "During a total lunar eclipse, some sunlight filtered through Earth’s atmosphere illuminates the Moon with a reddish glow.",
+        "source": 0
+      },
+      {
+        "headline": "Every sunset at once",
+        "text": "NASA describes the red eclipsed Moon as if all the world's sunrises and sunsets were projected onto it.",
+        "source": 0
+      }
+    ],
+    faq: [
+      {
+        "q": "Can everyone see a lunar eclipse?",
+        "a": "Everyone on the night side of Earth can, so each lunar eclipse is visible from half the planet.",
+        "source": 1
+      },
+      {
+        "q": "Is it safe to look at a solar eclipse?",
+        "a": "Only during the brief total phase. While any part of the Sun is uncovered, use safe eclipse glasses or a pinhole projector.",
+        "source": 1
+      },
+      {
+        "q": "How long does a lunar eclipse last?",
+        "a": "Totality can last up to 1 hour and 40 minutes, and each partial phase lasts at least an hour.",
+        "source": 1
+      }
     ],
     source: "https://science.nasa.gov/moon/eclipses/",
     publisher: "NASA Science",
+    sources: [
+      {
+        "url": "https://science.nasa.gov/moon/eclipses/",
+        "publisher": "NASA Science",
+        "title": "Eclipses and the Moon"
+      },
+      {
+        "url": "https://openstax.org/books/astronomy/pages/4-7-eclipses-of-the-sun-and-moon",
+        "publisher": "OpenStax Astronomy",
+        "title": "Eclipses of the Sun and Moon"
+      }
+    ],
     controls: ["Solar eclipse", "Lunar eclipse"],
     notes: [
       "The Moon is in the middle. Its narrow dark shadow reaches a small part of Earth.",
@@ -381,15 +580,68 @@ const legacyGuides: GuideWithVisual[] = [
     topic: "Ocean",
     category: "Ocean",
     title: "Why is the ocean blue?",
-    answer:
-      "Water absorbs red and orange wavelengths of sunlight more readily than blue wavelengths. Blue light can travel farther through clear water and some returns toward our eyes, giving the ocean its familiar colour.",
-    body: "Imagine looking through a thin layer of clear water, then through a much longer column of the same water. The longer path removes more warm-coloured light. The ocean is not simply a mirror of the sky: water itself changes the mixture of light you see. Suspended particles and sediments can also make seawater appear green, brown or other colours.",
-    facts: [
-      "Most sunlight is lost within the upper 200 metres of the ocean; the deepest ocean has no sunlight.",
-      "The colour of the sea depends on what is in the water as well as the light reaching it.",
+    answer: "Water absorbs red and orange wavelengths of sunlight more readily than blue wavelengths. Blue light can travel farther through clear water and some returns toward our eyes, giving the ocean its familiar colour.",
+    body: "Imagine looking through a thin layer of clear water, then through a much longer column of the same water. The longer path removes more warm-coloured light. Like a filter, the water leaves behind the blue part of sunlight for us to see.\n\nThe ocean is not simply a mirror of the sky: water itself changes the mixture of light you see. Light bouncing off floating sediments and particles can give the sea green, red or other colours.\n\nLiving things change the colour too. Tiny drifting organisms called phytoplankton are plentiful near the surface, and scientists read ocean colour from satellites to track them. NASA has reported that 56 percent of the global sea surface changed colour significantly over the past 20 years.\n\nBelow the surface, the light runs out. Hardly any sunlight reaches deeper than 200 metres, and none passes 1,000 metres, so most of the ocean is completely dark.",
+    paragraphs: [
+      "Imagine looking through a thin layer of clear water, then through a much longer column of the same water. The longer path removes more warm-coloured light. Like a filter, the water leaves behind the blue part of sunlight for us to see.",
+      "The ocean is not simply a mirror of the sky: water itself changes the mixture of light you see. Light bouncing off floating sediments and particles can give the sea green, red or other colours.",
+      "Living things change the colour too. Tiny drifting organisms called phytoplankton are plentiful near the surface, and scientists read ocean colour from satellites to track them. NASA has reported that 56 percent of the global sea surface changed colour significantly over the past 20 years.",
+      "Below the surface, the light runs out. Hardly any sunlight reaches deeper than 200 metres, and none passes 1,000 metres, so most of the ocean is completely dark."
     ],
+    facts: [
+      "No sunlight reaches deeper than about 1,000 metres, so most of the ocean is completely dark.",
+      "Scientists treat the colour of the sea surface as a sign of the ecosystem living beneath it.",
+      "The colour of the sea depends on what is in the water as well as the light reaching it."
+    ],
+    factItems: [
+      {
+        "headline": "Dark below 1,000 metres",
+        "text": "No sunlight reaches deeper than about 1,000 metres, so most of the ocean is completely dark.",
+        "source": 0
+      },
+      {
+        "headline": "Colour as a clue",
+        "text": "Scientists treat the colour of the sea surface as a sign of the ecosystem living beneath it.",
+        "source": 1
+      },
+      {
+        "headline": "More than water",
+        "text": "The colour of the sea depends on what is in the water as well as the light reaching it.",
+        "source": 0
+      }
+    ],
+    faq: [
+      {
+        "q": "Is the ocean blue because it reflects the sky?",
+        "a": "Not mainly. Water absorbs colours in the red part of sunlight, which leaves the blue for us to see.",
+        "source": 0
+      },
+      {
+        "q": "Why is the sea sometimes green or brown?",
+        "a": "Light bounces off floating sediments and particles, which can give the water green, red or other hues.",
+        "source": 0
+      },
+      {
+        "q": "How deep does sunlight reach in the ocean?",
+        "a": "Hardly any light gets below 200 metres, and none below 1,000 metres.",
+        "source": 0
+      }
+    ],
+    commonMistake: "\"The sea is blue only because it reflects the sky.\" Water itself absorbs red light, which leaves the blue we see.",
     source: "https://oceanservice.noaa.gov/facts/oceanblue.html",
     publisher: "NOAA Ocean Service",
+    sources: [
+      {
+        "url": "https://oceanservice.noaa.gov/facts/oceanblue.html",
+        "publisher": "NOAA Ocean Service",
+        "title": "Why is the ocean blue?"
+      },
+      {
+        "url": "https://science.nasa.gov/earth/earth-observatory/climate-change-lends-new-color-to-the-ocean-151894/",
+        "publisher": "NASA Earth Observatory",
+        "title": "Climate Change Lends New Color to the Ocean"
+      }
+    ],
     controls: ["Short water path", "Long water path"],
     notes: [
       "Both red and blue light remain after a short path through clear water.",
@@ -1017,6 +1269,35 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
 // Slug-based related guides for legacy entries, so they can point at batch guides.
 // Resolved to indices at build time; unknown or unpublished slugs are skipped.
 const LEGACY_RELATED_SLUGS: Record<string, string[]> = {
+  "what-causes-the-seasons": [
+    "solstice-vs-equinox",
+    "why-is-the-equator-hotter-than-the-poles",
+    "why-does-uranus-spin-on-its-side",
+  ],
+  "spring-tides-vs-neap-tides": [
+    "what-causes-tides",
+    "what-is-a-king-tide",
+    "supermoon-vs-full-moon",
+    "why-does-the-moon-change-shape",
+  ],
+  "why-not-a-solar-eclipse-every-month": [
+    "solar-vs-lunar-eclipses",
+    "umbra-vs-penumbra",
+    "annular-vs-total-solar-eclipse",
+    "why-does-the-moon-change-shape",
+  ],
+  "solar-vs-lunar-eclipses": [
+    "why-not-a-solar-eclipse-every-month",
+    "umbra-vs-penumbra",
+    "annular-vs-total-solar-eclipse",
+    "why-does-the-moon-change-shape",
+  ],
+  "why-is-the-ocean-blue": [
+    "why-is-the-sky-blue",
+    "what-are-plankton",
+    "how-deep-is-the-ocean",
+    "what-causes-red-tide",
+  ],
   "why-is-the-sky-blue": [
     "why-are-clouds-white",
     "why-are-sunsets-blue-on-mars",
