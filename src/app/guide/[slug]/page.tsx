@@ -55,7 +55,7 @@ export default async function Page(props: Props) {
               mainEntityOfPage: origin + "/guide/" + g.slug,
               author: {
                 "@type": "Organization",
-                name: "Visualizer.wiki",
+                name: "Team Visualizer.wiki",
                 url: origin + "/about",
               },
               citation: sources.map((s) => s.url),
