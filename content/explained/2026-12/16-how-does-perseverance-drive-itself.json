@@ -1,0 +1,162 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-perseverance-drive-itself",
+  "topic": "Perseverance rover autonomous driving record",
+  "wikipediaTitle": "Perseverance (rover)",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How does Perseverance drive itself across Mars?",
+  "seoTitle": "How Does Perseverance Drive Itself? The New Mars Distance Record",
+  "metaDescription": "Perseverance passed Opportunity's Mars driving record on 11 October 2026 at 45.22 km. Its self-driving software chose the route for over 90% of the distance.",
+  "primaryQuery": "how does perseverance drive autonomously",
+  "relatedQueries": [
+    "how far has perseverance driven",
+    "which rover has driven the farthest on mars",
+    "what did perseverance find at idubi",
+    "how long did opportunity take to drive 45 km"
+  ],
+  "answer": "Mostly by itself. Perseverance's autonomous navigation software maps the ground ahead and picks a safe path, and it did more than 90 percent of the driving. On 11 October 2026 the rover reached 45.22 kilometres, passing Opportunity to set the Mars distance record.",
+  "body": [
+    "Opportunity needed nearly 15 years to cover 45.16 kilometres. Perseverance passed that about five and a half years after landing in Jezero Crater in 2021. Self-driving let it travel far more each day than routes planned step by step from Earth.",
+    "The distance has a scientific purpose. The rover is now crossing terrain more than 3.7 billion years old outside Jezero's rim. At a site called Idubi it found igneous rocks, which formed from molten material, and impact breccias."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Five tubes left",
+      "text": "By December 2026 Perseverance had five empty sample tubes left for new rock cores.",
+      "source": 0
+    },
+    {
+      "headline": "28.10 miles",
+      "text": "The record distance of 45.22 kilometres equals 28.10 miles, against Opportunity's 28.06.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is an impact breccia?",
+      "a": "A rock made of broken fragments that an impact shattered and then cemented back together.",
+      "source": 0
+    },
+    {
+      "q": "Which rover has the longest time on Mars?",
+      "a": "Curiosity, which passed Opportunity's 5,111 sols in December 2026.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Every Perseverance drive is steered by a person.\" Engineers set goals, and the rover's own software chose the path for more than 90 percent of the distance.",
+  "visual": {
+    "controls": [
+      "Opportunity",
+      "Perseverance"
+    ],
+    "notes": [
+      "Opportunity drove 45.16 km in nearly 15 years.",
+      "Perseverance passed it at 45.22 km about 5.5 years after landing."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Distance driven on Mars (km)",
+          "data": [
+            {
+              "label": "Opportunity",
+              "value": 45.16,
+              "display": "45.16",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Perseverance",
+              "value": 45.22,
+              "display": "45.22",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Years to cover it",
+          "data": [
+            {
+              "label": "Opportunity",
+              "value": 15,
+              "display": "≈15",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Perseverance",
+              "value": 5.5,
+              "display": "≈5.5",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts showing Perseverance and Opportunity drove about the same distance, but Perseverance did it in about 5.5 years against nearly 15.",
+    "brief": "Same distance, a third of the time."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "publisher": "NASA",
+      "title": "NASA's Mars rovers close out year of records, new science",
+      "published": "2026-12-08",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Perseverance reached 28.10 mi (45.22 km) on 11 Oct 2026, passing Opportunity's 28.06 mi (45.16 km) over nearly 15 years",
+        "about 5.5 years after 2021 Jezero landing",
+        "autonomous navigation drove >90% of distance",
+        "terrain >3.7 billion years old",
+        "Idubi: igneous rocks and impact breccias",
+        "5 empty tubes remain",
+        "Curiosity passed Opportunity's 5,111 sols"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-perseverance-rover",
+      "which-mars-mission-has-lasted-longest"
+    ]
+  },
+  "development": {
+    "event": "Perseverance set the Mars driving-distance record on 11 October 2026.",
+    "eventDate": "2026-10-11",
+    "primarySource": 0,
+    "whyNow": "NASA's 8 December 2026 year-end rover review reported the record and the Idubi finds.",
+    "timeline": [
+      {
+        "date": "2026-10-11",
+        "event": "Rover passes Opportunity's distance record",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-perseverance-drive-itself",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

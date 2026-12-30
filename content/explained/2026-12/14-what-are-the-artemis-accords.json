@@ -1,0 +1,180 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "what-are-the-artemis-accords",
+  "topic": "Artemis Accords",
+  "wikipediaTitle": "Artemis Accords",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "What are the Artemis Accords, and who has signed?",
+  "seoTitle": "What Are the Artemis Accords, and Which Countries Have Signed?",
+  "metaDescription": "The Artemis Accords are shared principles for exploring the Moon and beyond. 79 nations had signed by December 2026, including a record 20 during 2026.",
+  "primaryQuery": "what are the artemis accords",
+  "relatedQueries": [
+    "how many countries signed the artemis accords",
+    "who signed the artemis accords in 2026",
+    "what are the 10 artemis accords principles",
+    "artemis accords vs outer space treaty"
+  ],
+  "answer": "They are a set of shared, non-binding principles for peaceful exploration of the Moon, Mars and beyond. The United States and seven other countries founded them in 2020. By late December 2026, 79 nations had signed, including a record 20 during 2026.",
+  "body": [
+    "The Accords set out 10 principles. They include sharing scientific data, making equipment interoperable, avoiding harmful interference with other missions and limiting space debris. The aim is to agree how nations behave before many missions are operating near each other on the Moon.",
+    "They build on the 1967 Outer Space Treaty rather than replacing it. Signings sped up in 2026, which set a record for new members. Kazakhstan was among the countries that joined in December."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A record year",
+      "text": "Twenty countries signed during 2026, more than in any previous year.",
+      "source": 0
+    },
+    {
+      "headline": "Eight founders",
+      "text": "The Accords began in 2020 with the United States and seven other nations.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are the Artemis Accords a treaty?",
+      "a": "No. They are a political commitment to shared principles; the binding law remains the Outer Space Treaty.",
+      "source": 0
+    },
+    {
+      "q": "How widely are the Accords supported?",
+      "a": "NASA says about two-thirds of the countries that are party to the Outer Space Treaty have now signed.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Accords let countries claim parts of the Moon.\" They build on the Outer Space Treaty and focus on safe, transparent conduct.",
+  "visual": {
+    "controls": [
+      "2020",
+      "Before 2026",
+      "End of 2026"
+    ],
+    "notes": [
+      "In 2020 the United States and seven other nations founded the Accords.",
+      "Before 2026, 59 nations had signed.",
+      "By late December 2026 the total reached 79, after a record 20 signings."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Signatories, 2020 and December 2026",
+          "data": [
+            {
+              "label": "2020",
+              "value": 8,
+              "display": "8",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Dec 2026",
+              "value": 79,
+              "display": "79",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "Signatories, start and end of 2026",
+          "data": [
+            {
+              "label": "Start of 2026",
+              "value": 59,
+              "display": "59",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Dec 2026",
+              "value": 79,
+              "display": "79",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "When the 79 signed",
+          "data": [
+            {
+              "label": "Earlier",
+              "value": 59,
+              "display": "59",
+              "accent": "cobalt"
+            },
+            {
+              "label": "In 2026",
+              "value": 20,
+              "display": "20",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of Artemis Accords signatories: 8 at founding in 2020, 59 before 2026 and 79 by December 2026, with 20 signing in 2026.",
+    "brief": "Eight founders to 79 nations in six years."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "publisher": "NASA",
+      "title": "NASA, Artemis Accords partners build momentum for lunar exploration",
+      "published": "2026-12-28",
+      "accessed": "2026-12-30",
+      "supports": [
+        "79 nations signed; record 20 in 2026; Kazakhstan Dec 2026",
+        "founded 2020 by US and 7 others",
+        "10 principles incl. data sharing, interoperability, noninterference, debris mitigation",
+        "about two-thirds of Outer Space Treaty parties have signed",
+        "build on the Outer Space Treaty"
+      ],
+      "note": "59 before 2026 is 79 minus the 20 signed in 2026."
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "first-moon-landing",
+      "why-is-artemis-iii-not-landing-on-the-moon"
+    ]
+  },
+  "development": {
+    "event": "NASA's 28 December 2026 review of the Accords: 79 signatories after a record year.",
+    "eventDate": "2026-12-28",
+    "primarySource": 0,
+    "whyNow": "NASA published its year-end Accords summary on 28 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "event": "NASA reports 79 signatories",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/what-are-the-artemis-accords",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

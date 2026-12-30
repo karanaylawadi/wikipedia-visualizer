@@ -1,0 +1,219 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-launch-science-balloons-from-antarctica",
+  "topic": "NASA Antarctic scientific balloon season",
+  "wikipediaTitle": "Balloon",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Why does NASA launch science balloons from Antarctica?",
+  "seoTitle": "Why Does NASA Launch Giant Science Balloons From Antarctica?",
+  "metaDescription": "NASA's EXCITE balloon lifted off near McMurdo on 19 December 2026. Summer daylight and circling winds let balloons fly for days or weeks over Antarctica.",
+  "primaryQuery": "why launch balloons from antarctica",
+  "relatedQueries": [
+    "what is the excite balloon mission",
+    "how high do nasa balloons fly",
+    "how long do antarctic balloon flights last",
+    "how much can a scientific balloon lift"
+  ],
+  "answer": "The sky over Antarctica in summer suits long flights. Constant daylight keeps a balloon's temperature steady, and stable stratospheric winds carry it in a circle around the continent, so flights can last days to weeks. On 19 December 2026 NASA launched EXCITE, a telescope that studies exoplanet atmospheres.",
+  "body": [
+    "EXCITE lifted off at 9:50 a.m. New Zealand time from NASA's site on the Ross Ice Shelf near McMurdo Station. It floated at about 127,000 feet, or roughly 39 kilometres. It is the first launch of NASA's 2026–2027 Antarctic campaign.",
+    "At float altitude a balloon is above 99.8 percent of the atmosphere, which blocks much of the light astronomers want. NASA's zero-pressure balloons can lift up to 8,000 pounds to that height. For a telescope, that means a view much like space without needing a rocket."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Up to 8,000 pounds",
+      "text": "A zero-pressure science balloon can carry a payload of up to 8,000 pounds into the stratosphere.",
+      "source": 1
+    },
+    {
+      "headline": "Planets of other stars",
+      "text": "EXCITE is designed to study the atmospheres of planets that orbit other stars.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "When is the Antarctic balloon season?",
+      "a": "During the austral summer, around December and January, when the Sun stays up all day.",
+      "source": 1
+    },
+    {
+      "q": "Where do the balloons launch from?",
+      "a": "From NASA's long-duration balloon site on the Ross Ice Shelf, near McMurdo Station.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Science balloons are weather balloons.\" They are far larger, fly for days or weeks, and carry telescopes weighing thousands of pounds.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Float",
+      "Circle"
+    ],
+    "notes": [
+      "EXCITE launched from the Ross Ice Shelf near McMurdo Station on 19 December 2026.",
+      "It floats near 127,000 feet, above 99.8 percent of the atmosphere.",
+      "Summer winds carry the balloon around the continent for days to weeks."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 172,
+          "width": 430,
+          "height": 32,
+          "fill": "#F2F6FA",
+          "stroke": "#B8C6D6",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M0 56 H430",
+          "stroke": "#5B7895",
+          "strokeWidth": 1,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 34,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "stroke": "#8C99A8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M250 52 V66",
+          "stroke": "#5B7895",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 243,
+          "y": 66,
+          "width": 14,
+          "height": 10,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "path",
+          "d": "M70 172 C90 120 140 90 230 66",
+          "stroke": "#1C3D82",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 120 C360 100 400 130 360 150 C320 168 280 140 300 120",
+          "stroke": "#26604D",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 172,
+          "labelX": 90,
+          "labelY": 194,
+          "label": "Ross Ice Shelf",
+          "anchor": "start"
+        },
+        {
+          "x": 268,
+          "y": 34,
+          "labelX": 290,
+          "labelY": 30,
+          "label": "~127,000 ft float",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 122,
+          "labelX": 288,
+          "labelY": 112,
+          "label": "Circling winds",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Diagram of a scientific balloon rising from the Ross Ice Shelf to about 127,000 feet, with a looping path showing winds circling Antarctica.",
+    "brief": "Up from the ice, then round the continent."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+      "publisher": "NASA",
+      "title": "NASA launches first balloon of 2026-2027 Antarctic season",
+      "published": "2026-12-21",
+      "accessed": "2026-12-30",
+      "supports": [
+        "EXCITE launched 19 Dec 9:50 a.m. NZDT from near McMurdo Station, Ross Ice Shelf",
+        "float ~127,000 ft",
+        "studies exoplanet atmospheres"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/missions/scientific-balloons/nasa-scientific-balloon-flights-to-lift-off-from-antarctica/",
+      "publisher": "NASA",
+      "title": "NASA scientific balloon flights to lift off from Antarctica",
+      "published": "2024-12-10",
+      "accessed": "2026-12-30",
+      "supports": [
+        "constant austral summer daylight and stable stratospheric winds allow flights of days to weeks circling the continent",
+        "zero-pressure balloons lift up to 8,000 lb above 99.8% of the atmosphere",
+        "near-space access at lower cost than satellites, payloads recoverable"
+      ],
+      "updated": "2025-01-10"
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-an-exoplanet",
+      "what-is-the-polar-vortex"
+    ]
+  },
+  "development": {
+    "event": "NASA launched the EXCITE telescope balloon from Antarctica on 19 December 2026.",
+    "eventDate": "2026-12-19",
+    "primarySource": 0,
+    "whyNow": "The 2026–2027 Antarctic campaign opened with EXCITE, reported by NASA on 21 December.",
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "event": "EXCITE launches near McMurdo Station",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-launch-science-balloons-from-antarctica",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

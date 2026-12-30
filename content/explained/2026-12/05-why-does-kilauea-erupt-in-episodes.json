@@ -1,0 +1,190 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-does-kilauea-erupt-in-episodes",
+  "topic": "Kīlauea episodic lava fountaining",
+  "wikipediaTitle": "Kīlauea",
+  "category": "Earth",
+  "cluster": "A. Earth and geology",
+  "title": "Why does Kīlauea erupt in short bursts?",
+  "seoTitle": "Why Does Kīlauea Erupt in Episodes? Two Years of Lava Fountains",
+  "metaDescription": "Kīlauea's summit has erupted in 59 short lava-fountain episodes since December 2024. Each burst follows weeks of the summit swelling up, then it deflates.",
+  "primaryQuery": "why does kilauea keep erupting",
+  "relatedQueries": [
+    "kilauea episode 59",
+    "how high are kilauea lava fountains",
+    "how do scientists forecast kilauea episodes",
+    "when did the halemaumau eruption start"
+  ],
+  "answer": "Between episodes, Kīlauea's summit slowly swells. When fountaining starts, the summit deflates, and as soon as it stops, swelling resumes. Scientists use this cycle to forecast the next burst, though exactly what triggers each one is still being studied.",
+  "body": [
+    "The eruption in Halemaʻumaʻu crater began on 23 December 2024. Most episodes have lasted hours, not days, although episode 3 kept fountaining for nearly six days. By December 2026 there had been more fountaining episodes than in any earlier sequence recorded at Kīlauea since 1823.",
+    "Episode 59 began on 28 December 2026 and lasted about two hours, the shortest so far. Fountains from the southwest vent reached about 200 metres. A 2026 study in Science lists reservoir pressure, gas leaving the magma and the permeability of the conduit as open questions."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Taller than skyscrapers",
+      "text": "The tallest fountain, in episode 43, reached about 538 metres (1,765 feet) from the south vent.",
+      "source": 0
+    },
+    {
+      "headline": "A tall plume",
+      "text": "Episode 59's eruption plume rose to at least about 7,000 metres, and falling tephra drifted west-southwest as far as Highway 11.",
+      "source": 1
+    },
+    {
+      "headline": "Rare behaviour",
+      "text": "Episodic lava fountaining is rare worldwide, with only three known cases at Kīlauea since 1823.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do scientists know when the next episode is coming?",
+      "a": "Tiltmeters show the summit switching from deflation to inflation after each episode, and HVO's forecast windows for the next episode are based on that pattern.",
+      "source": 0
+    },
+    {
+      "q": "Is the eruption dangerous?",
+      "a": "Episode 41 dropped a blanket of volcanic fragments on nearby communities, and Pele's hair fell on Hilo and Puna.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The eruption stopped and restarted 59 times.\" USGS treats it as one ongoing eruption with pauses between fountaining episodes.",
+  "visual": {
+    "controls": [
+      "Pause",
+      "Fountain",
+      "Restart"
+    ],
+    "notes": [
+      "Between episodes, tiltmeters show the summit inflating.",
+      "During fountaining, which has usually lasted hours, the summit deflates.",
+      "As soon as fountaining stops, inflation resumes and the next pause begins."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "cycle",
+      "steps": [
+        {
+          "label": "Pause",
+          "sublabel": "Summit swells",
+          "accent": "sage"
+        },
+        {
+          "label": "Fountain",
+          "sublabel": "Summit sinks",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Restart",
+          "sublabel": "Swell resumes",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cycle diagram of Kīlauea's episodes: the summit swells during a pause, sinks while lava fountains, then starts swelling again.",
+    "brief": "Swell, burst, pause, repeat."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-two-years-episodic-lava-fountaining-halemaumau-kilauea",
+      "publisher": "USGS Hawaiian Volcano Observatory",
+      "title": "Volcano Watch: Two years of episodic lava fountaining at Halemaʻumaʻu, Kīlauea",
+      "published": "2026-12-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "eruption within Halemaʻumaʻu began Dec 23, 2024",
+        "58 episodes as of article, more than any previous count at Kīlauea since 1823",
+        "tiltmeters show deflation during fountaining and switch to inflation after; next episode forecast from that pattern",
+        "tallest fountain ~538 m (1,765 ft) south vent, episode 43",
+        "episode 41 tephra blanket on Volcano Village and Mauna Loa Estates; Pele's hair on Hilo and Puna",
+        "episode 3 sustained fountains for nearly six days; episode 20 about four hours"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-eruption-episode-59",
+      "publisher": "USGS Hawaiian Volcano Observatory",
+      "title": "Photo and video chronology: Kīlauea summit eruption episode 59",
+      "published": "2026-12-29",
+      "accessed": "2026-12-30",
+      "supports": [
+        "episode 59 fountaining ~6:15-8:15 a.m. HST 28 Dec 2026, about 2 hours, shortest of the eruption (episode 20 had been shortest at ~4 h)",
+        "only the southwest vent fountained, first from that vent since the south and west vents merged in Aug 2026",
+        "fountains ~200 m (660 ft), fan-shaped",
+        "plume at least ~7,000 m; tephra fell WSW to Highway 11"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/publications/insights-more-a-year-ongoing-episodic-lava-fountaining-kilauea",
+      "publisher": "USGS (Science, doi:10.1126/science.aef2931)",
+      "title": "Insights from more than a year of ongoing episodic lava fountaining at Kīlauea",
+      "published": "2026-10-08",
+      "accessed": "2026-12-30",
+      "supports": [
+        "episodic lava fountaining rare; three known cases at Kīlauea since 1823",
+        "unclear how reservoir pressure, conduit permeability and gas exsolution control onset",
+        "fountaining tracks summit inflation, enabling quantitative forecasts"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-ring-of-fire",
+      "what-causes-earthquakes"
+    ]
+  },
+  "development": {
+    "event": "Episode 59 of Kīlauea's Halemaʻumaʻu summit eruption on 28 December 2026, five days after the eruption's second anniversary.",
+    "eventDate": "2026-12-28",
+    "primarySource": 1,
+    "whyNow": "USGS marked two years of the eruption on 23 December and reported episode 59 on 28 December 2026.",
+    "timeline": [
+      {
+        "date": "2024-12-23",
+        "event": "Halemaʻumaʻu summit eruption begins",
+        "source": 0
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Episode 58 ends, the 58th fountaining episode",
+        "source": 0
+      },
+      {
+        "date": "2026-12-23",
+        "event": "The eruption reaches two years",
+        "source": 0
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Episode 59 fountains for about two hours",
+        "source": 1
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-does-kilauea-erupt-in-episodes",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

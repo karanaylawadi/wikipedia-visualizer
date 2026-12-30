@@ -114,8 +114,14 @@ export function Landscape() {
     </svg>
   );
 }
-export function Print({ slug }: { slug: string }) {
-  const cover = guideCovers[slug];
+export function Print({
+  slug,
+  cover: override,
+}: {
+  slug: string;
+  cover?: { bg: string; body: string };
+}) {
+  const cover = override ?? guideCovers[slug];
   // Fail closed during static generation: every new guide needs original art.
   if (!cover) throw new Error(`Missing cover illustration for ${slug}`);
   return (

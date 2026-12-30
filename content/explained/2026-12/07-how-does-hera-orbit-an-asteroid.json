@@ -1,0 +1,201 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-hera-orbit-an-asteroid",
+  "topic": "Hera mission at Didymos",
+  "wikipediaTitle": "Hera (space mission)",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How does Hera orbit an asteroid with almost no gravity?",
+  "seoTitle": "How Does ESA's Hera Orbit an Asteroid With Almost No Gravity?",
+  "metaDescription": "Didymos pulls about 40,000 times weaker than Earth, so Hera flies a slow rectangular path of straight lines and turns instead of a true orbit. Here is why.",
+  "primaryQuery": "how does hera orbit didymos",
+  "relatedQueries": [
+    "what is the hera mission",
+    "what did dart do to dimorphos",
+    "how big is didymos",
+    "when will hera reach dimorphos"
+  ],
+  "answer": "Hera does not truly orbit. Didymos is so small that its gravity barely bends the spacecraft's path, so Hera flies straight lines at walking-pace speeds and fires thrusters to turn 90 degrees every few days, tracing a rectangle around the asteroid pair.",
+  "body": [
+    "Didymos is about 730 metres wide, and its moon Dimorphos about 151 metres. Their gravity is roughly 40,000 and 200,000 times weaker than Earth's. In November 2026 Hera was moving at about 12 centimetres per second, 25 to 30 kilometres from Didymos.",
+    "The rectangle is also a safety plan. If a turn fails, Hera simply drifts away instead of falling toward the asteroids. About a month later it is due to move closer, near 20 kilometres, and switch to bow-tie shaped arcs for its detailed survey.",
+    "Hera is there to inspect a planetary defence test. On 26 September 2022 NASA's 580-kilogram DART spacecraft hit Dimorphos at 6.1 kilometres per second. The impact threw debris about 10,000 kilometres and shortened the moon's orbit around Didymos by about 33 minutes."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Slower than a stroll",
+      "text": "Hera's speed around Didymos was about 12 centimetres per second, far slower than a person walking.",
+      "source": 0
+    },
+    {
+      "headline": "A turn every few days",
+      "text": "Hera's thrusters turn it 90 degrees every three to four days to keep the rectangle closed.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why not fly a normal orbit?",
+      "a": "A circular orbit around something this small would have to be extremely slow and is easily disturbed, so ESA chose straight legs joined by thruster turns.",
+      "source": 0
+    },
+    {
+      "q": "Which agency runs Hera?",
+      "a": "Hera is a European Space Agency mission. It follows NASA's DART impact on Dimorphos in 2022.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Hera is circling the asteroid like the Moon circles Earth.\" Its path is a rectangle of straight lines, steered by thrusters, because gravity is too weak to curve it.",
+  "visual": {
+    "controls": [
+      "Straight legs",
+      "Turns",
+      "Closer arcs"
+    ],
+    "notes": [
+      "Hera flies straight legs at about 12 cm per second, 25 to 30 km from Didymos.",
+      "Every three to four days a thruster firing turns it 90 degrees. A failed turn sends it safely away.",
+      "Next it moves to about 20 km and flies bow-tie shaped arcs."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 16,
+          "fill": "#8F8172"
+        },
+        {
+          "type": "circle",
+          "cx": 244,
+          "cy": 92,
+          "r": 5,
+          "fill": "#B3A592"
+        },
+        {
+          "type": "rect",
+          "x": 115,
+          "y": 32,
+          "width": 200,
+          "height": 140,
+          "fill": "none",
+          "stroke": "#8FB4F0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 315,
+          "cy": 32,
+          "r": 5,
+          "fill": "#E8A27C"
+        },
+        {
+          "type": "path",
+          "d": "M150 102 C175 70 255 134 280 102 C255 70 175 134 150 102",
+          "fill": "none",
+          "stroke": "#9ED6B4",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 172,
+          "labelX": 300,
+          "labelY": 194,
+          "label": "Straight leg",
+          "anchor": "start"
+        },
+        {
+          "x": 315,
+          "y": 32,
+          "labelX": 330,
+          "labelY": 50,
+          "label": "90° thruster turn",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 102,
+          "labelX": 20,
+          "labelY": 96,
+          "label": "Bow-tie arcs",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Diagram of Hera's rectangular path around the asteroid Didymos and its small moon, with a bow-tie path closer in.",
+    "brief": "Straight lines and right-angle turns around a tiny asteroid pair."
+  },
+  "sources": [
+    {
+      "url": "https://www.esa.int/articles/hera-spacecraft-in-square-orbit-around-target-asteroids",
+      "publisher": "European Space Agency",
+      "title": "Hera spacecraft in 'square orbit' around target asteroids",
+      "published": "2026-11-11",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Hera 30-25 km from Didymos at ~12 cm/s",
+        "turns 90 degrees every 3 then 4 days, rectangular path",
+        "failed firing makes it drift away, keeping it safe",
+        "detailed phase near 20 km about a month later with bowtie arcs",
+        "Didymos ~730 m, Dimorphos ~151 m; gravity ~40,000 and ~200,000 times weaker than Earth's",
+        "DART 580 kg hit Dimorphos 26 Sep 2022 at 6.1 km/s; debris ~10,000 km; orbit shortened ~33 min"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "asteroid-vs-comet",
+      "what-is-the-asteroid-belt"
+    ]
+  },
+  "development": {
+    "event": "Hera began its rectangular close-proximity path around Didymos and Dimorphos in November 2026.",
+    "eventDate": "2026-11-11",
+    "primarySource": 0,
+    "whyNow": "ESA reported the 'square orbit' on 11 November 2026, with closer operations due about a month later.",
+    "timeline": [
+      {
+        "date": "2022-09-26",
+        "event": "NASA's DART hits Dimorphos",
+        "source": 0
+      },
+      {
+        "date": "2026-11-11",
+        "event": "Hera flies its rectangular path 25 to 30 km from Didymos",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-hera-orbit-an-asteroid",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

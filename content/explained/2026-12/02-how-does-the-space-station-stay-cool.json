@@ -1,0 +1,223 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-the-space-station-stay-cool",
+  "topic": "International Space Station cooling system",
+  "wikipediaTitle": "External Active Thermal Control System",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How does the space station stay cool?",
+  "seoTitle": "How Does the Space Station Stay Cool? Inside the ISS Cooling",
+  "metaDescription": "The ISS moves heat from water loops inside to ammonia loops outside, then radiates it to space. In December 2026 a pump failure took one loop offline.",
+  "primaryQuery": "how does the iss stay cool",
+  "relatedQueries": [
+    "why does the space station use ammonia",
+    "what happened to the iss cooling loop",
+    "how do radiators work in space",
+    "iss pump module spacewalk"
+  ],
+  "answer": "Water loops inside the station collect heat from equipment. Heat exchangers pass it to two ammonia loops outside, and pumps push the ammonia through large radiators that shed the heat into space.",
+  "body": [
+    "Ammonia carries a lot of heat and only freezes at about −77 °C, which suits the cold outside. It is also toxic, so it stays outside the pressurised modules. Each loop can reject 35 kilowatts.",
+    "On 21 December 2026 Loop B shut down and its pump would not restart, so teams moved cooling loads to Loop A. A stuck clamp stalled the first repair spacewalk on 24 December. Anil Menon and Joshua Kutryk swapped in a spare pump on 27 December and connected its fluid lines on 29 December, restoring Loop B."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Two separate loops",
+      "text": "Loop A runs along the starboard truss and Loop B along the port truss, so one failure cannot stop all cooling.",
+      "source": 0
+    },
+    {
+      "headline": "Heavy spare part",
+      "text": "Each pump module weighs about 354 kilograms (780 pounds).",
+      "source": 0
+    },
+    {
+      "headline": "One stuck clamp",
+      "text": "On the first repair spacewalk, a stuck alignment clamp on the failed pump stopped the crew from removing it.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Were the astronauts in danger when Loop B failed?",
+      "a": "NASA said the crew was safe and the station stable while Loop A carried the load.",
+      "source": 1
+    },
+    {
+      "q": "Why not use water outside the station?",
+      "a": "Ammonia works over a much wider temperature range and freezes far below water.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Space is cold, so cooling is easy.\" With no air to carry heat away, the station must radiate it through large panels.",
+  "visual": {
+    "controls": [
+      "Water loop",
+      "Heat exchanger",
+      "Ammonia loop",
+      "Radiators"
+    ],
+    "notes": [
+      "Water loops inside the pressurised modules collect heat from equipment.",
+      "Interface heat exchangers pass the heat from water to ammonia without mixing them.",
+      "Pumps push ammonia around two separate loops outside the station.",
+      "Each loop's rotating radiator wing sheds the heat into space."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Water loop",
+          "sublabel": "Inside",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Exchanger",
+          "sublabel": "Water to NH3",
+          "accent": "sage"
+        },
+        {
+          "label": "Ammonia",
+          "sublabel": "Outside",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Radiators",
+          "sublabel": "Heat to space",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of ISS cooling: internal water loop, heat exchanger, external ammonia loop, radiators.",
+    "brief": "Heat moves from water inside to ammonia outside, then to space."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+      "publisher": "NASA",
+      "title": "International Space Station Active Thermal Control System Overview",
+      "published": null,
+      "accessed": "2026-12-30",
+      "supports": [
+        "internal water loops collect equipment heat; interface heat exchangers pass heat to ammonia loops",
+        "single-phase anhydrous ammonia; high thermal capacity; freezes about -77 °C",
+        "ammonia components outside pressurised modules because ammonia is toxic",
+        "Loop A on starboard S1 truss, Loop B on port P1 truss; physically separated",
+        "pump module about 354 kg (780 lb)",
+        "one rotating radiator wing per loop; 35 kW per loop, 70 kW total"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+      "publisher": "NASA Space Station Blog",
+      "title": "NASA Troubleshooting Space Station Thermal System Issue",
+      "published": "2026-12-21",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Loop B, one of two external cooling loops, shut down unexpectedly; Loop A normal",
+        "crew safe, station stable",
+        "nonessential equipment turned off; jumpers rerouted cooling loads to Loop A",
+        "pump restart attempts failed"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+      "publisher": "NASA Space Station Blog",
+      "title": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+      "published": "2026-12-24",
+      "accessed": "2026-12-30",
+      "supports": [
+        "first thermal repair spacewalk on Dec 24",
+        "stuck spool positioning device (alignment clamp) prevented removal of the failed pump",
+        "spacewalk 103 planned Dec 27 to remove failed pump and install spare; 104 if needed"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "publisher": "NASA Space Station Blog",
+      "title": "Spacewalkers Successfully Install Spare Pump Module",
+      "published": "2026-12-27",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Menon and Kutryk freed the stuck clamp, removed the failed module and stowed it",
+        "installed the spare pump module and connected its five electrical cables"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "publisher": "NASA Space Station Blog",
+      "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+      "published": "2026-12-29",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Anil Menon and CSA astronaut Joshua Kutryk, spacewalk 104, 6 h 27 min",
+        "connected four fluid lines to finish installing the spare pump module",
+        "failed module removed Dec 27 and stowed on the port truss",
+        "spare pump started; Loop B operating normally"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-international-space-station",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "development": {
+    "event": "ISS cooling Loop B pump failure (21 Dec 2026), repaired over three spacewalks (24, 27 and 29 Dec 2026).",
+    "eventDate": "2026-12-29",
+    "primarySource": 4,
+    "whyNow": "The repair finished on 29 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "event": "Cooling Loop B shuts down; Loop A carries the load",
+        "source": 1
+      },
+      {
+        "date": "2026-12-24",
+        "event": "First repair spacewalk stalls on a stuck clamp",
+        "source": 2
+      },
+      {
+        "date": "2026-12-27",
+        "event": "Failed pump removed, spare installed",
+        "source": 3
+      },
+      {
+        "date": "2026-12-29",
+        "event": "Fluid lines connected; Loop B back to normal",
+        "source": 4
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-the-space-station-stay-cool",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}
