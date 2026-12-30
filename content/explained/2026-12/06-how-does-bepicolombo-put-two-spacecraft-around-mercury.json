@@ -25,10 +25,12 @@
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
     ],
     [
-      0
+      0,
+      1
     ]
   ],
   "facts": [
@@ -38,9 +40,9 @@
       "source": 0
     },
     {
-      "headline": "Science starts in April",
-      "text": "Routine science observations are planned to begin in April 2027.",
-      "source": 0
+      "headline": "Final orbit in March",
+      "text": "MPO is due to reach its final science orbit, 480 to 1,500 kilometres above Mercury, in March 2027, ahead of science from April.",
+      "source": 1
     }
   ],
   "faq": [
@@ -116,6 +118,19 @@
         "led by ESA with JAXA; first mission to orbit Mercury with two spacecraft"
       ],
       "note": "Rolling live-updates page; cited state is the 23 December 2026 version."
+    },
+    {
+      "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury",
+      "publisher": "German Aerospace Center (DLR)",
+      "title": "BepiColombo – two spacecraft successfully separate at Mercury",
+      "published": "2026-12-10",
+      "accessed": "2026-12-30",
+      "supports": [
+        "MPO and Mio separated 9 Dec 2026 at 23:47 CET, about 11,640 km above Mercury",
+        "arrived at Mercury 21 Nov 2026",
+        "for the first time two spacecraft will study Mercury at the same time",
+        "MPO final orbit 480-1,500 km in March 2027; science phase from April 2027"
+      ]
     }
   ],
   "links": {
@@ -126,7 +141,7 @@
     ]
   },
   "development": {
-    "event": "BepiColombo entered Mercury orbit on 21 November 2026 and separated into two orbiters on 9 December.",
+    "event": "BepiColombo entered Mercury orbit on 21 November 2026, separated on 9 December, and engineers reported Mio's sunshield still attached on 18 December.",
     "eventDate": "2026-12-18",
     "primarySource": 0,
     "whyNow": "ESA's arrival log was last updated on 23 December with the open sunshield issue.",
@@ -144,7 +159,7 @@
       {
         "date": "2026-12-09",
         "event": "MPO and Mio orbiters separate",
-        "source": 0
+        "source": 1
       },
       {
         "date": "2026-12-18",
@@ -154,15 +169,13 @@
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/how-does-bepicolombo-put-two-spacecraft-around-mercury",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }

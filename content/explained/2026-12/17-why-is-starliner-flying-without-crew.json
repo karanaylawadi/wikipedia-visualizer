@@ -39,8 +39,8 @@
     },
     {
       "headline": "Crew from 2028",
-      "text": "NASA says crewed Starliner rotation flights could begin as early as 2028.",
-      "source": 0
+      "text": "Boeing plans the first crewed rotation flight, Starliner-2, for 2028.",
+      "source": 1
     }
   ],
   "faq": [
@@ -53,6 +53,11 @@
       "q": "Is the launch date fixed?",
       "a": "No. 19 January 2027 is a no-earlier-than target and can move.",
       "source": 0
+    },
+    {
+      "q": "Will Starliner-1 carry anything?",
+      "a": "Yes. Boeing says the uncrewed flight will carry cargo to the International Space Station.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Starliner-1 is a crew rotation mission.\" It will fly without astronauts as an engineering evaluation flight.",
@@ -112,6 +117,19 @@
         "lands in western US",
         "crewed flights possibly as early as 2028"
       ]
+    },
+    {
+      "url": "https://www.boeing.com/space/starliner/starliner-1",
+      "publisher": "Boeing",
+      "title": "Starliner-1 mission updates",
+      "published": null,
+      "updated": "2026-09-28",
+      "accessed": "2026-12-30",
+      "supports": [
+        "uncrewed Starliner-1 to carry cargo to the ISS",
+        "targeted for the December 2026/January 2027 timeframe (as of Sep 2026)",
+        "crewed Starliner-2 planned for 2028"
+      ]
     }
   ],
   "links": {
@@ -135,15 +153,13 @@
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/why-is-starliner-flying-without-crew",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }

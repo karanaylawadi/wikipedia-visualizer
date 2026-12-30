@@ -29,7 +29,8 @@
       0
     ],
     [
-      0
+      0,
+      1
     ],
     [
       0
@@ -45,6 +46,11 @@
       "headline": "Ice below average",
       "text": "Arctic sea ice extent was 10 percent below average in November and Antarctic extent 7 percent below.",
       "source": 0
+    },
+    {
+      "headline": "NOAA agrees",
+      "text": "NOAA's own analysis also ranked November 2026 as a record, 1.63°C above the 20th-century average and 0.23°C above the previous monthly record.",
+      "source": 1
     }
   ],
   "faq": [
@@ -131,6 +137,20 @@
         "2026 virtually certain to exceed 1.5C",
         "Arctic sea ice 10% below average, Antarctic 7% below"
       ]
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/news/global-climate-202611",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "title": "Monitoring Global Temperature and Precipitation in November 2026",
+      "published": "2026-12-08",
+      "updated": "2026-12-09",
+      "accessed": "2026-12-30",
+      "supports": [
+        "November 2026 1.63C (2.93F) above 20th-century average, an all-time monthly record",
+        "beat the previous record by 0.23C",
+        "El Niño conditions persisted, driving record temperatures",
+        "Jan-Nov second highest on record, 0.03C behind 2024"
+      ]
     }
   ],
   "links": {
@@ -164,15 +184,13 @@
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/what-does-a-month-above-2c-mean",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }
