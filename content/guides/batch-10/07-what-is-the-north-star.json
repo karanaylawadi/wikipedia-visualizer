@@ -1,0 +1,153 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-the-north-star",
+  "topic": "Polaris",
+  "wikipediaTitle": "Polaris",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is the North Star, and why doesn't it move?",
+  "seoTitle": "What Is the North Star? Why Polaris Stays Put and How to Find It",
+  "metaDescription": "Polaris sits almost above Earth's North Pole, so it barely moves while other stars circle it. Find it from the Big Dipper, and see why Vega will replace it.",
+  "primaryQuery": "what is the north star",
+  "relatedQueries": [
+    "how to find the north star",
+    "is the north star the brightest star",
+    "why doesn't the north star move",
+    "will polaris always be the north star"
+  ],
+  "answer": "The North Star, Polaris, is the star that sits almost directly above Earth's North Pole in the sky. Because it is so close to the celestial pole, it barely moves as Earth turns, so it reliably marks north.",
+  "body": [
+    "As Earth spins, the other stars appear to wheel across the sky, but Polaris traces only a very small circle every 24 hours. Seen from the North Pole it would be directly overhead, and from farther south it still shows the way north.",
+    "Polaris is not the brightest star in the sky, but it is easy to find. The two stars at the end of the Big Dipper's cup point to it, and it marks the tip of the Little Dipper's handle. Its surface slowly pulses, changing its brightness by a few per cent over a few days.",
+    "Polaris will not be the North Star forever. Earth's axis wobbles over about 26,000 years, so the pole drifts among the stars. About 14,000 years ago it pointed toward Vega, which will be the pole star again in about 12,000 years."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not the brightest star",
+      "text": "Polaris is not the brightest star in the sky; its position makes it useful.",
+      "source": 0
+    },
+    {
+      "headline": "A 26,000-year wobble",
+      "text": "Earth's axis wobbles over about 26,000 years, slowly changing which star marks the pole.",
+      "source": 0
+    },
+    {
+      "headline": "Vega's turn returns",
+      "text": "Vega was the pole star about 14,000 years ago and will be again in about 12,000 years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you find the North Star?",
+      "a": "Follow the two stars at the end of the Big Dipper's cup; they point to Polaris at the tip of the Little Dipper's handle.",
+      "source": 0
+    },
+    {
+      "q": "Is the North Star the brightest star?",
+      "a": "No. It is easy to find because of where it sits, not because of its brightness.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The North Star is the brightest star in the sky.\" It isn't; it matters because it barely moves while the sky turns.",
+  "visual": {
+    "controls": [
+      "Big Dipper",
+      "Pointers",
+      "Follow",
+      "Polaris"
+    ],
+    "notes": [
+      "Find the Big Dipper's cup.",
+      "Pick the two stars at the end of the cup.",
+      "Follow the line they make.",
+      "It leads to Polaris, at the tip of the Little Dipper's handle."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Big Dipper",
+          "sublabel": "Find the cup",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Pointers",
+          "sublabel": "Two end stars",
+          "accent": "sage"
+        },
+        {
+          "label": "Follow",
+          "sublabel": "Along the line",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Polaris",
+          "sublabel": "Little Dipper",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Four-step guide to finding Polaris from the Big Dipper.",
+    "brief": "Finding the North Star."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/what-is-the-north-star-and-how-do-you-find-it/",
+      "publisher": "NASA Science",
+      "title": "What Is the North Star and How Do You Find It?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "traces a very small circle over 24 hours because it is close to the celestial pole",
+        "not the brightest star",
+        "two stars at end of Big Dipper's cup point to Polaris, tip of Little Dipper's handle",
+        "directly overhead at the North Pole",
+        "axis wobbles over about 26,000 years",
+        "Vega was the pole star about 14,000 years ago and will be again in about 12,000 years"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2025-january-14-north-star-polaris-and-surrounding-dust/",
+      "publisher": "NASA Astronomy Picture of the Day",
+      "title": "North Star Polaris and Surrounding Dust",
+      "accessed": "2026-12-30",
+      "supports": [
+        "not the brightest star but easily located",
+        "Cepheid: surface slowly pulsates, brightness changes a few percent over a few days",
+        "nearest bright star to north spin axis"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "magnetic-north-vs-true-north",
+      "what-is-a-constellation",
+      "what-is-the-milky-way",
+      "what-is-a-light-year"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

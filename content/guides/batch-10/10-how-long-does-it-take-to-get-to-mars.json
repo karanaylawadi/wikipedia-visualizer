@@ -1,0 +1,163 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "how-long-does-it-take-to-get-to-mars",
+  "topic": "Travel time to Mars",
+  "wikipediaTitle": "Exploration of Mars",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "How long does it take to get to Mars?",
+  "seoTitle": "How Long Does It Take to Get to Mars? About 7 to 10 Months",
+  "metaDescription": "Spacecraft take about seven to ten months to reach Mars. See why launches happen about every two years and how the trip compares with the Moon and Jupiter.",
+  "primaryQuery": "how long does it take to get to mars",
+  "relatedQueries": [
+    "how far is mars from earth in travel time",
+    "why do mars launches happen every two years",
+    "how long did perseverance take to reach mars",
+    "how long does it take to get to the moon"
+  ],
+  "answer": "A spacecraft flying a fairly direct route takes about seven to ten months to reach Mars. NASA's Mars Reconnaissance Orbiter took about seven and a half months, and MAVEN about ten.",
+  "body": [
+    "Spacecraft cannot aim at where Mars is at launch; they must aim at where it will be when they arrive. About every two years, Earth and Mars are placed so the trip needs the least rocket fuel.",
+    "Even then, the spacecraft follows a curving path of about 300 million miles. Mars orbits about 50 per cent farther from the Sun than Earth does. The Moon is far closer: Apollo 8 reached lunar orbit in just under three days.",
+    "More distant worlds take far longer. Jupiter is about five times farther from the Sun than Earth, and reaching it takes five to six years, using flybys of Earth or Venus to save fuel."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Launch about every two years",
+      "text": "Earth and Mars line up for the most fuel-efficient trip about every two years.",
+      "source": 1
+    },
+    {
+      "headline": "300 million miles",
+      "text": "A typical trip to Mars covers about 300 million miles.",
+      "source": 1
+    },
+    {
+      "headline": "Juno: under five years",
+      "text": "NASA's Juno took just under five years to reach Jupiter.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why can't we launch to Mars at any time?",
+      "a": "The planets are only in the most fuel-efficient positions about every two years.",
+      "source": 1
+    },
+    {
+      "q": "How long does it take to get to the Moon?",
+      "a": "Apollo missions took several days; Apollo 8 reached lunar orbit in just under three days.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Spacecraft fly straight at Mars.\" They aim for where Mars will be months later, when they arrive.",
+  "visual": {
+    "controls": [
+      "To Mars",
+      "To Jupiter"
+    ],
+    "notes": [
+      "Mars missions take months.",
+      "Jupiter missions take years."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Months to reach Mars",
+          "data": [
+            {
+              "label": "MRO",
+              "value": 7.5,
+              "display": "7.5 months",
+              "accent": "cobalt"
+            },
+            {
+              "label": "MAVEN",
+              "value": 10,
+              "display": "10 months",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Years to reach Jupiter",
+          "data": [
+            {
+              "label": "Juno",
+              "value": 5,
+              "display": "under 5 years",
+              "accent": "sage"
+            },
+            {
+              "label": "Galileo",
+              "value": 6,
+              "display": "over 6 years",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of NASA mission travel times to Mars and Jupiter.",
+    "brief": "Months to Mars, years to Jupiter."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/",
+      "publisher": "NASA",
+      "title": "How Long Does It Take to Get to the Moon? Mars? Jupiter? We Asked a NASA Expert",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Mars generally takes seven to ten months on a relatively direct route",
+        "MRO about seven and a half months; MAVEN about ten months",
+        "Mars about 50% farther from the Sun than Earth",
+        "Apollo 8 just under three days to lunar orbit",
+        "Jupiter five times farther; five to six years with Earth/Venus flybys",
+        "Galileo just over six years; Juno just under five"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/edu/resources/video/mars-in-a-minute-how-do-you-get-to-mars/",
+      "publisher": "NASA JPL",
+      "title": "Mars in a Minute: How Do You Get to Mars?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "aim for where Mars will be when you arrive",
+        "about every two years the planets are positioned for the least fuel",
+        "total trip 300 million miles",
+        "seven or eight months"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-mars",
+      "what-is-the-perseverance-rover",
+      "how-far-away-is-the-moon",
+      "when-is-earth-closest-to-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

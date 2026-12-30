@@ -857,6 +857,17 @@ import raw188 from "../../content/guides/batch-09/19-how-many-moons-does-mars-ha
 import raw189 from "../../content/guides/batch-09/20-how-was-neptune-discovered.json" with { type: "json" };
 import raw190 from "../../content/guides/batch-09/21-who-discovered-uranus.json" with { type: "json" };
 
+import raw191 from "../../content/guides/batch-10/01-how-do-clouds-form.json" with { type: "json" };
+import raw192 from "../../content/guides/batch-10/02-what-is-humidity.json" with { type: "json" };
+import raw193 from "../../content/guides/batch-10/03-sleet-vs-freezing-rain.json" with { type: "json" };
+import raw194 from "../../content/guides/batch-10/04-what-is-a-blizzard.json" with { type: "json" };
+import raw195 from "../../content/guides/batch-10/05-what-is-a-dust-storm.json" with { type: "json" };
+import raw196 from "../../content/guides/batch-10/06-what-is-a-monsoon.json" with { type: "json" };
+import raw197 from "../../content/guides/batch-10/07-what-is-the-north-star.json" with { type: "json" };
+import raw198 from "../../content/guides/batch-10/08-what-is-the-milky-way.json" with { type: "json" };
+import raw199 from "../../content/guides/batch-10/09-when-is-earth-closest-to-the-sun.json" with { type: "json" };
+import raw200 from "../../content/guides/batch-10/10-how-long-does-it-take-to-get-to-mars.json" with { type: "json" };
+
 interface RawBatchGuide {
   slug: string;
   topic: string;
@@ -1079,6 +1090,16 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw188 as unknown as RawBatchGuide,
   raw189 as unknown as RawBatchGuide,
   raw190 as unknown as RawBatchGuide,
+  raw191 as unknown as RawBatchGuide,
+  raw192 as unknown as RawBatchGuide,
+  raw193 as unknown as RawBatchGuide,
+  raw194 as unknown as RawBatchGuide,
+  raw195 as unknown as RawBatchGuide,
+  raw196 as unknown as RawBatchGuide,
+  raw197 as unknown as RawBatchGuide,
+  raw198 as unknown as RawBatchGuide,
+  raw199 as unknown as RawBatchGuide,
+  raw200 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -1273,6 +1294,16 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "how-many-moons-does-mars-have",
   "how-was-neptune-discovered",
   "who-discovered-uranus",
+  "how-do-clouds-form",
+  "what-is-humidity",
+  "sleet-vs-freezing-rain",
+  "what-is-a-blizzard",
+  "what-is-a-dust-storm",
+  "what-is-a-monsoon",
+  "what-is-the-north-star",
+  "what-is-the-milky-way",
+  "when-is-earth-closest-to-the-sun",
+  "how-long-does-it-take-to-get-to-mars",
 ]);
 
 // Slug-based related guides for legacy entries, so they can point at batch guides.

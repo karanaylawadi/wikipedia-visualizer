@@ -1,0 +1,162 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-a-monsoon",
+  "topic": "Monsoon",
+  "wikipediaTitle": "Monsoon",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is a monsoon?",
+  "seoTitle": "What Is a Monsoon? The Seasonal Wind Shift Behind the Rains",
+  "metaDescription": "A monsoon is a seasonal reversal of the winds, not a single storm. See why land heating flips the wind and brings months of rain to India and the US Southwest.",
+  "primaryQuery": "what is a monsoon",
+  "relatedQueries": [
+    "what causes a monsoon",
+    "when is monsoon season",
+    "is a monsoon a storm",
+    "what is the north american monsoon"
+  ],
+  "answer": "A monsoon is a seasonal shift in the winds, not a single storm. In early summer the land warms faster than the ocean, warm air rising off the land reverses the wind, and moist ocean air flows inland to bring a rainy season.",
+  "body": [
+    "The word comes from the Arabic mausim, meaning season. A monsoon can bring a very wet season or a very dry one; winter monsoons near the Indian Ocean are usually dry.",
+    "The heaviest monsoon rains fall in summer around the Indian Ocean, in countries such as India and Sri Lanka. There the wet season can last for months.",
+    "The North American monsoon begins in Mexico in June, reaches the US Southwest in July and ends by mid-September, when the winds blow from the west again. Its low-level moisture comes mainly from the Gulf of California and the eastern Pacific. More than half of the yearly rain in Arizona and New Mexico falls in this season."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Named for the season",
+      "text": "Monsoon comes from the Arabic word mausim, meaning season.",
+      "source": 0
+    },
+    {
+      "headline": "Half of Arizona's rain",
+      "text": "More than 50 per cent of the yearly rain in Arizona and New Mexico falls from July to September.",
+      "source": 0
+    },
+    {
+      "headline": "A pattern, not a storm",
+      "text": "A monsoon is a large-scale pattern that causes summer thunderstorms; one storm is not a monsoon.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a monsoon a storm?",
+      "a": "No. It is a seasonal wind pattern that brings the storms; calling a single thunderstorm a monsoon is incorrect.",
+      "source": 1
+    },
+    {
+      "q": "When is the North American monsoon?",
+      "a": "It starts in Mexico in June, reaches the US Southwest in July and ends by mid-September.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A monsoon is a heavy rainstorm.\" It is a seasonal wind shift, and it can bring a dry season as well as a wet one.",
+  "visual": {
+    "controls": [
+      "June",
+      "July",
+      "Mid-September"
+    ],
+    "notes": [
+      "The North American monsoon begins over Mexico.",
+      "It reaches the US Southwest and the summer storms arrive.",
+      "Winds turn back to the west and the season ends."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "June",
+          "title": "Starts in Mexico",
+          "detail": "Winds shift and moist air moves in",
+          "accent": "sage"
+        },
+        {
+          "date": "July",
+          "title": "Reaches the Southwest",
+          "detail": "Storms reach Arizona and New Mexico",
+          "accent": "cobalt"
+        },
+        {
+          "date": "Mid-Sep",
+          "title": "Winds turn west",
+          "detail": "The monsoon season ends",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of the North American monsoon from June to mid-September.",
+    "brief": "One monsoon season."
+  },
+  "sources": [
+    {
+      "url": "https://scijinks.gov/what-is-a-monsoon",
+      "publisher": "NOAA SciJinks",
+      "title": "What Is a Monsoon?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "a monsoon is caused by a seasonal shift in the winds",
+        "land warms faster than water; rising warm air reverses wind",
+        "from Arabic mausim, season",
+        "heaviest summer monsoons near Indian Ocean, India and Sri Lanka",
+        "North American monsoon: Mexico in June, US Southwest in July, ends mid-September when winds blow from the west",
+        "more than 50% of annual rain in Arizona and New Mexico July-September"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/twc/monsooninfo",
+      "publisher": "National Weather Service Tucson",
+      "title": "The North American Monsoon",
+      "accessed": "2026-12-30",
+      "supports": [
+        "large-scale weather pattern that causes summer thunderstorms; one thunderstorm is not a monsoon",
+        "flow reverses as land heats",
+        "low-level moisture mainly from Gulf of California and eastern Pacific",
+        "over half of annual precipitation"
+      ]
+    },
+    {
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-monsoon",
+      "publisher": "NOAA NESDIS",
+      "title": "What Is a Monsoon?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "shift in winds causing a very rainy or very dry season",
+        "winter monsoons near the Indian Ocean usually dry",
+        "wet period can last for months"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-dust-storm",
+      "what-is-a-flash-flood",
+      "how-do-thunderstorms-form",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

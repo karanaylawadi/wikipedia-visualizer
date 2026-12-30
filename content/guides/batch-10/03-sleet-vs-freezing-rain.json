@@ -1,0 +1,163 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "sleet-vs-freezing-rain",
+  "topic": "Sleet and freezing rain",
+  "wikipediaTitle": "Freezing rain",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "Sleet vs freezing rain: what is the difference?",
+  "seoTitle": "Sleet vs Freezing Rain: What Is the Difference?",
+  "metaDescription": "Sleet and freezing rain both start as snow that melts on the way down. See how the depth of a warm layer decides whether you get ice pellets or a glaze of ice.",
+  "primaryQuery": "what is freezing rain",
+  "relatedQueries": [
+    "what is sleet",
+    "sleet vs freezing rain",
+    "what is an ice storm",
+    "why does freezing rain freeze on contact"
+  ],
+  "answer": "Both start as snow that melts in a warm layer of air above the ground. Sleet only partly melts and refreezes into ice pellets before landing. Freezing rain melts completely and freezes only when it touches a cold surface, coating it in ice.",
+  "body": [
+    "Snow reaches the ground when the air stays at or below 32°F (0°C) all the way down from the cloud. Sleet and freezing rain happen when a layer of warmer air sits above freezing air near the surface.",
+    "Sleet forms when snowflakes fall through a shallow warm layer and only partly melt. The slushy drops then refreeze in a deep layer of freezing air and reach the ground as pellets that bounce. A long, heavy fall of sleet can pile up much like snow.",
+    "Freezing rain forms when the warm layer melts the snowflakes completely. The drops then cross only a thin freezing layer near the ground, so they have no time to refreeze in the air. Instead they freeze on contact with roads, trees and power lines, and several hours or more of it is called an ice storm."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Sleet bounces",
+      "text": "Sleet reaches the ground as frozen pellets that bounce when they land.",
+      "source": 0
+    },
+    {
+      "headline": "Rain that freezes later",
+      "text": "Freezing rain falls as liquid and freezes only on contact with surfaces at or below 32°F.",
+      "source": 1
+    },
+    {
+      "headline": "Ice can snap power lines",
+      "text": "In an ice storm, tree branches and power lines can snap under the weight of the ice.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can sleet build up on the ground?",
+      "a": "Yes. Depending on how heavy and long it falls, sleet can pile up much like snow.",
+      "source": 1
+    },
+    {
+      "q": "What is an ice storm?",
+      "a": "A significant build-up of freezing rain lasting several hours or more.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Freezing rain falls as ice.\" It falls as liquid drops and turns to ice only when it hits something at or below freezing.",
+  "visual": {
+    "controls": [
+      "Sleet",
+      "Freezing rain"
+    ],
+    "notes": [
+      "Sleet: shallow warm layer, deep cold layer, pellets that bounce.",
+      "Freezing rain: deep warm layer, thin cold layer, a glaze of ice."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Sleet",
+          "leftValue": "Ice pellets",
+          "leftPoints": [
+            "Partly melts aloft",
+            "Refreezes in deep cold air",
+            "Bounces on landing"
+          ],
+          "rightTitle": "Freezing rain",
+          "rightValue": "Liquid drops",
+          "rightPoints": [
+            "Melts completely aloft",
+            "Thin cold layer at ground",
+            "Freezes on contact"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Sleet",
+          "leftValue": "Ice pellets",
+          "leftPoints": [
+            "Partly melts aloft",
+            "Refreezes in deep cold air",
+            "Bounces on landing"
+          ],
+          "rightTitle": "Freezing rain",
+          "rightValue": "Liquid drops",
+          "rightPoints": [
+            "Melts completely aloft",
+            "Thin cold layer at ground",
+            "Freezes on contact"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Side-by-side comparison of how sleet and freezing rain form.",
+    "brief": "Same snow, different endings."
+  },
+  "sources": [
+    {
+      "url": "https://nssl.noaa.gov/education/svrwx101/winter/types",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Types of Winter Weather",
+      "accessed": "2026-12-30",
+      "supports": [
+        "snow falls when temperature stays at or below 0°C",
+        "sleet: partial melting in shallow warm layer, refreezes in deep freezing layer, pellets bounce",
+        "freezing rain: complete melting, thin freezing layer, supercooled drops freeze on contact, glaze",
+        "ice storm: several hours or more",
+        "branches and power lines snap under ice"
+      ]
+    },
+    {
+      "url": "https://weather.gov/iwx/sleetvsfreezingrain",
+      "publisher": "National Weather Service Northern Indiana",
+      "title": "Sleet vs. Freezing Rain",
+      "accessed": "2026-12-30",
+      "supports": [
+        "sleet partly melts, refreezes, can accumulate like snow",
+        "freezing rain melts completely and refreezes on contact with surfaces at or below 32°F",
+        "ice storm: significant accumulation over several hours",
+        "snow when at or below 32°F"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-does-hail-form",
+      "what-is-a-blizzard",
+      "why-is-snow-white",
+      "what-is-the-polar-vortex"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}
