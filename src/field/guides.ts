@@ -16,6 +16,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://spaceplace.nasa.gov/blue-sky/en/",
     publisher: "NASA Space Place",
+    altText: "Diagram comparing short and long paths of sunlight through Earth's atmosphere.",
     controls: ["Midday", "Sunset"],
     notes: [
       "A shorter route through air leaves most colors in the direct beam.",
@@ -37,6 +38,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://science.nasa.gov/moon/moon-phases/",
     publisher: "NASA Science",
+    altText: "Diagram showing the illuminated portions of the Moon seen during its main phases.",
     controls: ["New", "First quarter", "Full", "Last quarter"],
     notes: [
       "The lit side faces away from us.",
@@ -60,6 +62,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://oceanservice.noaa.gov/facts/springtide.html",
     publisher: "NOAA Ocean Service",
+    altText: "Comparison of spring tides around aligned Moon phases and neap tides around quarter Moon phases.",
     controls: ["Spring", "Neap"],
     notes: [
       "Around new and full moon, high water rises higher and low water falls lower.",
@@ -81,6 +84,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://spaceplace.nasa.gov/seasons/en/",
     publisher: "NASA Space Place",
+    altText: "Diagram comparing Earth's tilt toward the Sun in June and December.",
     controls: ["June", "December"],
     notes: [
       "At the June solstice the Northern Hemisphere leans toward the Sun.",
@@ -102,6 +106,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://science.nasa.gov/moon/eclipses/",
     publisher: "NASA Science",
+    altText: "Diagram comparing the usual offset of the Moon at new Moon with an eclipse alignment.",
     controls: ["Usual new moon", "Eclipse"],
     notes: [
       "The Moon’s shadow misses Earth. The offset is exaggerated here.",
@@ -124,6 +129,7 @@ const legacyGuides: GuideWithVisual[] = [
     source:
       "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows",
     publisher: "Met Office",
+    altText: "Diagram comparing one internal raindrop reflection with two reflections that form a double rainbow.",
     controls: ["One reflection", "Two reflections"],
     notes: [
       "The inner bow has red along its outer edge.",
@@ -145,6 +151,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
     publisher: "Met Office",
+    altText: "Cross-section comparing light escaping from a thin cloud and being reduced in a thick cloud.",
     controls: ["Thin cloud", "Thick cloud"],
     notes: [
       "More light escapes from the base, making the underside brighter.",
@@ -166,6 +173,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://science.nasa.gov/moon/eclipses/",
     publisher: "NASA Science",
+    altText: "Diagram comparing the Moon in the middle for a solar eclipse and Earth in the middle for a lunar eclipse.",
     controls: ["Solar eclipse", "Lunar eclipse"],
     notes: [
       "The Moon is in the middle. Its narrow dark shadow reaches a small part of Earth.",
@@ -187,6 +195,7 @@ const legacyGuides: GuideWithVisual[] = [
     ],
     source: "https://oceanservice.noaa.gov/facts/oceanblue.html",
     publisher: "NOAA Ocean Service",
+    altText: "Diagram comparing blue and red light paths through short and long columns of clear water.",
     controls: ["Short water path", "Long water path"],
     notes: [
       "Both red and blue light remain after a short path through clear water.",

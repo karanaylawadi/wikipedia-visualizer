@@ -2,9 +2,14 @@
 import { useState } from "react";
 import type { GuideWithVisual } from "./visuals/types";
 import { VisualRenderer } from "./visuals/VisualRenderer";
+import { trackEvent } from "@/lib/gtag";
 
 export default function Diagram({ guide: g }: { guide: GuideWithVisual }) {
   const [n, set] = useState(g.defaultState ?? (g.topic === "Lunar phase" ? 1 : 0));
+  const selectState = (index: number) => {
+    set(index);
+    trackEvent({ action: "diagram_state_changed", category: "engagement" });
+  };
   const colors = [
     "#f66b45",
     "#ffaa39",
@@ -22,7 +27,7 @@ export default function Diagram({ guide: g }: { guide: GuideWithVisual }) {
           spec={g.visual}
           active={n}
           ariaLabel={g.altText ? `${g.altText} ${g.notes[n] ?? ""}`.trim() : (g.notes[n] ?? g.title)}
-          onSelect={g.controls.length > 1 ? set : undefined}
+          onSelect={g.controls.length > 1 ? selectState : undefined}
         />
       ) : (
         <svg

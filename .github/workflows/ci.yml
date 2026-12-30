@@ -26,4 +26,5 @@ jobs:
       - run: node scripts/check-guides.mjs
       - run: node scripts/check-guide-routing.mjs
       - run: node scripts/check-analytics.mjs
+      - run: npm run audit:technical-seo
       - run: npx wrangler deploy --dry-run --config wrangler.production.jsonc
