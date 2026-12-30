@@ -10,7 +10,7 @@
   "cluster": "C. Weather and climate",
   "title": "Why was the 2026 Atlantic hurricane season so quiet?",
   "seoTitle": "Why Was the 2026 Atlantic Hurricane Season So Quiet?",
-  "metaDescription": "The 2026 Atlantic season had 10 named storms and one hurricane. A very strong El Niño raised Atlantic wind shear and favoured a record Pacific season.",
+  "metaDescription": "The 2026 Atlantic season had 10 named storms and one hurricane. A very strong El Niño raised Atlantic wind shear while the Pacific set an activity record.",
   "primaryQuery": "why was the 2026 hurricane season so quiet",
   "relatedQueries": [
     "how many hurricanes in 2026",
@@ -18,10 +18,11 @@
     "why was the pacific hurricane season so active in 2026",
     "what was the only atlantic hurricane of 2026"
   ],
-  "answer": "A very strong El Niño held the Atlantic back. It increased upper-level wind shear over the Atlantic, which makes it harder for storms to organise. The same pattern favoured storms in the eastern and central Pacific.",
+  "answer": "A very strong El Niño held the Atlantic back. It increased wind shear over the Atlantic, which makes it harder for storms to organise into hurricanes. The same pattern favoured storms in the eastern and central Pacific.",
   "body": [
-    "By 24 November the Atlantic had 10 named storms, against a long-term average of 14. Only Isaias became a hurricane, reaching Category 3 and landing near Destin, Florida, as a Category 2. Preliminary data show its 7 October formation was the latest first hurricane since 1966.",
-    "The eastern Pacific had the opposite year, with 20 named storms, 10 hurricanes and 8 major hurricanes. Genevieve, Lowell and Polo all rapidly intensified to Category 5. NOAA says the eastern and central Pacific together had their most active season on record."
+    "The Atlantic produced 10 named storms and one hurricane, against an average of 14 and seven. Isaias peaked at Category 3 and came ashore near Destin, Florida, as a Category 2 on 9 October. It had formed on 7 October, the latest first Atlantic hurricane since satellite records began in 1966.",
+    "The eastern Pacific had 20 named storms, 10 hurricanes and 8 major hurricanes, against averages of 15, 8 and 4. Hurricane Polo's central pressure of 892 millibars was the basin's second lowest on record. Measured by accumulated cyclone energy, the combined Pacific season set a record of 359.5, beating 318 in 2018.",
+    "One ocean pattern pushed the two basins in opposite directions. Warmer Pacific water gave storms there more energy, while El Niño raised shear over the Atlantic. NOAA says that Atlantic effect grows from September to November, and in 2026 the Atlantic's only hurricane did not form until October."
   ],
   "bodySources": [
     [
@@ -29,23 +30,22 @@
     ],
     [
       0
+    ],
+    [
+      0,
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "One hurricane",
-      "text": "Isaias was the only Atlantic storm of 2026 to reach hurricane strength.",
-      "source": 0
-    },
-    {
       "headline": "Pacific record",
-      "text": "The eastern and central Pacific had their most active season on record, measured by accumulated cyclone energy.",
+      "text": "The combined eastern and central Pacific set a record for accumulated cyclone energy in 2026.",
       "source": 0
     },
     {
-      "headline": "Shear is the brake",
-      "text": "El Niño raises vertical wind shear over the Atlantic, which makes it harder for storms to become hurricanes.",
-      "source": 1
+      "headline": "Hawaii on alert",
+      "text": "Hawaii spent 228 hours under a tropical cyclone watch or warning, the most since records began in 1985.",
+      "source": 0
     }
   ],
   "faq": [
@@ -55,13 +55,13 @@
       "source": 1
     },
     {
-      "q": "When is El Niño's effect on Atlantic hurricanes strongest?",
-      "a": "It becomes more evident from September to November as the event matures.",
-      "source": 1
+      "q": "Does a quiet season mean no danger?",
+      "a": "No. Isaias was the first hurricane to hit the US mainland since Milton in October 2024, bringing storm surge, flooding rain and damaging gusts.",
+      "source": 0
     },
     {
-      "q": "Does a quiet season mean no danger?",
-      "a": "No. Isaias still made landfall in Florida as a Category 2 hurricane.",
+      "q": "How much stronger than usual was El Niño?",
+      "a": "NOAA describes the 2026 event as among the strongest on record.",
       "source": 0
     }
   ],
@@ -72,8 +72,8 @@
       "Eastern Pacific"
     ],
     "notes": [
-      "The Atlantic had 10 named storms by 24 November, four fewer than the long-term average of 14.",
-      "The eastern Pacific had 20 named storms, five more than its average of 15."
+      "The Atlantic had 10 named storms (average 14) and one hurricane (average 7).",
+      "The eastern Pacific had 20 named storms (average 15) and 10 hurricanes (average 8)."
     ],
     "spec": {
       "kind": "chart",
@@ -81,59 +81,84 @@
       "scaleMode": "shared",
       "states": [
         {
-          "subtitle": "Atlantic named storms",
+          "subtitle": "Atlantic: 2026 vs average",
           "data": [
             {
-              "label": "2026",
+              "label": "Storms",
               "value": 10,
               "display": "10",
               "accent": "terracotta"
             },
             {
-              "label": "Average",
+              "label": "Avg storms",
               "value": 14,
               "display": "14",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Hurricanes",
+              "value": 1,
+              "display": "1",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Avg hurr.",
+              "value": 7,
+              "display": "7",
               "accent": "cobalt"
             }
           ]
         },
         {
-          "subtitle": "Eastern Pacific named storms",
+          "subtitle": "Eastern Pacific: 2026 vs average",
           "data": [
             {
-              "label": "2026",
+              "label": "Storms",
               "value": 20,
               "display": "20",
               "accent": "terracotta"
             },
             {
-              "label": "Average",
+              "label": "Avg storms",
               "value": 15,
               "display": "15",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Hurricanes",
+              "value": 10,
+              "display": "10",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Avg hurr.",
+              "value": 8,
+              "display": "8",
               "accent": "cobalt"
             }
           ]
         }
       ]
     },
-    "altText": "Bar chart comparing 2026 named storms with the average: 10 versus 14 in the Atlantic and 20 versus 15 in the eastern Pacific.",
+    "altText": "Bar charts of 2026 named storms and hurricanes against the average: Atlantic 10 and 1 versus 14 and 7; eastern Pacific 20 and 10 versus 15 and 8.",
     "brief": "Two ocean basins, one El Niño, opposite results."
   },
   "sources": [
     {
-      "url": "https://www.nesdis.noaa.gov/news/2026-hurricane-season-wrap",
-      "publisher": "NOAA NESDIS",
-      "title": "2026 Hurricane Season Wrap",
+      "url": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
+      "publisher": "NOAA",
+      "title": "Hurricane season wrap-up: El Niño fueled record number of Pacific storms but calmed Atlantic",
       "published": "2026-11-24",
       "accessed": "2026-12-30",
       "supports": [
-        "Atlantic 10 named storms through Nov 24 vs long-term average 14",
-        "only Isaias reached hurricane strength, Category 3; landfall as Category 2 near Destin, Florida",
-        "Isaias formed Oct 7, latest first hurricane since 1966 (preliminary)",
-        "eastern Pacific 20 named storms vs average 15, 10 hurricanes, 8 major",
-        "Genevieve, Lowell and Polo rapidly intensified to Category 5",
-        "central and eastern Pacific most active season on record by ACE",
-        "El Niño among strongest on record; increases Atlantic upper-level wind shear and favours eastern and central Pacific development"
+        "Atlantic: 10 named storms, 1 hurricane (Isaias), 1 major; average 14, 7, 3",
+        "Isaias peak 120 mph (Category 3); landfall Oct 9 as Category 2 near Destin, Florida; first US mainland hurricane since Milton (Oct 2024); surge, flooding rain, gusts",
+        "Isaias formed Oct 7, latest first-hurricane date in the satellite era (since 1966)",
+        "eastern Pacific: 20 named, 10 hurricanes, 8 major; average 15, 8, 4",
+        "Polo 892 mb, second lowest in basin behind Patricia 2015",
+        "combined Pacific ACE 359.5, above 2018 record of 318",
+        "Hawaii 228 hours under watch or warning, most since 1985",
+        "El Niño among strongest on record; increases Atlantic wind shear; favours eastern and central Pacific development"
       ]
     },
     {
@@ -161,9 +186,26 @@
   },
   "development": {
     "event": "NOAA's end-of-season summary: a quiet Atlantic and a record eastern and central Pacific during a very strong El Niño.",
-    "eventDate": "2026-11-24",
+    "eventDate": "2026-11-30",
     "primarySource": 0,
-    "whyNow": "The season closed on 30 November and NOAA published its wrap on 24 November."
+    "whyNow": "The season ended on 30 November; NOAA's wrap-up was published six days earlier, on 24 November.",
+    "timeline": [
+      {
+        "date": "2026-10-07",
+        "event": "Isaias forms, the season's only Atlantic hurricane",
+        "source": 0
+      },
+      {
+        "date": "2026-10-09",
+        "event": "Isaias makes landfall near Destin, Florida",
+        "source": 0
+      },
+      {
+        "date": "2026-11-30",
+        "event": "Atlantic season officially ends",
+        "source": 1
+      }
+    ]
   },
   "byline": "Team Visualizer.wiki",
   "published": null,

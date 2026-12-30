@@ -64,8 +64,21 @@ for (const { file, g } of guides) {
   assert(primary, at("development.primarySource must index a source"));
   assert(isDate(primary?.published), at("primary source needs a publication date"));
 
+  // Event dates and publication dates are kept apart: the timeline records
+  // when things happened, each source records when it was published.
+  const tl = d?.timeline ?? [];
+  assert(tl.length >= 1, at("development.timeline needs at least one dated event"));
+  for (const e of tl) {
+    assert(isDate(e.date) && e.event, at("timeline entry needs date and event"));
+    assert(e.date <= g.reviewed, at("timeline event after review: " + e.event));
+    assert(g.sources[e.source], at("timeline entry cites missing source: " + e.event));
+  }
+  const latest = tl.map((e) => e.date).sort().at(-1);
+  assert(d?.eventDate === latest, at("development.eventDate must be the latest timeline date"));
+
   for (const s of g.sources) {
     assert("published" in s, at("source must state published (date or null): " + s.url));
+    if (s.updated !== undefined) assert(isDate(s.updated) && s.updated >= s.published, at("bad updated date: " + s.url));
     if (s.published !== null) {
       assert(isDate(s.published), at("bad published date: " + s.url));
       assert(s.published <= g.reviewed, at("source published after review: " + s.url));

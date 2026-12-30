@@ -125,7 +125,8 @@
         "peak effusion nearly 2,000 cubic yards per second, highest of the sequence",
         "inflation resumed as soon as fountaining stopped",
         "episodes generally under 12 hours, separated by pauses of two weeks or more"
-      ]
+      ],
+      "note": "Rolling page; the cited text is the HVO daily update of 28 December 2026. Archive before publication."
     },
     {
       "url": "https://www.usgs.gov/publications/insights-more-a-year-ongoing-episodic-lava-fountaining-kilauea",
@@ -151,7 +152,29 @@
     "event": "Episode 59 of Kīlauea's Halemaʻumaʻu summit eruption on 28 December 2026, five days after the eruption's second anniversary.",
     "eventDate": "2026-12-28",
     "primarySource": 1,
-    "whyNow": "USGS marked two years of the eruption on 23 December and reported episode 59 on 28 December 2026."
+    "whyNow": "USGS marked two years of the eruption on 23 December and reported episode 59 on 28 December 2026.",
+    "timeline": [
+      {
+        "date": "2024-12-23",
+        "event": "Halemaʻumaʻu summit eruption begins",
+        "source": 0
+      },
+      {
+        "date": "2026-12-14",
+        "event": "Episode 58 ends, the 58th fountaining episode",
+        "source": 0
+      },
+      {
+        "date": "2026-12-23",
+        "event": "The eruption reaches two years",
+        "source": 0
+      },
+      {
+        "date": "2026-12-28",
+        "event": "Episode 59 fountains for about two hours",
+        "source": 1
+      }
+    ]
   },
   "byline": "Team Visualizer.wiki",
   "published": null,

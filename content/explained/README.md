@@ -5,10 +5,12 @@ science, space, technology or the environment. Each one explains the science
 behind the development, using the guide format, and adds:
 
 - `contentType: "timely-explainer"` and `byline: "Team Visualizer.wiki"`
-- `development`: the event, its date, the index of its primary source and why
-  it is timely now
+- `development`: the event, the index of its primary source, why it is timely
+  now, and a `timeline` of dated events, each with its source. `eventDate` is
+  the latest timeline date
 - `sources[].published`: the source's own publication date (`null` when the
-  page has none)
+  page has none), plus `updated` when the page shows a later revision. Event
+  dates live in the timeline and are never inferred from publication dates
 - `published: null` until a reviewed release, and an honest `updated` date
 - `proposedCanonicalPath`: `/explained/<slug>`
 - one original static-SVG cover per draft in `<month>/covers/covers.json`

@@ -114,7 +114,8 @@
         "SpaceX Starship HLS pathfinder and Blue Origin Blue Moon Mark 2 pathfinder",
         "docking performance tested for first time, longer crew time in Orion, upgraded heat shield",
         "Artemis IV planned to land the next Americans on the Moon"
-      ]
+      ],
+      "updated": "2026-05-19"
     },
     {
       "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
@@ -126,7 +127,8 @@
         "short stack = core stage and solid rocket boosters without upper stage, 212 ft",
         "arrived at Launch Pad 39B Dec 28 after ~10 hours, 4 miles, crawler-transporter 2, max 0.82 mph",
         "tanking test verifies redesigned quick-disconnects on liquid hydrogen umbilical; leaks during Artemis I and II tanking"
-      ]
+      ],
+      "updated": "2026-12-29"
     }
   ],
   "links": {
@@ -141,7 +143,19 @@
     "event": "Artemis III SLS short stack rolled to Launch Pad 39B for a tanking test on 28 December 2026.",
     "eventDate": "2026-12-28",
     "primarySource": 1,
-    "whyNow": "The rollout on 28 December 2026 is the latest Artemis III milestone; the mission plan dates from May 2026."
+    "whyNow": "The rollout on 28 December 2026 is the latest Artemis III milestone; the mission plan dates from May 2026.",
+    "timeline": [
+      {
+        "date": "2026-05-13",
+        "event": "NASA outlines Artemis III as an Earth-orbit docking test",
+        "source": 0
+      },
+      {
+        "date": "2026-12-28",
+        "event": "SLS short stack rolls to Launch Pad 39B for a fuelling test",
+        "source": 1
+      }
+    ]
   },
   "byline": "Team Visualizer.wiki",
   "published": null,

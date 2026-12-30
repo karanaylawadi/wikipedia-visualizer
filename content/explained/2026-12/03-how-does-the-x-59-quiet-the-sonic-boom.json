@@ -154,7 +154,19 @@
     "event": "NASA's X-59 completed its 50th flight on 15 December 2026, ahead of acoustic validation flights.",
     "eventDate": "2026-12-15",
     "primarySource": 1,
-    "whyNow": "NASA explained the aircraft's shape on 3 December and reported its 50th flight on 16 December 2026."
+    "whyNow": "NASA explained the aircraft's shape on 3 December and reported its 50th flight on 16 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "event": "First NASA-led flight after Lockheed Martin hands the aircraft to NASA",
+        "source": 1
+      },
+      {
+        "date": "2026-12-15",
+        "event": "X-59 makes its 50th flight",
+        "source": 1
+      }
+    ]
   },
   "byline": "Team Visualizer.wiki",
   "published": null,
