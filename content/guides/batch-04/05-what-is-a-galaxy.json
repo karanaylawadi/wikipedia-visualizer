@@ -70,7 +70,7 @@
     ],
     "spec": {
       "kind": "labelled-diagram",
-      "background": "dark",
+      "background": "light",
       "shapes": [
         {
           "type": "circle",
@@ -110,7 +110,7 @@
         {
           "type": "path",
           "d": "M123 194 L307 194",
-          "stroke": "#FFFFFF",
+          "stroke": "#17212B",
           "strokeWidth": 1.5,
           "fill": "none"
         }
