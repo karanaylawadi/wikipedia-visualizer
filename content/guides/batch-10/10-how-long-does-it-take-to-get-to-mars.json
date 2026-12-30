@@ -1,0 +1,170 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "how-long-does-it-take-to-get-to-mars",
+  "topic": "Travel time to Mars",
+  "wikipediaTitle": "Exploration of Mars",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "How long does it take to get to Mars?",
+  "seoTitle": "How Long Does It Take to Get to Mars? About 7 to 10 Months",
+  "metaDescription": "Spacecraft take about seven to ten months to reach Mars. See why launches happen about every two years and how the trip compares with the Moon and Jupiter.",
+  "primaryQuery": "how long does it take to get to mars",
+  "relatedQueries": [
+    "how far is mars from earth in travel time",
+    "why do mars launches happen every two years",
+    "how long did perseverance take to reach mars",
+    "how long does it take to get to the moon"
+  ],
+  "answer": "A spacecraft flying a fairly direct route takes about seven to ten months to reach Mars. NASA's Mars Reconnaissance Orbiter took about seven and a half months, and MAVEN about ten.",
+  "body": [
+    "Spacecraft cannot aim at where Mars is at launch; they must aim at where it will be when they arrive. About every two years, Earth and Mars are placed so the trip needs the least rocket fuel.",
+    "Even then, the spacecraft follows a curving path of about 300 million miles, because Mars orbits about 50 per cent farther from the Sun than Earth does. Both planets keep moving the whole time, so the route is an arc rather than a straight line.",
+    "More distant worlds take far longer. Jupiter is about five times farther from the Sun than Earth, and missions there use flybys of Earth or Venus to save fuel on the way."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Perseverance: 203 days",
+      "text": "Perseverance launched on 30 July 2020 and landed on 18 February 2021, a 203-day journey of 293 million miles.",
+      "source": 2
+    },
+    {
+      "headline": "Five to six years to Jupiter",
+      "text": "NASA's Juno took just under five years to reach Jupiter, and Galileo just over six.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why can't we launch to Mars at any time?",
+      "a": "The planets are only in the most fuel-efficient positions about every two years.",
+      "source": 1
+    },
+    {
+      "q": "How long does it take to get to the Moon?",
+      "a": "Apollo 8 reached lunar orbit in just under three days, but spacecraft on low-fuel routes can take weeks or months.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Spacecraft fly straight at Mars.\" They aim for where Mars will be months later, when they arrive.",
+  "visual": {
+    "controls": [
+      "To Mars",
+      "To Jupiter"
+    ],
+    "notes": [
+      "Mars missions take months.",
+      "Jupiter missions take years."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Months to reach Mars",
+          "data": [
+            {
+              "label": "MRO",
+              "value": 7.5,
+              "display": "7.5 months",
+              "accent": "cobalt"
+            },
+            {
+              "label": "MAVEN",
+              "value": 10,
+              "display": "10 months",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Years to reach Jupiter",
+          "data": [
+            {
+              "label": "Juno",
+              "value": 5,
+              "display": "under 5 years",
+              "accent": "sage"
+            },
+            {
+              "label": "Galileo",
+              "value": 6,
+              "display": "over 6 years",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of NASA mission travel times to Mars and Jupiter.",
+    "brief": "Months to Mars, years to Jupiter."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/directorates/smd/how-long-does-it-take-to-get-to-the-moon-mars-jupiter-we-asked-a-nasa-expert-episode-51/",
+      "publisher": "NASA",
+      "title": "How Long Does It Take to Get to the Moon? Mars? Jupiter? We Asked a NASA Expert",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Mars generally takes seven to ten months on a relatively direct route",
+        "MRO about seven and a half months; MAVEN about ten months",
+        "Mars about 50% farther from the Sun than Earth",
+        "Apollo 8 just under three days to lunar orbit",
+        "Jupiter five times farther; five to six years with Earth/Venus flybys",
+        "Galileo just over six years; Juno just under five"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/edu/resources/video/mars-in-a-minute-how-do-you-get-to-mars/",
+      "publisher": "NASA JPL",
+      "title": "Mars in a Minute: How Do You Get to Mars?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "aim for where Mars will be when you arrive",
+        "about every two years the planets are positioned for the least fuel",
+        "total trip 300 million miles",
+        "seven or eight months"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/",
+      "publisher": "NASA JPL",
+      "title": "Touchdown! NASA's Mars Perseverance Rover Safely Lands on Red Planet",
+      "accessed": "2026-12-30",
+      "supports": [
+        "launched July 30, 2020",
+        "landed Feb. 18, 2021",
+        "293 million miles (472 million kilometers)",
+        "203-day journey"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-mars",
+      "what-is-the-perseverance-rover",
+      "how-far-away-is-the-moon",
+      "when-is-earth-closest-to-the-sun"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

@@ -7,21 +7,21 @@
   "wikipediaTitle": "Leatherback sea turtle",
   "category": "Nature",
   "cluster": "N. Ocean life (new)",
-  "title": "What is the largest turtle in the world?",
-  "seoTitle": "What Is the Largest Turtle in the World? The Leatherback",
-  "metaDescription": "The leatherback is the world's largest turtle at up to 1,000 pounds. It has no hard shell, dives to 4,000 feet and can swim more than 10,000 miles a year.",
-  "primaryQuery": "what is the largest turtle in the world",
+  "title": "How deep do leatherback turtles dive?",
+  "seoTitle": "How Deep Do Leatherback Turtles Dive? Nearly 4,000 Feet",
+  "metaDescription": "The deepest recorded leatherback dive reached nearly 4,000 feet, and dives can last 85 minutes. See how that compares with mantas and monk seals.",
+  "primaryQuery": "how deep do leatherback turtles dive",
   "relatedQueries": [
-    "how deep can leatherback turtles dive",
-    "do leatherback turtles have shells",
+    "how long can leatherback turtles stay underwater",
     "what do leatherback turtles eat",
+    "what is the largest turtle in the world",
     "how far do leatherback turtles migrate"
   ],
-  "answer": "The leatherback sea turtle is the largest turtle in the world. Adults are 5 to 6 feet long and weigh 750 to 1,000 pounds.",
+  "answer": "Leatherback sea turtles are record-breaking divers. The deepest recorded leatherback dive reached nearly 4,000 feet, and a single dive can last up to 85 minutes.",
   "body": [
-    "Unlike other sea turtles, leatherbacks have no scales and no hard shell. Their shell is made of small bones beneath leathery skin.",
-    "They dive deeper than any other turtle, to about 4,000 feet, and can stay down for up to 85 minutes. They feed mainly on jellyfish and salps.",
-    "Some leatherbacks swim more than 10,000 miles a year. The species is endangered, and some Pacific populations have fallen by more than 80 percent."
+    "Leatherbacks feed on soft-bodied open-ocean prey, mainly jellyfish and salps. Sharp-edged jaws and backward-pointing spines in the mouth and throat help them hold on to slippery food.",
+    "They are also the largest turtles in the world. Adults are 5 to 6 feet long and weigh 750 to 1,000 pounds, and unlike other sea turtles they have no hard shell, only leathery skin over small bones.",
+    "Leatherbacks make the longest migrations of any sea turtle, some averaging 3,700 miles each way between breeding and feeding areas. Western Pacific leatherbacks cross the whole Pacific, a trip of nearly 7,000 miles that takes 10 to 12 months."
   ],
   "bodySources": [
     [
@@ -36,96 +36,163 @@
   ],
   "facts": [
     {
-      "headline": "4,000-foot dives",
-      "text": "Leatherbacks dive to about 4,000 feet, deeper than any other turtle.",
+      "headline": "Down by 97 percent",
+      "text": "Eastern Pacific leatherbacks have declined by more than 97 percent, and Western Pacific leatherbacks by more than 80 percent.",
       "source": 0
     },
     {
-      "headline": "No hard shell",
-      "text": "Leatherbacks are the only sea turtles that lack scales and a hard shell.",
-      "source": 0
-    },
-    {
-      "headline": "10,000 miles a year",
-      "text": "Some leatherback turtles swim more than 10,000 miles in a year.",
+      "headline": "Where the nests are",
+      "text": "The largest remaining nesting groups are in Trinidad and Tobago and in Gabon. In the US, most nesting happens in Florida, Puerto Rico and the US Virgin Islands from March to July.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "What do leatherback turtles eat?",
-      "a": "Mainly jellyfish and salps.",
-      "source": 0
+      "q": "Do other sea animals dive as deep?",
+      "a": "Few match it. NOAA records giant manta rays diving beyond 1,000 metres (about 3,280 feet) and Hawaiian monk seals beyond 1,800 feet.",
+      "source": 1
     },
     {
-      "q": "How long can a leatherback stay underwater?",
-      "a": "Up to 85 minutes on a dive.",
+      "q": "Do leatherback turtles have shells?",
+      "a": "Not a hard one. Their shell is small bones under leathery skin, and they lack the scales other sea turtles have.",
       "source": 0
     }
   ],
   "commonMistake": "\"All sea turtles have hard shells.\" The leatherback's shell is leathery skin over small bones.",
   "visual": {
     "controls": [
-      "Size",
-      "Diving"
+      "Monk seal, usual",
+      "Monk seal, deepest",
+      "Manta ray",
+      "Leatherback"
     ],
     "notes": [
-      "Adult leatherbacks weigh 750 to 1,000 pounds.",
-      "They dive to about 4,000 feet for up to 85 minutes."
+      "Hawaiian monk seals usually dive for about 6 minutes to less than 200 feet.",
+      "Monk seals can dive more than 1,800 feet.",
+      "Giant manta rays can dive beyond 1,000 metres, about 3,280 feet.",
+      "The deepest recorded leatherback dive reached nearly 4,000 feet."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "cause": "Largest turtle",
-          "causeDetail": "750–1,000 lb",
-          "bridge": "5 to 6 feet long",
-          "effect": "No hard shell",
-          "effectDetail": "Leathery skin",
-          "tone": "sage"
+          "type": "rect",
+          "x": 170,
+          "y": 20,
+          "width": 90,
+          "height": 40,
+          "fill": "#7FB6DA"
         },
         {
-          "cause": "Deep diver",
-          "causeDetail": "About 4,000 ft",
-          "bridge": "Up to 85 minutes",
-          "effect": "Eats jellyfish",
-          "effectDetail": "And salps",
-          "tone": "cobalt"
+          "type": "rect",
+          "x": 170,
+          "y": 60,
+          "width": 90,
+          "height": 70,
+          "fill": "#2F5E9E"
+        },
+        {
+          "type": "rect",
+          "x": 170,
+          "y": 130,
+          "width": 90,
+          "height": 66,
+          "fill": "#142958"
+        },
+        {
+          "type": "path",
+          "d": "M160 20 L270 20",
+          "stroke": "#17212B",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 28,
+          "labelX": 150,
+          "labelY": 32,
+          "label": "Seal, usual: <200 ft",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 96,
+          "labelX": 280,
+          "labelY": 100,
+          "label": "Seal record: 1,800+ ft",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 159,
+          "labelX": 150,
+          "labelY": 163,
+          "label": "Manta: 3,280+ ft",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 190,
+          "labelX": 280,
+          "labelY": 198,
+          "label": "Leatherback: ~4,000 ft",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the leatherback's size and diving.",
-    "brief": "The giant leathery turtle."
+    "altText": "Depth column from the surface to 4,000 feet, marking a Hawaiian monk seal's usual and deepest dives, a giant manta ray's deepest dive and the leatherback's record of nearly 4,000 feet.",
+    "brief": "Puts the leatherback's record dive on one depth scale with two other deep divers from NOAA species profiles."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle",
       "publisher": "NOAA Fisheries",
       "title": "Leatherback Turtle",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "largest turtle in the world",
-        "5 to 6 feet, 750 to 1,000 pounds",
-        "only sea turtle lacking scales and hard shell; small bones under skin",
-        "dives to about 4,000 feet; up to 85 minutes",
-        "jellyfish and salps",
-        "some swim over 10,000 miles a year",
-        "endangered; Western Pacific down more than 80%"
+        "deepest recorded dive nearly 4,000 feet; up to 85 minutes",
+        "jellyfish and salps; sharp-edged jaws and backward-pointing spines",
+        "largest turtle; 5 to 6 feet, 750 to 1,000 pounds; no hard shell or scales",
+        "longest sea turtle migrations, some averaging 3,700 miles each way; Western Pacific trans-Pacific ~7,000 miles in 10 to 12 months",
+        "Eastern Pacific down more than 97%; Western Pacific more than 80%",
+        "largest nesting in Trinidad and Tobago and Gabon; US nesting Florida, Puerto Rico, USVI, March to July"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
+      "publisher": "NOAA Fisheries",
+      "title": "Giant Manta Ray",
+      "accessed": "2026-12-30",
+      "supports": [
+        "capable of diving to depths exceeding 1,000 meters"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal",
+      "publisher": "NOAA Fisheries",
+      "title": "Hawaiian Monk Seal",
+      "accessed": "2026-12-30",
+      "supports": [
+        "dive more than 1,800 feet; usually less than 200 feet, about 6 minutes"
       ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
-      "why-are-green-sea-turtles-called-green",
-      "how-deep-do-sperm-whales-dive",
-      "how-deep-is-the-ocean"
+      "how-deep-is-the-ocean",
+      "how-big-is-a-manta-ray",
+      "how-many-hawaiian-monk-seals-are-left",
+      "what-is-the-smallest-sea-turtle"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }

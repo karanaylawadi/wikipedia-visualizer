@@ -58,6 +58,8 @@ export function LabelledDiagramVisual({
         ? "#DBEAFA"
         : "#FAF9F6";
   const labelInk = spec.background === "dark" ? "#FFFFFF" : "#17212B";
+  const activeInk = spec.background === "dark" ? "#F4B860" : "#A8411B";
+  const idleLine = spec.background === "dark" ? "#9BB4E8" : "#4A5562";
 
   return (
     <svg
@@ -70,7 +72,8 @@ export function LabelledDiagramVisual({
 
       {spec.callouts.map((c, i) => {
         const isActive = i === active;
-        const pinFill = isActive ? "#A8411B" : "#1C3D82";
+        const pinFill = isActive ? activeInk : "#1C3D82";
+        const lineEndY = c.y < c.labelY - 12 ? c.labelY - 16 : c.labelY;
         return (
           <g
             key={c.label + i}
@@ -81,8 +84,8 @@ export function LabelledDiagramVisual({
               x1={c.x}
               y1={c.y}
               x2={c.labelX}
-              y2={c.labelY}
-              stroke={isActive ? "#A8411B" : "#4A5562"}
+              y2={lineEndY}
+              stroke={isActive ? activeInk : idleLine}
               strokeWidth={isActive ? "2" : "1.2"}
               strokeDasharray={isActive ? undefined : "3 3"}
             />
@@ -100,7 +103,7 @@ export function LabelledDiagramVisual({
               textAnchor={c.anchor ?? "middle"}
               fontSize="11.5"
               fontWeight={isActive ? "700" : "400"}
-              fill={isActive ? "#A8411B" : labelInk}
+              fill={isActive ? activeInk : labelInk}
             >
               {c.label}
             </text>

@@ -21,7 +21,8 @@
   "body": [
     "Each GPS signal carries the satellite's position. The receiver measures how long the signal took to arrive and multiplies by the speed of light, 299,792,458 metres per second, to get a distance.",
     "One distance puts you somewhere on a huge sphere around one satellite. Add a second and a third, and the possible spots shrink to a single point. This method is called trilateration.",
-    "GPS satellites fly about 20,200 kilometres up in six orbital planes and circle Earth twice a day. The arrangement lets users see at least four satellites from virtually anywhere on the planet."
+    "GPS satellites fly about 20,200 kilometres up in six orbital planes and circle Earth twice a day. The arrangement lets users see at least four satellites from virtually anywhere on the planet.",
+    "Accuracy depends on more than the satellites. The atmosphere, a blocked view of the sky and the quality of the receiver all affect the result. Military receivers use two frequencies to correct for signal delays in the ionosphere, and newer civilian signals are designed to let everyone make the same correction."
   ],
   "bodySources": [
     [
@@ -33,6 +34,9 @@
     ],
     [
       2
+    ],
+    [
+      3
     ]
   ],
   "facts": [
@@ -62,6 +66,11 @@
       "q": "Who runs GPS?",
       "a": "The U.S. Space Force operates and maintains it.",
       "source": 2
+    },
+    {
+      "q": "Why is my GPS location sometimes wrong?",
+      "a": "Signals can be slowed by the atmosphere or blocked by whatever hides the sky, and cheaper receivers are less precise. The satellites themselves are only part of the error.",
+      "source": 3
     }
   ],
   "commonMistake": "\"Your phone sends its location to GPS satellites.\" The satellites broadcast signals; the receiver times them and works out its own position.",
@@ -137,6 +146,17 @@
         "twice a day",
         "six orbital planes",
         "at least four satellites visible from virtually any point"
+      ]
+    },
+    {
+      "url": "https://www.gps.gov/systems/gps/performance/accuracy/",
+      "publisher": "GPS.gov",
+      "title": "GPS Accuracy",
+      "accessed": "2026-12-29",
+      "supports": [
+        "accuracy affected by atmospheric effects, sky blockage and receiver quality",
+        "military PPS uses two frequencies to correct ionospheric delay",
+        "modernization adds civilian signals so all users can correct"
       ]
     }
   ],

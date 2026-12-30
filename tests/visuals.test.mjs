@@ -136,8 +136,8 @@ test("validateVisualSpec catches cardinality and coordinate bound errors", () =>
   assert.ok(validateVisualSpec(badCoords).some((e) => e.includes("out of canvas bounds")));
 });
 
-test("all 200 integrated guides pass validateVisualSpec, unique aliases, and link integrity", () => {
-  assert.equal(guides.length, 200);
+test("all 210 integrated guides pass validateVisualSpec, unique aliases, and link integrity", () => {
+  assert.equal(guides.length, 210);
   assert.ok(guides.length >= 35);
   const slugs = new Set();
   const topics = new Set();
