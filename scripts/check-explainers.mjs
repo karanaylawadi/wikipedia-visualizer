@@ -47,7 +47,12 @@ for (const { file, g } of guides) {
   const at = (m) => file + ": " + m;
   assert(g.contentType === "timely-explainer", at("contentType must be timely-explainer"));
   assert(g.byline === BYLINE, at("byline must be " + BYLINE));
-  assert(g.published === null, at("published must stay null until a reviewed release"));
+  assert(
+    g.readiness?.status === "ready" ? isDate(g.published) : g.published === null,
+    at(g.readiness?.status === "ready"
+      ? "published must be a valid YYYY-MM-DD date when readiness is ready"
+      : "published must stay null until a reviewed release"),
+  );
   assert(isDate(g.updated) && isDate(g.reviewed), at("updated and reviewed must be dates"));
   assert(g.proposedCanonicalPath === "/explained/" + g.slug, at("proposedCanonicalPath"));
 

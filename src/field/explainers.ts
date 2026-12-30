@@ -90,7 +90,11 @@ export interface Explainer extends GuideWithVisual {
 
 // Add a slug here only after lead acceptance, together with its release date
 // in the content file's "published" field and readiness "ready".
-export const APPROVED_EXPLAINER_SLUGS = new Set<string>([]);
+export const APPROVED_EXPLAINER_SLUGS = new Set<string>([
+  "how-does-the-space-station-stay-cool",
+  "how-does-the-x-59-quiet-the-sonic-boom",
+  "why-is-artemis-iii-not-landing-on-the-moon",
+]);
 
 export const EXPLAINERS_PREVIEW = process.env.EXPLAINERS_PREVIEW === "1";
 
