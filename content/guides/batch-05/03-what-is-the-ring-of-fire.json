@@ -20,7 +20,7 @@
   "answer": "The Ring of Fire is a string of volcanoes and earthquake sites around the edges of the Pacific Ocean. It stretches for nearly 40,250 kilometres (25,000 miles) and includes more than 450 volcanoes.",
   "body": [
     "Despite the name, it is shaped more like a horseshoe than a ring. It runs from the southern tip of South America up the west coast of North America, across the Bering Strait, down through Japan and on to New Zealand.",
-    "The cause is plate tectonics. At subduction zones, a heavier plate slides beneath another, and melting there produces magma that rises and erupts. Many of these volcanoes are underwater, out of sight.",
+    "The cause is plate tectonics. At subduction zones, a heavier plate slides beneath another, and melting there produces magma that rises and erupts as volcanoes.",
     "The same collisions create Earth's deepest ocean trenches, which form where the sinking plate bends downward. Earthquakes come from the plates scraping against each other and from that bending, so deep earthquakes cluster here too."
   ],
   "bodySources": [
@@ -41,15 +41,15 @@
       "source": 0
     },
     {
-      "headline": "More than 450 volcanoes",
-      "text": "The Ring of Fire is made up of more than 450 volcanoes.",
+      "headline": "Most volcanoes are underwater",
+      "text": "Most of the active volcanoes on Earth are located underwater, along the Ring of Fire in the Pacific Ocean.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "Are all Ring of Fire volcanoes on land?",
-      "a": "No. Most of Earth's active volcanoes are underwater, along the Ring of Fire.",
+      "q": "Is the Ring of Fire really a ring?",
+      "a": "No. It is shaped more like a horseshoe, running around the edges of the Pacific from South America to New Zealand.",
       "source": 0
     },
     {

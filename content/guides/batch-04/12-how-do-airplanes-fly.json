@@ -42,8 +42,8 @@
     },
     {
       "headline": "Balanced forces, steady flight",
-      "text": "When all four forces are balanced, a plane cruises at constant speed. When they are not, it speeds up toward the largest force.",
-      "source": 0
+      "text": "When the four forces balance, the net force is zero and a plane flies at constant velocity. Otherwise it accelerates in the direction of the net force, changing its speed, its direction or both.",
+      "source": 1
     }
   ],
   "faq": [
@@ -206,6 +206,16 @@
         "thrust from propulsion overcomes drag",
         "balanced: constant velocity",
         "unbalanced: accelerates toward largest force"
+      ]
+    },
+    {
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/vectored-thrust/",
+      "publisher": "NASA Glenn Research Center",
+      "title": "Vectored Thrust",
+      "accessed": "2026-12-30",
+      "supports": [
+        "in cruise the four forces are balanced and the aircraft moves at constant velocity and altitude",
+        "net horizontal force T - D and net vertical force L - W set acceleration (a = F/m, Newton's second law)"
       ]
     }
   ],

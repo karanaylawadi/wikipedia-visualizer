@@ -21,7 +21,7 @@
   "body": [
     "The sea sits inside the North Atlantic Subtropical Gyre, a huge loop of currents. The Gulf Stream marks its western edge, the North Atlantic Current its northern edge, the Canary Current its eastern edge and the North Atlantic Equatorial Current its southern edge.",
     "North of the equator, the Coriolis effect bends big surface currents to the right, so the loop turns clockwise. Because the currents set the borders, the edges move too, roughly following the Azores High pressure system from season to season.",
-    "The sea is named for sargassum, a seaweed that floats freely on the open ocean. Its mats act as nurseries where turtle hatchlings find food and shelter."
+    "The sea is named for sargassum, a brown alga that forms floating mats on the surface. These mats act as nurseries where turtle hatchlings find food and shelter."
   ],
   "bodySources": [
     [
@@ -47,8 +47,8 @@
       "source": 0
     },
     {
-      "headline": "A sea drawn by currents",
-      "text": "It is the only sea on Earth with no land boundary at all. Its edges are defined entirely by ocean currents.",
+      "headline": "Seaweed that never needs a seabed",
+      "text": "Its sargassum is holopelagic. It floats freely and reproduces vegetatively on the high seas, while most other seaweeds begin life on the ocean floor.",
       "source": 0
     }
   ],
@@ -212,13 +212,14 @@
       "url": "https://oceanservice.noaa.gov/facts/sargassosea.html",
       "publisher": "NOAA National Ocean Service",
       "title": "Where Is the Sargasso Sea?",
-      "accessed": "2026-12-29",
+      "accessed": "2026-12-30",
       "supports": [
         "only sea without a land boundary",
         "named for Sargassum, holopelagic, reproduces on high seas",
         "Gulf Stream west, North Atlantic Current north, Canary Current east, North Atlantic Equatorial Current south",
         "boundaries shift",
-        "sea turtles use as nurseries; eels, white marlin, porbeagle shark, dolphinfish spawn"
+        "sea turtles use as nurseries; eels, white marlin, porbeagle shark, dolphinfish spawn",
+        "holopelagic sargassum floats freely and reproduces vegetatively on the high seas; other seaweeds begin life on the ocean floor"
       ]
     },
     {

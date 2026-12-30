@@ -27,6 +27,7 @@ The priority bands are P1 for a score of 6 or more, P2 for 4–5 and P3 for 3. G
 - **Most guides rest on one source.** 118 of 200 cite a single page. Almost all citations come from NASA, NOAA, USGS or DOE, so the sources are trustworthy, but there is rarely a second angle or a real-world example.
 - **Most visuals are text boxes.** 134 guides use a process, comparison or cause-effect visual, which is labelled boxes rather than an explanatory picture. Only 38 use a chart, map, cross-section or labelled diagram.
 - **The weakest clusters are templated.** The 23 NOAA Fisheries species pages share one shape ("how big / how many are left"), and 22 of them cite one page each. Their median is 142 core words. Ocean and water (34 guides, median 148) and Physics (15 guides, median 143) follow.
+- **The 9 legacy guides are still thin in production.** Their rebuilds exist only in draft PRs #39 and #41, which are not merged. The live pages are the old versions, with a median of 100 core words.
 - **No guide needs to be deleted.** Every guide is source-backed and answers a real question. The problem is thin delivery, which these pages can fix by improving rather than being removed.
 
 ## Matrix summary
@@ -39,7 +40,7 @@ The priority bands are P1 for a score of 6 or more, P2 for 4–5 and P3 for 3. G
 | Improve | P2 | 69 |
 | Improve | P3 | 31 |
 | Improve, done in this pilot | – | 10 |
-| Improve, done in draft PRs #39/#41 (legacy) | – | 9 |
+| Improve, rebuilt only in draft PRs #39/#41: **not live** until merged (legacy) | – | 9 |
 | Retain | – | 22 |
 
 ### Consolidate (needs the lead's decision and 301 redirects)
@@ -89,13 +90,13 @@ URLs, titles, meta descriptions, existing citations and internal links are uncha
 
 | Guide | Core words | Sources | FAQ repeats | Fact repeats | Visual | What the reader now learns |
 | --- | --- | --- | --- | --- | --- | --- |
-| `what-is-the-sargasso-sea` | 140 → 184 | 1 → 3 | 2 → 0 | 1 → 0 | process → Four-current gyre map (labelled diagram) | Gulf Stream, North Atlantic, Canary and Equatorial currents shown as one clockwise loop; Coriolis explanation; eels, marlin, humpbacks |
+| `what-is-the-sargasso-sea` | 140 → 188 | 1 → 3 | 2 → 0 | 1 → 0 | process → Four-current gyre map (labelled diagram) | Gulf Stream, North Atlantic, Canary and Equatorial currents shown as one clockwise loop; Coriolis explanation; eels, marlin, humpbacks |
 | `what-color-is-the-sun` | 202 → 193 | 3 → 3 | 1 → 1 | 1 → 0 | cause-effect → Atmosphere path diagram | Short midday path vs long sunset path through the air; why eyes read sunlight as white |
 | `how-big-is-a-blue-whale` | 160 → 181 | 1 → 5 | 1 → 1 | 2 → 0 | cause-effect → Size chart vs 4 other ocean giants | Length and weight against humpback, sperm whale, orca and white shark from NOAA species pages; baleen filter feeding |
 | `what-is-the-standard-model` | 141 → 190 | 1 → 2 | 2 → 0 | 3 → 0 | comparison → Particle grid | 12 matter particles in 3 generations, 4 force carriers, Higgs; graviton gap; CERN added as second publisher |
 | `how-do-thunderstorms-form` | 135 → 191 | 1 → 2 | 2 → 2 | 2 → 0 | process → 3-stage air-current cross-section | Updraft/downdraft per stage; mature-stage hazards and 30-minute cell life from NOAA JetStream |
-| `what-is-the-ring-of-fire` | 148 → 179 | 1 → 1 | 2 → 2 | 2 → 1 | process → Subduction cross-section | Trench, sinking plate, magma, volcano; why trenches and deep quakes share a cause; 2006 NW Rota-1 eruption |
-| `how-do-airplanes-fly` | 108 → 191 | 1 → 1 | 2 → 1 | 2 → 0 | comparison → Four-forces diagram | NASA airliner thrust example; gliders and the Space Shuttle as real-world proof the wings carry the weight |
+| `what-is-the-ring-of-fire` | 148 → 179 | 1 → 1 | 2 → 2 | 2 → 0 | process → Subduction cross-section | Trench, sinking plate, magma, volcano; why trenches and deep quakes share a cause; 2006 NW Rota-1 eruption |
+| `how-do-airplanes-fly` | 108 → 202 | 1 → 2 | 2 → 1 | 2 → 0 | comparison → Four-forces diagram | NASA airliner thrust example; gliders and the Space Shuttle as real-world proof the wings carry the weight |
 | `who-was-the-first-person-in-space` | 120 → 142 | 2 → 3 | 2 → 2 | 0 → 0 | timeline → Gagarin vs Shepard chart | 108-minute orbit vs 15 min 22 s suborbital hop; Vostok 1 speed and parachute landing |
 | `what-is-a-galaxy` | 115 → 127 | 1 → 2 | 2 → 2 | 1 → 0 | process → Milky Way map | Where the Sun sits (8 kpc, Orion Arm) and the galaxy's 100,000 light-year width |
 | `what-is-an-estuary` | 108 → 176 | 1 → 3 | 2 → 1 | 2 → 0 | process → Salt-wedge / tide / mixed cross-sections | Salt wedge (Mississippi), Hudson tides 200 km upstream, 22 of 32 largest cities on estuaries |
