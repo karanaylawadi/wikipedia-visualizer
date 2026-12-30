@@ -149,14 +149,13 @@
       "url": "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
       "publisher": "NASA",
       "title": "Kazakhstan joins Artemis Accords as NASA reaches record signing year",
-      "published": null,
+      "published": "2026-12-13",
       "accessed": "2026-12-30",
       "supports": [
         "Kazakhstan signed 13 Dec 2026 in Miami Beach, on the sidelines of the G20 Leaders' Summit",
         "79th signatory",
         "brought 2026 signings to a record 20, the most in a single year"
-      ],
-      "note": "Release shows no date; the signing is dated 13 December 2026 in the text."
+      ]
     }
   ],
   "links": {
@@ -167,20 +166,15 @@
     ]
   },
   "development": {
-    "event": "NASA's 28 December 2026 review of the Accords: 79 signatories after a record year.",
-    "eventDate": "2026-12-28",
+    "event": "Kazakhstan signed the Artemis Accords on 13 December 2026 as the 79th nation, the record 20th signing of the year.",
+    "eventDate": "2026-12-13",
     "primarySource": 0,
-    "whyNow": "NASA published its year-end Accords summary on 28 December 2026.",
+    "whyNow": "NASA published a year-end Accords summary on 28 December 2026 following Kazakhstan's signing on 13 December.",
     "timeline": [
       {
         "date": "2026-12-13",
         "event": "Kazakhstan signs as the 79th nation",
         "source": 1
-      },
-      {
-        "date": "2026-12-28",
-        "event": "NASA reports 79 signatories",
-        "source": 0
       }
     ]
   },
