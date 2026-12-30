@@ -19,7 +19,7 @@
   ],
   "answer": "Humidity is the amount of water vapour in the air. Relative humidity compares that amount with the most the air could hold at its current temperature. The dew point is the temperature the air must cool to before it becomes saturated.",
   "body": [
-    "Absolute humidity is the actual amount of water vapour, measured in grams per cubic metre. Warm air can hold more water vapour than cold air, so the same moisture gives a lower relative humidity on a hot afternoon than on a cool morning. That is why relative humidity is usually highest at dawn and lowest in the afternoon.",
+    "Absolute humidity is the actual amount of water vapour in the air, measured in grams per cubic metre. Warm air can hold more water vapour than cold air, so the same moisture gives a lower relative humidity on a hot afternoon than on a cool morning. That is why relative humidity is usually highest at dawn and lowest in the afternoon.",
     "Forecasters treat the dew point as the more reliable measure of moisture, because it does not depend on the air temperature. The US National Weather Service in Louisville describes dew points in the 50s °F as comfortable for most people, the 60s as somewhat humid and the 70s as very humid.",
     "When the dew point is high, sweat has a hard time evaporating from your skin, so the air feels muggy. Relative humidity also feeds into the heat index, which estimates how hot it feels."
   ],
@@ -38,34 +38,34 @@
   ],
   "facts": [
     {
-      "headline": "100% at the dew point",
-      "text": "When the air temperature and the dew point are both 40°F, relative humidity is 100 per cent.",
+      "headline": "Mid-60s to mid-70s in summer",
+      "text": "In the Ohio Valley, summer dew points commonly range from the mid-60s to the mid-70s °F.",
       "source": 0
     },
     {
       "headline": "About 30 grams per cubic metre",
-      "text": "In air in the mid-80s °F, absolute humidity can reach about 30 grams of water vapour per cubic metre.",
+      "text": "Air in the mid-80s °F can hold at most about 30 grams of water vapour per cubic metre.",
       "source": 0
     },
     {
-      "headline": "Low 80s feels oppressive",
-      "text": "Dew points in the low 80s °F are very oppressive, but they are rare.",
+      "headline": "Two inches signals soggy air",
+      "text": "Forecasters also track precipitable water; a summer value of 2 inches signals very high moisture overhead.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "Which is the better measure of moisture, relative humidity or dew point?",
-      "a": "The dew point, because relative humidity also changes with the air temperature.",
+      "q": "Can relative humidity reach 100 per cent without rain?",
+      "a": "Yes. It only means the air has cooled to its dew point, as when 40°F air has a 40°F dew point.",
       "source": 0
     },
     {
-      "q": "Why does humid air feel uncomfortable?",
-      "a": "When the dew point is high, sweat struggles to evaporate from your skin.",
-      "source": 1
+      "q": "What dew point feels oppressive?",
+      "a": "Dew points of 80°F or in the low 80s are very oppressive, but fortunately rare.",
+      "source": 0
     }
   ],
-  "commonMistake": "\"100 per cent humidity means it is raining.\" It means the air has cooled to its dew point and is saturated.",
+  "commonMistake": "\"Relative humidity tells you how much water is in the air.\" It compares the moisture with what the air could hold at that temperature; the dew point tracks the moisture itself.",
   "visual": {
     "controls": [
       "Relative humidity",

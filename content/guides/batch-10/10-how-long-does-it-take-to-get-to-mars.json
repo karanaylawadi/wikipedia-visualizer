@@ -20,8 +20,8 @@
   "answer": "A spacecraft flying a fairly direct route takes about seven to ten months to reach Mars. NASA's Mars Reconnaissance Orbiter took about seven and a half months, and MAVEN about ten.",
   "body": [
     "Spacecraft cannot aim at where Mars is at launch; they must aim at where it will be when they arrive. About every two years, Earth and Mars are placed so the trip needs the least rocket fuel.",
-    "Even then, the spacecraft follows a curving path of about 300 million miles. Mars orbits about 50 per cent farther from the Sun than Earth does. The Moon is far closer: Apollo 8 reached lunar orbit in just under three days.",
-    "More distant worlds take far longer. Jupiter is about five times farther from the Sun than Earth, and reaching it takes five to six years, using flybys of Earth or Venus to save fuel."
+    "Even then, the spacecraft follows a curving path of about 300 million miles, because Mars orbits about 50 per cent farther from the Sun than Earth does. Both planets keep moving the whole time, so the route is an arc rather than a straight line.",
+    "More distant worlds take far longer. Jupiter is about five times farther from the Sun than Earth, and missions there use flybys of Earth or Venus to save fuel on the way."
   ],
   "bodySources": [
     [
@@ -37,18 +37,13 @@
   ],
   "facts": [
     {
-      "headline": "Launch about every two years",
-      "text": "Earth and Mars line up for the most fuel-efficient trip about every two years.",
-      "source": 1
+      "headline": "Perseverance: 203 days",
+      "text": "Perseverance launched on 30 July 2020 and landed on 18 February 2021, a 203-day journey of 293 million miles.",
+      "source": 2
     },
     {
-      "headline": "300 million miles",
-      "text": "A typical trip to Mars covers about 300 million miles.",
-      "source": 1
-    },
-    {
-      "headline": "Juno: under five years",
-      "text": "NASA's Juno took just under five years to reach Jupiter.",
+      "headline": "Five to six years to Jupiter",
+      "text": "NASA's Juno took just under five years to reach Jupiter, and Galileo just over six.",
       "source": 0
     }
   ],
@@ -60,7 +55,7 @@
     },
     {
       "q": "How long does it take to get to the Moon?",
-      "a": "Apollo missions took several days; Apollo 8 reached lunar orbit in just under three days.",
+      "a": "Apollo 8 reached lunar orbit in just under three days, but spacecraft on low-fuel routes can take weeks or months.",
       "source": 0
     }
   ],
@@ -142,6 +137,18 @@
         "about every two years the planets are positioned for the least fuel",
         "total trip 300 million miles",
         "seven or eight months"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/touchdown-nasas-mars-perseverance-rover-safely-lands-on-red-planet/",
+      "publisher": "NASA JPL",
+      "title": "Touchdown! NASA's Mars Perseverance Rover Safely Lands on Red Planet",
+      "accessed": "2026-12-30",
+      "supports": [
+        "launched July 30, 2020",
+        "landed Feb. 18, 2021",
+        "293 million miles (472 million kilometers)",
+        "203-day journey"
       ]
     }
   ],

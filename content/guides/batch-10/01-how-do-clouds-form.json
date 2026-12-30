@@ -20,8 +20,8 @@
   "answer": "Clouds form when rising air cools until it is saturated and its water vapour condenses onto tiny particles called condensation nuclei. Huge numbers of these droplets or ice crystals together make a visible cloud.",
   "body": [
     "Air rising from the ground expands because air pressure is lower higher up, and expanding air cools. For every 1,000 feet that a parcel of dry air rises, its temperature drops by about 5.5°F, or 9.8°C per kilometre. Once it cools to its dew point, it reaches 100 per cent relative humidity.",
-    "Water vapour needs something to condense on. Particles with a radius of at least one micrometre attract water molecules, and each is about a hundredth the size of the cloud droplet that grows on it. When vapour turns into liquid droplets, or straight into ice crystals, a cloud appears.",
-    "On a day when the ground air is 85°F (30°C) and the dew point is 65°F (18°C), rising air saturates at about 4,000 feet. Drier air mixing into the rising parcel, called entrainment, can slow the process."
+    "At that point, water vapour starts to condense onto tiny floating particles. Vast numbers of the resulting droplets, or of ice crystals, make the cloud visible.",
+    "How high the cloud base forms depends on how moist the air is. On a day when the ground air is 85°F (30°C) and the dew point is 65°F (18°C), rising air saturates at about 4,000 feet, so the base of the cloud sits near that height."
   ],
   "bodySources": [
     [
@@ -37,80 +37,146 @@
   ],
   "facts": [
     {
-      "headline": "Cools 5.5°F per 1,000 feet",
-      "text": "Rising dry air cools by about 5.5°F for every 1,000 feet it climbs.",
-      "source": 0
-    },
-    {
       "headline": "Seeds smaller than droplets",
-      "text": "A condensation nucleus is about one hundredth the size of a cloud droplet.",
+      "text": "A condensation nucleus is about one hundredth the size of the cloud droplet that grows on it.",
       "source": 0
     },
     {
-      "headline": "Saturated near 4,000 feet",
-      "text": "With 85°F ground air and a 65°F dew point, rising air saturates at about 4,000 feet.",
+      "headline": "Dry air slows clouds",
+      "text": "When drier air mixes into a rising parcel, a process called entrainment, cloud formation slows down.",
       "source": 0
+    },
+    {
+      "headline": "Vapour can skip liquid",
+      "text": "Water vapour can also turn straight into ice crystals, a process called deposition, which builds clouds too.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "Why does rising air cool?",
-      "a": "It expands under the lower pressure higher in the atmosphere, and expanding air cools.",
-      "source": 0
-    },
-    {
-      "q": "What are clouds made of?",
-      "a": "A huge number of tiny water droplets or ice crystals.",
-      "source": 1
+      "q": "What makes air rise in the first place?",
+      "a": "Mountains forcing it upward, sunshine heating the ground, winds converging, and weather fronts where one air mass is pushed over another.",
+      "source": 2
     },
     {
       "q": "What is a condensation nucleus?",
-      "a": "A particle with a radius of at least one micrometre that attracts water molecules, giving vapour a surface to condense on.",
+      "a": "A particle with a radius of at least one micrometre that attracts water molecules, giving vapour a surface to collect on.",
       "source": 0
     }
   ],
   "commonMistake": "\"Clouds are water vapour.\" Water vapour is an invisible gas; clouds are the liquid droplets or ice crystals that form from it.",
   "visual": {
     "controls": [
-      "Rise",
-      "Cool",
-      "Saturate",
-      "Condense"
+      "Warm ground air",
+      "Rising and cooling",
+      "Cloud base"
     ],
     "notes": [
-      "Air rises from the ground into lower pressure.",
-      "It expands and cools by about 5.5°F per 1,000 feet.",
-      "At the dew point the air is saturated.",
-      "Vapour condenses on tiny particles and a cloud appears."
+      "Ground air at 85°F with a 65°F dew point starts to rise.",
+      "The parcel expands and cools by about 5.5°F per 1,000 feet.",
+      "Near 4,000 feet it reaches its dew point and a cloud forms."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "geography",
+      "states": [
         {
-          "label": "Rise",
-          "sublabel": "Air lifts",
-          "accent": "cobalt"
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Ground air 85°F, dew point 65°F",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 150,
+              "label": "Air parcel"
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M320 140 L320 100",
+              "label": "Rises",
+              "color": "#1C3D82"
+            }
+          ]
         },
         {
-          "label": "Cool",
-          "sublabel": "5.5°F/1,000 ft",
-          "accent": "terracotta"
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Cools about 5.5°F per 1,000 ft",
+              "color": "#D6E8F5",
+              "y": 40,
+              "height": 130,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Ground",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 110,
+              "label": "Cooling parcel"
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M320 160 L320 125",
+              "label": "Rises",
+              "color": "#1C3D82"
+            },
+            {
+              "d": "M320 95 L320 55",
+              "label": "Rises",
+              "color": "#1C3D82"
+            }
+          ]
         },
         {
-          "label": "Saturate",
-          "sublabel": "Dew point",
-          "accent": "cobalt"
-        },
-        {
-          "label": "Condense",
-          "sublabel": "Droplets form",
-          "accent": "sage"
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Cloud: droplets on tiny particles",
+              "color": "#FFFFFF",
+              "y": 16,
+              "height": 60,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Air below its dew point",
+              "color": "#D6E8F5",
+              "y": 76,
+              "height": 94,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Ground",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 104,
+              "label": "Base near 4,000 ft"
+            }
+          ]
         }
       ]
     },
-    "altText": "Four-step diagram of rising air cooling to its dew point and condensing into a cloud.",
-    "brief": "From rising air to cloud."
+    "altText": "Cross-section of a parcel of air rising from warm ground, cooling and forming a cloud near 4,000 feet.",
+    "brief": "From warm ground air to a cloud base."
   },
   "sources": [
     {
@@ -136,6 +202,15 @@
         "clouds form when water vapour turns into liquid droplets",
         "condensation and deposition form clouds",
         "a cloud is a large accumulation of droplets or ice crystals"
+      ]
+    },
+    {
+      "url": "https://laulima.hawaii.edu/access/content/group/dbd544e4-dcdd-4631-b8ad-3304985e1be2/book/chapter_6/lifting.htm",
+      "publisher": "University of Hawaiʻi, Geography 101",
+      "title": "Lifting Mechanisms",
+      "accessed": "2026-12-30",
+      "supports": [
+        "air is lifted in four ways: orographic lifting over mountains, convection from surface heating, convergence, and frontal lifting"
       ]
     }
   ],

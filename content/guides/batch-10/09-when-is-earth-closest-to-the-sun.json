@@ -19,33 +19,34 @@
   ],
   "answer": "Earth is closest to the Sun in early January, at a point called perihelion, about 147 million km away. It is farthest in early July, at aphelion, about 152 million km away.",
   "body": [
-    "Earth's distance from the Sun changes a little over the year. In 2025, for example, perihelion fell on 4 January at about 147 million km, and aphelion on 3 July at about 152 million km.",
-    "That means the Northern Hemisphere has winter while Earth is nearest the Sun. Distance does not cause the seasons; the tilt of Earth's axis does, bringing summer to whichever hemisphere leans toward the Sun. The December solstice falls within about two weeks of perihelion only by coincidence."
+    "Earth's orbit is an ellipse that is only slightly stretched, so its distance from the Sun changes a little over the year. In 2025, for example, perihelion fell on 4 January and aphelion on 3 July.",
+    "That means the Northern Hemisphere has winter while Earth is nearest the Sun. Distance does not cause the seasons; the 23.4-degree tilt of Earth's axis does, bringing summer to whichever hemisphere leans toward the Sun. The December solstice falls within about two weeks of perihelion only by coincidence.",
+    "The shape of the orbit changes too. Over a cycle of about 100,000 years its stretch grows and shrinks, and at present the orbit is very slowly becoming more circular."
   ],
   "bodySources": [
     [
+      2,
       0
     ],
     [
       1,
+      2,
       0
+    ],
+    [
+      2
     ]
   ],
   "facts": [
     {
-      "headline": "Closest in January",
-      "text": "Earth reaches perihelion, its closest point to the Sun, in early January.",
-      "source": 0
+      "headline": "A 3.4 per cent swing",
+      "text": "The gap between perihelion and aphelion is about 5.1 million km, a variation of about 3.4 per cent.",
+      "source": 2
     },
     {
-      "headline": "5 million km difference",
-      "text": "Earth is about 5 million km farther from the Sun at aphelion (152 million km) than at perihelion (147 million km).",
-      "source": 0
-    },
-    {
-      "headline": "Northern winter at perihelion",
-      "text": "The Northern Hemisphere has winter when Earth is closest to the Sun.",
-      "source": 1
+      "headline": "6.8 per cent more sunlight",
+      "text": "Each January, about 6.8 per cent more solar radiation reaches Earth than each July.",
+      "source": 2
     }
   ],
   "faq": [
@@ -55,8 +56,8 @@
       "source": 0
     },
     {
-      "q": "Does being closest to the Sun cause summer?",
-      "a": "No. The tilt of Earth's axis causes the seasons, and northern winter comes at perihelion.",
+      "q": "Why isn't January the warmest month in the north?",
+      "a": "Earth's tilt matters far more than distance: in January the Northern Hemisphere leans away from the Sun, so it gets lower sunlight and shorter days.",
       "source": 1
     }
   ],
@@ -64,53 +65,87 @@
   "visual": {
     "controls": [
       "Perihelion",
-      "Aphelion"
+      "Aphelion",
+      "The Sun"
     ],
     "notes": [
       "Early January: about 147 million km from the Sun.",
-      "Early July: about 152 million km from the Sun."
+      "Early July: about 152 million km from the Sun.",
+      "The Sun sits slightly off the centre of Earth's orbit."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Perihelion",
-          "leftValue": "About 147 million km",
-          "leftPoints": [
-            "Early January",
-            "Closest to the Sun",
-            "Northern winter"
-          ],
-          "rightTitle": "Aphelion",
-          "rightValue": "About 152 million km",
-          "rightPoints": [
-            "Early July",
-            "Farthest from the Sun",
-            "5 million km farther"
-          ],
-          "highlight": "left"
+          "type": "path",
+          "d": "M45 102 A170 76 0 1 0 385 102 A170 76 0 1 0 45 102",
+          "stroke": "#5D6A96",
+          "strokeWidth": 2
         },
         {
-          "leftTitle": "Perihelion",
-          "leftValue": "About 147 million km",
-          "leftPoints": [
-            "Early January",
-            "Closest to the Sun",
-            "Northern winter"
-          ],
-          "rightTitle": "Aphelion",
-          "rightValue": "About 152 million km",
-          "rightPoints": [
-            "Early July",
-            "Farthest from the Sun",
-            "5 million km farther"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 175,
+          "cy": 102,
+          "r": 20,
+          "fill": "#F6B73C"
+        },
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 102,
+          "r": 7,
+          "fill": "#4F9BD9"
+        },
+        {
+          "type": "circle",
+          "cx": 385,
+          "cy": 102,
+          "r": 7,
+          "fill": "#4F9BD9"
+        },
+        {
+          "type": "path",
+          "d": "M55 102 L152 102",
+          "stroke": "#F6E7A8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M198 102 L375 102",
+          "stroke": "#8C96B8",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 45,
+          "y": 102,
+          "labelX": 75,
+          "labelY": 196,
+          "label": "Perihelion, early Jan",
+          "anchor": "middle"
+        },
+        {
+          "x": 385,
+          "y": 102,
+          "labelX": 360,
+          "labelY": 196,
+          "label": "Aphelion, early July",
+          "anchor": "middle"
+        },
+        {
+          "x": 175,
+          "y": 102,
+          "labelX": 215,
+          "labelY": 20,
+          "label": "The Sun, off-centre",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Comparison of Earth's distance from the Sun at perihelion and aphelion.",
-    "brief": "Nearest and farthest."
+    "altText": "Diagram of Earth's orbit with the Sun off-centre, marking perihelion in early January and aphelion in early July; the oval is exaggerated.",
+    "brief": "Nearest and farthest (oval exaggerated)."
   },
   "sources": [
     {
@@ -134,6 +169,18 @@
         "Northern Hemisphere has winter when Earth is closest to the Sun",
         "distance is not the cause of the seasons",
         "tilt: when the North Pole tilts toward the Sun it is northern summer"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+      "publisher": "NASA Science",
+      "title": "Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+      "accessed": "2026-12-30",
+      "supports": [
+        "perihelion-aphelion difference about 5.1 million km, a variation of 3.4 percent",
+        "each January about 6.8 percent more incoming solar radiation reaches Earth than each July",
+        "eccentricity varies over about 100,000 years and is currently slowly decreasing",
+        "axis tilted 23.4 degrees"
       ]
     }
   ],

@@ -19,17 +19,13 @@
   ],
   "answer": "A dust storm is a wall of dust and debris lifted by strong winds, and it often arrives suddenly. The biggest, called haboobs, form when air pushed down and forward by a thunderstorm picks up dust, building a wall that can reach 10,000 feet high.",
   "body": [
-    "In a haboob, air sinking from a travelling thunderstorm spreads out ahead of it along the ground. Winds of up to 60 mph lift sand and dust into a moving wall as tall as 10,000 feet. Most haboobs last 10 to 30 minutes.",
-    "The word comes from the Arabic haab, meaning wind or blow. Haboobs are common in the Sahara, North Africa and the Arabian Peninsula, and in the US Southwest, where the Phoenix area sees one to three large dust storms a year.",
-    "In August 2012 a wall of dust approached Phoenix at 60 mph and cut visibility to zero. If dust is heading for your road, the US National Weather Service advises pulling as far off the pavement as possible, stopping, turning off all lights and setting the emergency brake. Drivers following the lights of parked cars have left the road and hit them."
+    "In a haboob, air sinking from a travelling thunderstorm spreads out ahead of it along the ground. Winds of up to 60 mph lift sand and dust into a moving wall, and most haboobs last 10 to 30 minutes. They are common in the Sahara, the Arabian Peninsula, along the Gulf of Guinea and in the US Southwest.",
+    "In August 2012 a wall of dust approached Phoenix at 60 mph and cut visibility to zero. If dust is heading for your road, the US National Weather Service advises pulling as far off the pavement as possible, stopping and setting the emergency brake."
   ],
   "bodySources": [
     [
       0,
       1
-    ],
-    [
-      0
     ],
     [
       0,
@@ -38,18 +34,18 @@
   ],
   "facts": [
     {
-      "headline": "Walls 10,000 feet high",
-      "text": "Haboob winds of up to 60 mph can raise a wall of dust as high as 10,000 feet.",
-      "source": 0
-    },
-    {
       "headline": "Named for the wind",
       "text": "Haboob comes from the Arabic word haab, meaning wind or blow.",
       "source": 0
     },
     {
+      "headline": "Phoenix gets several a year",
+      "text": "The Phoenix area sees one to three large dust storms in a typical year.",
+      "source": 0
+    },
+    {
       "headline": "Lights off when parked",
-      "text": "When you stop off the road in a dust storm, turn all your lights off so other drivers don't follow them.",
+      "text": "Once parked, turn your lights off: drivers following the lights of parked cars have left the road and hit them.",
       "source": 1
     }
   ],
@@ -68,44 +64,99 @@
   "commonMistake": "\"Keep your lights on when you stop in a dust storm.\" Once parked off the road, turn all lights off so other drivers don't follow them into you.",
   "visual": {
     "controls": [
-      "Storm",
+      "Thunderstorm",
       "Downdraft",
       "Outflow",
       "Dust wall"
     ],
     "notes": [
       "A thunderstorm cell moves across dry ground.",
-      "Air is forced down at the front of the storm.",
-      "It spreads ahead at up to 60 mph.",
+      "Air is forced down out of the storm.",
+      "It spreads ahead along the ground at up to 60 mph.",
       "Dust rises into a wall up to 10,000 feet tall."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Storm",
-          "sublabel": "Thunderstorm",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 176,
+          "width": 430,
+          "height": 28,
+          "fill": "#7A5530"
         },
         {
+          "type": "path",
+          "d": "M250 24 H390 A22 22 0 0 1 390 68 H250 A22 22 0 0 1 250 24 Z",
+          "fill": "#6C6F7A"
+        },
+        {
+          "type": "path",
+          "d": "M300 70 L300 150",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M340 70 L340 150",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M340 162 L180 162",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M172 162 L184 155 L184 169 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M10 176 V96 Q50 66 100 84 Q140 74 168 112 V176 Z",
+          "fill": "#C98F52"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 320,
+          "y": 40,
+          "labelX": 230,
+          "labelY": 22,
+          "label": "Thunderstorm",
+          "anchor": "end"
+        },
+        {
+          "x": 300,
+          "y": 110,
+          "labelX": 290,
+          "labelY": 110,
           "label": "Downdraft",
-          "sublabel": "Air forced down",
-          "accent": "sage"
+          "anchor": "end"
         },
         {
-          "label": "Outflow",
-          "sublabel": "Up to 60 mph",
-          "accent": "terracotta"
+          "x": 250,
+          "y": 162,
+          "labelX": 250,
+          "labelY": 148,
+          "label": "Outflow, up to 60 mph",
+          "anchor": "middle"
         },
         {
-          "label": "Dust wall",
-          "sublabel": "Up to 10,000 ft",
-          "accent": "terracotta"
+          "x": 90,
+          "y": 110,
+          "labelX": 20,
+          "labelY": 50,
+          "label": "Dust wall, up to 10,000 ft",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Four-step diagram of a thunderstorm outflow lifting a haboob.",
+    "altText": "Diagram of a thunderstorm downdraft spreading along the ground and lifting a wall of dust.",
     "brief": "How a haboob builds."
   },
   "sources": [
