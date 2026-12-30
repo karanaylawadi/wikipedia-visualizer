@@ -1,0 +1,240 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-the-milky-way",
+  "topic": "Milky Way",
+  "wikipediaTitle": "Milky Way",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is the Milky Way?",
+  "seoTitle": "What Is the Milky Way? Bar, Spiral Arms and Where the Sun Sits",
+  "metaDescription": "The Milky Way is a barred spiral of about 100 billion stars. See its central bar, its two major arms, and the small Orion Spur where the Sun travels.",
+  "primaryQuery": "what is the milky way",
+  "relatedQueries": [
+    "what shape is the milky way",
+    "where is earth in the milky way",
+    "what is the orion spur",
+    "why is it called the milky way"
+  ],
+  "answer": "The Milky Way is our home galaxy, a barred spiral of about 100 billion stars in a disk roughly 100,000 light-years across. The Sun sits near a small arm called the Orion Spur, roughly 25,000 to 26,000 light-years from the centre.",
+  "body": [
+    "The pale band of light that crosses a dark night sky is the galaxy's disk of stars, seen edge-on from inside. That milky look gave the galaxy its name.",
+    "Seen from above, the Milky Way has a thick central bar of stars. Two major spiral arms, Scutum-Centaurus and Perseus, are attached to the ends of the bar, and two smaller arms, Norma and Sagittarius, lie between them.",
+    "The Sun lies near the Orion Arm, or Orion Spur, a small partial arm between the Sagittarius and Perseus arms. Carrying Earth with it, the Sun takes about 250 million years to complete one orbit of the galaxy's centre."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      3
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "30 kiloparsecs wide",
+      "text": "Astronomers put the disk at about 30 kiloparsecs across, with the Sun about 8 kiloparsecs from the centre.",
+      "source": 2
+    },
+    {
+      "headline": "Wrapped in dark matter",
+      "text": "The disk of stars sits inside a large, round halo of dark matter.",
+      "source": 2
+    },
+    {
+      "headline": "An arm on the far side",
+      "text": "Maps of the galaxy's inner region also include an arm called the Far-3 kiloparsec arm.",
+      "source": 3
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is at the centre of the Milky Way?",
+      "a": "A black hole called Sagittarius A*, with a mass of about 4.6 million Suns.",
+      "source": 1
+    },
+    {
+      "q": "Why do we see the Milky Way as a band?",
+      "a": "Because Earth is inside the flat disk, looking along it, so its stars crowd into one strip of sky.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Milky Way is just a band of stars in our sky.\" The band is our view of the whole galaxy's disk from inside it.",
+  "visual": {
+    "controls": [
+      "Central bar",
+      "Scutum-Centaurus",
+      "Perseus",
+      "The Sun"
+    ],
+    "notes": [
+      "A thick bar of stars crosses the centre.",
+      "Scutum-Centaurus, one of the two major arms, starts at one end of the bar.",
+      "Perseus, the other major arm, starts at the opposite end.",
+      "The Sun travels near the small Orion Spur, between the Sagittarius and Perseus arms."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 96,
+          "fill": "#151A3A",
+          "stroke": "#2A3166",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M255 102 C320 92 335 160 262 176 C196 190 136 168 112 130",
+          "stroke": "#8C7FC0",
+          "strokeWidth": 7
+        },
+        {
+          "type": "path",
+          "d": "M175 102 C110 112 95 44 168 26 C236 10 296 34 318 74",
+          "stroke": "#8C7FC0",
+          "strokeWidth": 7
+        },
+        {
+          "type": "path",
+          "d": "M240 120 C215 150 170 140 150 112",
+          "stroke": "#5D5690",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M190 84 C215 56 262 64 282 92",
+          "stroke": "#5D5690",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M282 132 C292 142 296 152 292 164",
+          "stroke": "#5D5690",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M175 102 Q215 86 255 102 Q215 118 175 102 Z",
+          "fill": "#F4E3B0"
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 150,
+          "r": 4,
+          "fill": "#F6B73C"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 225,
+          "y": 100,
+          "labelX": 400,
+          "labelY": 24,
+          "label": "Central bar",
+          "anchor": "end"
+        },
+        {
+          "x": 318,
+          "y": 74,
+          "labelX": 424,
+          "labelY": 70,
+          "label": "Scutum-Centaurus",
+          "anchor": "end"
+        },
+        {
+          "x": 112,
+          "y": 130,
+          "labelX": 14,
+          "labelY": 170,
+          "label": "Perseus Arm",
+          "anchor": "start"
+        },
+        {
+          "x": 290,
+          "y": 150,
+          "labelX": 296,
+          "labelY": 196,
+          "label": "The Sun, Orion Spur",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Schematic map of the Milky Way seen from above, showing the central bar, the two major arms and the Sun near the Orion Spur.",
+    "brief": "Our galaxy from above (schematic)."
+  },
+  "sources": [
+    {
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "publisher": "NASA Imagine the Universe",
+      "title": "The Milky Way Galaxy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "large barred spiral galaxy",
+        "disk about 100,000 light-years across",
+        "approximately 100 billion stars",
+        "Solar System about 25,000 light-years from centre",
+        "250 million years to orbit the centre",
+        "band is the disk seen from inside",
+        "named for its milky band of light"
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+      "publisher": "OpenStax Astronomy 2e",
+      "title": "The Center of the Galaxy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Sagittarius A*",
+        "black hole with a mass of 4.6 million Suns"
+      ]
+    },
+    {
+      "url": "https://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html",
+      "publisher": "NASA Imagine the Universe",
+      "title": "How Big Is Our Universe? The Milky Way",
+      "accessed": "2026-12-30",
+      "supports": [
+        "disk about 30 kiloparsecs (100,000 light-years) across",
+        "Sun about 8 kiloparsecs from the centre, on the Orion Arm",
+        "a large, round halo of dark matter"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+      "publisher": "NASA Science",
+      "title": "The Milky Way Galaxy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "thick central bar with two major arms, Scutum-Centaurus and Perseus, attached to its ends",
+        "minor arms Norma and Sagittarius",
+        "Far-3 kiloparsec arm",
+        "Sun near the Orion Arm, or Orion Spur, between the Sagittarius and Perseus arms"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-galaxy",
+      "what-is-a-black-hole",
+      "what-is-a-light-year",
+      "what-is-the-north-star"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

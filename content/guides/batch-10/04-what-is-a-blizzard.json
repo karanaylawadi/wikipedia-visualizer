@@ -1,0 +1,151 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-a-blizzard",
+  "topic": "Blizzard",
+  "wikipediaTitle": "Blizzard",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What makes a snowstorm a blizzard?",
+  "seoTitle": "What Is a Blizzard? Wind, Visibility and the 3-Hour Rule",
+  "metaDescription": "A blizzard is defined by wind and visibility, not snowfall: 35 mph winds and visibility under a quarter mile for 3 hours. See what turns a snowstorm into one.",
+  "primaryQuery": "what is a blizzard",
+  "relatedQueries": [
+    "what makes a blizzard",
+    "blizzard vs snowstorm",
+    "what is a ground blizzard",
+    "what is a whiteout"
+  ],
+  "answer": "A blizzard is a storm with sustained or frequent winds of 35 mph or more and falling or blowing snow that often cuts visibility to a quarter mile or less, for three hours or longer. Some blizzards have no falling snow at all.",
+  "body": [
+    "The US National Weather Service definition has three parts: winds of 35 mph (56 km/h) or more, visibility often below a quarter mile (0.4 km), and conditions lasting at least three hours. Blowing snow can make the sky and ground look equally white, a whiteout that makes travel dangerous.",
+    "A blizzard needs air below freezing, moisture, and moist air rising over very cold air. In the United States, blizzards are most common in the upper Midwest and the Great Plains.",
+    "The danger often outlasts the storm. For days afterwards, cold and drifting snow can bring frostbite or hypothermia, power cuts, collapsed roofs and roads blocked by drifts."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "No new snow needed",
+      "text": "A ground blizzard is caused only by strong winds lifting snow that has already fallen.",
+      "source": 0
+    },
+    {
+      "headline": "Possible in the tropics",
+      "text": "Blizzards can happen in most places, even on cold mountaintops in the tropics.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a snow squall a blizzard?",
+      "a": "No. A squall is a brief, intense burst of snow with gusty winds, while a blizzard must last three hours or more.",
+      "source": 2
+    },
+    {
+      "q": "What is a whiteout?",
+      "a": "Blowing snow that makes the sky and the ground look equally white, hiding the horizon.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A blizzard means a huge snowfall.\" Wind and visibility define a blizzard; a ground blizzard can happen with no new snow at all.",
+  "visual": {
+    "controls": [
+      "Wind",
+      "Visibility",
+      "Duration"
+    ],
+    "notes": [
+      "Sustained or frequent winds of 35 mph or more.",
+      "Snow often cuts visibility to a quarter mile or less.",
+      "The conditions last three hours or longer."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Wind",
+          "sublabel": "35+ mph",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Visibility",
+          "sublabel": "1/4 mile or less",
+          "accent": "sage"
+        },
+        {
+          "label": "Duration",
+          "sublabel": "3+ hours",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-part checklist of the official blizzard definition.",
+    "brief": "Three tests for a blizzard."
+  },
+  "sources": [
+    {
+      "url": "https://forecast.weather.gov/glossary.php?word=blizzard",
+      "publisher": "National Weather Service",
+      "title": "Glossary: Blizzard",
+      "accessed": "2026-12-30",
+      "supports": [
+        "sustained or frequent winds of 35 mph or higher",
+        "falling and/or blowing snow frequently reducing visibility to 1/4 mile or less",
+        "period of 3 hours or longer",
+        "ground blizzard: blowing and drifting snow only"
+      ]
+    },
+    {
+      "url": "https://scied.ucar.edu/shortcontent/blizzards",
+      "publisher": "UCAR Center for Science Education",
+      "title": "Blizzards",
+      "accessed": "2026-12-30",
+      "supports": [
+        "winds over 35 mph (56 km/h), visibility under 1/4 mile (0.4 km), at least three hours",
+        "ingredients: cold air below freezing, moisture, moist air rising over very cold air",
+        "common in the upper Midwest and Great Plains; can occur in most places, even tropical mountaintops",
+        "whiteout: sky and ground look white",
+        "ground blizzards have no falling snow",
+        "frostbite and hypothermia, power outages, collapsed roofs, roads blocked by drifts"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/safety/winter-snow",
+      "publisher": "National Weather Service",
+      "title": "Snow Safety",
+      "accessed": "2026-12-30",
+      "supports": [
+        "snow squalls: brief, intense snow showers with strong, gusty winds; accumulation may be significant",
+        "blizzard: 35 mph winds with snow and blowing snow, visibility under 1/4 mile for 3 hours or more"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "sleet-vs-freezing-rain",
+      "why-is-snow-white",
+      "what-is-the-polar-vortex",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

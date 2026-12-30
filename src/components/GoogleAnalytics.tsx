@@ -9,6 +9,7 @@ import {
   isAnalyticsHost,
   loadAnalyticsTag,
   subscribeToAnalyticsConsent,
+  trackEvent,
   trackPageView,
 } from "@/lib/gtag";
 
@@ -39,6 +40,7 @@ export default function GoogleAnalytics() {
     consent === "granted";
   const [scriptLoaded, setScriptLoaded] = useState(false);
   const lastPageView = useRef<string | null>(null);
+  const lastGuideView = useRef<string | null>(null);
 
   useEffect(() => {
     if (!canTrack || !GA_MEASUREMENT_ID) return;
@@ -54,6 +56,10 @@ export default function GoogleAnalytics() {
     if (lastPageView.current === navigationKey) return;
     lastPageView.current = navigationKey;
     trackPageView(pathname);
+    if (pathname.startsWith("/guide/") && lastGuideView.current !== pathname) {
+      lastGuideView.current = pathname;
+      trackEvent({ action: "guide_view", category: "engagement" });
+    }
   }, [canTrack, navigationKey, pathname, scriptLoaded]);
 
   return null;

@@ -118,7 +118,9 @@ type EventParams = {
     | "topic_opened"
     | "timeline_card_clicked"
     | "related_topic_clicked"
-    | "carousel_card_clicked";
+    | "carousel_card_clicked"
+    | "guide_view"
+    | "diagram_state_changed";
   category?: "engagement";
 };
 

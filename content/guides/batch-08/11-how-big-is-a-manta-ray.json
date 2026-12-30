@@ -19,10 +19,14 @@
   ],
   "answer": "The giant manta ray is the world's largest ray, with a wingspan of up to 26 feet. It can weigh up to 5,300 pounds.",
   "body": [
-    "Despite its size, it eats some of the smallest animals in the sea. Mantas are filter feeders that eat large quantities of zooplankton.",
-    "They can live up to 45 years but reproduce slowly, typically giving birth to only one pup every two to three years. NOAA Fisheries listed the species as threatened under the Endangered Species Act in 2018."
+    "Mantas are filter feeders. They hold their cephalic lobes, two flaps in front of the mouth, in an 'O' shape and swim with their mouths wide open, channelling water and plankton inside. Their prey includes euphausiids, copepods, mysids, shrimp and decapod larvae.",
+    "Giant mantas are not surface-bound. They can dive deeper than 1,000 metres, and they are seasonal visitors to productive coastlines with regular upwelling, gathering at cleaning sites to feed and mate.",
+    "They can live up to 45 years but usually give birth to one pup every two to three years, so populations recover slowly. They face targeted fishing, bycatch and rising demand for their gill plates in Asian markets, and were listed as threatened under the Endangered Species Act in 2018."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,90 +36,162 @@
   ],
   "facts": [
     {
-      "headline": "26-foot wings",
-      "text": "The giant manta ray's wingspan can reach 26 feet, the largest of any ray.",
+      "headline": "Spots like fingerprints",
+      "text": "Each giant manta has its own spot pattern on its belly, which can be used to identify individuals.",
       "source": 0
     },
     {
-      "headline": "One pup at a time",
-      "text": "Manta rays typically give birth to only one pup every two to three years.",
+      "headline": "Two colour types",
+      "text": "Giant mantas come in two colour types: chevron, with a mostly black back and white belly, and all black.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "What do manta rays eat?",
-      "a": "Large quantities of zooplankton, which they filter from the water.",
-      "source": 0
-    },
-    {
-      "q": "Are manta rays endangered?",
-      "a": "The giant manta ray was listed as threatened under the Endangered Species Act in 2018.",
-      "source": 0
+      "q": "Is a manta ray bigger than a great white shark?",
+      "a": "In width, yes. A giant manta's wingspan reaches 26 feet, while an adult white shark grows to about 21 feet long.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Giant manta rays hunt large prey.\" They filter-feed on tiny zooplankton.",
   "visual": {
     "controls": [
-      "Wingspan",
-      "Weight"
+      "Cephalic lobes",
+      "Mouth",
+      "Wingspan"
     ],
     "notes": [
-      "Wingspan reaches up to 26 feet.",
-      "Weight reaches up to 5,300 pounds."
+      "Two cephalic lobes in front of the mouth unroll and help channel water inside.",
+      "While feeding, the manta opens its mouth wide and filters plankton from the water.",
+      "The wingspan of a giant manta can reach 26 feet, the largest of any ray."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "cause": "Up to 26 ft",
-          "causeDetail": "Wingspan",
-          "bridge": "Largest ray",
-          "effect": "Filter feeder",
-          "effectDetail": "Eats zooplankton",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M215 44 L400 112 L215 150 L30 112 Z",
+          "fill": "#2E3A48"
         },
         {
-          "cause": "Up to 5,300 lb",
-          "causeDetail": "Weight",
-          "bridge": "Slow breeder",
-          "effect": "One pup",
-          "effectDetail": "Every 2–3 years",
-          "tone": "sage"
+          "type": "path",
+          "d": "M203 46 L196 22 L211 42 Z",
+          "fill": "#2E3A48"
+        },
+        {
+          "type": "path",
+          "d": "M227 46 L234 22 L219 42 Z",
+          "fill": "#2E3A48"
+        },
+        {
+          "type": "rect",
+          "x": 204,
+          "y": 44,
+          "width": 22,
+          "height": 6,
+          "rx": 3,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "path",
+          "d": "M215 150 L215 196",
+          "stroke": "#2E3A48",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M30 172 L400 172",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M40 166 L30 172 L40 178",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M390 166 L400 172 L390 178",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 198,
+          "y": 26,
+          "labelX": 150,
+          "labelY": 22,
+          "label": "Cephalic lobes",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 47,
+          "labelX": 290,
+          "labelY": 30,
+          "label": "Wide-open mouth",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 172,
+          "labelX": 306,
+          "labelY": 198,
+          "label": "Wingspan up to 26 ft",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the giant manta ray's size, diet and breeding.",
-    "brief": "A gentle giant."
+    "altText": "Top view of a giant manta ray with its two cephalic lobes, its wide mouth and an arrow marking a wingspan of up to 26 feet.",
+    "brief": "How a manta's body is built for filter feeding, and how wide it can get."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
       "publisher": "NOAA Fisheries",
       "title": "Giant Manta Ray",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "world's largest ray, wingspan up to 26 feet",
-        "up to 5,300 pounds",
-        "filter feeders, large quantities of zooplankton",
-        "up to 45 years",
-        "one pup every two to three years",
-        "threatened under ESA in 2018"
+        "world's largest ray; wingspan up to 26 feet; up to 5,300 pounds",
+        "cephalic lobes channel water into the mouth; held in an O shape while feeding",
+        "euphausiids, copepods, mysids, decapod larvae, shrimp",
+        "dives exceeding 1,000 meters",
+        "seasonal visitor to productive coastlines with upwelling; cleaning sites",
+        "up to 45 years; one pup every two to three years",
+        "targeted fishing, bycatch, gill plate demand in Asian markets; threatened 2018",
+        "belly spot patterns identify individuals; chevron and black colour types"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/white-shark",
+      "publisher": "NOAA Fisheries",
+      "title": "White Shark",
+      "accessed": "2026-12-30",
+      "supports": [
+        "adults up to about 21 feet long"
       ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
-      "how-big-is-a-blue-whale",
-      "what-are-sawfish",
-      "how-big-do-great-white-sharks-get"
+      "how-deep-do-leatherback-turtles-dive",
+      "what-is-upwelling",
+      "how-big-do-great-white-sharks-get",
+      "what-are-sawfish"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }

@@ -19,9 +19,9 @@
   ],
   "answer": "Orcas, also called killer whales, are dolphins. They are the largest members of the dolphin family, growing up to 32 feet long and 11 tons.",
   "body": [
-    "Orcas live in pods of a few to 20 or more closely related animals. In the North Pacific there are three main types, Resident, Transient and Offshore, that differ in diet, habitat and behaviour.",
-    "Residents eat mainly fish, especially salmon, while Transients hunt marine mammals and squid. Offshore orcas eat fish, including sharks.",
-    "Females live longer than males, averaging about 50 years and reaching at least 90. The endangered Southern Resident population counted only 74 whales in July 2025."
+    "Orcas live in pods, groups of maternally related animals seen together more than half the time. Calves stay close to their mothers for at least their first two years.",
+    "In the North Pacific there are three main types, Resident, Transient and Offshore, that differ in diet, habitat and behaviour. Residents eat mainly fish, especially salmon, Transients hunt marine mammals and squid, and Offshore orcas eat fish, including sharks.",
+    "The Southern Residents of the Pacific Northwest show how fragile one population can be. They peaked at 98 whales in 1995 and counted only 74 in July 2025, held back by scarce salmon, vessel noise that forces them to call louder, and contaminants."
   ],
   "bodySources": [
     [
@@ -36,105 +36,137 @@
   ],
   "facts": [
     {
-      "headline": "The biggest dolphin",
-      "text": "The killer whale is the largest member of the dolphin family.",
+      "headline": "Calls as family badges",
+      "text": "Each orca population has its own pulsed calls. They are learned, passed on culturally and work like family badges.",
       "source": 0
     },
     {
-      "headline": "Different menus",
-      "text": "Resident orcas mainly eat salmon, while Transient orcas hunt marine mammals.",
-      "source": 0
-    },
-    {
-      "headline": "Only 74 left",
-      "text": "The endangered Southern Resident orca population counted only 74 whales in July 2025.",
+      "headline": "Hunting like wolves",
+      "text": "Orcas often hunt in a coordinated way, working as a team like a pack of wolves.",
       "source": 0
     }
   ],
   "faq": [
     {
       "q": "How long do orcas live?",
-      "a": "Males average about 30 years (up to at least 60); females about 50 (up to at least 90).",
+      "a": "Males average about 30 years and reach at least 60. Females average about 50 and reach at least 90.",
       "source": 0
     },
     {
-      "q": "What do orcas eat?",
-      "a": "It depends on the type: Residents eat fish, Transients eat marine mammals and squid, Offshores eat fish including sharks.",
-      "source": 0
+      "q": "Which salmon do Southern Resident orcas depend on?",
+      "a": "Salmon are their main prey, and NOAA lists the availability of Chinook salmon as a threat to their recovery.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Killer whales are true whales, not dolphins.\" They are the largest members of the dolphin family.",
   "visual": {
     "controls": [
-      "Residents",
-      "Transients"
+      "Southern Residents",
+      "Lifespan"
     ],
     "notes": [
-      "Resident orcas mainly eat fish, especially salmon.",
-      "Transient orcas mainly hunt marine mammals and squid."
+      "NOAA census counts of the endangered Southern Resident population, from a 1995 peak of 98 to 74 in July 2025.",
+      "Average and maximum lifespans. Female orcas live about 20 years longer than males on average."
     ],
     "spec": {
-      "kind": "comparison",
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
       "states": [
         {
-          "leftTitle": "Residents",
-          "leftValue": "Fish eaters",
-          "leftPoints": [
-            "Mainly salmon",
-            "Family pods",
-            "North Pacific type"
-          ],
-          "rightTitle": "Transients",
-          "rightValue": "Mammal hunters",
-          "rightPoints": [
-            "Seals and squid",
-            "Family pods",
-            "North Pacific type"
-          ],
-          "highlight": "left"
+          "subtitle": "Southern Resident orcas counted",
+          "data": [
+            {
+              "label": "1995",
+              "value": 98,
+              "display": "98",
+              "accent": "cobalt"
+            },
+            {
+              "label": "2001",
+              "value": 80,
+              "display": "80",
+              "accent": "cobalt"
+            },
+            {
+              "label": "2020",
+              "value": 72,
+              "display": "72",
+              "accent": "cobalt"
+            },
+            {
+              "label": "2025",
+              "value": 74,
+              "display": "74",
+              "accent": "terracotta"
+            }
+          ]
         },
         {
-          "leftTitle": "Residents",
-          "leftValue": "Fish eaters",
-          "leftPoints": [
-            "Mainly salmon",
-            "Family pods",
-            "North Pacific type"
-          ],
-          "rightTitle": "Transients",
-          "rightValue": "Mammal hunters",
-          "rightPoints": [
-            "Seals and squid",
-            "Family pods",
-            "North Pacific type"
-          ],
-          "highlight": "right"
+          "subtitle": "Lifespan in years",
+          "data": [
+            {
+              "label": "Male avg",
+              "value": 30,
+              "display": "30",
+              "accent": "sage"
+            },
+            {
+              "label": "Male max",
+              "value": 60,
+              "display": "60+",
+              "accent": "sage"
+            },
+            {
+              "label": "Female avg",
+              "value": 50,
+              "display": "50",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Female max",
+              "value": 90,
+              "display": "90+",
+              "accent": "cobalt"
+            }
+          ]
         }
       ]
     },
-    "altText": "Comparison of Resident and Transient orcas.",
-    "brief": "Two kinds of orca."
+    "altText": "Bar charts of Southern Resident orca census counts from 1995 to 2025, and average and maximum lifespans of male and female orcas.",
+    "brief": "Shows the decline of one endangered orca population and the lifespan gap between males and females."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/killer-whale",
       "publisher": "NOAA Fisheries",
       "title": "Killer Whale",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "largest member of the dolphin family",
-        "up to 11 tons and 32 feet",
-        "pods of a few to 20 or more related individuals",
-        "Resident, Transient, Offshore ecotypes",
-        "Residents fish/salmon; Transients marine mammals and squid; Offshore fish including sharks",
-        "males ~30 up to 60; females ~50 up to 90",
-        "Southern Residents endangered 2005; July 2025 census 74"
+        "largest member of the dolphin family; up to 32 feet and 11 tons",
+        "pods of maternally related individuals seen together more than half the time; calves with mother at least two years",
+        "Resident, Transient, Offshore ecotypes and diets",
+        "Southern Residents 98 in 1995, 80 in 2001, 72 in 2020, 74 in July 2025",
+        "threats: scarce salmon, vessel noise, contaminants",
+        "pulsed calls learned, culturally transmitted, family badges",
+        "coordinated hunting like a pack of wolves",
+        "males ~30 up to 60; females ~50 up to 90"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+      "publisher": "NOAA Fisheries",
+      "title": "Chinook Salmon",
+      "accessed": "2026-12-30",
+      "supports": [
+        "salmon are the primary prey of Southern Resident killer whales; Chinook availability is a threat to their recovery"
       ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
+      "what-is-the-largest-pacific-salmon",
       "how-long-do-bottlenose-dolphins-live",
       "how-big-do-great-white-sharks-get",
       "why-are-beluga-whales-white"
@@ -143,7 +175,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }

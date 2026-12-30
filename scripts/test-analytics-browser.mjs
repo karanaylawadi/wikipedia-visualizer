@@ -203,6 +203,16 @@ try {
   assert.equal(pageViewParams.get("page_title"), "/guide");
   assert.equal(pageView.url().includes(privateQuery), false);
 
+  await waitForCollectorCount(collectorRequests, 2);
+  assert.equal(
+    collectorRequests.some((url) => {
+      const params = new URL(url).searchParams;
+      return params.get("en") === "guide_view";
+    }),
+    true,
+    "a consented guide view must emit the guide_view event",
+  );
+
   const interactionRequest = page.waitForRequest((request) => {
     const url = request.url();
     return (
@@ -225,7 +235,12 @@ try {
   assert.equal(interactionParams.get("page_title"), "/guide");
   assert.equal(interaction.url().includes(privateQuery), false);
   await waitForCollectorCount(collectorRequests, 2);
-  assert.equal(collectorRequests.length, 2, "only one page view and one test event");
+  await waitForCollectorCount(collectorRequests, 3);
+  assert.equal(
+    collectorRequests.length,
+    3,
+    "only one page view, one guide view and one test event",
+  );
 
   await page.getByRole("button", { name: "Privacy choices" }).click();
   await page.getByRole("button", { name: "Reject analytics" }).click();
@@ -263,7 +278,7 @@ try {
   );
   await stagingContext.close();
   console.log(
-    "Browser analytics test passed: 0 pre-consent requests, 2 sanitized requests after grant, 0 after revoke/navigation, and no staging requests with saved consent.",
+    "Browser analytics test passed: 0 pre-consent requests, 3 sanitized requests after grant, 0 after revoke/navigation, and no staging requests with saved consent.",
   );
 } finally {
   if (browser) await browser.close();

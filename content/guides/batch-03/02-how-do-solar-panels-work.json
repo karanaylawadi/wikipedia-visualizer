@@ -21,7 +21,8 @@
   "body": [
     "Sunlight is made of photons. Some photons are reflected or pass through a cell, but the ones that are absorbed knock electrons loose. Those electrons build up a voltage, like the terminals of a battery, and current flows when the cell is connected to a circuit.",
     "One cell makes only about 1 or 2 watts. Cells are wired together into weather-tight panels, and panels can be grouped into arrays of a few to hundreds.",
-    "Panels keep getting better. Commercial panels averaged under 10 percent efficiency in the mid-1980s, about 15 percent by 2015, and state-of-the-art modules are now approaching 25 percent."
+    "Panels keep getting better. Commercial panels averaged under 10 percent efficiency in the mid-1980s, about 15 percent by 2015, and state-of-the-art modules are now approaching 25 percent.",
+    "Most solar systems installed in the United States since 2004 are connected to the power grid. Small-scale systems on homes and businesses have less than 1,000 kilowatts of capacity, while utility-scale power plants have at least 1 megawatt."
   ],
   "bodySources": [
     [
@@ -30,6 +31,9 @@
     ],
     [
       0,
+      1
+    ],
+    [
       1
     ],
     [
@@ -63,6 +67,11 @@
       "q": "How long do solar panels last?",
       "a": "Silicon modules are expected to last 25 years or more while still producing more than 80 percent of their original power.",
       "source": 2
+    },
+    {
+      "q": "Do solar panels work at night?",
+      "a": "No. Panels make electricity only when light reaches them, and they produce the most when they face the Sun directly. Some systems charge a battery to supply power when the Sun is not shining.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Solar panels need heat to work.\" They run on light: absorbed photons knock electrons loose.",
@@ -128,7 +137,11 @@
         "panels and arrays of two to hundreds",
         "inverters convert DC to AC",
         "efficiency under 10% mid-1980s, ~15% by 2015, approaching 25%",
-        "first practical PV cell 1954, Bell Telephone researchers"
+        "first practical PV cell 1954, Bell Telephone researchers",
+        "most US PV systems grid-connected since 2004",
+        "small-scale under 1,000 kW; utility-scale at least 1 MW",
+        "most electricity when directly facing the sun",
+        "batteries provide electricity when sun not shining"
       ]
     },
     {
@@ -148,6 +161,7 @@
   "links": {
     "live": [],
     "batch": [
+      "how-do-batteries-work",
       "how-do-wind-turbines-work",
       "how-do-led-lights-work",
       "what-color-is-the-sun"

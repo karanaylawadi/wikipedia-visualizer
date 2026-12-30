@@ -1,0 +1,201 @@
+slug,cluster,decision,priority,score,core_words,total_words,sources,faq,faq_repeats,fact_repeats,visual,after_core,after_sources,after_visual,notes
+bosons-vs-fermions,O. Physics and energy (new),consolidate-review,P1,7,115,147,1,2,2,1,comparison,115,1,comparison,"Overlaps what-is-the-standard-model, which now explains matter particles and force carriers. Merge candidate (301) or deepen with spin and the Pauli exclusion principle from a verified source."
+how-did-the-hawksbill-turtle-get-its-name,N. Ocean life (new),consolidate-review,P1,6,120,162,1,2,1,2,cause-effect,120,1,cause-effect,Name-trivia page; same intent shape as the loggerhead and green turtle name pages. Candidate to merge into one sea-turtle species guide (needs a 301 redirect).
+why-are-green-sea-turtles-called-green,N. Ocean life (new),consolidate-review,P1,6,153,192,1,2,2,2,process,153,1,process,Name-trivia page; same intent shape as hawksbill and loggerhead name pages. Merge candidate (301).
+why-are-loggerhead-turtles-called-loggerheads,N. Ocean life (new),consolidate-review,P1,6,159,203,1,2,2,2,cause-effect,159,1,cause-effect,Name-trivia page; same intent shape as hawksbill and green turtle name pages. Merge candidate (301).
+are-orcas-dolphins,N. Ocean life (new),improve,P1,7,139,201,1,2,2,2,comparison,139,1,comparison,thin (139 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-big-do-atlantic-sturgeon-get,N. Ocean life (new),improve,P1,7,115,161,1,2,2,1,comparison,115,1,comparison,thin (115 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+how-big-is-a-manta-ray,N. Ocean life (new),improve,P1,7,111,156,1,2,2,1,cause-effect,111,1,cause-effect,thin (111 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+how-deep-do-leatherback-turtles-dive,N. Ocean life (new),improve,P1,7,132,170,1,2,2,3,cause-effect,132,1,cause-effect,"Intent mismatch. URL promises dive depth but the H1 answers ""What is the largest turtle in the world?""; text overlaps what-is-the-smallest-sea-turtle (similarity 0.57). Retitle around diving, which the page already sources."
+how-do-batteries-work,J. Everyday technology (new),improve,P1,7,120,171,1,2,2,2,process,120,1,process,thin (120 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-far-away-is-the-moon,B. Solar system,improve,P1,7,136,186,1,2,2,2,cause-effect,136,1,cause-effect,thin (136 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (cause-effect)
+how-long-do-bottlenose-dolphins-live,N. Ocean life (new),improve,P1,7,107,150,1,2,2,1,process,107,1,process,thin (107 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+how-many-moons-does-mars-have,B. Sun and solar system,improve,P1,7,136,187,1,2,2,2,comparison,136,1,comparison,thin (136 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-are-quarks,O. Physics and energy (new),improve,P1,7,127,169,1,2,2,2,comparison,127,1,comparison,thin (127 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-causes-ocean-waves,E. Ocean and water,improve,P1,7,116,170,1,2,2,1,process,116,1,process,thin (116 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-causes-sea-foam,E. Ocean and water,improve,P1,7,129,178,1,2,2,1,process,129,1,process,thin (129 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-a-constellation,A. Sky and stars,improve,P1,7,113,167,1,2,2,1,comparison,113,1,comparison,thin (113 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-an-ocean-gyre,E. Ocean and water,improve,P1,7,133,181,1,2,2,1,process,133,1,process,thin (133 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-enceladus,B. Solar system,improve,P1,7,124,172,1,2,2,3,cause-effect,124,1,cause-effect,thin (124 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (cause-effect)
+what-is-io,B. Solar system,improve,P1,7,124,178,1,2,2,1,process,124,1,process,thin (124 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-marine-snow,E. Ocean and water,improve,P1,7,137,181,1,2,2,3,process,137,1,process,thin (137 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (process)
+what-is-quantum-computing,O. Physics and energy (new),improve,P1,7,134,197,1,2,2,1,comparison,134,1,comparison,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-titan,B. Solar system,improve,P1,7,139,185,1,2,2,2,comparison,139,1,comparison,thin (139 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-is-upwelling,E. Ocean and water,improve,P1,7,126,177,1,2,2,2,process,126,1,process,thin (126 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+are-mermaids-real,E. Ocean and water,improve,P1,6,148,202,1,2,2,2,comparison,148,1,comparison,short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+asteroid-vs-comet,B. Solar system,improve,P1,6,146,199,1,2,2,2,comparison,146,1,comparison,short (146 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+does-europa-have-an-ocean,B. Solar system,improve,P1,6,135,199,1,2,1,1,cause-effect,135,1,cause-effect,thin (135 core words); one source; 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+first-airplane-flight,M. History of exploration (new),improve,P1,6,143,190,1,2,2,2,comparison,143,1,comparison,short (143 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-do-particle-accelerators-work,O. Physics and energy (new),improve,P1,6,158,216,1,2,2,2,comparison,158,1,comparison,short (158 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-many-hawaiian-monk-seals-are-left,N. Ocean life (new),improve,P1,6,114,162,1,2,2,1,chart,114,1,chart,thin (114 core words); one source; 2 FAQ repeat prose; 1 fact repeats body
+how-much-oxygen-comes-from-the-ocean,E. Ocean and water,improve,P1,6,133,188,1,2,2,2,chart,133,1,chart,thin (133 core words); one source; 2 FAQ repeat prose; 2 fact repeats body
+how-much-water-is-on-earth,E. Ocean and water,improve,P1,6,134,178,1,2,2,2,chart,134,1,chart,thin (134 core words); one source; 2 FAQ repeat prose; 2 fact repeats body
+is-sea-level-rising,H. Air and climate,improve,P1,6,130,188,1,2,1,1,cause-effect,130,1,cause-effect,thin (130 core words); one source; 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+what-are-hydrothermal-vents,E. Ocean and water,improve,P1,6,134,176,1,2,1,2,process,134,1,process,thin (134 core words); one source; 1 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-are-mangroves,E. Ocean and water,improve,P1,6,144,188,1,2,2,2,process,144,1,process,short (144 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-are-microplastics,E. Ocean and water,improve,P1,6,156,204,1,2,2,2,process,156,1,process,short (156 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-are-muons,O. Physics and energy (new),improve,P1,6,146,190,1,2,2,2,process,146,1,process,short (146 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-are-sunspots,B. Solar system,improve,P1,6,154,210,1,2,2,2,comparison,154,1,comparison,short (154 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-are-the-horse-latitudes,F. Weather,improve,P1,6,145,190,1,2,2,1,comparison,145,1,comparison,short (145 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-causes-meteor-showers,A. Sky and stars,improve,P1,6,156,207,1,2,2,2,process,156,1,process,short (156 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-causes-red-tide,E. Ocean and water,improve,P1,6,147,210,1,2,2,2,process,147,1,process,short (147 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-a-kelp-forest,E. Ocean and water,improve,P1,6,124,167,1,2,1,1,cause-effect,124,1,cause-effect,thin (124 core words); one source; 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+what-is-a-king-tide,E. Ocean and water,improve,P1,6,133,195,1,2,2,0,comparison,133,1,comparison,thin (133 core words); one source; 2 FAQ repeat prose; text-box visual (comparison)
+what-is-a-nebula,A. Sky and stars,improve,P1,6,149,225,1,2,2,2,process,149,1,process,short (149 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-a-supernova,A. Sky and stars,improve,P1,6,157,230,1,2,2,3,cause-effect,157,1,cause-effect,short (157 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (cause-effect)
+what-is-an-exoplanet,A. Sky and stars,improve,P1,6,156,212,1,2,2,3,comparison,156,1,comparison,short (156 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (comparison)
+what-is-jupiters-great-red-spot,B. Solar system,improve,P1,6,136,188,1,2,2,0,comparison,136,1,comparison,thin (136 core words); one source; 2 FAQ repeat prose; text-box visual (comparison)
+what-is-ocean-acidification,H. Air and climate,improve,P1,6,134,192,1,2,1,1,cause-effect,134,1,cause-effect,thin (134 core words); one source; 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+what-is-plasma,O. Physics and energy (new),improve,P1,6,107,159,1,2,2,2,chart,107,1,chart,thin (107 core words); one source; 2 FAQ repeat prose; 2 fact repeats body
+what-is-the-global-ocean-conveyor-belt,E. Ocean and water,improve,P1,6,111,159,1,2,2,0,process,111,1,process,thin (111 core words); one source; 2 FAQ repeat prose; text-box visual (process)
+what-is-the-great-pacific-garbage-patch,E. Ocean and water,improve,P1,6,157,220,1,2,2,1,comparison,157,1,comparison,short (157 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-the-hubble-space-telescope,J. Everyday technology (new),improve,P1,6,132,175,2,2,2,3,comparison,132,2,comparison,thin (132 core words); 2 FAQ repeat prose; 3 fact repeats body; text-box visual (comparison)
+what-is-the-international-space-station,J. Everyday technology (new),improve,P1,6,158,213,1,2,2,2,cause-effect,158,1,cause-effect,short (158 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (cause-effect)
+what-is-the-largest-moon-in-the-solar-system,B. Solar system,improve,P1,6,124,175,3,2,2,2,comparison,124,3,comparison,thin (124 core words); 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-is-the-largest-pacific-salmon,N. Ocean life (new),improve,P1,6,121,167,1,2,1,2,process,121,1,process,thin (121 core words); one source; 1 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-perseverance-rover,J. Everyday technology (new),improve,P1,6,137,177,1,2,2,2,timeline,137,1,timeline,thin (137 core words); one source; 2 FAQ repeat prose; 2 fact repeats body
+what-was-explorer-1,M. History of exploration (new),improve,P1,6,109,154,2,2,2,1,comparison,109,2,comparison,thin (109 core words); 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+who-was-the-first-american-in-space,M. History of exploration (new),improve,P1,6,113,162,2,2,2,2,process,113,2,process,thin (113 core words); 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+why-are-beluga-whales-white,N. Ocean life (new),improve,P1,6,149,191,1,2,2,1,comparison,149,1,comparison,short (149 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+why-do-humpback-whales-migrate,N. Ocean life (new),improve,P1,6,146,195,1,2,2,2,comparison,146,1,comparison,Intent mismatch. URL asks why; H1 answers how far. Overlaps how-far-do-gray-whales-migrate. Re-centre on why (feeding vs breeding grounds).
+how-big-do-great-white-sharks-get,N. Ocean life (new),improve,P2,5,147,198,1,2,2,2,chart,147,1,chart,Intent mismatch. URL asks why; H1 answers how far. Overlaps how-far-do-gray-whales-migrate. Re-centre on why (feeding vs breeding grounds).
+how-big-is-a-steller-sea-lion,N. Ocean life (new),improve,P2,5,150,211,1,2,2,2,chart,150,1,chart,Name-trivia page; same intent shape as the loggerhead and green turtle name pages. Candidate to merge into one sea-turtle species guide (needs a 301 redirect).
+how-deep-do-sperm-whales-dive,N. Ocean life (new),improve,P2,5,129,180,2,2,2,2,chart,129,2,chart,"Intent mismatch. URL promises dive depth but the H1 answers ""What is the largest turtle in the world?""; text overlaps what-is-the-smallest-sea-turtle (similarity 0.57). Retitle around diving, which the page already sources."
+how-far-do-gray-whales-migrate,N. Ocean life (new),improve,P2,5,155,203,1,2,1,2,process,155,1,process,thin (107 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+how-fast-is-the-gulf-stream,E. Ocean and water,improve,P2,5,121,183,2,2,2,1,chart,121,2,chart,short (145 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+how-hot-is-the-sun,B. Solar system,improve,P2,5,139,187,2,2,2,2,chart,139,2,chart,short (157 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (cause-effect)
+how-many-north-atlantic-right-whales-are-left,N. Ocean life (new),improve,P2,5,153,214,1,2,1,2,cause-effect,153,1,cause-effect,short (149 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+how-many-vaquitas-are-left,N. Ocean life (new),improve,P2,5,142,186,1,2,1,2,cause-effect,142,1,cause-effect,short (145 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+how-was-neptune-discovered,B. Sun and solar system,improve,P2,5,160,206,1,2,2,2,process,160,1,process,thin (136 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-are-isotopes,O. Physics and energy (new),improve,P2,5,161,217,1,2,2,3,comparison,161,1,comparison,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-are-neutrinos,O. Physics and energy (new),improve,P2,5,143,192,1,2,2,1,timeline,143,1,timeline,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-are-plankton,N. Ocean life (new),improve,P2,5,136,183,1,2,0,2,comparison,136,1,comparison,short (145 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-are-straight-line-winds,F. Weather,improve,P2,5,144,200,1,2,2,2,chart,144,1,chart,Rewritten in this PR. thin (135 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-causes-acid-rain,H. Air and climate,improve,P2,5,168,226,1,2,2,3,cause-effect,168,1,cause-effect,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-causes-wind,F. Weather,improve,P2,5,147,219,2,2,2,2,process,147,2,process,1 FAQ repeat prose; text-box visual (process)
+what-is-a-light-year,C. Stars and planets through air,improve,P2,5,147,194,2,2,2,1,cause-effect,147,2,cause-effect,short (157 core words); 1 FAQ repeat prose; 2 fact repeats body
+what-is-a-narwhal-tusk,N. Ocean life (new),improve,P2,5,138,190,1,2,1,2,chart,138,1,chart,thin (115 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-a-rip-current,E. Ocean and water,improve,P2,5,184,247,1,2,2,1,comparison,184,1,comparison,2 FAQ repeat prose; 2 fact repeats body
+what-is-a-watershed,E. Ocean and water,improve,P2,5,155,208,1,2,1,2,process,155,1,process,thin (134 core words); one source; 2 FAQ repeat prose; 2 fact repeats body
+what-is-antimatter,O. Physics and energy (new),improve,P2,5,144,180,2,2,2,3,cause-effect,144,2,cause-effect,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-dark-matter,O. Physics and energy (new),improve,P2,5,150,212,1,2,2,2,chart,150,1,chart,thin (120 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-fog,F. Weather,improve,P2,5,186,264,1,2,2,2,comparison,186,1,comparison,2 FAQ repeat prose; text-box visual (cause-effect)
+what-is-groundwater,E. Ocean and water,improve,P2,5,146,202,1,2,2,0,process,146,1,process,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-is-nuclear-fusion,O. Physics and energy (new),improve,P2,5,154,205,3,2,2,2,process,154,3,process,thin (120 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-storm-surge,F. Weather,improve,P2,5,148,218,1,2,1,1,comparison,148,1,comparison,thin (134 core words); one source; 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+what-is-the-heat-index,F. Weather,improve,P2,5,111,178,1,2,1,2,chart,111,1,chart,Rewritten in this PR. short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-higgs-boson,O. Physics and energy (new),improve,P2,5,120,178,2,2,2,2,timeline,120,2,timeline,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-the-james-webb-space-telescope,J. Everyday technology (new),improve,P2,5,164,215,1,2,2,2,cause-effect,164,1,cause-effect,thin (126 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-kuiper-belt,B. Solar system,improve,P2,5,145,206,2,2,2,2,comparison,145,2,comparison,short (156 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-oort-cloud,B. Solar system,improve,P2,5,149,213,3,2,2,2,comparison,149,3,comparison,thin (113 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-the-polar-vortex,F. Weather,improve,P2,5,146,224,1,2,1,1,comparison,146,1,comparison,thin (133 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-was-sputnik,M. History of exploration (new),improve,P2,5,144,201,1,2,2,3,timeline,144,1,timeline,thin (113 core words); 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+when-will-halleys-comet-return,A. Sky and stars,improve,P2,5,152,192,1,2,2,3,timeline,152,1,timeline,thin (113 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+where-is-voyager-1,M. History of exploration (new),improve,P2,5,144,197,1,2,2,1,timeline,144,1,timeline,thin (124 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (cause-effect)
+why-is-mercury-day-so-long,B. Solar system,improve,P2,5,150,195,1,2,2,1,chart,150,1,chart,2 FAQ repeat prose; 2 fact repeats body
+first-moon-landing,M. History of exploration (new),improve,P2,4,150,201,2,2,2,1,timeline,150,2,timeline,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-big-is-jupiter,B. Sun and solar system,improve,P2,4,166,208,1,2,2,2,chart,166,1,chart,thin (121 core words); one source; 1 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-big-is-mars,B. Solar system,improve,P2,4,145,195,2,2,1,2,comparison,145,2,comparison,Rewritten in this PR. short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-big-is-the-earth,G. Restless Earth,improve,P2,4,177,236,1,2,2,2,chart,177,1,chart,thin (126 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-deep-is-the-ocean,E. Ocean and water,improve,P2,4,151,219,3,2,2,3,chart,151,3,chart,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+how-do-coral-reefs-form,E. Ocean and water,improve,P2,4,187,252,2,2,2,1,process,187,2,process,short (151 core words); 1 FAQ repeat prose; text-box visual (comparison)
+how-does-a-nuclear-reactor-work,O. Physics and energy (new),improve,P2,4,179,226,1,2,1,3,process,179,1,process,short (158 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-does-dew-form,F. Weather,improve,P2,4,176,253,2,2,2,2,cause-effect,176,2,cause-effect,short (157 core words); text-box visual (process)
+how-does-hail-form,F. Weather,improve,P2,4,188,252,1,2,1,2,process,188,1,process,2 FAQ repeat prose; text-box visual (cause-effect)
+how-long-does-sunlight-take-to-reach-earth,C. Stars and planets through air,improve,P2,4,177,230,2,2,2,2,cause-effect,177,2,cause-effect,2 FAQ repeat prose; 3 fact repeats body
+how-many-moons-does-saturn-have,B. Sun and solar system,improve,P2,4,156,203,2,2,2,2,chart,156,2,chart,thin (121 core words); one source; 1 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-much-of-the-ocean-has-been-explored,E. Ocean and water,improve,P2,4,187,244,1,2,1,1,cause-effect,187,1,cause-effect,2 FAQ repeat prose; 2 fact repeats body
+how-old-is-the-earth,G. Restless Earth,improve,P2,4,191,264,1,2,2,2,timeline,191,1,timeline,Rewritten in this PR. short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+how-old-is-the-universe,A. Sky and stars,improve,P2,4,163,241,1,2,2,3,timeline,163,1,timeline,Rewritten in this PR. thin (115 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+solstice-vs-equinox,"D. Earth's tilt, seasons and daylight",improve,P2,4,221,290,3,2,2,2,cause-effect,221,3,cause-effect,1 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+what-are-rogue-waves,E. Ocean and water,improve,P2,4,172,219,1,2,1,2,cause-effect,172,1,cause-effect,short (145 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-are-sawfish,N. Ocean life (new),improve,P2,4,163,214,1,2,1,3,comparison,163,1,comparison,Name-trivia page; same intent shape as the loggerhead and green turtle name pages. Candidate to merge into one sea-turtle species guide (needs a 301 redirect).
+what-are-the-doldrums,F. Weather,improve,P2,4,116,174,2,2,1,0,process,116,2,process,short (156 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-a-black-hole,C. Stars and planets through air,improve,P2,4,234,304,2,2,2,2,process,234,2,process,2 FAQ repeat prose; 1 fact repeats body
+what-is-a-blue-moon,"B. Moon, shadows and eclipses",improve,P2,4,162,213,2,2,2,1,comparison,162,2,comparison,1 FAQ repeat prose; text-box visual (process)
+what-is-a-dead-zone,E. Ocean and water,improve,P2,4,150,213,1,2,0,3,process,150,1,process,short (157 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-a-flash-flood,F. Weather,improve,P2,4,170,239,1,2,1,1,process,170,1,process,Rewritten in this PR. short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-superconductivity,O. Physics and energy (new),improve,P2,4,143,184,1,2,1,2,timeline,143,1,timeline,thin (134 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (comparison)
+what-is-the-international-date-line,H. Maps and time,improve,P2,4,174,241,2,2,2,1,cause-effect,174,2,cause-effect,1 fact repeats body
+what-is-the-jet-stream,F. Weather,improve,P2,4,171,232,2,2,2,1,comparison,171,2,comparison,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-the-largest-desert-in-the-world,L. World records (new),improve,P2,4,152,203,4,2,2,0,comparison,152,4,comparison,1 FAQ repeat prose
+what-is-the-oldest-tree-in-the-world,I. Living world,improve,P2,4,182,245,2,2,2,1,comparison,182,2,comparison,short (158 core words); text-box visual (process)
+what-is-the-smallest-sea-turtle,N. Ocean life (new),improve,P2,4,165,212,1,2,2,2,timeline,165,1,timeline,short (146 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-water-cycle,E. Ocean and water,improve,P2,4,172,226,2,2,2,2,process,172,2,process,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+who-discovered-uranus,B. Sun and solar system,improve,P2,4,144,187,2,2,2,2,timeline,144,2,timeline,thin (136 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+why-do-we-only-see-one-side-of-the-moon,"B. Moon, shadows and eclipses",improve,P2,4,168,228,2,2,2,2,process,168,2,process,2 FAQ repeat prose; 3 fact repeats body
+why-is-neptune-blue,B. Solar system,improve,P2,4,172,216,1,2,2,3,chart,172,1,chart,2 FAQ repeat prose; 2 fact repeats body
+why-is-pluto-not-a-planet,C. Stars and planets through air,improve,P2,4,177,247,2,2,2,1,comparison,177,2,comparison,1 FAQ repeat prose; text-box visual (process)
+why-is-snow-white,A. Colour of light in sky and water,improve,P2,4,179,250,3,2,2,1,cause-effect,179,3,cause-effect,2 FAQ repeat prose
+how-are-hurricanes-named,F. Weather,improve,P3,3,168,215,1,2,1,2,timeline,168,1,timeline,one source; 1 FAQ repeat prose; 2 fact repeats body
+how-do-geysers-work,G. Restless Earth,improve,P3,3,193,252,3,2,2,0,process,193,3,process,2 FAQ repeat prose; text-box visual (process)
+how-do-hurricanes-form,F. Weather,improve,P3,3,174,230,2,2,1,1,process,174,2,process,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+how-do-microwave-ovens-heat-food,J. Everyday technology (new),improve,P3,3,146,209,2,2,1,0,process,146,2,process,short (146 core words); 1 FAQ repeat prose; text-box visual (process)
+how-do-rockets-work,J. Everyday technology (new),improve,P3,3,163,224,1,2,1,0,process,163,1,process,one source; 1 FAQ repeat prose; text-box visual (process)
+how-does-gps-work,J. Everyday technology (new),improve,P3,3,192,253,3,2,1,1,process,192,3,process,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+how-is-earthquake-magnitude-measured,G. Restless Earth,improve,P3,3,168,238,1,2,1,2,chart,168,1,chart,one source; 1 FAQ repeat prose; 2 fact repeats body
+how-many-oceans-are-there,E. Ocean and water,improve,P3,3,173,232,2,2,2,1,chart,173,2,chart,2 FAQ repeat prose; 1 fact repeats body
+how-was-the-grand-canyon-formed,G. Restless Earth,improve,P3,3,186,255,1,2,1,2,timeline,186,1,timeline,one source; 1 FAQ repeat prose; 2 fact repeats body
+magnetic-north-vs-true-north,H. Maps and time,improve,P3,3,158,221,2,2,1,1,labelled-diagram,158,2,labelled-diagram,short (158 core words); 1 FAQ repeat prose; 1 fact repeats body
+supermoon-vs-full-moon,"B. Moon, shadows and eclipses",improve,P3,3,178,265,2,3,2,1,chart,178,2,chart,2 FAQ repeat prose; 1 fact repeats body
+what-causes-a-halo-around-the-sun,A. Colour of light in sky and water,improve,P3,3,211,288,2,2,2,2,labelled-diagram,211,2,labelled-diagram,2 FAQ repeat prose; 2 fact repeats body
+what-causes-earthquakes,G. Restless Earth (new),improve,P3,3,188,250,2,2,1,1,process,188,2,process,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-causes-sinkholes,G. Restless Earth,improve,P3,3,182,240,1,2,1,0,process,182,1,process,one source; 1 FAQ repeat prose; text-box visual (process)
+what-causes-tides,E. Ocean and water,improve,P3,3,234,331,3,3,3,0,process,234,3,process,3 FAQ repeat prose; text-box visual (process)
+what-is-a-coronal-mass-ejection,B. Sun and solar system,improve,P3,3,173,243,1,2,1,1,chart,173,1,chart,one source; 1 FAQ repeat prose; 1 fact repeats body
+what-is-a-seiche,E. Ocean and water,improve,P3,3,194,258,1,2,0,2,process,194,1,process,one source; 2 fact repeats body; text-box visual (process)
+what-is-a-solar-flare,B. Solar system,improve,P3,3,174,236,2,2,2,2,chart,174,2,chart,2 FAQ repeat prose; 2 fact repeats body
+what-is-bioluminescence,I. Living world,improve,P3,3,151,207,2,2,1,0,comparison,151,2,comparison,short (151 core words); 1 FAQ repeat prose; text-box visual (comparison)
+what-is-dna,I. Living world,improve,P3,3,178,213,2,2,2,0,cause-effect,178,2,cause-effect,2 FAQ repeat prose; text-box visual (cause-effect)
+what-is-the-asteroid-belt,B. Solar system,improve,P3,3,171,226,2,2,2,3,timeline,171,2,timeline,2 FAQ repeat prose; 3 fact repeats body
+what-is-the-tallest-mountain-on-earth,G. Restless Earth (new),improve,P3,3,185,251,2,2,2,3,chart,185,2,chart,2 FAQ repeat prose; 3 fact repeats body
+why-can-you-see-the-moon-during-the-day,"B. Moon, shadows and eclipses",improve,P3,3,196,288,3,2,2,1,astronomy,196,3,astronomy,2 FAQ repeat prose; 1 fact repeats body
+why-do-leaves-change-color-in-fall,I. Living world (new),improve,P3,3,172,235,2,2,2,0,process,172,2,process,2 FAQ repeat prose; text-box visual (process)
+why-do-we-see-lightning-before-thunder,F. Weather (new),improve,P3,3,202,253,3,2,2,2,chart,202,3,chart,2 FAQ repeat prose; 2 fact repeats body
+why-does-saturn-have-rings,C. Stars and planets through air,improve,P3,3,157,213,2,2,1,2,labelled-diagram,157,2,labelled-diagram,short (157 core words); 1 FAQ repeat prose; 2 fact repeats body
+why-does-the-moon-look-upside-down-in-the-southern-hemisphere,"B. Moon, shadows and eclipses",improve,P3,3,212,294,2,2,1,2,comparison,212,2,comparison,1 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+why-does-uranus-spin-on-its-side,B. Solar system,improve,P3,3,192,242,2,2,2,2,chart,192,2,chart,2 FAQ repeat prose; 2 fact repeats body
+why-is-mars-red,C. Stars and planets through air,improve,P3,3,166,239,2,2,1,1,cause-effect,166,2,cause-effect,1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+why-is-the-ocean-salty,E. Ocean and water,improve,P3,3,196,272,2,2,1,1,process,196,2,process,1 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+why-is-venus-so-hot,C. Stars and planets through air,improve,P3,3,160,219,2,2,2,1,chart,160,2,chart,2 FAQ repeat prose; 1 fact repeats body
+how-do-airplanes-fly,J. Everyday technology (new),improve,done: pilot,7,108,153,1,2,2,2,comparison,202,2,labelled-diagram,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (comparison)
+how-do-thunderstorms-form,F. Weather,improve,done: pilot,7,135,181,1,2,2,2,process,191,2,geography,Rewritten in this PR. thin (135 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-a-galaxy,A. Sky and stars,improve,done: pilot,7,115,164,1,2,2,1,process,127,2,labelled-diagram,Rewritten in this PR. thin (115 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-an-estuary,E. Ocean and water,improve,done: pilot,7,108,164,1,2,2,2,process,176,3,geography,Rewritten in this PR. thin (108 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-ring-of-fire,G. Restless Earth,improve,done: pilot,6,148,214,1,2,2,2,process,179,1,labelled-diagram,Rewritten in this PR. short (148 core words); one source; 2 FAQ repeat prose; 2 fact repeats body; text-box visual (process)
+what-is-the-sargasso-sea,E. Ocean and water,improve,done: pilot,6,140,190,1,2,2,1,process,188,3,labelled-diagram,Rewritten in this PR. short (140 core words); one source; 2 FAQ repeat prose; 1 fact repeats body; text-box visual (process)
+what-is-the-standard-model,O. Physics and energy (new),improve,done: pilot,6,141,181,1,2,2,3,comparison,190,2,labelled-diagram,Rewritten in this PR. short (141 core words); one source; 2 FAQ repeat prose; 3 fact repeats body; text-box visual (comparison)
+how-big-is-a-blue-whale,N. Ocean life (new),improve,done: pilot,4,160,205,1,2,1,2,cause-effect,181,5,chart,Rewritten in this PR. one source; 1 FAQ repeat prose; 2 fact repeats body; text-box visual (cause-effect)
+who-was-the-first-person-in-space,M. History of exploration (new),improve,done: pilot,4,120,171,2,2,2,0,timeline,142,3,chart,Rewritten in this PR. thin (120 core words); 2 FAQ repeat prose
+what-color-is-the-sun,A. Colour of light in sky and water,improve,done: pilot,3,202,282,3,2,1,1,cause-effect,193,3,labelled-diagram,Rewritten in this PR. 1 FAQ repeat prose; 1 fact repeats body; text-box visual (cause-effect)
+why-not-a-solar-eclipse-every-month,legacy,improve,draft only: #39/#41 (not live),4,84,84,1,0,0,1,legacy-diagram,84,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (84 core words); one source; 1 fact repeats body"
+how-do-double-rainbows-form,legacy,improve,draft only: #39/#41 (not live),3,100,100,1,0,0,0,legacy-diagram,100,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (100 core words); one source"
+solar-vs-lunar-eclipses,legacy,improve,draft only: #39/#41 (not live),3,121,121,1,0,0,0,legacy-diagram,121,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (121 core words); one source"
+spring-tides-vs-neap-tides,legacy,improve,draft only: #39/#41 (not live),3,93,93,1,0,0,0,legacy-diagram,93,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (93 core words); one source"
+what-causes-the-seasons,legacy,improve,draft only: #39/#41 (not live),3,93,93,1,0,0,0,legacy-diagram,93,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (93 core words); one source"
+why-are-clouds-white,legacy,improve,draft only: #39/#41 (not live),3,121,121,1,0,0,0,legacy-diagram,121,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (121 core words); one source"
+why-does-the-moon-change-shape,legacy,improve,draft only: #39/#41 (not live),3,92,92,1,0,0,0,legacy-diagram,92,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (92 core words); one source"
+why-is-the-ocean-blue,legacy,improve,draft only: #39/#41 (not live),3,129,129,1,0,0,0,legacy-diagram,129,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (129 core words); one source"
+why-is-the-sky-blue,legacy,improve,draft only: #39/#41 (not live),3,101,101,1,0,0,0,legacy-diagram,101,1,legacy-diagram,"Rebuilt only in draft PRs #39/#41, which are not merged, so the live page is still the thin version. thin (101 core words); one source"
+annular-vs-total-solar-eclipse,"B. Moon, shadows and eclipses",retain,-,2,217,310,3,2,1,1,astronomy,217,3,astronomy,1 FAQ repeat prose; 1 fact repeats body
+how-are-caves-formed,G. Restless Earth,retain,-,2,175,226,2,2,1,0,process,175,2,process,1 FAQ repeat prose; text-box visual (process)
+how-do-glaciers-form,K. Ice and cold (new),retain,-,2,194,258,2,2,1,0,process,194,2,process,1 FAQ repeat prose; text-box visual (process)
+how-do-led-lights-work,J. Everyday technology (new),retain,-,2,187,257,3,2,1,0,comparison,187,3,comparison,1 FAQ repeat prose; text-box visual (comparison)
+how-do-satellites-stay-in-orbit,J. Everyday technology (new),retain,-,2,186,257,2,2,1,0,cause-effect,186,2,cause-effect,1 FAQ repeat prose; text-box visual (cause-effect)
+how-do-tornadoes-form,F. Weather,retain,-,2,180,231,3,2,1,0,process,180,3,process,1 FAQ repeat prose; text-box visual (process)
+how-do-wind-turbines-work,J. Everyday technology (new),retain,-,2,177,249,2,2,1,0,process,177,2,process,1 FAQ repeat prose; text-box visual (process)
+meteor-vs-meteorite,C. Stars and planets through air,retain,-,2,174,239,2,2,1,0,process,174,2,process,1 FAQ repeat prose; text-box visual (process)
+umbra-vs-penumbra,"B. Moon, shadows and eclipses",retain,-,2,227,316,3,3,3,0,labelled-diagram,227,3,labelled-diagram,3 FAQ repeat prose
+what-causes-a-tsunami,G. Restless Earth,retain,-,2,157,221,2,2,0,0,process,157,2,process,short (157 core words); text-box visual (process)
+what-causes-coral-bleaching,E. Ocean and water,retain,-,2,158,221,2,2,0,0,process,158,2,process,short (158 core words); text-box visual (process)
+what-is-el-nino,F. Weather,retain,-,2,191,261,3,2,1,0,cause-effect,191,3,cause-effect,1 FAQ repeat prose; text-box visual (cause-effect)
+what-is-the-ozone-layer,L. World records (new),retain,-,2,171,234,2,2,2,0,timeline,171,2,timeline,2 FAQ repeat prose
+why-are-sunsets-blue-on-mars,A. Colour of light in sky and water,retain,-,2,192,245,2,1,0,2,comparison,192,2,comparison,2 fact repeats body; text-box visual (comparison)
+why-do-we-have-leap-years,"D. Earth's tilt, seasons and daylight",retain,-,2,194,248,2,2,1,2,timeline,194,2,timeline,1 FAQ repeat prose; 2 fact repeats body
+why-does-ice-float,E. Ocean and water,retain,-,2,183,256,2,2,2,0,geography,183,2,geography,2 FAQ repeat prose
+how-do-solar-panels-work,J. Everyday technology (new),retain,-,1,191,254,3,2,0,0,process,191,3,process,text-box visual (process)
+what-causes-the-northern-lights,C. Stars and planets through air,retain,-,1,182,247,2,2,0,0,process,182,2,process,text-box visual (process)
+what-is-permafrost,K. Ice and cold (new),retain,-,1,183,249,3,2,1,0,chart,183,3,chart,1 FAQ repeat prose
+why-do-we-have-time-zones,H. Maps and time (new),retain,-,1,213,299,2,2,0,2,timeline,213,2,timeline,2 fact repeats body
+why-is-the-equator-hotter-than-the-poles,"D. Earth's tilt, seasons and daylight",retain,-,1,182,253,2,2,0,1,chart,182,2,chart,1 fact repeats body
+why-do-birds-migrate,I. Living world,retain,-,0,193,266,2,2,0,0,chart,193,2,chart,no flags
