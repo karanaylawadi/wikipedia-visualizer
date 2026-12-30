@@ -14,8 +14,7 @@
   "relatedQueries": [
     "how big is the great red spot",
     "how old is jupiter's great red spot",
-    "how deep is the great red spot",
-    "how big is jupiter"
+    "how deep is the great red spot"
   ],
   "answer": "The Great Red Spot is a giant storm on Jupiter, a swirling oval of clouds twice as wide as Earth. It has been raging for hundreds of years, and astronomers have watched it for more than 300.",
   "body": [
@@ -131,6 +130,7 @@
   "links": {
     "live": [],
     "batch": [
+      "how-big-is-jupiter",
       "how-do-hurricanes-form",
       "why-does-saturn-have-rings",
       "what-is-the-kuiper-belt"

@@ -13,7 +13,6 @@
   "primaryQuery": "asteroid vs comet",
   "relatedQueries": [
     "what is the difference between an asteroid and a comet",
-    "where is the asteroid belt",
     "why do comets have tails",
     "what is a meteoroid"
   ],
@@ -134,9 +133,9 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-the-asteroid-belt",
       "meteor-vs-meteorite",
       "what-is-the-kuiper-belt",
-      "what-causes-meteor-showers",
       "when-will-halleys-comet-return"
     ]
   },

@@ -14,7 +14,6 @@
   "relatedQueries": [
     "what is a shooting star",
     "meteoroid meteor meteorite difference",
-    "what causes meteor showers",
     "is a shooting star a star"
   ],
   "answer": "A meteoroid is a space rock. When it plunges into Earth's atmosphere and burns up as a streak of light, that streak is a meteor, or shooting star. Any piece that survives and lands is a meteorite.",
@@ -128,6 +127,7 @@
   "links": {
     "live": [],
     "batch": [
+      "what-causes-meteor-showers",
       "why-is-pluto-not-a-planet",
       "what-causes-the-northern-lights",
       "what-is-a-light-year"

@@ -14,8 +14,7 @@
   "relatedQueries": [
     "how tilted is uranus",
     "why is uranus blue green",
-    "how long is a year on uranus",
-    "who discovered uranus"
+    "how long is a year on uranus"
   ],
   "answer": "Uranus rotates at nearly a right angle to its orbit, with an axial tilt of about 98 degrees, so it appears to spin on its side. NASA's facts page does not say how it got that way; it records the extreme tilt and its effect on the seasons.",
   "body": [
@@ -149,9 +148,9 @@
       "what-causes-the-seasons"
     ],
     "batch": [
+      "who-discovered-uranus",
       "why-is-neptune-blue",
-      "why-does-saturn-have-rings",
-      "what-is-the-kuiper-belt"
+      "why-does-saturn-have-rings"
     ]
   },
   "provenance": [
