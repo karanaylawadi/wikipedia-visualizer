@@ -1,0 +1,180 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-was-the-2026-atlantic-hurricane-season-so-quiet",
+  "topic": "2026 Atlantic hurricane season",
+  "wikipediaTitle": "2026 Atlantic hurricane season",
+  "category": "Weather",
+  "cluster": "C. Weather and climate",
+  "title": "Why was the 2026 Atlantic hurricane season so quiet?",
+  "seoTitle": "Why Was the 2026 Atlantic Hurricane Season So Quiet?",
+  "metaDescription": "The 2026 Atlantic season had 10 named storms and one hurricane. A very strong El Niño raised Atlantic wind shear and favoured a record Pacific season.",
+  "primaryQuery": "why was the 2026 hurricane season so quiet",
+  "relatedQueries": [
+    "how many hurricanes in 2026",
+    "how does el nino affect atlantic hurricanes",
+    "why was the pacific hurricane season so active in 2026",
+    "what was the only atlantic hurricane of 2026"
+  ],
+  "answer": "A very strong El Niño held the Atlantic back. It increased upper-level wind shear over the Atlantic, which makes it harder for storms to organise. The same pattern favoured storms in the eastern and central Pacific.",
+  "body": [
+    "By 24 November the Atlantic had 10 named storms, against a long-term average of 14. Only Isaias became a hurricane, reaching Category 3 and landing near Destin, Florida, as a Category 2. Preliminary data show its 7 October formation was the latest first hurricane since 1966.",
+    "The eastern Pacific had the opposite year, with 20 named storms, 10 hurricanes and 8 major hurricanes. Genevieve, Lowell and Polo all rapidly intensified to Category 5. NOAA says the eastern and central Pacific together had their most active season on record."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One hurricane",
+      "text": "Isaias was the only Atlantic storm of 2026 to reach hurricane strength.",
+      "source": 0
+    },
+    {
+      "headline": "Pacific record",
+      "text": "The eastern and central Pacific had their most active season on record, measured by accumulated cyclone energy.",
+      "source": 0
+    },
+    {
+      "headline": "Shear is the brake",
+      "text": "El Niño raises vertical wind shear over the Atlantic, which makes it harder for storms to become hurricanes.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When does the Atlantic hurricane season run?",
+      "a": "From 1 June to 30 November.",
+      "source": 1
+    },
+    {
+      "q": "When is El Niño's effect on Atlantic hurricanes strongest?",
+      "a": "It becomes more evident from September to November as the event matures.",
+      "source": 1
+    },
+    {
+      "q": "Does a quiet season mean no danger?",
+      "a": "No. Isaias still made landfall in Florida as a Category 2 hurricane.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"El Niño makes every ocean stormier.\" It suppresses Atlantic hurricanes while favouring eastern and central Pacific ones.",
+  "visual": {
+    "controls": [
+      "Atlantic",
+      "Eastern Pacific"
+    ],
+    "notes": [
+      "The Atlantic had 10 named storms by 24 November, four fewer than the long-term average of 14.",
+      "The eastern Pacific had 20 named storms, five more than its average of 15."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Atlantic named storms",
+          "data": [
+            {
+              "label": "2026",
+              "value": 10,
+              "display": "10",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Average",
+              "value": 14,
+              "display": "14",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Eastern Pacific named storms",
+          "data": [
+            {
+              "label": "2026",
+              "value": 20,
+              "display": "20",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Average",
+              "value": 15,
+              "display": "15",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar chart comparing 2026 named storms with the average: 10 versus 14 in the Atlantic and 20 versus 15 in the eastern Pacific.",
+    "brief": "Two ocean basins, one El Niño, opposite results."
+  },
+  "sources": [
+    {
+      "url": "https://www.nesdis.noaa.gov/news/2026-hurricane-season-wrap",
+      "publisher": "NOAA NESDIS",
+      "title": "2026 Hurricane Season Wrap",
+      "published": "2026-11-24",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Atlantic 10 named storms through Nov 24 vs long-term average 14",
+        "only Isaias reached hurricane strength, Category 3; landfall as Category 2 near Destin, Florida",
+        "Isaias formed Oct 7, latest first hurricane since 1966 (preliminary)",
+        "eastern Pacific 20 named storms vs average 15, 10 hurricanes, 8 major",
+        "Genevieve, Lowell and Polo rapidly intensified to Category 5",
+        "central and eastern Pacific most active season on record by ACE",
+        "El Niño among strongest on record; increases Atlantic upper-level wind shear and favours eastern and central Pacific development"
+      ]
+    },
+    {
+      "url": "https://www.aoml.noaa.gov/how-does-el-nino-impact-atlantic-hurricane-season/",
+      "publisher": "NOAA AOML",
+      "title": "How Does El Niño Impact Atlantic Hurricane Season?",
+      "published": null,
+      "accessed": "2026-12-30",
+      "supports": [
+        "Atlantic season runs June 1 to November 30",
+        "El Niño increases vertical wind shear, making it harder for storms to organise into hurricanes",
+        "influence more evident September through November",
+        "El Niño often increases eastern and central Pacific activity"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-hurricanes-form",
+      "what-is-el-nino",
+      "how-are-hurricanes-named",
+      "what-is-storm-surge"
+    ]
+  },
+  "development": {
+    "event": "NOAA's end-of-season summary: a quiet Atlantic and a record eastern and central Pacific during a very strong El Niño.",
+    "eventDate": "2026-11-24",
+    "primarySource": 0,
+    "whyNow": "The season closed on 30 November and NOAA published its wrap on 24 November."
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-was-the-2026-atlantic-hurricane-season-so-quiet",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance before any /explained/ route exists"
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-the-x-59-quiet-the-sonic-boom",
+  "topic": "X-59 quiet supersonic aircraft",
+  "wikipediaTitle": "Lockheed Martin X-59 Quesst",
+  "category": "Technology",
+  "cluster": "D. Technology and engineering",
+  "title": "How does the X-59 turn a sonic boom into a thump?",
+  "seoTitle": "How Does NASA's X-59 Quiet the Sonic Boom?",
+  "metaDescription": "NASA's X-59 is shaped so its shock waves never merge into a boom. It flew for the 50th time on 15 December 2026, before tests of the sound on the ground.",
+  "primaryQuery": "how does the x-59 reduce the sonic boom",
+  "relatedQueries": [
+    "what is a sonic boom",
+    "how fast does the x-59 fly",
+    "why does the x-59 have no front window",
+    "when will the x-59 fly over cities"
+  ],
+  "answer": "Its shape keeps its shock waves apart. On most supersonic jets, shocks from the nose, cockpit, wings, inlets and tail merge into two strong shocks heard as a boom. The X-59 spreads them out so people below should hear a softer thump.",
+  "body": [
+    "The long nose, about a third of the roughly 100-foot aircraft, splits the strong nose shock into smaller, evenly spaced ones. The engine sits on top, so the wings block its inlet shocks from the ground. With no forward window, the pilot sees ahead through cameras on a cockpit screen.",
+    "The X-59 first flew faster than sound in June 2026 and later reached Mach 1.53. It made its 50th flight on 15 December 2026. Next, NASA will measure the sound on the ground, then fly over communities and ask residents what they heard."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A third is nose",
+      "text": "The X-59's nose makes up about a third of its roughly 100-foot length.",
+      "source": 0
+    },
+    {
+      "headline": "Cameras, not a windshield",
+      "text": "The eXternal Vision System feeds camera views to a cockpit display so the pilot can see past the nose.",
+      "source": 0
+    },
+    {
+      "headline": "Six flights in a week",
+      "text": "In October 2026 the X-59 set a record of six test flights in one week.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How fast has the X-59 flown?",
+      "a": "Its top speed so far is Mach 1.53, reached in October 2026.",
+      "source": 1
+    },
+    {
+      "q": "What is a sonic boom?",
+      "a": "Shock waves from a supersonic aircraft merge into two strong shocks that people on the ground hear as a boom.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The X-59 makes no sound at supersonic speed.\" It still makes shock waves; its shape aims to make them reach the ground as a quieter thump.",
+  "visual": {
+    "controls": [
+      "Typical jet",
+      "X-59"
+    ],
+    "notes": [
+      "Shocks from many parts of a typical supersonic jet merge into two strong shocks: the boom.",
+      "The X-59's long nose, top engine and smooth belly keep its shocks separate, so they should arrive as a thump."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Typical jet",
+          "leftValue": "Boom",
+          "leftPoints": [
+            "Shocks merge",
+            "Two strong shocks",
+            "Loud on the ground"
+          ],
+          "rightTitle": "X-59",
+          "rightValue": "Thump",
+          "rightPoints": [
+            "Long split-shock nose",
+            "Engine on top",
+            "Shocks stay apart"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Typical jet",
+          "leftValue": "Boom",
+          "leftPoints": [
+            "Shocks merge",
+            "Two strong shocks",
+            "Loud on the ground"
+          ],
+          "rightTitle": "X-59",
+          "rightValue": "Thump",
+          "rightPoints": [
+            "Long split-shock nose",
+            "Engine on top",
+            "Shocks stay apart"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of a typical supersonic jet, whose shocks merge into a boom, with the X-59, whose shape keeps shocks apart.",
+    "brief": "Same speed, different shape, softer sound."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+      "publisher": "NASA Quesst Blog",
+      "title": "NASA X-59 Explainer: Science Behind X-59's Quiet Supersonic Shape",
+      "published": "2026-12-03",
+      "accessed": "2026-12-30",
+      "supports": [
+        "shocks merge into two strong shocks heard as a boom",
+        "conventional jets form shocks at nose, cockpit, wings, inlets and tail; X-59 keeps them separate",
+        "long nose about a third of ~100 ft length splits nose shock into smaller evenly spaced shocks",
+        "no forward window; eXternal Vision System cameras feed cockpit display",
+        "top-mounted engine: wings block inlet shocks from the ground",
+        "quieter thump instead of boom"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+      "publisher": "NASA Quesst Blog",
+      "title": "NASA's X-59 Completes 50th Flight",
+      "published": "2026-12-16",
+      "accessed": "2026-12-30",
+      "supports": [
+        "50th flight on Dec 15, 2026 from Armstrong Flight Research Center",
+        "first supersonic flight in June 2026",
+        "top speed Mach 1.53 and record six test flights in one week in October 2026",
+        "next: acoustic validation measuring shocks and ground sound, then community overflights with resident surveys"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-airplanes-fly",
+      "why-do-we-see-lightning-before-thunder",
+      "first-airplane-flight"
+    ]
+  },
+  "development": {
+    "event": "NASA's X-59 completed its 50th flight on 15 December 2026, ahead of acoustic validation flights.",
+    "eventDate": "2026-12-15",
+    "primarySource": 1,
+    "whyNow": "NASA explained the aircraft's shape on 3 December and reported its 50th flight on 16 December 2026."
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-the-x-59-quiet-the-sonic-boom",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance before any /explained/ route exists"
+    ]
+  }
+}
