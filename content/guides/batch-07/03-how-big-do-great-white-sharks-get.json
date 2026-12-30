@@ -20,8 +20,8 @@
   "answer": "Adult great white sharks can grow up to about 21 feet long and weigh up to 4,500 pounds. Pups are already about 4 feet long at birth.",
   "body": [
     "White sharks grow up slowly. Males mature at about 26 years and females at about 33, and estimates of their maximum lifespan exceed 70 years.",
-    "Young white sharks mainly eat fish, rays and smaller sharks. Larger sharks often gather near seal and sea lion colonies, and they sometimes scavenge dead whales.",
-    "White sharks are partially warm-blooded, keeping their bodies warmer than the water around them. They live in temperate and subtropical seas worldwide and migrate to stay in water of about 50 to 80°F."
+    "Young white sharks mainly eat fish, rays and smaller sharks. Larger sharks often gather near seal and sea lion colonies, and they sometimes scavenge dead whales. Their jaws are lined with broad, triangular teeth with serrated edges.",
+    "White sharks are partially warm-blooded, keeping their bodies warmer than the water around them. They live in temperate and subtropical seas worldwide, migrating to stay in water of about 50 to 80°F, and in the US Pacific they range from Alaska to California and Hawaii."
   ],
   "bodySources": [
     [
@@ -36,18 +36,13 @@
   ],
   "facts": [
     {
-      "headline": "33 years to grow up",
-      "text": "Female white sharks mature at about 33 years old; males at about 26.",
+      "headline": "Making a comeback",
+      "text": "White shark numbers have been increasing in the northwest Atlantic since protections were introduced in the 1990s.",
       "source": 0
     },
     {
-      "headline": "Warm-bodied shark",
-      "text": "White sharks are partially warm-blooded, keeping their bodies warmer than the surrounding water.",
-      "source": 0
-    },
-    {
-      "headline": "Born 4 feet long",
-      "text": "White shark pups are about 4 feet long at birth.",
+      "headline": "Not at risk in the Pacific",
+      "text": "The northeast Pacific white shark population appears to be increasing and is not at risk of becoming endangered in US waters.",
       "source": 0
     }
   ],
@@ -58,8 +53,8 @@
       "source": 0
     },
     {
-      "q": "What do great white sharks eat?",
-      "a": "Young sharks eat fish, rays and small sharks; adults often hunt seals and sea lions and scavenge dead whales.",
+      "q": "How big is a newborn white shark?",
+      "a": "Pups are already about 4 feet long at birth.",
       "source": 0
     }
   ],
@@ -117,7 +112,8 @@
             }
           ]
         }
-      ]
+      ],
+      "scaleMode": "per-state"
     },
     "altText": "Bar charts of great white shark size and age.",
     "brief": "A slow-growing giant."
@@ -127,16 +123,15 @@
       "url": "https://www.fisheries.noaa.gov/species/white-shark",
       "publisher": "NOAA Fisheries",
       "title": "White Shark",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "up to 4,500 pounds",
-        "about 4 feet at birth, up to 21 feet adult",
-        "males mature about 26, females about 33",
-        "maximum lifespan exceeds 70 years",
-        "juveniles eat bottom fish, small sharks, rays",
-        "larger sharks at seal and sea lion colonies; scavenge dead whales",
-        "partially warm-blooded",
-        "temperate and subtropical worldwide; 50-80°F"
+        "up to 21 feet and 4,500 pounds; about 4 feet at birth",
+        "males mature ~26, females ~33; lifespan exceeds 70",
+        "juvenile and adult diet; seal colonies; scavenge whales",
+        "broad triangular serrated teeth",
+        "partially warm-blooded; 50-80°F; Alaska to California and Hawaii",
+        "northwest Atlantic increasing since 1990s regulations",
+        "northeast Pacific increasing, not at risk"
       ]
     }
   ],
@@ -151,7 +146,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }

@@ -19,10 +19,14 @@
   ],
   "answer": "NOAA estimates there are about 1,600 Hawaiian monk seals, roughly one third of historical levels. They are one of the most endangered seal species in the world.",
   "body": [
-    "Hawaiian monk seals are found only in the Hawaiian Islands and nowhere else on Earth. Adults weigh 400 to 600 pounds and are 6 to 7 feet long.",
-    "They are generalist feeders, hunting fish, squid, octopus, eels and crustaceans, mostly near the seafloor. Threats include food shortages, shark predation, entanglement, aggressive males, habitat loss, disease and human impacts."
+    "Most of them live in Papahānaumokuākea, the remote Northwestern Hawaiian Islands, which hold nearly 1,200 seals. About 400 live in the main Hawaiian Islands, and if you see one resting on a beach, NOAA's rule of thumb is to stay at least 50 feet away.",
+    "The species is found nowhere else on Earth. Its numbers began to rise gradually in 2013 and are still growing at a slow, steady rate.",
+    "Monk seals usually dive for about 6 minutes to depths of less than 200 feet, hunting fish, squid, octopus, eels and crustaceans near the seafloor. They can also dive more than 1,800 feet."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,22 +36,17 @@
   ],
   "facts": [
     {
-      "headline": "Only in Hawaii",
-      "text": "Hawaiian monk seals live only in the Hawaiian Islands, nowhere else in the world.",
+      "headline": "Thirty years is rare",
+      "text": "Monk seals can live more than 30 years, but few live that long.",
       "source": 0
     },
     {
-      "headline": "A third remain",
-      "text": "The roughly 1,600 Hawaiian monk seals alive today are about one third of historical numbers.",
+      "headline": "Many threats",
+      "text": "Threats include food shortages, shark predation, entanglement, aggressive males, habitat loss and disease.",
       "source": 0
     }
   ],
   "faq": [
-    {
-      "q": "What do Hawaiian monk seals eat?",
-      "a": "Fish, squid, octopus, eels and crustaceans, mostly found near the seafloor.",
-      "source": 0
-    },
     {
       "q": "How big are Hawaiian monk seals?",
       "a": "6 to 7 feet long and 400 to 600 pounds.",
@@ -57,69 +56,74 @@
   "commonMistake": "\"Monk seals live in many tropical seas.\" The Hawaiian monk seal lives only in Hawaii.",
   "visual": {
     "controls": [
-      "Today",
-      "Historical"
+      "Where they live",
+      "Dive depth"
     ],
     "notes": [
-      "About 1,600 Hawaiian monk seals survive today.",
-      "That is about one third of historical levels."
+      "About 1,200 of the roughly 1,600 seals live in Papahānaumokuākea; about 400 live in the main Hawaiian Islands.",
+      "Most dives go less than 200 feet, but monk seals can dive more than 1,800 feet."
     ],
     "spec": {
       "kind": "chart",
       "chartType": "bar",
+      "scaleMode": "per-state",
       "states": [
         {
-          "subtitle": "Population (historical = 3)",
+          "subtitle": "Hawaiian monk seals by area",
           "data": [
             {
-              "label": "Today",
-              "value": 1,
-              "display": "~1,600",
-              "accent": "terracotta"
+              "label": "NW Hawaiian Is.",
+              "value": 1200,
+              "display": "~1,200",
+              "accent": "cobalt"
             },
             {
-              "label": "Historical",
-              "value": 3,
-              "display": "~3×",
-              "accent": "sage"
+              "label": "Main islands",
+              "value": 400,
+              "display": "~400",
+              "accent": "terracotta"
             }
           ]
         },
         {
-          "subtitle": "Population (historical = 3)",
+          "subtitle": "Dive depth (feet)",
           "data": [
             {
-              "label": "Today",
-              "value": 1,
-              "display": "~1,600",
-              "accent": "terracotta"
+              "label": "Usual dive",
+              "value": 200,
+              "display": "under 200",
+              "accent": "sage"
             },
             {
-              "label": "Historical",
-              "value": 3,
-              "display": "~3×",
-              "accent": "sage"
+              "label": "Deepest",
+              "value": 1800,
+              "display": "1,800+",
+              "accent": "cobalt"
             }
           ]
         }
       ]
     },
-    "altText": "Bar chart comparing today's monk seal numbers with historical levels.",
-    "brief": "A third of what there was."
+    "altText": "Bar charts showing where Hawaiian monk seals live, about 1,200 in the Northwestern Hawaiian Islands and 400 in the main islands, and their usual and deepest dive depths.",
+    "brief": "Where the remaining monk seals are, and how deep they go."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/hawaiian-monk-seal",
       "publisher": "NOAA Fisheries",
       "title": "Hawaiian Monk Seal",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "one of the most endangered seal species",
-        "around 1,600 seals; about one-third of historical",
-        "endemic to Hawaiian archipelago",
-        "400 to 600 pounds; 6 to 7 feet",
-        "generalist: fishes, squids, octopuses, eels, crustaceans near seafloor",
-        "threats: food limitation, sharks, entanglement, male aggression, habitat loss, disease, human impacts"
+        "around 1,600 seals; about one-third of historical; one of the most endangered seals",
+        "nearly 1,200 in Papahānaumokuākea; 400 in main Hawaiian Islands",
+        "stay at least 50 feet away",
+        "endemic to Hawaii",
+        "began to increase gradually in 2013; slow steady growth",
+        "usual dives about 6 minutes, less than 200 feet; more than 1,800 feet",
+        "fish, squid, octopus, eels, crustaceans near seafloor",
+        "more than 30 years, few live that long",
+        "threats list",
+        "400 to 600 pounds; 6 to 7 feet"
       ]
     }
   ],
@@ -127,14 +131,14 @@
     "live": [],
     "batch": [
       "how-big-is-a-steller-sea-lion",
-      "how-did-the-hawksbill-turtle-get-its-name",
+      "how-deep-do-leatherback-turtles-dive",
       "what-is-a-kelp-forest"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }

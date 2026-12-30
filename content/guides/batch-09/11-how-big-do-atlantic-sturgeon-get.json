@@ -19,10 +19,14 @@
   ],
   "answer": "Atlantic sturgeon can grow to about 14 feet long and weigh up to 800 pounds. They can live up to 60 years.",
   "body": [
-    "Instead of ordinary scales, they have five major rows of bony plates, called scutes, running along the body. Fish in colder water grow more slowly and live longer.",
-    "They live in rivers and coastal waters of the US East Coast, from Maine to Florida. Four populations are listed as endangered and the Gulf of Maine population as threatened."
+    "Instead of ordinary scales, an Atlantic sturgeon carries five rows of bony plates called scutes. Four slender, soft barbels hang in front of its mouth, and as a bottom feeder it eats crustaceans, worms and mollusks.",
+    "Water temperature shapes its whole life. Sturgeon from the Saint Lawrence River mature at 22 to 34 years and live up to 60, while those in South Carolina mature at 5 to 19 and likely live only 25 to 30 years.",
+    "Like salmon, they are anadromous: they hatch in rivers, grow at sea and usually return to spawn in the river where they hatched. Prized for caviar, they were once abundant from Labrador to Florida, but overfishing and habitat loss cut their numbers sharply."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,97 +36,214 @@
   ],
   "facts": [
     {
-      "headline": "800 pounds",
-      "text": "Atlantic sturgeon can weigh up to 800 pounds.",
+      "headline": "Five listed populations",
+      "text": "Four Atlantic sturgeon populations are listed as endangered, and the Gulf of Maine population as threatened.",
       "source": 0
     },
     {
-      "headline": "Armoured fish",
-      "text": "Atlantic sturgeon have five major rows of bony plates called scutes.",
-      "source": 0
-    },
-    {
-      "headline": "60 years",
-      "text": "Atlantic sturgeon can live up to 60 years; colder water means slower growth and longer life.",
+      "headline": "A genetic head count",
+      "text": "NOAA estimates the Hudson River population's effective size at 138 to 176, and the Connecticut River's at just 2 to 3. These are genetic measures, not head counts.",
       "source": 0
     }
   ],
   "faq": [
     {
       "q": "Where do Atlantic sturgeon live?",
-      "a": "In rivers and coastal waters from Maine to Florida.",
+      "a": "In rivers and coastal waters of the US East Coast, from Maine to Florida.",
       "source": 0
     },
     {
-      "q": "Are Atlantic sturgeon endangered?",
-      "a": "Four US populations are endangered and the Gulf of Maine population is threatened.",
+      "q": "How long do Atlantic sturgeon live?",
+      "a": "Up to 60 years in the cold Saint Lawrence River, but only about 25 to 30 years in South Carolina.",
       "source": 0
     }
   ],
   "commonMistake": "\"All fish are covered in scales.\" Atlantic sturgeon carry rows of bony plates called scutes.",
   "visual": {
     "controls": [
-      "Length",
-      "Lifespan"
+      "Scutes",
+      "Barbels",
+      "Mouth"
     ],
     "notes": [
-      "Atlantic sturgeon reach about 14 feet and up to 800 pounds.",
-      "They can live up to 60 years, longer in colder water."
+      "Five rows of bony plates called scutes run along the body instead of ordinary scales.",
+      "Four slender, soft barbels hang in front of the mouth.",
+      "The mouth sits behind the barbels. Atlantic sturgeon are bottom feeders that eat crustaceans, worms and mollusks."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Size",
-          "leftValue": "Up to ~14 ft",
-          "leftPoints": [
-            "Up to 800 pounds",
-            "Five rows of scutes",
-            "Bony plates"
-          ],
-          "rightTitle": "Lifespan",
-          "rightValue": "Up to 60 years",
-          "rightPoints": [
-            "Cold water: slower growth",
-            "Cold water: longer life",
-            "Maine to Florida"
-          ],
-          "highlight": "left"
+          "type": "path",
+          "d": "M20 112 Q110 72 300 92 L372 78 L404 56 L392 100 L406 140 L372 120 L300 126 Q110 150 20 112 Z",
+          "fill": "#7D8470"
         },
         {
-          "leftTitle": "Size",
-          "leftValue": "Up to ~14 ft",
-          "leftPoints": [
-            "Up to 800 pounds",
-            "Five rows of scutes",
-            "Bony plates"
-          ],
-          "rightTitle": "Lifespan",
-          "rightValue": "Up to 60 years",
-          "rightPoints": [
-            "Cold water: slower growth",
-            "Cold water: longer life",
-            "Maine to Florida"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 90,
+          "cy": 90,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 84,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 82,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 210,
+          "cy": 83,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 86,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 90,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 100,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 180,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 220,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "path",
+          "d": "M44 120 L44 138",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M50 121 L51 140",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M56 122 L58 140",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M62 123 L65 139",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 78,
+          "cy": 126,
+          "r": 4,
+          "fill": "#17212B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 170,
+          "y": 82,
+          "labelX": 170,
+          "labelY": 36,
+          "label": "Rows of bony scutes",
+          "anchor": "middle"
+        },
+        {
+          "x": 52,
+          "y": 138,
+          "labelX": 70,
+          "labelY": 198,
+          "label": "Four barbels",
+          "anchor": "start"
+        },
+        {
+          "x": 78,
+          "y": 126,
+          "labelX": 170,
+          "labelY": 184,
+          "label": "Mouth behind barbels",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of Atlantic sturgeon size and lifespan.",
-    "brief": "A giant, long-lived fish."
+    "altText": "Side view of an Atlantic sturgeon showing rows of bony scutes along its body, four barbels under the snout and the mouth behind them.",
+    "brief": "An anatomy sketch of the features NOAA uses to describe the species."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/atlantic-sturgeon",
       "publisher": "NOAA Fisheries",
       "title": "Atlantic Sturgeon",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-30",
       "supports": [
-        "about 14 feet, up to 800 pounds",
-        "live up to 60 years; colder water slower growth, longer life",
-        "five major rows of dermal scutes",
-        "rivers and coastal waters from Maine to Florida",
-        "Carolina, Chesapeake Bay, New York Bight, South Atlantic endangered; Gulf of Maine threatened"
+        "about 14 feet, up to 800 pounds; up to 60 years",
+        "five rows of bony scutes; four slender barbels in front of mouth",
+        "bottom feeders: crustaceans, worms, mollusks",
+        "Saint Lawrence mature 22-34, live to 60; South Carolina mature 5-19, live 25-30",
+        "spawn in natal river; anadromous",
+        "prized for caviar; once abundant Labrador to Florida; overfishing and habitat loss",
+        "four populations endangered; Gulf of Maine threatened",
+        "effective population size Hudson 138-176; Connecticut 2-3; not abundance"
       ]
     }
   ],
@@ -130,14 +251,14 @@
     "live": [],
     "batch": [
       "what-is-the-largest-pacific-salmon",
-      "how-many-vaquitas-are-left",
-      "what-is-an-estuary"
+      "what-is-an-estuary",
+      "how-many-vaquitas-are-left"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "blockers": []
   }
 }
