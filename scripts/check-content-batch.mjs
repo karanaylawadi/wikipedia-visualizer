@@ -1,5 +1,7 @@
 // Validates draft guide batches in content/guides/<batch>/*.json.
-// Usage: node scripts/check-content-batch.mjs [content/guides/batch-01]
+// Usage: node scripts/check-content-batch.mjs [content/guides/batch-01] [--siblings <dir>]
+// --siblings sets the folder of batches to dedupe and link against (default:
+// the parent of the checked folder). Timely explainers pass content/guides.
 // Drafts here are not imported by the app, so nothing is routed or indexed
 // until an entry is added to src/field/guides.ts after review.
 import { readFileSync, readdirSync, statSync } from "node:fs";
@@ -12,7 +14,11 @@ const assert = (ok, msg) => {
 assert.equal = (a, b, msg) => assert(a === b, msg);
 assert.match = (s, re, msg) => assert(re.test(s), msg);
 
-const dir = process.argv[2] ?? "content/guides/batch-01";
+const args = process.argv.slice(2);
+const flagAt = args.indexOf("--siblings");
+const siblingsRoot = flagAt >= 0 ? args[flagAt + 1] : undefined;
+if (flagAt >= 0) args.splice(flagAt, 2);
+const dir = args[0] ?? "content/guides/batch-01";
 
 // Slugs already live in src/field/guides.ts.
 const liveSource = readFileSync("src/field/guides.ts", "utf8");
@@ -160,7 +166,7 @@ const sentences = (s) => s.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/).length;
 
 // Slugs and topics in sibling batches (content/guides/batch-*), so a new
 // batch never repeats an earlier one and may link to its guides.
-const root = dirname(dir);
+const root = siblingsRoot ?? dirname(dir);
 const siblings = readdirSync(root)
   .filter((d) => d !== basename(dir) && statSync(join(root, d)).isDirectory())
   .flatMap((d) =>

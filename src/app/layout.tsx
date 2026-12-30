@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Baskervville, Lato } from "next/font/google";
 import { Surprise } from "@/field/Search";
 import { origin } from "@/field/guides";
+import { explainers } from "@/field/explainers";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import AnalyticsConsent from "@/components/AnalyticsConsent";
 import "./globals.css";
@@ -68,6 +69,11 @@ export default function RootLayout({
             </Link>
             <div className="nav-links">
               <Link href="/featured">Visual Guides</Link>
+              {explainers.length > 0 && (
+                <Link className="nav-wide" href="/explained">
+                  Explained
+                </Link>
+              )}
               <Link className="nav-wide" href="/about">
                 About
               </Link>
@@ -85,6 +91,7 @@ export default function RootLayout({
             </Link>
             <div className="footer-links">
               <Link href="/featured">Visual Guides</Link>
+              {explainers.length > 0 && <Link href="/explained">Explained</Link>}
               <Link href="/about">About &amp; sources</Link>
               <Link href="/privacy">Privacy</Link>
             </div>

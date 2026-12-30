@@ -1,0 +1,234 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-did-escapade-loop-past-earth",
+  "topic": "NASA ESCAPADE Mars mission Earth flybys",
+  "wikipediaTitle": "ESCAPADE",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Why did NASA's ESCAPADE loop back past Earth?",
+  "seoTitle": "Why Did NASA's ESCAPADE Twin Mars Probes Loop Back Past Earth?",
+  "metaDescription": "ESCAPADE's twin probes waited near L2, then swung past Earth on 7 and 9 November 2026 to head for Mars. Here is why the mission could launch early.",
+  "primaryQuery": "why did escapade fly by earth",
+  "relatedQueries": [
+    "what is the escapade mission",
+    "when will escapade reach mars",
+    "what will escapade study at mars",
+    "why did escapade wait near l2"
+  ],
+  "answer": "To launch early and still reach Mars. ESCAPADE's twin spacecraft launched in November 2025, when Mars was on the far side of the Sun. They waited near a point beyond the Moon called L2, then swung past Earth on 7 and 9 November 2026 to head for Mars.",
+  "body": [
+    "Mars missions normally have to launch when Earth and Mars line up. Parking near L2 let ESCAPADE launch almost any time and wait for Earth and Mars to line up. Each spacecraft fired its engine for about nine minutes near Earth, passing about 1,000 miles and 650 miles above the surface.",
+    "On the way out the probes photographed Earth from about 38,500 miles. They are due to enter Mars orbit on 7 and 9 September 2027 and begin science in June 2028. Flying two craft together lets them measure how the solar wind strips gas from the Martian atmosphere from two places at once."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Twin probes",
+      "text": "ESCAPADE is two identical spacecraft that fly to Mars together and will orbit it in tandem.",
+      "source": 1
+    },
+    {
+      "headline": "Year-long wait",
+      "text": "The pair launched on 13 November 2025, almost a year before their Earth flybys sent them towards Mars.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does ESCAPADE study?",
+      "a": "How the solar wind interacts with Mars and drives the loss of its atmosphere.",
+      "source": 1
+    },
+    {
+      "q": "When does ESCAPADE arrive at Mars?",
+      "a": "The two spacecraft are due to enter orbit on 7 and 9 September 2027.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"ESCAPADE's launch went wrong, so it came back.\" The Earth loop was the plan: it let the mission launch outside the usual Mars window.",
+  "visual": {
+    "controls": [
+      "Wait at L2",
+      "Earth flyby",
+      "To Mars"
+    ],
+    "notes": [
+      "From November 2025 the twins loitered near L2 while Mars was across the Sun.",
+      "On 7 and 9 November 2026 nine-minute burns near Earth set them on course.",
+      "Mars orbit insertion is due on 7 and 9 September 2027."
+    ],
+    "spec": {
+      "kind": "astronomy",
+      "states": [
+        {
+          "bodies": [
+            {
+              "kind": "earth",
+              "x": 120,
+              "y": 102,
+              "r": 18
+            },
+            {
+              "kind": "moon",
+              "x": 190,
+              "y": 80,
+              "r": 6
+            },
+            {
+              "kind": "star",
+              "x": 260,
+              "y": 102,
+              "r": 5,
+              "label": "Waiting near L2"
+            }
+          ],
+          "orbits": [
+            {
+              "cx": 260,
+              "cy": 102,
+              "rx": 26,
+              "ry": 16
+            }
+          ]
+        },
+        {
+          "bodies": [
+            {
+              "kind": "earth",
+              "x": 120,
+              "y": 102,
+              "r": 18,
+              "label": "Flybys 7 and 9 Nov 2026"
+            },
+            {
+              "kind": "star",
+              "x": 150,
+              "y": 130,
+              "r": 5
+            }
+          ],
+          "rays": [
+            {
+              "x1": 260,
+              "y1": 102,
+              "x2": 150,
+              "y2": 130,
+              "dashed": true
+            }
+          ]
+        },
+        {
+          "bodies": [
+            {
+              "kind": "earth",
+              "x": 120,
+              "y": 102,
+              "r": 18
+            },
+            {
+              "kind": "mars",
+              "x": 360,
+              "y": 60,
+              "r": 12,
+              "label": "Mars, Sept 2027"
+            }
+          ],
+          "rays": [
+            {
+              "x1": 150,
+              "y1": 130,
+              "x2": 350,
+              "y2": 66,
+              "dashed": true
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Three panels: two probes waiting near L2 beyond the Moon, swinging past Earth in November 2026, then heading to Mars for September 2027.",
+    "brief": "Wait, swing, go."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars/",
+      "publisher": "NASA Science",
+      "title": "NASA's ESCAPADE captures parting images of Earth on its way to Mars",
+      "published": "2026-11-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "flybys 7 and 9 Nov 2026",
+        "Earth images from about 38,500 miles"
+      ],
+      "updated": "2026-11-30"
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/",
+      "publisher": "NASA Science",
+      "title": "NASA's ESCAPADE completes powered Earth flybys, now en route to Mars",
+      "published": null,
+      "accessed": "2026-12-30",
+      "supports": [
+        "closest approaches about 1,000 mi and 650 mi; ~9-minute burns",
+        "loitered near L2 because Earth and Mars were on opposite sides of the Sun; allows launch almost any time",
+        "launched 13 Nov 2025",
+        "Mars orbit insertion 7 and 9 Sep 2027; science June 2028",
+        "twin spacecraft study solar wind and atmospheric loss"
+      ],
+      "note": "Article carries no visible date; it reports the November 2026 flybys."
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-long-does-it-take-to-get-to-mars",
+      "what-is-a-coronal-mass-ejection"
+    ]
+  },
+  "development": {
+    "event": "ESCAPADE's twin probes completed powered Earth flybys on 7 and 9 November 2026.",
+    "eventDate": "2026-11-09",
+    "primarySource": 0,
+    "whyNow": "NASA published the flyby results and parting Earth images in late November 2026.",
+    "timeline": [
+      {
+        "date": "2025-11-13",
+        "event": "ESCAPADE launches",
+        "source": 1
+      },
+      {
+        "date": "2026-11-07",
+        "event": "First spacecraft's powered Earth flyby",
+        "source": 0
+      },
+      {
+        "date": "2026-11-09",
+        "event": "Second spacecraft's powered Earth flyby",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-did-escapade-loop-past-earth",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-icecube-catch-neutrinos",
+  "topic": "IceCube Neutrino Observatory and Gen2",
+  "wikipediaTitle": "IceCube Neutrino Observatory",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How does IceCube catch neutrinos in Antarctic ice?",
+  "seoTitle": "How Does IceCube Catch Neutrinos in a Cubic Kilometre of Ice?",
+  "metaDescription": "IceCube's 5,000-plus sensors watch a cubic kilometre of Antarctic ice for flashes from neutrinos. It led to the 2026 physics Nobel, and Gen2 is in design.",
+  "primaryQuery": "how does icecube detect neutrinos",
+  "relatedQueries": [
+    "who won the 2026 nobel prize in physics",
+    "what is icecube gen2",
+    "why is icecube at the south pole",
+    "how big is the icecube detector"
+  ],
+  "answer": "It watches for flashes of light. When a neutrino strikes an atomic nucleus in the ice, it sends out a burst of blue light, and more than 5,000 sensors frozen into a cubic kilometre of Antarctic ice record it. The 2026 Nobel Prize in Physics recognised the work behind it.",
+  "body": [
+    "Neutrinos almost never interact with matter, so catching a few needs an enormous, clear target. Francis Halzen proposed using deep Antarctic ice in 1988, and the detector was completed in 2011. The Nobel committee awarded him the 2026 physics prize on 6 October for decisive contributions to IceCube.",
+    "On 15 December 2026 the US National Science Foundation granted 17.5 million dollars to design parts of an expansion called IceCube-Gen2. The award covers 100 new sensors with four times the sensitivity of today's, plus a more efficient, mobile hot-water drill for making the holes. Gen2 would add optical, surface and radio arrays and be about five times more sensitive to neutrino sources."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Drilled with hot water",
+      "text": "IceCube's sensors are lowered into holes melted through the ice with a hot-water drill.",
+      "source": 1
+    },
+    {
+      "headline": "Twelve partner institutions",
+      "text": "The Gen2 design award is shared among 12 research institutions in the United States.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why use ice?",
+      "a": "Deep Antarctic ice is a huge, clear and dark volume, so the faint flashes travel far enough to reach the sensors.",
+      "source": 0
+    },
+    {
+      "q": "Is IceCube-Gen2 approved for construction?",
+      "a": "Not yet. The December 2026 award funds design and development work, not the full build.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"IceCube sees neutrinos directly.\" It sees the light from particles a neutrino creates when it hits the ice.",
+  "visual": {
+    "controls": [
+      "Neutrino hits",
+      "Blue flash",
+      "Sensors record"
+    ],
+    "notes": [
+      "A neutrino crossing the ice very occasionally hits an atomic nucleus.",
+      "The collision produces a burst of blue light in the clear deep ice.",
+      "Sensors on strings frozen into the ice record the flash and its timing."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 30,
+          "fill": "#F4F6F8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 30,
+          "width": 430,
+          "height": 174,
+          "fill": "#DCEBF5"
+        },
+        {
+          "type": "path",
+          "d": "M120 40V196M180 40V196M240 40V196M300 40V196",
+          "stroke": "#5B7895",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M30 196 L215 120",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 120,
+          "r": 22,
+          "fill": "#7FB2F0",
+          "stroke": "#1C3D82",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 240,
+          "cy": 110,
+          "r": 4,
+          "fill": "#1C3D82"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 90,
+          "y": 171,
+          "labelX": 112,
+          "labelY": 196,
+          "label": "Neutrino path",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 120,
+          "labelX": 330,
+          "labelY": 140,
+          "label": "Blue light burst",
+          "anchor": "start"
+        },
+        {
+          "x": 240,
+          "y": 110,
+          "labelX": 312,
+          "labelY": 70,
+          "label": "Light sensor",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cross-section of Antarctic ice with vertical strings of sensors; a neutrino path ends in a blue flash near one sensor.",
+    "brief": "A rare hit, a flash of light, a string of sensors."
+  },
+  "sources": [
+    {
+      "url": "https://www.nobelprize.org/uploads/2026/10/press-physicsprize2026.pdf",
+      "publisher": "The Royal Swedish Academy of Sciences",
+      "title": "Press release: The Nobel Prize in Physics 2026",
+      "published": "2026-10-06",
+      "accessed": "2026-12-30",
+      "supports": [
+        "prize to Francis Halzen, University of Wisconsin-Madison",
+        "IceCube: about one cubic kilometre of Antarctic ice, completed 2011",
+        "idea proposed in 1988",
+        "neutrinos rarely interact; collisions produce faint light flashes detected in clear deep ice"
+      ]
+    },
+    {
+      "url": "https://www.udel.edu/udaily/2026/december/icecube-observatory-high-energy-neutrinos-gen2/",
+      "publisher": "University of Delaware (UDaily)",
+      "title": "IceCube-Gen2 design award",
+      "published": "2026-12-16",
+      "accessed": "2026-12-30",
+      "supports": [
+        "NSF $17.5 million design award announced 15 Dec 2026; 12 institutions",
+        "100 new sensors with four times the sensitivity; more efficient mobile hot-water drill",
+        "current IceCube: cubic kilometre, more than 5,000 sensors",
+        "Gen2: optical, surface and radio arrays; about five times more sensitive to neutrino point sources",
+        "sensors capture blue light when a neutrino hits an atomic nucleus",
+        "Halzen won the 2026 Nobel Prize in Physics for contributions to IceCube"
+      ],
+      "note": "Partner-university release; lead institution is UW–Madison."
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-neutrinos",
+      "how-do-particle-accelerators-work"
+    ]
+  },
+  "development": {
+    "event": "NSF's IceCube-Gen2 design award on 15 December 2026, two months after IceCube's founder won the Nobel Prize in Physics.",
+    "eventDate": "2026-12-15",
+    "primarySource": 1,
+    "whyNow": "The Nobel announcement (6 October) and the Gen2 design award (15 December) both fall in late 2026.",
+    "timeline": [
+      {
+        "date": "2026-10-06",
+        "event": "Halzen awarded the Nobel Prize in Physics",
+        "source": 0
+      },
+      {
+        "date": "2026-12-15",
+        "event": "NSF awards 17.5 million dollars for Gen2 design",
+        "source": 1
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-icecube-catch-neutrinos",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

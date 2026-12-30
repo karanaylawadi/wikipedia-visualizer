@@ -1,0 +1,149 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-is-starliner-flying-without-crew",
+  "topic": "Boeing Starliner-1 uncrewed flight",
+  "wikipediaTitle": "Boeing Starliner",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Why is Starliner's next flight carrying no crew?",
+  "seoTitle": "Why Is Boeing's Starliner-1 Flying to the Space Station Uncrewed?",
+  "metaDescription": "Starliner-1 is set to launch uncrewed no earlier than 19 January 2027. NASA calls it an engineering test of thruster fixes made after the 2024 crew flight.",
+  "primaryQuery": "why is starliner-1 uncrewed",
+  "relatedQueries": [
+    "when does starliner-1 launch",
+    "what went wrong on the starliner crew flight test",
+    "when will starliner fly astronauts again",
+    "where will starliner land"
+  ],
+  "answer": "Because it is a test. NASA and Boeing will use the uncrewed Starliner-1 flight, targeted for no earlier than 19 January 2027, to check changes made to the spacecraft's propulsion after the 2024 Crew Flight Test. Crewed flights could follow as early as 2028.",
+  "body": [
+    "The 2024 Crew Flight Test exposed problems with Starliner's propulsion system. Since then the teams have improved how the thrusters handle heat and changed helium seals. Starliner-1 will push the propulsion system beyond a normal mission profile to gather data on those upgrades.",
+    "The capsule is due to launch at 2:35 p.m. EST on an Atlas V rocket from Space Launch Complex 41 in Florida. NASA and Boeing reviewed its readiness in December 2026 before setting that target."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Landing on land",
+      "text": "At the end of the flight Starliner is due to land on the ground in the western United States.",
+      "source": 0
+    },
+    {
+      "headline": "Crew from 2028",
+      "text": "NASA says crewed Starliner rotation flights could begin as early as 2028.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What rocket launches Starliner?",
+      "a": "An Atlas V, from Space Launch Complex 41 in Florida.",
+      "source": 0
+    },
+    {
+      "q": "Is the launch date fixed?",
+      "a": "No. 19 January 2027 is a no-earlier-than target and can move.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Starliner-1 is a crew rotation mission.\" It will fly without astronauts as an engineering evaluation flight.",
+  "visual": {
+    "controls": [
+      "2024 test",
+      "Fixes",
+      "Starliner-1",
+      "Crew flights"
+    ],
+    "notes": [
+      "2024: the Crew Flight Test exposes propulsion problems.",
+      "Teams improve thruster heat handling and change helium seals.",
+      "No earlier than 19 January 2027: an uncrewed flight stresses the system.",
+      "As early as 2028: crewed flights could begin."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "2024 test",
+          "sublabel": "Faults found",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Fixes",
+          "sublabel": "Heat, seals",
+          "accent": "sage"
+        },
+        {
+          "label": "Starliner-1",
+          "sublabel": "Uncrewed 2027",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Crew",
+          "sublabel": "From 2028",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Sequence from the 2024 Starliner crew test, through propulsion fixes and the uncrewed 2027 flight, to possible crewed flights from 2028.",
+    "brief": "Test, fix, test again, then crew."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
+      "publisher": "NASA",
+      "title": "NASA, Boeing programs evaluate Starliner readiness during review for Starliner-1",
+      "published": "2026-12-17",
+      "accessed": "2026-12-30",
+      "supports": [
+        "uncrewed, NET 2:35 p.m. EST 19 Jan 2027, Atlas V, SLC-41",
+        "engineering evaluation flight pushing propulsion beyond normal profile",
+        "upgrades since 2024 Crew Flight Test: propulsion thermal improvements, helium seal changes",
+        "lands in western US",
+        "crewed flights possibly as early as 2028"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-international-space-station",
+      "how-do-rockets-work"
+    ]
+  },
+  "development": {
+    "event": "NASA's readiness review for Starliner-1, reported on 17 December 2026, set an uncrewed launch for no earlier than 19 January 2027.",
+    "eventDate": "2026-12-17",
+    "primarySource": 0,
+    "whyNow": "The launch target is three weeks away.",
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "event": "NASA reports the Starliner-1 readiness review",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-is-starliner-flying-without-crew",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}
