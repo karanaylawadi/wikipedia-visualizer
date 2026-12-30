@@ -20,8 +20,8 @@
   "answer": "Both start as snow that melts in a warm layer of air above the ground. Sleet only partly melts and refreezes into ice pellets before landing. Freezing rain melts completely and freezes only when it touches a cold surface, coating it in ice.",
   "body": [
     "Snow reaches the ground when the air stays at or below 32°F (0°C) all the way down from the cloud. Sleet and freezing rain happen when a layer of warmer air sits above freezing air near the surface.",
-    "Sleet forms when snowflakes fall through a shallow warm layer and only partly melt. The slushy drops then refreeze in a deep layer of freezing air and reach the ground as pellets that bounce. A long, heavy fall of sleet can pile up much like snow.",
-    "Freezing rain forms when the warm layer melts the snowflakes completely. The drops then cross only a thin freezing layer near the ground, so they have no time to refreeze in the air. Instead they freeze on contact with roads, trees and power lines, and several hours or more of it is called an ice storm."
+    "Sleet forms when snowflakes fall through a shallow warm layer and only partly melt. The slushy drops then refreeze in a deep layer of freezing air and reach the ground as ice pellets that bounce.",
+    "Freezing rain forms when the warm layer melts the snowflakes completely. The drops then cross only a thin freezing layer near the ground, so they have no time to refreeze in the air. Instead they freeze on contact with roads, trees and power lines."
   ],
   "bodySources": [
     [
@@ -39,31 +39,31 @@
   ],
   "facts": [
     {
-      "headline": "Sleet bounces",
-      "text": "Sleet reaches the ground as frozen pellets that bounce when they land.",
-      "source": 0
+      "headline": "Sleet packs densely",
+      "text": "An inch of rain can make as little as 2 inches of sleet, compared with about 13 inches of snow on average in the US.",
+      "source": 2
     },
     {
-      "headline": "Rain that freezes later",
-      "text": "Freezing rain falls as liquid and freezes only on contact with surfaces at or below 32°F.",
+      "headline": "Pellets can pile up",
+      "text": "A long, heavy fall of sleet can build up on the ground much like snow.",
       "source": 1
     },
     {
-      "headline": "Ice can snap power lines",
-      "text": "In an ice storm, tree branches and power lines can snap under the weight of the ice.",
-      "source": 0
+      "headline": "Ice that downs towers",
+      "text": "Half an inch of ice is heavy enough to bring down tree limbs, power lines and even communication towers.",
+      "source": 3
     }
   ],
   "faq": [
     {
-      "q": "Can sleet build up on the ground?",
-      "a": "Yes. Depending on how heavy and long it falls, sleet can pile up much like snow.",
-      "source": 1
+      "q": "What is an ice storm?",
+      "a": "Freezing rain that builds up over several hours or more; the National Weather Service in New York uses at least half an inch of ice as its test.",
+      "source": 3
     },
     {
-      "q": "What is an ice storm?",
-      "a": "A significant build-up of freezing rain lasting several hours or more.",
-      "source": 1
+      "q": "How much warning comes before a US winter storm?",
+      "a": "Winter Storm Watches go out 12 to 48 hours ahead, and Warnings 12 to 24 hours ahead.",
+      "source": 2
     }
   ],
   "commonMistake": "\"Freezing rain falls as ice.\" It falls as liquid drops and turns to ice only when it hits something at or below freezing.",
@@ -73,50 +73,118 @@
       "Freezing rain"
     ],
     "notes": [
-      "Sleet: shallow warm layer, deep cold layer, pellets that bounce.",
-      "Freezing rain: deep warm layer, thin cold layer, a glaze of ice."
+      "Sleet: a shallow warm layer, then a deep freezing layer, so drops refreeze into pellets.",
+      "Freezing rain: a deep warm layer, then a thin freezing layer, so drops freeze on contact."
     ],
     "spec": {
-      "kind": "comparison",
+      "kind": "geography",
       "states": [
         {
-          "leftTitle": "Sleet",
-          "leftValue": "Ice pellets",
-          "leftPoints": [
-            "Partly melts aloft",
-            "Refreezes in deep cold air",
-            "Bounces on landing"
+          "sky": "#D9E3EA",
+          "layers": [
+            {
+              "label": "Snow falls from the cloud",
+              "color": "#EEF3F7",
+              "y": 0,
+              "height": 44,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Shallow warm layer: partial melting",
+              "color": "#E8A97E",
+              "y": 44,
+              "height": 36,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Deep freezing layer: drops refreeze",
+              "color": "#7FB6DA",
+              "y": 80,
+              "height": 96,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Ice pellets bounce",
+              "color": "#6E7F8C",
+              "y": 176,
+              "height": 28
+            }
           ],
-          "rightTitle": "Freezing rain",
-          "rightValue": "Liquid drops",
-          "rightPoints": [
-            "Melts completely aloft",
-            "Thin cold layer at ground",
-            "Freezes on contact"
+          "markers": [
+            {
+              "x": 340,
+              "y": 70,
+              "label": "Slushy drop"
+            },
+            {
+              "x": 340,
+              "y": 160,
+              "label": "Ice pellet"
+            }
           ],
-          "highlight": "left"
+          "arrows": [
+            {
+              "d": "M380 20 L380 170",
+              "label": "Falls",
+              "color": "#17212B"
+            }
+          ]
         },
         {
-          "leftTitle": "Sleet",
-          "leftValue": "Ice pellets",
-          "leftPoints": [
-            "Partly melts aloft",
-            "Refreezes in deep cold air",
-            "Bounces on landing"
+          "sky": "#D9E3EA",
+          "layers": [
+            {
+              "label": "Snow falls from the cloud",
+              "color": "#EEF3F7",
+              "y": 0,
+              "height": 44,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Deep warm layer: snow melts fully",
+              "color": "#E8A97E",
+              "y": 44,
+              "height": 104,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Thin freezing layer",
+              "color": "#7FB6DA",
+              "y": 148,
+              "height": 28,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Glaze forms on contact",
+              "color": "#6E7F8C",
+              "y": 176,
+              "height": 28
+            }
           ],
-          "rightTitle": "Freezing rain",
-          "rightValue": "Liquid drops",
-          "rightPoints": [
-            "Melts completely aloft",
-            "Thin cold layer at ground",
-            "Freezes on contact"
+          "markers": [
+            {
+              "x": 340,
+              "y": 110,
+              "label": "Raindrop"
+            },
+            {
+              "x": 340,
+              "y": 196,
+              "label": "Ice glaze"
+            }
           ],
-          "highlight": "right"
+          "arrows": [
+            {
+              "d": "M380 20 L380 170",
+              "label": "Falls",
+              "color": "#17212B"
+            }
+          ]
         }
       ]
     },
-    "altText": "Side-by-side comparison of how sleet and freezing rain form.",
-    "brief": "Same snow, different endings."
+    "altText": "Two temperature cross-sections: sleet forms under a shallow warm layer and freezing rain under a deep one.",
+    "brief": "Same snow, different warm layers."
   },
   "sources": [
     {
@@ -142,6 +210,27 @@
         "freezing rain melts completely and refreezes on contact with surfaces at or below 32°F",
         "ice storm: significant accumulation over several hours",
         "snow when at or below 32°F"
+      ]
+    },
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/winter/faq/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Winter Weather FAQ",
+      "accessed": "2026-12-30",
+      "supports": [
+        "on average 13 inches of snow equals one inch of rain in the US",
+        "ratio varies from 2 inches for sleet to nearly 50 inches for dry, powdery snow",
+        "Winter Storm Warnings issued 12-24 hours ahead; Watches 12-48 hours ahead"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/okx/winterpns4",
+      "publisher": "National Weather Service New York, NY",
+      "title": "Winter Weather Terms",
+      "accessed": "2026-12-30",
+      "supports": [
+        "ice storm: radial ice accumulation of at least one half inch",
+        "ice weight can down tree limbs, power lines and communication towers"
       ]
     }
   ],

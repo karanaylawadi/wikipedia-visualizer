@@ -19,15 +19,10 @@
   ],
   "answer": "A monsoon is a seasonal shift in the winds, not a single storm. In early summer the land warms faster than the ocean, warm air rising off the land reverses the wind, and moist ocean air flows inland to bring a rainy season.",
   "body": [
-    "The word comes from the Arabic mausim, meaning season. A monsoon can bring a very wet season or a very dry one; winter monsoons near the Indian Ocean are usually dry.",
-    "The heaviest monsoon rains fall in summer around the Indian Ocean, in countries such as India and Sri Lanka. There the wet season can last for months.",
-    "The North American monsoon begins in Mexico in June, reaches the US Southwest in July and ends by mid-September, when the winds blow from the west again. Its low-level moisture comes mainly from the Gulf of California and the eastern Pacific. More than half of the yearly rain in Arizona and New Mexico falls in this season."
+    "A monsoon can bring a very wet season or a very dry one, and winter monsoons near the Indian Ocean are usually dry. The heaviest rain comes with the summer monsoon around the Indian Ocean, in countries such as India and Sri Lanka, where the wet season can last for months.",
+    "The North American monsoon begins over south-western Mexico in late May or June, reaches the US Southwest in July and ends by mid-September, when the winds blow from the west again. More than half of the yearly rain in Arizona and New Mexico falls in this season."
   ],
   "bodySources": [
-    [
-      0,
-      2
-    ],
     [
       0,
       2
@@ -44,37 +39,37 @@
       "source": 0
     },
     {
-      "headline": "Half of Arizona's rain",
-      "text": "More than 50 per cent of the yearly rain in Arizona and New Mexico falls from July to September.",
-      "source": 0
+      "headline": "Up to 15 inches in Mexico",
+      "text": "The monsoon can bring 10 to 15 inches of rain to Mexico's Sierra Madre Occidental mountains.",
+      "source": 1
     },
     {
-      "headline": "A pattern, not a storm",
-      "text": "A monsoon is a large-scale pattern that causes summer thunderstorms; one storm is not a monsoon.",
+      "headline": "Bursts and breaks",
+      "text": "A monsoon season swings between stormy spells called bursts and quieter spells called breaks.",
       "source": 1
     }
   ],
   "faq": [
     {
       "q": "Is a monsoon a storm?",
-      "a": "No. It is a seasonal wind pattern that brings the storms; calling a single thunderstorm a monsoon is incorrect.",
+      "a": "No. It is a large-scale seasonal pattern; a single thunderstorm is not a monsoon, however severe.",
       "source": 1
     },
     {
-      "q": "When is the North American monsoon?",
-      "a": "It starts in Mexico in June, reaches the US Southwest in July and ends by mid-September.",
-      "source": 0
+      "q": "Where does the North American monsoon's moisture come from?",
+      "a": "Low-level moisture comes mainly from the Gulf of California and the eastern Pacific, with upper-level moisture from the Gulf of Mexico.",
+      "source": 1
     }
   ],
   "commonMistake": "\"A monsoon is a heavy rainstorm.\" It is a seasonal wind shift, and it can bring a dry season as well as a wet one.",
   "visual": {
     "controls": [
-      "June",
+      "Late May to June",
       "July",
       "Mid-September"
     ],
     "notes": [
-      "The North American monsoon begins over Mexico.",
+      "The North American monsoon begins over south-western Mexico.",
       "It reaches the US Southwest and the summer storms arrive.",
       "Winds turn back to the west and the season ends."
     ],
@@ -83,7 +78,7 @@
       "background": "light",
       "events": [
         {
-          "date": "June",
+          "date": "May–Jun",
           "title": "Starts in Mexico",
           "detail": "Winds shift and moist air moves in",
           "accent": "sage"
@@ -102,7 +97,7 @@
         }
       ]
     },
-    "altText": "Timeline of the North American monsoon from June to mid-September.",
+    "altText": "Timeline of the North American monsoon from late May to mid-September.",
     "brief": "One monsoon season."
   },
   "sources": [
