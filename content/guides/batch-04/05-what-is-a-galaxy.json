@@ -17,14 +17,14 @@
     "what galaxy do we live in",
     "what holds a galaxy together"
   ],
-  "answer": "A galaxy is a huge collection of gas, dust and billions of stars, all held together by gravity. Our solar system is a small part of one, the Milky Way. Some scientists think there could be as many as one hundred billion galaxies in the universe.",
+  "answer": "A galaxy is a huge collection of gas, dust and billions of stars, all held together by gravity. Our solar system is a small part of one, the Milky Way.",
   "body": [
-    "Galaxies come in different shapes. Spiral galaxies, like ours, have curved arms that make them look like a pinwheel.",
-    "Elliptical galaxies are smooth and oval shaped. Galaxies that are neither spirals nor ovals are called irregular galaxies."
+    "The Milky Way is about 100,000 light-years across. The Sun sits about 8 kiloparsecs, roughly 26,000 light-years, from the centre, on a spiral arm called the Orion Arm.",
+    "Galaxies come in three main shapes. Spirals like ours have curved arms that make them look like a pinwheel. Ellipticals are smooth ovals, and galaxies that fit neither group are called irregular."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
       0
@@ -37,58 +37,121 @@
       "source": 0
     },
     {
-      "headline": "Pinwheel arms",
-      "text": "Spiral galaxies, like the Milky Way, have curved arms that make them look like a pinwheel.",
-      "source": 0
+      "headline": "A 100,000-year crossing",
+      "text": "A light-year is the distance light travels in a year, so light needs about 100,000 years to cross the Milky Way.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What galaxy do we live in?",
-      "a": "The Milky Way. Our solar system is a small part of it.",
-      "source": 0
+      "q": "Is the Sun at the centre of the Milky Way?",
+      "a": "No. It lies about 26,000 light-years from the centre, on the Orion Arm.",
+      "source": 1
     },
     {
-      "q": "What are the main types of galaxies?",
-      "a": "Spiral, elliptical (smooth and oval) and irregular galaxies.",
+      "q": "What holds a galaxy together?",
+      "a": "Gravity. It keeps the galaxy's stars, gas and dust bound together.",
       "source": 0
     }
   ],
   "commonMistake": "\"The Milky Way is the whole universe.\" It is one galaxy among possibly a hundred billion.",
   "visual": {
     "controls": [
-      "Spiral",
-      "Elliptical",
-      "Irregular"
+      "Centre",
+      "Spiral arms",
+      "Our Sun",
+      "Size"
     ],
     "notes": [
-      "Spiral galaxies have curved arms, like a pinwheel. The Milky Way is one.",
-      "Elliptical galaxies are smooth and oval shaped.",
-      "Irregular galaxies are neither spirals nor ovals."
+      "Stars crowd together in a bright central bulge.",
+      "Curved arms wind out from the centre, giving the galaxy its pinwheel shape.",
+      "The Sun sits about 26,000 light-years from the centre, on the Orion Arm.",
+      "The whole disc is about 100,000 light-years across."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Spiral",
-          "sublabel": "Pinwheel arms",
-          "accent": "cobalt"
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 92,
+          "fill": "#1E3A75"
         },
         {
-          "label": "Elliptical",
-          "sublabel": "Smooth oval",
-          "accent": "sage"
+          "type": "path",
+          "d": "M215 102 C 262 58, 304 92, 292 142 C 272 190, 172 196, 140 160",
+          "stroke": "#8FB3E8",
+          "strokeWidth": 7,
+          "fill": "none"
         },
         {
-          "label": "Irregular",
-          "sublabel": "No set shape",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M215 102 C 168 146, 126 112, 138 62 C 158 14, 258 8, 290 44",
+          "stroke": "#8FB3E8",
+          "strokeWidth": 7,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 16,
+          "fill": "#F2D9A0"
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 172,
+          "r": 5,
+          "fill": "#E8B83A"
+        },
+        {
+          "type": "path",
+          "d": "M123 194 L307 194",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 102,
+          "labelX": 345,
+          "labelY": 30,
+          "label": "Central bulge",
+          "anchor": "start"
+        },
+        {
+          "x": 292,
+          "y": 142,
+          "labelX": 345,
+          "labelY": 140,
+          "label": "Spiral arm",
+          "anchor": "start"
+        },
+        {
+          "x": 160,
+          "y": 172,
+          "labelX": 80,
+          "labelY": 150,
+          "label": "Our Sun",
+          "anchor": "middle"
+        },
+        {
+          "x": 307,
+          "y": 194,
+          "labelX": 362,
+          "labelY": 196,
+          "label": "100,000 ly",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Diagram of the three main galaxy types.",
-    "brief": "Three galaxy shapes."
+    "altText": "Top-down sketch of the Milky Way: a bright central bulge, two curving spiral arms, the Sun marked on an outer arm, and a scale bar for the galaxy's width.",
+    "brief": "Where we are in our own galaxy, drawn as a simple map rather than a list of galaxy types."
   },
   "sources": [
     {
@@ -105,6 +168,16 @@
         "irregular",
         "as many as one hundred billion galaxies"
       ]
+    },
+    {
+      "url": "https://imagine.gsfc.nasa.gov/features/cosmic/milkyway_info.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Imagine the Universe: The Milky Way Galaxy",
+      "accessed": "2026-12-29",
+      "supports": [
+        "about 100,000 light years or about 30 kpc across",
+        "Sun lies about 8 kpc from the center on the Orion Arm"
+      ]
     }
   ],
   "links": {
@@ -118,7 +191,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "blockers": []
   }
 }

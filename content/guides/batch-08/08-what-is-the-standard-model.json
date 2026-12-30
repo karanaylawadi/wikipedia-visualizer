@@ -17,99 +17,257 @@
     "what is ordinary matter made of",
     "what completed the standard model"
   ],
-  "answer": "The Standard Model is scientists' current best theory of the most basic building blocks of the universe. It describes the particles that make up all known matter and three of the four fundamental forces.",
+  "answer": "The Standard Model is physicists' best theory of the smallest building blocks of matter. It describes 12 matter particles and the particles that carry three of the four fundamental forces. It was developed in the early 1970s.",
   "body": [
-    "All known matter is made of quarks and leptons. Ordinary matter needs only three of them: up quarks, down quarks and electrons.",
-    "The Standard Model explains electromagnetism, the strong force and the weak force, using force-carrying particles called bosons. Gravity, the fourth force, is not adequately explained by it. The final piece of the puzzle, the Higgs boson, was found at the Large Hadron Collider in 2012."
+    "The 12 matter particles split into six quarks and six leptons, each set arranged in three generations. Everyday matter uses only the lightest generation: up quarks, down quarks and electrons. Heavier particles decay into lighter, more stable ones.",
+    "Forces work through carrier particles called bosons. Gluons carry the strong force, photons carry electromagnetism, and the W and Z bosons carry the weak force. In 2012 the Higgs boson, the final piece of the model, was found at the Large Hadron Collider.",
+    "Gravity is the gap. A carrier for it, the graviton, has been proposed but never detected, and quantum theory has not been combined with general relativity. At the scale of particles gravity is so weak that the model still works."
   ],
   "bodySources": [
     [
+      1,
       0
     ],
     [
+      1,
+      0
+    ],
+    [
+      1,
       0
     ]
   ],
   "facts": [
     {
-      "headline": "Three ingredients",
-      "text": "Ordinary matter is made of just three types of particle: up quarks, down quarks and electrons.",
-      "source": 0
+      "headline": "Quarks hide in groups",
+      "text": "Quarks come in three 'colours' and only combine into colourless objects, so they are bound together inside larger particles.",
+      "source": 1
     },
     {
-      "headline": "Gravity left out",
-      "text": "Gravity is not adequately explained by the Standard Model.",
-      "source": 0
-    },
-    {
-      "headline": "Last piece in 2012",
-      "text": "The Higgs boson, found in 2012, was the final piece of the Standard Model puzzle.",
-      "source": 0
+      "headline": "Every lepton has a partner",
+      "text": "The electron, the muon and the tau are each paired with a neutrino.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "Which forces does the Standard Model explain?",
-      "a": "Electromagnetism, the strong force and the weak force.",
-      "source": 0
+      "q": "What are the three generations of particles?",
+      "a": "The first holds up and down quarks, the electron and its neutrino. The second holds charm and strange quarks, the muon and its neutrino. The third holds top and bottom quarks, the tau and its neutrino.",
+      "source": 1
     },
     {
-      "q": "Does the Standard Model include gravity?",
-      "a": "No. Gravity is not adequately explained by it.",
-      "source": 0
+      "q": "Is the Standard Model complete?",
+      "a": "No. It leaves out gravity, and CERN notes that it may be only part of a bigger picture.",
+      "source": 1
     }
   ],
   "commonMistake": "\"The Standard Model explains everything.\" It does not adequately explain gravity.",
   "visual": {
     "controls": [
-      "Explained",
-      "Not explained"
+      "Quarks",
+      "Leptons",
+      "Force carriers",
+      "Higgs boson"
     ],
     "notes": [
-      "The Standard Model covers electromagnetism, the strong force and the weak force.",
-      "Gravity is not adequately explained."
+      "Six quarks in three generations. Up and down quarks build protons and neutrons.",
+      "Six leptons: the electron, muon and tau, each paired with a neutrino.",
+      "Gluons, photons and the W and Z bosons carry the strong, electromagnetic and weak forces.",
+      "The Higgs boson, found at CERN in 2012, completed the model."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Explained",
-          "leftValue": "Three forces",
-          "leftPoints": [
-            "Electromagnetism",
-            "Strong force",
-            "Weak force"
-          ],
-          "rightTitle": "Not explained",
-          "rightValue": "Gravity",
-          "rightPoints": [
-            "Fourth force",
-            "Outside the model",
-            "Open question"
-          ],
-          "highlight": "left"
+          "type": "rect",
+          "x": 70,
+          "y": 24,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
         },
         {
-          "leftTitle": "Explained",
-          "leftValue": "Three forces",
-          "leftPoints": [
-            "Electromagnetism",
-            "Strong force",
-            "Weak force"
-          ],
-          "rightTitle": "Not explained",
-          "rightValue": "Gravity",
-          "rightPoints": [
-            "Fourth force",
-            "Outside the model",
-            "Open question"
-          ],
-          "highlight": "right"
+          "type": "rect",
+          "x": 108,
+          "y": 24,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 146,
+          "y": 24,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 70,
+          "y": 56,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 108,
+          "y": 56,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 146,
+          "y": 56,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 70,
+          "y": 88,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 108,
+          "y": 88,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 146,
+          "y": 88,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 70,
+          "y": 120,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 108,
+          "y": 120,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 146,
+          "y": 120,
+          "width": 34,
+          "height": 28,
+          "rx": 5,
+          "fill": "#CFE3D6"
+        },
+        {
+          "type": "rect",
+          "x": 194,
+          "y": 24,
+          "width": 34,
+          "height": 28,
+          "rx": 14,
+          "fill": "#F2D2C2"
+        },
+        {
+          "type": "rect",
+          "x": 194,
+          "y": 56,
+          "width": 34,
+          "height": 28,
+          "rx": 14,
+          "fill": "#F2D2C2"
+        },
+        {
+          "type": "rect",
+          "x": 194,
+          "y": 88,
+          "width": 34,
+          "height": 28,
+          "rx": 14,
+          "fill": "#F2D2C2"
+        },
+        {
+          "type": "rect",
+          "x": 194,
+          "y": 120,
+          "width": 34,
+          "height": 28,
+          "rx": 14,
+          "fill": "#F2D2C2"
+        },
+        {
+          "type": "circle",
+          "cx": 262,
+          "cy": 86,
+          "r": 17,
+          "fill": "#E8C66A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 52,
+          "labelX": 58,
+          "labelY": 56,
+          "label": "Quarks",
+          "anchor": "end"
+        },
+        {
+          "x": 70,
+          "y": 116,
+          "labelX": 58,
+          "labelY": 120,
+          "label": "Leptons",
+          "anchor": "end"
+        },
+        {
+          "x": 228,
+          "y": 38,
+          "labelX": 300,
+          "labelY": 38,
+          "label": "Force carriers",
+          "anchor": "start"
+        },
+        {
+          "x": 279,
+          "y": 86,
+          "labelX": 300,
+          "labelY": 110,
+          "label": "Higgs boson",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of forces explained and not explained by the Standard Model.",
-    "brief": "What the Standard Model covers."
+    "altText": "Grid of the Standard Model: three columns of quarks and leptons for the three generations, a column of four force-carrying bosons, and the Higgs boson beside them.",
+    "brief": "The particle table as a grid: 6 quarks and 6 leptons in three generations, 4 force carriers, and the Higgs."
   },
   "sources": [
     {
@@ -126,6 +284,21 @@
         "gravity not adequately explained",
         "Higgs boson final piece, 2012, LHC"
       ]
+    },
+    {
+      "url": "https://home.cern/science/physics/standard-model",
+      "publisher": "CERN",
+      "title": "The Standard Model",
+      "accessed": "2026-12-29",
+      "supports": [
+        "developed in the early 1970s",
+        "12 matter particles: six quarks and six leptons in three generations",
+        "gluon, photon, W and Z bosons carry strong, electromagnetic and weak forces",
+        "graviton not yet found; gravity not part of the Standard Model",
+        "quarks carry three colours and form colourless objects",
+        "each lepton paired with a neutrino",
+        "ATLAS and CMS reported the Higgs-like particle on 4 July 2012"
+      ]
     }
   ],
   "links": {
@@ -140,7 +313,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-29",
     "blockers": []
   }
 }
