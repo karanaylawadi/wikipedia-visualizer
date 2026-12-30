@@ -56,7 +56,7 @@
     },
     {
       "q": "How do engineers test a Mars rotor on Earth?",
-      "a": "In NASA Langley's Transonic Dynamics Tunnel, which can run at very low pressure to mimic Mars's thin air. A first series tested rotor performance in fast descent, hover and forward flight.",
+      "a": "In NASA Langley's Transonic Dynamics Tunnel, which can run at very low pressure to mimic Mars's thin air. Tests in October and November 2026 measured rotor performance in fast descent, hover and forward flight.",
       "source": 1
     }
   ],
@@ -137,24 +137,14 @@
     ]
   },
   "development": {
-    "event": "NASA Ames reported building the SkyFall heat shield on 29 December 2026.",
-    "eventDate": "2026-12-29",
+    "event": "NASA Ames is building SkyFall's heat shield; engineers inspected a demonstration forebody on 18 December 2026.",
+    "eventDate": "2026-12-18",
     "primarySource": 0,
-    "whyNow": "NASA published the heat-shield update on 29 December 2026.",
+    "whyNow": "NASA published a heat-shield update on 29 December and reported rotor tests conducted in October and November on 16 December 2026.",
     "timeline": [
-      {
-        "date": "2026-12-16",
-        "event": "NASA reports November wind-tunnel rotor tests at Langley",
-        "source": 1
-      },
       {
         "date": "2026-12-18",
         "event": "Engineers inspect a demonstration forebody heat shield at Ames",
-        "source": 0
-      },
-      {
-        "date": "2026-12-29",
-        "event": "NASA reports heat-shield construction at Ames",
         "source": 0
       }
     ]
