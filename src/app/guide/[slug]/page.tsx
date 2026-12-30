@@ -50,13 +50,26 @@ export default async function Page(props: Props) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
+              "@id": origin + "/guide/" + g.slug + "#article",
               headline: g.title,
               description: g.answer,
+              url: origin + "/guide/" + g.slug,
+              inLanguage: "en",
+              isAccessibleForFree: true,
               mainEntityOfPage: origin + "/guide/" + g.slug,
               author: {
                 "@type": "Organization",
                 name: "Team Visualizer.wiki",
                 url: origin + "/about",
+              },
+              publisher: {
+                "@type": "Organization",
+                name: "Team Visualizer.wiki",
+                url: origin + "/about",
+              },
+              about: {
+                "@type": "Thing",
+                name: g.topic,
               },
               citation: sources.map((s) => s.url),
             }).replaceAll("<", "\\u003c"),

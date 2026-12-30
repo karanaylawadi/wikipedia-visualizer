@@ -58,6 +58,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Why is the sky blue?"
       }
     ],
+    altText: "Diagram comparing short and long paths of sunlight through Earth's atmosphere.",
     controls: ["Midday", "Sunset"],
     notes: [
       "A shorter route through air leaves most colors in the direct beam.",
@@ -137,6 +138,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Phases and Motions of the Moon"
       }
     ],
+    altText: "Diagram showing the illuminated portions of the Moon seen during its main phases.",
     controls: ["New", "First quarter", "Full", "Last quarter"],
     notes: [
       "The lit side faces away from us.",
@@ -207,6 +209,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Tidal Variations: The Influence of Position and Distance"
       }
     ],
+    altText: "Comparison of spring tides around aligned Moon phases and neap tides around quarter Moon phases.",
     controls: ["Spring", "Neap"],
     notes: [
       "Around new and full moon, high water rises higher and low water falls lower.",
@@ -275,6 +278,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "The Seasons"
       }
     ],
+    altText: "Diagram comparing Earth's tilt toward the Sun in June and December.",
     controls: ["June", "December"],
     notes: [
       "At the June solstice the Northern Hemisphere leans toward the Sun.",
@@ -349,6 +353,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Eclipses of the Sun and Moon"
       }
     ],
+    altText: "Diagram comparing the usual offset of the Moon at new Moon with an eclipse alignment.",
     controls: ["Usual new moon", "Eclipse"],
     notes: [
       "The Moon’s shadow misses Earth. The offset is exaggerated here.",
@@ -422,6 +427,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "What causes a rainbow?"
       }
     ],
+    altText: "Diagram comparing one internal raindrop reflection with two reflections that form a double rainbow.",
     controls: ["One reflection", "Two reflections"],
     notes: [
       "The inner bow has red along its outer edge.",
@@ -495,6 +501,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Colours of Clouds"
       }
     ],
+    altText: "Cross-section comparing light escaping from a thin cloud and being reduced in a thick cloud.",
     controls: ["Thin cloud", "Thick cloud"],
     notes: [
       "More light escapes from the base, making the underside brighter.",
@@ -568,6 +575,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Eclipses of the Sun and Moon"
       }
     ],
+    altText: "Diagram comparing the Moon in the middle for a solar eclipse and Earth in the middle for a lunar eclipse.",
     controls: ["Solar eclipse", "Lunar eclipse"],
     notes: [
       "The Moon is in the middle. Its narrow dark shadow reaches a small part of Earth.",
@@ -642,6 +650,7 @@ const legacyGuides: GuideWithVisual[] = [
         "title": "Climate Change Lends New Color to the Ocean"
       }
     ],
+    altText: "Diagram comparing blue and red light paths through short and long columns of clear water.",
     controls: ["Short water path", "Long water path"],
     notes: [
       "Both red and blue light remain after a short path through clear water.",
