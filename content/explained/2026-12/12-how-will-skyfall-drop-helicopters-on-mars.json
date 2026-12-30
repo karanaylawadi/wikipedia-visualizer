@@ -53,6 +53,11 @@
       "q": "What will the helicopters do?",
       "a": "Search for subsurface ice, collect atmospheric data and demonstrate scouting and aerial mapping.",
       "source": 0
+    },
+    {
+      "q": "How do engineers test a Mars rotor on Earth?",
+      "a": "In NASA Langley's Transonic Dynamics Tunnel, which can run at very low pressure to mimic Mars's thin air. Tests in October and November 2026 measured rotor performance in fast descent, hover and forward flight.",
+      "source": 1
     }
   ],
   "commonMistake": "\"The helicopters will land on Mars inside a rover.\" They are released from the capsule in the air and fly down on their own.",
@@ -107,6 +112,21 @@
         "builds on Ingenuity, first powered controlled flight on another planet",
         "goals: subsurface ice, atmosphere, scouting for future missions"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+      "publisher": "NASA Science",
+      "title": "NASA's SkyFall mission completes initial wind tunnel rotor testing",
+      "published": "2026-12-16",
+      "updated": "2026-12-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "rotor test article tested at Langley's Transonic Dynamics Tunnel over several weeks in Oct-Nov 2026",
+        "tunnel's very low pressures approximate the thin Martian atmosphere",
+        "phase 1 measured rotor performance and control in high-speed descent, hover and forward flight",
+        "three rotorcraft released during entry fly autonomously to the surface",
+        "second Langley test series planned for 2027"
+      ]
     }
   ],
   "links": {
@@ -117,33 +137,26 @@
     ]
   },
   "development": {
-    "event": "NASA Ames reported building the SkyFall heat shield on 29 December 2026.",
-    "eventDate": "2026-12-29",
+    "event": "NASA Ames is building SkyFall's heat shield; engineers inspected a demonstration forebody on 18 December 2026.",
+    "eventDate": "2026-12-18",
     "primarySource": 0,
-    "whyNow": "NASA published the heat-shield update on 29 December 2026.",
+    "whyNow": "NASA published a heat-shield update on 29 December and reported rotor tests conducted in October and November on 16 December 2026.",
     "timeline": [
       {
         "date": "2026-12-18",
         "event": "Engineers inspect a demonstration forebody heat shield at Ames",
         "source": 0
-      },
-      {
-        "date": "2026-12-29",
-        "event": "NASA reports heat-shield construction at Ames",
-        "source": 0
       }
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/how-will-skyfall-drop-helicopters-on-mars",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }

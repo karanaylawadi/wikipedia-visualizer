@@ -21,14 +21,15 @@
   "answer": "They are a set of shared, non-binding principles for peaceful exploration of the Moon, Mars and beyond. The United States and seven other countries founded them in 2020. By late December 2026, 79 nations had signed, including a record 20 during 2026.",
   "body": [
     "The Accords set out 10 principles. They include sharing scientific data, making equipment interoperable, avoiding harmful interference with other missions and limiting space debris. The aim is to agree how nations behave before many missions are operating near each other on the Moon.",
-    "They build on the 1967 Outer Space Treaty rather than replacing it. Signings sped up in 2026, which set a record for new members. Kazakhstan was among the countries that joined in December."
+    "They build on the 1967 Outer Space Treaty rather than replacing it. Signings sped up in 2026, which set a record for new members. Kazakhstan became the 79th signatory on 13 December, at a ceremony in Miami Beach."
   ],
   "bodySources": [
     [
       0
     ],
     [
-      0
+      0,
+      1
     ]
   ],
   "facts": [
@@ -143,6 +144,18 @@
         "build on the Outer Space Treaty"
       ],
       "note": "59 before 2026 is 79 minus the 20 signed in 2026."
+    },
+    {
+      "url": "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+      "publisher": "NASA",
+      "title": "Kazakhstan joins Artemis Accords as NASA reaches record signing year",
+      "published": "2026-12-13",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Kazakhstan signed 13 Dec 2026 in Miami Beach, on the sidelines of the G20 Leaders' Summit",
+        "79th signatory",
+        "brought 2026 signings to a record 20, the most in a single year"
+      ]
     }
   ],
   "links": {
@@ -153,28 +166,26 @@
     ]
   },
   "development": {
-    "event": "NASA's 28 December 2026 review of the Accords: 79 signatories after a record year.",
-    "eventDate": "2026-12-28",
+    "event": "Kazakhstan signed the Artemis Accords on 13 December 2026 as the 79th nation, the record 20th signing of the year.",
+    "eventDate": "2026-12-13",
     "primarySource": 0,
-    "whyNow": "NASA published its year-end Accords summary on 28 December 2026.",
+    "whyNow": "NASA published a year-end Accords summary on 28 December 2026 following Kazakhstan's signing on 13 December.",
     "timeline": [
       {
-        "date": "2026-12-28",
-        "event": "NASA reports 79 signatories",
-        "source": 0
+        "date": "2026-12-13",
+        "event": "Kazakhstan signs as the 79th nation",
+        "source": 1
       }
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/what-are-the-artemis-accords",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }

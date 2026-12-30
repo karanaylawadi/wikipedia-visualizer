@@ -21,7 +21,7 @@
   "answer": "Because it is a test. NASA and Boeing will use the uncrewed Starliner-1 flight, targeted for no earlier than 19 January 2027, to check changes made to the spacecraft's propulsion after the 2024 Crew Flight Test. Crewed flights could follow as early as 2028.",
   "body": [
     "The 2024 Crew Flight Test exposed problems with Starliner's propulsion system. Since then the teams have improved how the thrusters handle heat and changed helium seals. Starliner-1 will push the propulsion system beyond a normal mission profile to gather data on those upgrades.",
-    "The capsule is due to launch at 2:35 p.m. EST on an Atlas V rocket from Space Launch Complex 41 in Florida. NASA and Boeing reviewed its readiness in December 2026 before setting that target."
+    "The launch is targeted for no earlier than 2:35 p.m. EST on 19 January 2027 on an Atlas V rocket from Space Launch Complex 41 in Florida. NASA and Boeing began a two-part program readiness review on 16 December 2026; the remaining review includes rocket readiness before NASA's final agency-level assessment."
   ],
   "bodySources": [
     [
@@ -39,8 +39,8 @@
     },
     {
       "headline": "Crew from 2028",
-      "text": "NASA says crewed Starliner rotation flights could begin as early as 2028.",
-      "source": 0
+      "text": "Boeing plans the first crewed rotation flight, Starliner-2, for 2028.",
+      "source": 1
     }
   ],
   "faq": [
@@ -53,6 +53,11 @@
       "q": "Is the launch date fixed?",
       "a": "No. 19 January 2027 is a no-earlier-than target and can move.",
       "source": 0
+    },
+    {
+      "q": "Will Starliner-1 carry anything?",
+      "a": "Yes. Boeing says the uncrewed flight will carry cargo to the International Space Station.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Starliner-1 is a crew rotation mission.\" It will fly without astronauts as an engineering evaluation flight.",
@@ -110,7 +115,21 @@
         "engineering evaluation flight pushing propulsion beyond normal profile",
         "upgrades since 2024 Crew Flight Test: propulsion thermal improvements, helium seal changes",
         "lands in western US",
-        "crewed flights possibly as early as 2028"
+        "crewed flights possibly as early as 2028",
+        "first part of program review began 16 Dec 2026; second part evaluates remaining work including Atlas V readiness before agency-level review"
+      ]
+    },
+    {
+      "url": "https://www.boeing.com/space/starliner/starliner-1",
+      "publisher": "Boeing",
+      "title": "Starliner-1 mission updates",
+      "published": null,
+      "updated": "2026-09-28",
+      "accessed": "2026-12-30",
+      "supports": [
+        "uncrewed Starliner-1 to carry cargo to the ISS",
+        "targeted for the December 2026/January 2027 timeframe (as of Sep 2026)",
+        "crewed Starliner-2 planned for 2028"
       ]
     }
   ],
@@ -122,28 +141,26 @@
     ]
   },
   "development": {
-    "event": "NASA's readiness review for Starliner-1, reported on 17 December 2026, set an uncrewed launch for no earlier than 19 January 2027.",
-    "eventDate": "2026-12-17",
+    "event": "NASA and Boeing began the first part of the Starliner-1 flight readiness review on 16 December 2026; the uncrewed flight targets a launch no earlier than 19 January 2027.",
+    "eventDate": "2026-12-16",
     "primarySource": 0,
     "whyNow": "The launch target is three weeks away.",
     "timeline": [
       {
-        "date": "2026-12-17",
-        "event": "NASA reports the Starliner-1 readiness review",
+        "date": "2026-12-16",
+        "event": "NASA and Boeing begin the first part of the program readiness review",
         "source": 0
       }
     ]
   },
   "byline": "Team Visualizer.wiki",
-  "published": null,
+  "published": "2026-12-30",
   "updated": "2026-12-30",
   "proposedCanonicalPath": "/explained/why-is-starliner-flying-without-crew",
   "provenance": [],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2026-12-30",
-    "blockers": [
-      "Awaiting independent editorial review and lead acceptance"
-    ]
+    "blockers": []
   }
 }

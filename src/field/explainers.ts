@@ -94,6 +94,16 @@ export const APPROVED_EXPLAINER_SLUGS = new Set<string>([
   "how-does-the-space-station-stay-cool",
   "how-does-the-x-59-quiet-the-sonic-boom",
   "why-is-artemis-iii-not-landing-on-the-moon",
+  "why-does-kilauea-erupt-in-episodes",
+  "how-does-bepicolombo-put-two-spacecraft-around-mercury",
+  "what-does-a-month-above-2c-mean",
+  "how-does-icecube-catch-neutrinos",
+  "how-will-skyfall-drop-helicopters-on-mars",
+  "why-launch-science-balloons-from-antarctica",
+  "what-are-the-artemis-accords",
+  "which-mars-mission-has-lasted-longest",
+  "why-is-starliner-flying-without-crew",
+  "what-do-romans-first-images-show",
 ]);
 
 export const EXPLAINERS_PREVIEW = process.env.EXPLAINERS_PREVIEW === "1";
