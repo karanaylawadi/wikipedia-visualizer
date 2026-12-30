@@ -15,8 +15,13 @@ behind the development, using the guide format, and adds:
 - `proposedCanonicalPath`: `/explained/<slug>`
 - one original static-SVG cover per draft in `<month>/covers/covers.json`
 
-Nothing here is imported by the app. There is no `/explained/` route,
-sitemap entry or index until the section and each draft pass review.
+`src/field/explainers.ts` imports these files for the `/explained/` section.
+A page is public only when all three hold: its slug is in
+`APPROVED_EXPLAINER_SLUGS`, its readiness is `ready`, and `published` holds
+its real release date. Only public pages reach the sitemap, and `/explained`
+returns 404 while none are public. A staging build may set
+`EXPLAINERS_PREVIEW=1` to render every draft for review; those pages carry
+`noindex, nofollow` and stay out of the sitemap. There is no news sitemap.
 
 Check a month's drafts with:
 

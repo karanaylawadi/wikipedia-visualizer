@@ -18,5 +18,69 @@
   "why-does-kilauea-erupt-in-episodes": {
     "bg": "#2a1c24",
     "body": "<circle cx=\"30\" cy=\"20\" r=\"1.3\" fill=\"#fff4d8\"/><circle cx=\"280\" cy=\"24\" r=\"1.5\" fill=\"#fff4d8\"/><circle cx=\"230\" cy=\"14\" r=\"1.1\" fill=\"#fff4d8\"/><path d=\"M0 164L0 128Q80 118 120 120L200 120Q260 118 320 128V164Z\" fill=\"#4a3a3a\"/><path d=\"M120 120Q160 134 200 120\" fill=\"#e2572f\"/><path d=\"M160 124Q150 80 158 30Q162 20 166 30Q172 80 162 124Z\" fill=\"#f6a14a\"/><path d=\"M160 124Q156 90 160 56Q164 90 162 124Z\" fill=\"#ffe08a\"/><circle cx=\"140\" cy=\"52\" r=\"2.5\" fill=\"#f6a14a\"/><circle cx=\"184\" cy=\"44\" r=\"2\" fill=\"#f6a14a\"/><circle cx=\"132\" cy=\"76\" r=\"2\" fill=\"#e2572f\"/><circle cx=\"192\" cy=\"70\" r=\"2.5\" fill=\"#e2572f\"/><path d=\"M30 104Q60 96 90 104\" fill=\"none\" stroke=\"#8fb07c\" stroke-width=\"3\"/><path d=\"M230 104Q260 112 290 104\" fill=\"none\" stroke=\"#5fb0d6\" stroke-width=\"3\"/>"
+  },
+  "how-does-bepicolombo-put-two-spacecraft-around-mercury": {
+    "bg": "#1b1f33",
+    "body": "<circle cx=\"300\" cy=\"20\" r=\"34\" fill=\"#f6c45a\" opacity=\".9\"/><circle cx=\"130\" cy=\"92\" r=\"40\" fill=\"#8d8a86\"/><circle cx=\"118\" cy=\"80\" r=\"6\" fill=\"#77736f\"/><circle cx=\"146\" cy=\"104\" r=\"8\" fill=\"#77736f\"/><ellipse cx=\"130\" cy=\"92\" rx=\"96\" ry=\"34\" fill=\"none\" stroke=\"#9fb8e8\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/><ellipse cx=\"130\" cy=\"92\" rx=\"70\" ry=\"56\" fill=\"none\" stroke=\"#e7a07a\" stroke-width=\"1.5\" stroke-dasharray=\"3 5\"/><rect x=\"220\" y=\"86\" width=\"14\" height=\"10\" fill=\"#d9e4f6\"/><path d=\"M206 91H220M234 91H248\" stroke=\"#5f86d6\" stroke-width=\"4\"/><rect x=\"188\" y=\"40\" width=\"12\" height=\"12\" fill=\"#f1d6c4\"/>"
+  },
+  "how-does-hera-orbit-an-asteroid": {
+    "bg": "#101a30",
+    "body": "<circle cx=\"40\" cy=\"30\" r=\"1.4\" fill=\"#fff\"/><circle cx=\"280\" cy=\"140\" r=\"1.2\" fill=\"#fff\"/><circle cx=\"250\" cy=\"26\" r=\"1\" fill=\"#fff\"/><rect x=\"70\" y=\"30\" width=\"180\" height=\"104\" fill=\"none\" stroke=\"#8fb4f0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M152 76q8-12 20-4q10 6 4 16q-8 12-20 6q-12-6-4-18z\" fill=\"#9b8b78\"/><circle cx=\"196\" cy=\"68\" r=\"5\" fill=\"#b9a990\"/><rect x=\"244\" y=\"24\" width=\"12\" height=\"12\" fill=\"#e8a27c\"/><path d=\"M232 30H244M256 30H268\" stroke=\"#d9e4f6\" stroke-width=\"3\"/>"
+  },
+  "how-big-was-the-2026-ozone-hole": {
+    "bg": "#0f2a44",
+    "body": "<circle cx=\"160\" cy=\"82\" r=\"70\" fill=\"#3d78a8\"/><circle cx=\"160\" cy=\"82\" r=\"52\" fill=\"#6a3b8e\" opacity=\".85\"/><circle cx=\"160\" cy=\"82\" r=\"34\" fill=\"#b04a6a\" opacity=\".8\"/><path d=\"M150 70q10-8 22 0q6 10-4 18q-14 4-20-6z\" fill=\"#f2f4f6\"/><path d=\"M248 30v100M240 40h16M240 120h16\" stroke=\"#f2c27a\" stroke-width=\"2\"/>"
+  },
+  "what-does-a-month-above-2c-mean": {
+    "bg": "#2b1a14",
+    "body": "<path d=\"M20 140L60 128L100 130L140 116L180 110L220 92L260 70L300 34\" fill=\"none\" stroke=\"#f08a4b\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M20 60H300\" stroke=\"#f2d6a2\" stroke-width=\"1.5\" stroke-dasharray=\"6 6\"/><circle cx=\"300\" cy=\"34\" r=\"7\" fill=\"#ffd38a\"/><path d=\"M20 150H300\" stroke=\"#6b4a3a\" stroke-width=\"2\"/>"
+  },
+  "why-did-nicer-stop-observing": {
+    "bg": "#14203a",
+    "body": "<rect x=\"20\" y=\"110\" width=\"280\" height=\"10\" fill=\"#6c7a92\"/><rect x=\"40\" y=\"70\" width=\"70\" height=\"40\" fill=\"#3d5c8a\" stroke=\"#9fb8e8\"/><rect x=\"190\" y=\"62\" width=\"60\" height=\"40\" rx=\"4\" fill=\"#d9dee8\"/><g fill=\"#8a96aa\"><circle cx=\"204\" cy=\"76\" r=\"5\"/><circle cx=\"220\" cy=\"76\" r=\"5\"/><circle cx=\"236\" cy=\"76\" r=\"5\"/><circle cx=\"204\" cy=\"90\" r=\"5\"/><circle cx=\"220\" cy=\"90\" r=\"5\"/><circle cx=\"236\" cy=\"90\" r=\"5\"/></g><path d=\"M220 102V110\" stroke=\"#d9dee8\" stroke-width=\"4\"/><circle cx=\"280\" cy=\"26\" r=\"5\" fill=\"#b8d8ff\"/><path d=\"M262 26H298M280 8V44\" stroke=\"#b8d8ff\" stroke-width=\"1.5\"/>"
+  },
+  "how-does-icecube-catch-neutrinos": {
+    "bg": "#e7f0f6",
+    "body": "<rect x=\"0\" y=\"0\" width=\"320\" height=\"30\" fill=\"#ffffff\"/><rect x=\"0\" y=\"30\" width=\"320\" height=\"134\" fill=\"#c9def0\"/><g stroke=\"#4f6f8f\" stroke-width=\"1.5\"><path d=\"M70 36V160M120 36V160M170 36V160M220 36V160M270 36V160\"/></g><g fill=\"#2e4a6a\"><circle cx=\"70\" cy=\"70\" r=\"3\"/><circle cx=\"120\" cy=\"100\" r=\"3\"/><circle cx=\"170\" cy=\"60\" r=\"3\"/><circle cx=\"220\" cy=\"120\" r=\"3\"/><circle cx=\"270\" cy=\"84\" r=\"3\"/></g><circle cx=\"190\" cy=\"104\" r=\"20\" fill=\"#5aa8ff\" opacity=\".6\"/><path d=\"M20 160L190 104\" stroke=\"#c2532a\" stroke-width=\"2\"/>"
+  },
+  "how-will-skyfall-drop-helicopters-on-mars": {
+    "bg": "#3a1e18",
+    "body": "<path d=\"M0 130Q80 118 160 126T320 120V164H0Z\" fill=\"#b5552d\"/><path d=\"M140 30L180 30L196 56L124 56Z\" fill=\"#d9c2a8\"/><path d=\"M118 58H202\" stroke=\"#f2a35a\" stroke-width=\"5\"/><g stroke=\"#efe6dc\" stroke-width=\"2\"><path d=\"M74 88H106M90 88V98\"/><path d=\"M214 80H246M230 80V90\"/><path d=\"M146 102H178M162 102V112\"/></g><g fill=\"#efe6dc\"><rect x=\"84\" y=\"98\" width=\"12\" height=\"7\"/><rect x=\"224\" y=\"90\" width=\"12\" height=\"7\"/><rect x=\"156\" y=\"112\" width=\"12\" height=\"7\"/></g>"
+  },
+  "why-launch-science-balloons-from-antarctica": {
+    "bg": "#cfe2f3",
+    "body": "<rect x=\"0\" y=\"132\" width=\"320\" height=\"32\" fill=\"#f4f8fb\"/><path d=\"M0 132Q160 122 320 132\" fill=\"none\" stroke=\"#a8bccf\"/><path d=\"M170 22c-18 0-30 14-30 30 0 14 14 22 30 30 16-8 30-16 30-30 0-16-12-30-30-30z\" fill=\"#ffffff\" stroke=\"#8c99a8\"/><path d=\"M170 82V100\" stroke=\"#5b7895\"/><rect x=\"162\" y=\"100\" width=\"16\" height=\"10\" fill=\"#b04a2a\"/><path d=\"M40 70c40-30 90-30 100 0M200 70c30-30 80-24 90 4\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>"
+  },
+  "what-are-the-artemis-accords": {
+    "bg": "#18264a",
+    "body": "<circle cx=\"160\" cy=\"82\" r=\"46\" fill=\"#d8d5cc\"/><circle cx=\"146\" cy=\"70\" r=\"8\" fill=\"#bdb9ae\"/><circle cx=\"176\" cy=\"98\" r=\"10\" fill=\"#bdb9ae\"/><g fill=\"#f2c27a\"><circle cx=\"60\" cy=\"40\" r=\"4\"/><circle cx=\"260\" cy=\"40\" r=\"4\"/><circle cx=\"44\" cy=\"82\" r=\"4\"/><circle cx=\"276\" cy=\"82\" r=\"4\"/><circle cx=\"60\" cy=\"124\" r=\"4\"/><circle cx=\"260\" cy=\"124\" r=\"4\"/><circle cx=\"110\" cy=\"20\" r=\"4\"/><circle cx=\"210\" cy=\"20\" r=\"4\"/><circle cx=\"110\" cy=\"144\" r=\"4\"/><circle cx=\"210\" cy=\"144\" r=\"4\"/></g>"
+  },
+  "which-mars-mission-has-lasted-longest": {
+    "bg": "#e9b98e",
+    "body": "<path d=\"M0 164V120L90 60L150 96L210 40L320 112V164Z\" fill=\"#b8653a\"/><path d=\"M0 164V140Q160 126 320 140V164Z\" fill=\"#8e4a2a\"/><path d=\"M100 132l60-50 50-42\" fill=\"none\" stroke=\"#fff1df\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"86\" y=\"124\" width=\"26\" height=\"10\" fill=\"#efe6dc\"/><circle cx=\"90\" cy=\"138\" r=\"4\" fill=\"#3a2a22\"/><circle cx=\"108\" cy=\"138\" r=\"4\" fill=\"#3a2a22\"/><path d=\"M108 124V114H116\" stroke=\"#efe6dc\" stroke-width=\"2\"/>"
+  },
+  "how-does-perseverance-drive-itself": {
+    "bg": "#d9a27a",
+    "body": "<path d=\"M0 164V108Q160 88 320 108V164Z\" fill=\"#b26a40\"/><path d=\"M20 150Q80 120 140 136T260 118T310 104\" fill=\"none\" stroke=\"#fff1df\" stroke-width=\"3\" stroke-dasharray=\"2 6\" stroke-linecap=\"round\"/><rect x=\"240\" y=\"98\" width=\"30\" height=\"12\" fill=\"#efe6dc\"/><circle cx=\"244\" cy=\"114\" r=\"4\" fill=\"#3a2a22\"/><circle cx=\"256\" cy=\"114\" r=\"4\" fill=\"#3a2a22\"/><circle cx=\"268\" cy=\"114\" r=\"4\" fill=\"#3a2a22\"/><path d=\"M262 98V86\" stroke=\"#efe6dc\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"84\" r=\"3\" fill=\"#5fb0d6\"/>"
+  },
+  "why-is-starliner-flying-without-crew": {
+    "bg": "#1d2b48",
+    "body": "<path d=\"M140 40h40l20 70h-80z\" fill=\"#e6e9ee\"/><path d=\"M120 110h80v10h-80z\" fill=\"#4a6fa5\"/><path d=\"M150 40h20v-8h-20z\" fill=\"#9aa6b8\"/><g stroke=\"#f2a35a\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M126 128l-10 16M160 128v18M194 128l10 16\"/></g><circle cx=\"270\" cy=\"40\" r=\"16\" fill=\"none\" stroke=\"#9fb8e8\" stroke-width=\"2\"/><path d=\"M262 40h16\" stroke=\"#9fb8e8\" stroke-width=\"2\"/>"
+  },
+  "how-does-optogenetics-control-brain-cells-with-light": {
+    "bg": "#14182c",
+    "body": "<path d=\"M80 82c30-30 70 10 100-10s60-20 80 0\" fill=\"none\" stroke=\"#e6c0d8\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"82\" r=\"20\" fill=\"#b36a92\"/><path d=\"M60 82l-30-24M62 92l-34 20M78 62l-6-36\" stroke=\"#b36a92\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M180 10L140 66\" stroke=\"#6fa8ff\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\".8\"/><circle cx=\"92\" cy=\"74\" r=\"6\" fill=\"#8fc4ff\"/><g fill=\"#ffd38a\"><circle cx=\"262\" cy=\"72\" r=\"5\"/><circle cx=\"280\" cy=\"84\" r=\"3\"/><circle cx=\"250\" cy=\"88\" r=\"3\"/></g>"
+  },
+  "what-do-romans-first-images-show": {
+    "bg": "#120f24",
+    "body": "<path d=\"M0 120Q80 70 160 96T320 70V164H0Z\" fill=\"#6b2f4f\" opacity=\".8\"/><path d=\"M0 140Q100 100 200 120T320 100V164H0Z\" fill=\"#c26a3a\" opacity=\".7\"/><g fill=\"#fff\"><circle cx=\"40\" cy=\"30\" r=\"1.5\"/><circle cx=\"90\" cy=\"50\" r=\"1\"/><circle cx=\"150\" cy=\"20\" r=\"1.5\"/><circle cx=\"210\" cy=\"44\" r=\"1\"/><circle cx=\"270\" cy=\"26\" r=\"1.5\"/><circle cx=\"300\" cy=\"60\" r=\"1\"/></g><g fill=\"none\" stroke=\"#9fd0ff\" stroke-width=\"1\"><rect x=\"40\" y=\"40\" width=\"60\" height=\"40\"/><rect x=\"100\" y=\"40\" width=\"60\" height=\"40\"/><rect x=\"160\" y=\"40\" width=\"60\" height=\"40\"/><rect x=\"220\" y=\"40\" width=\"60\" height=\"40\"/></g>"
+  },
+  "what-are-jupiters-trojan-asteroids": {
+    "bg": "#101a30",
+    "body": "<circle cx=\"160\" cy=\"82\" r=\"14\" fill=\"#f6c45a\"/><ellipse cx=\"160\" cy=\"82\" rx=\"130\" ry=\"62\" fill=\"none\" stroke=\"#7f93c4\" stroke-width=\"1.5\"/><circle cx=\"290\" cy=\"82\" r=\"10\" fill=\"#d9a273\"/><path d=\"M280 80h20\" stroke=\"#a3704a\" stroke-width=\"2\"/><g fill=\"#cdbfa8\"><circle cx=\"220\" cy=\"28\" r=\"2.5\"/><circle cx=\"232\" cy=\"34\" r=\"2\"/><circle cx=\"210\" cy=\"36\" r=\"2\"/><circle cx=\"226\" cy=\"22\" r=\"1.5\"/><circle cx=\"220\" cy=\"136\" r=\"2.5\"/><circle cx=\"232\" cy=\"130\" r=\"2\"/><circle cx=\"210\" cy=\"128\" r=\"2\"/><circle cx=\"226\" cy=\"142\" r=\"1.5\"/></g>"
+  },
+  "why-did-escapade-loop-past-earth": {
+    "bg": "#0e1830",
+    "body": "<circle cx=\"80\" cy=\"96\" r=\"30\" fill=\"#3d78c8\"/><path d=\"M62 86q10-10 22 0t18 10\" fill=\"none\" stroke=\"#7fbf8a\" stroke-width=\"4\"/><circle cx=\"270\" cy=\"40\" r=\"14\" fill=\"#c2532a\"/><path d=\"M180 100C140 150 60 150 70 120C90 70 200 60 262 46\" fill=\"none\" stroke=\"#f2c27a\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><rect x=\"176\" y=\"94\" width=\"8\" height=\"8\" fill=\"#efe6dc\"/><rect x=\"190\" y=\"102\" width=\"8\" height=\"8\" fill=\"#efe6dc\"/>"
   }
 }

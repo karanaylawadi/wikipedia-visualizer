@@ -1,0 +1,189 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-big-was-the-2026-ozone-hole",
+  "topic": "2026 Antarctic ozone hole",
+  "wikipediaTitle": "Ozone depletion",
+  "category": "Earth",
+  "cluster": "C. Weather and climate",
+  "title": "How big was the 2026 ozone hole, and is it healing?",
+  "seoTitle": "How Big Was the 2026 Ozone Hole, and Is It Still Healing?",
+  "metaDescription": "The 2026 Antarctic ozone hole was the seventh largest in 48 years of records. A strong polar vortex enlarged it, while falling chlorine kept it smaller.",
+  "primaryQuery": "2026 ozone hole size",
+  "relatedQueries": [
+    "is the ozone hole healing",
+    "when will the ozone hole recover",
+    "what is the polar vortex's role in the ozone hole",
+    "how is the ozone hole measured"
+  ],
+  "answer": "It was large but not a record. The 2026 hole was the seventh largest in 48 years of records, peaking at about 27 million square kilometres. A strong polar vortex helped it grow, while lower chlorine levels kept it from getting bigger.",
+  "body": [
+    "The hole peaked on 18 September at about 27.1 million square kilometres, roughly 90 percent of the record set on 9 September 2000. The thinnest ozone, 105 Dobson units, was measured on 17 October. The lowest reading on record remains 92 units, in October 2006.",
+    "Weather made 2026 worse. Weak atmospheric waves in August and September let a strong polar vortex form, which kept the stratosphere over Antarctica cold and isolated. Those conditions help chlorine destroy ozone.",
+    "Chemistry pulled the other way. Chlorine over Antarctica has fallen by about a third since its peak in the 1980s, after the 1987 Montreal Protocol phased out ozone-depleting chemicals. NOAA and NASA estimate the hole would have been 2.6 to 5.2 million square kilometres larger at 2000 chlorine levels."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Recovery by the 2070s",
+      "text": "NOAA and NASA expect the Antarctic ozone layer to recover in the 2070s.",
+      "source": 0
+    },
+    {
+      "headline": "Balloons and satellites",
+      "text": "The hole is tracked with ozonesonde balloons, a ground Dobson spectrophotometer and four satellites, including Aura and NOAA-21.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the ozone hole a hole in the sky?",
+      "a": "No. It is a region where stratospheric ozone falls below 220 Dobson units each southern spring.",
+      "source": 1
+    },
+    {
+      "q": "Why does the hole form in spring?",
+      "a": "Returning sunlight drives chlorine reactions on cold polar clouds that formed during the winter darkness.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A big ozone hole means the Montreal Protocol failed.\" Year-to-year size depends heavily on stratospheric weather; chlorine itself keeps falling.",
+  "visual": {
+    "controls": [
+      "2026 peak",
+      "Record low ozone"
+    ],
+    "notes": [
+      "The 2026 peak area, 27.1 million km², was about 90 percent of the 2000 record.",
+      "The 2026 minimum of 105 Dobson units compares with the record low of 92 in 2006."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Peak area (million km²)",
+          "data": [
+            {
+              "label": "2026",
+              "value": 27.1,
+              "display": "27.1",
+              "accent": "terracotta"
+            },
+            {
+              "label": "2000 record",
+              "value": 30.1,
+              "display": "≈30",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Lowest ozone (Dobson units)",
+          "data": [
+            {
+              "label": "2026",
+              "value": 105,
+              "display": "105",
+              "accent": "terracotta"
+            },
+            {
+              "label": "2006 record",
+              "value": 92,
+              "display": "92",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing the 2026 ozone hole with records: peak area 27.1 against about 30 million square kilometres, and minimum ozone 105 against 92 Dobson units.",
+    "brief": "Large, but short of both records."
+  },
+  "sources": [
+    {
+      "url": "https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole",
+      "publisher": "NOAA",
+      "title": "NOAA, NASA release measurements of 2026 ozone hole",
+      "published": "2026-11-04",
+      "accessed": "2026-12-30",
+      "supports": [
+        "seventh largest in 48 years by seasonal mean",
+        "peak 18 Sep ~10.5 million sq mi (27.1 million km2), ~90% of 9 Sep 2000 record",
+        "minimum 105 DU on 17 Oct; record low 92 DU Oct 2006",
+        "strong polar vortex after weak planetary waves Aug-Sep",
+        "would have been 1-2 million sq mi larger at 2000 ODS levels",
+        "recovery by the 2070s",
+        "Antarctic chlorine down about a third from 1980s peak; Montreal Protocol 1987",
+        "measured by ozonesondes, Dobson spectrophotometer, Aura, NOAA-20, NOAA-21, Suomi NPP"
+      ]
+    },
+    {
+      "url": "https://ozonewatch.gsfc.nasa.gov/facts/hole_SH.html",
+      "publisher": "NASA Ozone Watch",
+      "title": "Antarctic ozone hole facts",
+      "published": null,
+      "accessed": "2026-12-30",
+      "supports": [
+        "ozone hole defined as area below 220 Dobson units",
+        "winter polar stratospheric clouds convert chlorine to reactive forms; returning sunlight frees chlorine to destroy ozone"
+      ],
+      "updated": "2024-09-23"
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-ozone-layer",
+      "what-is-the-polar-vortex"
+    ]
+  },
+  "development": {
+    "event": "NOAA and NASA published the 2026 Antarctic ozone hole measurements on 4 November 2026.",
+    "eventDate": "2026-10-17",
+    "primarySource": 0,
+    "whyNow": "The 2026 season's final measurements were released in November.",
+    "timeline": [
+      {
+        "date": "1987-09-16",
+        "event": "Montreal Protocol agreed",
+        "source": 0
+      },
+      {
+        "date": "2026-09-18",
+        "event": "2026 ozone hole reaches its peak area",
+        "source": 0
+      },
+      {
+        "date": "2026-10-17",
+        "event": "Lowest 2026 ozone reading, 105 Dobson units",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-big-was-the-2026-ozone-hole",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "what-do-romans-first-images-show",
+  "topic": "Nancy Grace Roman Space Telescope first images",
+  "wikipediaTitle": "Nancy Grace Roman Space Telescope",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "What do the Roman Space Telescope's first images show?",
+  "seoTitle": "What Do the Roman Space Telescope's First Images Show?",
+  "metaDescription": "NASA released Roman's first seven images on 7 December 2026, including a billion-pixel Carina Nebula and a Galactic Center view of 300 million stars.",
+  "primaryQuery": "roman space telescope first images",
+  "relatedQueries": [
+    "how big are roman telescope images",
+    "what will roman survey",
+    "roman space telescope vs webb",
+    "roman galactic center image"
+  ],
+  "answer": "They show how much sky Roman sees at once. NASA's first seven images, released on 7 December 2026, include a billion-pixel view of the Carina Nebula taken in nine hours and a Galactic Center mosaic holding about 300 million stars. Roman is built to map huge areas quickly.",
+  "body": [
+    "The Carina mosaic covers more than 19,000 square light-years. Earlier telescopes would have needed more than a month to cover the same area, while Roman did it in about nine hours. The largest image in the release is 10 gigapixels.",
+    "That speed is the point of the mission. Roman's main surveys will sweep the plane of our galaxy, watch the galactic bulge for planets passing in front of stars, and map a wide area of the distant universe to study dark matter and dark energy. The first images also included a test of its coronagraph, which blocks starlight to reveal faint objects nearby."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Shown at AGU",
+      "text": "The billion-pixel Carina image was presented at the American Geophysical Union's annual meeting in December 2026.",
+      "source": 1
+    },
+    {
+      "headline": "Twenty-eight fields",
+      "text": "The Galactic Center mosaic was stitched together from 28 separate Roman fields.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which star did the coronagraph test use?",
+      "a": "Beta Carinae.",
+      "source": 0
+    },
+    {
+      "q": "What is a coronagraph?",
+      "a": "An instrument that blocks a star's light so that faint objects close to it can be seen.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Each Roman image is a single snapshot.\" The big views are mosaics stitched from many fields, such as the 28 behind the Galactic Center image.",
+  "visual": {
+    "controls": [
+      "Carina",
+      "Galactic Center",
+      "Surveys"
+    ],
+    "notes": [
+      "Carina: one billion pixels, more than 19,000 square light-years, about nine hours.",
+      "Galactic Center: 28 fields and about 300 million stars.",
+      "Three core surveys: galactic plane, galactic bulge planets, and the high-latitude wide area."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Roman",
+          "leftValue": "~9 hours",
+          "leftPoints": [
+            "Carina mosaic",
+            "1 billion pixels",
+            ">19,000 sq light-years"
+          ],
+          "rightTitle": "Earlier telescopes",
+          "rightValue": ">1 month",
+          "rightPoints": [
+            "Same area",
+            "Many pointings",
+            "Far slower"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Galactic Center",
+          "leftValue": "28 fields",
+          "leftPoints": [
+            "~300 million stars",
+            "One mosaic",
+            "Dense star fields"
+          ],
+          "rightTitle": "Largest image",
+          "rightValue": "10 gigapixels",
+          "rightPoints": [
+            "First release",
+            "Seven images",
+            "7 Dec 2026"
+          ],
+          "highlight": "both"
+        },
+        {
+          "leftTitle": "Bulge survey",
+          "leftValue": "Planets",
+          "leftPoints": [
+            "Watches stars",
+            "Finds transits",
+            "Time-domain"
+          ],
+          "rightTitle": "Wide survey",
+          "rightValue": "Dark universe",
+          "rightPoints": [
+            "High latitudes",
+            "Dark matter",
+            "Dark energy"
+          ],
+          "highlight": "both"
+        }
+      ]
+    },
+    "altText": "Comparison panels: Roman's nine-hour Carina mosaic against more than a month for earlier telescopes, the 28-field Galactic Center mosaic, and two of Roman's surveys.",
+    "brief": "Wide and fast, not narrow and deep."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+      "publisher": "NASA Science",
+      "title": "Roman Space Telescope first images",
+      "published": "2026-12-07",
+      "accessed": "2026-12-30",
+      "supports": [
+        "seven images",
+        "Carina mosaic 9 h vs over a month previously, >19,000 sq light-years",
+        "largest image 10 gigapixels",
+        "Galactic Center mosaic 28 fields, ~300 million stars",
+        "surveys: Galactic Plane, Galactic Bulge Time-Domain (planets), High-Latitude Wide-Area (dark matter and dark energy)",
+        "coronagraph test on Beta Carinae",
+        "wide-field survey design"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "publisher": "NASA",
+      "title": "NASA's Roman Space Telescope first images revealed",
+      "published": "2026-12-07",
+      "accessed": "2026-12-30",
+      "supports": [
+        "billion-pixel Carina image shown at AGU",
+        "first images released 7 Dec 2026"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-james-webb-space-telescope",
+      "what-is-a-nebula"
+    ]
+  },
+  "development": {
+    "event": "NASA released the Roman Space Telescope's first seven images on 7 December 2026.",
+    "eventDate": "2026-12-07",
+    "primarySource": 0,
+    "whyNow": "The first-light release and AGU presentation were in December 2026.",
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "event": "Roman's first images released",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/what-do-romans-first-images-show",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

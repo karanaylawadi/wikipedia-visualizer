@@ -20,7 +20,7 @@
   ],
   "answer": "Between episodes, Kīlauea's summit slowly swells. When fountaining starts, the summit deflates, and as soon as it stops, swelling resumes. Scientists use this cycle to forecast the next burst, though exactly what triggers each one is still being studied.",
   "body": [
-    "The eruption in Halemaʻumaʻu crater began on 23 December 2024. Episodes usually last under 12 hours and are separated by pauses of two weeks or more. By December 2026 there had been more fountaining episodes than in any earlier sequence recorded at Kīlauea since 1823.",
+    "The eruption in Halemaʻumaʻu crater began on 23 December 2024. Most episodes have lasted hours, not days, although episode 3 kept fountaining for nearly six days. By December 2026 there had been more fountaining episodes than in any earlier sequence recorded at Kīlauea since 1823.",
     "Episode 59 began on 28 December 2026 and lasted about two hours, the shortest so far. Fountains from the southwest vent reached about 200 metres. A 2026 study in Science lists reservoir pressure, gas leaving the magma and the permeability of the conduit as open questions."
   ],
   "bodySources": [
@@ -40,8 +40,8 @@
       "source": 0
     },
     {
-      "headline": "Record outflow",
-      "text": "Episode 59 had the highest peak eruption rate of the sequence, nearly 2,000 cubic yards of lava per second.",
+      "headline": "A tall plume",
+      "text": "Episode 59's eruption plume rose to at least about 7,000 metres, and falling tephra drifted west-southwest as far as Highway 11.",
       "source": 1
     },
     {
@@ -53,7 +53,7 @@
   "faq": [
     {
       "q": "How do scientists know when the next episode is coming?",
-      "a": "Tiltmeters show the summit switching from deflation to inflation after each episode, and the forecast is based on that pattern.",
+      "a": "Tiltmeters show the summit switching from deflation to inflation after each episode, and HVO's forecast windows for the next episode are based on that pattern.",
       "source": 0
     },
     {
@@ -70,8 +70,8 @@
       "Restart"
     ],
     "notes": [
-      "In a pause, usually two weeks or more, tiltmeters show the summit inflating.",
-      "During fountaining, which usually lasts under 12 hours, the summit deflates.",
+      "Between episodes, tiltmeters show the summit inflating.",
+      "During fountaining, which has usually lasted hours, the summit deflates.",
       "As soon as fountaining stops, inflation resumes and the next pause begins."
     ],
     "spec": {
@@ -110,23 +110,22 @@
         "58 episodes as of article, more than any previous count at Kīlauea since 1823",
         "tiltmeters show deflation during fountaining and switch to inflation after; next episode forecast from that pattern",
         "tallest fountain ~538 m (1,765 ft) south vent, episode 43",
-        "episode 41 tephra blanket on Volcano Village and Mauna Loa Estates; Pele's hair on Hilo and Puna"
+        "episode 41 tephra blanket on Volcano Village and Mauna Loa Estates; Pele's hair on Hilo and Puna",
+        "episode 3 sustained fountains for nearly six days; episode 20 about four hours"
       ]
     },
     {
-      "url": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+      "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-eruption-episode-59",
       "publisher": "USGS Hawaiian Volcano Observatory",
-      "title": "Kīlauea Volcano Updates (28 December 2026)",
-      "published": "2026-12-28",
+      "title": "Photo and video chronology: Kīlauea summit eruption episode 59",
+      "published": "2026-12-29",
       "accessed": "2026-12-30",
       "supports": [
-        "episode 59 fountaining ~6:15-8:15 a.m. HST Dec 28, about 2 hours, shortest of the eruption",
-        "only the southwest vent fountained; peak ~650 ft (200 m)",
-        "peak effusion nearly 2,000 cubic yards per second, highest of the sequence",
-        "inflation resumed as soon as fountaining stopped",
-        "episodes generally under 12 hours, separated by pauses of two weeks or more"
-      ],
-      "note": "Rolling page; the cited text is the HVO daily update of 28 December 2026. Archive before publication."
+        "episode 59 fountaining ~6:15-8:15 a.m. HST 28 Dec 2026, about 2 hours, shortest of the eruption (episode 20 had been shortest at ~4 h)",
+        "only the southwest vent fountained, first from that vent since the south and west vents merged in Aug 2026",
+        "fountains ~200 m (660 ft), fan-shaped",
+        "plume at least ~7,000 m; tephra fell WSW to Highway 11"
+      ]
     },
     {
       "url": "https://www.usgs.gov/publications/insights-more-a-year-ongoing-episodic-lava-fountaining-kilauea",
@@ -185,7 +184,7 @@
     "status": "checked",
     "checked": "2026-12-30",
     "blockers": [
-      "Awaiting independent editorial review and lead acceptance before any /explained/ route exists"
+      "Awaiting independent editorial review and lead acceptance"
     ]
   }
 }

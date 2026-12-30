@@ -78,7 +78,7 @@ for (const { file, g } of guides) {
 
   for (const s of g.sources) {
     assert("published" in s, at("source must state published (date or null): " + s.url));
-    if (s.updated !== undefined) assert(isDate(s.updated) && s.updated >= s.published, at("bad updated date: " + s.url));
+    if (s.updated !== undefined) assert(isDate(s.updated) && (s.published === null || s.updated >= s.published), at("bad updated date: " + s.url));
     if (s.published !== null) {
       assert(isDate(s.published), at("bad published date: " + s.url));
       assert(s.published <= g.reviewed, at("source published after review: " + s.url));

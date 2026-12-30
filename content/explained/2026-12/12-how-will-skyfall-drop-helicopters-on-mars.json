@@ -1,0 +1,149 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-will-skyfall-drop-helicopters-on-mars",
+  "topic": "NASA SkyFall Mars helicopter mission",
+  "wikipediaTitle": "Ingenuity (helicopter)",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How will SkyFall drop helicopters onto Mars?",
+  "seoTitle": "How Will NASA's SkyFall Drop Three Helicopters Onto Mars?",
+  "metaDescription": "NASA's SkyFall capsule will release three helicopters in mid-air over Mars in 2030, and they will fly themselves down. Ames is building its 2.65 m heat shield.",
+  "primaryQuery": "nasa skyfall mars helicopters",
+  "relatedQueries": [
+    "what is nasa skyfall",
+    "when will skyfall reach mars",
+    "how big is the skyfall heat shield",
+    "what will the skyfall helicopters look for"
+  ],
+  "answer": "In mid-air. A capsule protected by a heat shield will slow down in the Martian atmosphere and then release three helicopters, which will fly themselves the rest of the way to the ground. NASA plans for SkyFall to reach Mars in 2030.",
+  "body": [
+    "SkyFall skips the rover-style landing system. The helicopters, developed by NASA's Jet Propulsion Laboratory and AeroVironment, build on Ingenuity, which made the first powered, controlled flight on another planet. Their goals are to search for ice under the surface, collect atmospheric data and demonstrate aerial scouting and mapping.",
+    "The capsule still has to survive entry. NASA Ames is building its heat shield, 2.65 metres across, which is more than five times larger than the biggest shield Ames had made before. The front uses a carbon ablator called C-PICA. The back shell uses MERINO, a material proposed at Ames in 2023 that is expected to save about four weeks and roughly one million dollars."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Cheaper heat shield",
+      "text": "NASA says the C-PICA front shield costs less and insulates better than the material used for Curiosity and Perseverance.",
+      "source": 0
+    },
+    {
+      "headline": "A first for Ames",
+      "text": "It is the first time a NASA centre will fully integrate the heat-protection system for a planetary aeroshell.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who builds SkyFall?",
+      "a": "NASA's Jet Propulsion Laboratory and AeroVironment build the helicopters, and NASA Ames builds the heat shield.",
+      "source": 0
+    },
+    {
+      "q": "What will the helicopters do?",
+      "a": "Search for subsurface ice, collect atmospheric data and demonstrate scouting and aerial mapping.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The helicopters will land on Mars inside a rover.\" They are released from the capsule in the air and fly down on their own.",
+  "visual": {
+    "controls": [
+      "Entry",
+      "Release",
+      "Fly down"
+    ],
+    "notes": [
+      "The heat shield, 2.65 metres across, protects the capsule as it enters the atmosphere.",
+      "The capsule releases three helicopters in mid-air.",
+      "Each helicopter flies itself to the surface."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Entry",
+          "sublabel": "Heat shield",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Release",
+          "sublabel": "Mid-air drop",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Fly down",
+          "sublabel": "3 helicopters",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Three-step sequence: capsule enters Mars's atmosphere behind a heat shield, releases three helicopters in mid-air, helicopters fly to the surface.",
+    "brief": "From fireball to three flying scouts."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+      "publisher": "NASA Science",
+      "title": "NASA builds SkyFall mission's heat shield",
+      "published": "2026-12-29",
+      "accessed": "2026-12-30",
+      "supports": [
+        "capsule carries 3 helicopters released mid-air that fly themselves down",
+        "built by JPL and AeroVironment; arrives Mars 2030",
+        "Ames heat shield 2.65 m, over 5x Ames's previous largest; C-PICA forebody, MERINO aft body",
+        "C-PICA cheaper and better insulator than Curiosity/Perseverance material; MERINO proposed 2023, saves ~4 weeks and ~$1M",
+        "first time a center fully integrates TPS for a planetary aeroshell",
+        "builds on Ingenuity, first powered controlled flight on another planet",
+        "goals: subsurface ice, atmosphere, scouting for future missions"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-long-does-it-take-to-get-to-mars",
+      "what-is-the-perseverance-rover"
+    ]
+  },
+  "development": {
+    "event": "NASA Ames reported building the SkyFall heat shield on 29 December 2026.",
+    "eventDate": "2026-12-29",
+    "primarySource": 0,
+    "whyNow": "NASA published the heat-shield update on 29 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "event": "Engineers inspect a demonstration forebody heat shield at Ames",
+        "source": 0
+      },
+      {
+        "date": "2026-12-29",
+        "event": "NASA reports heat-shield construction at Ames",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-will-skyfall-drop-helicopters-on-mars",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}
