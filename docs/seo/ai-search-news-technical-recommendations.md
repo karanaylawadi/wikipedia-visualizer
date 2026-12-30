@@ -32,3 +32,34 @@ For each future article, add only truthful metadata:
 Keep the existing guide sitemap separate unless news pages pass a route and
 canonical review. A news sitemap should contain at least one qualifying URL and
 the full XML sitemap must remain discoverable from `robots.txt`.
+
+## Fixed AI-search baseline
+
+Use the following small, repeatable query set once each product has an
+authenticated or otherwise permitted read-only interface:
+
+- "What color is the Sun?"
+- "Why is the sky blue?"
+- "Why does the Moon change shape?"
+- "What causes spring tides?"
+- "How do solar and lunar eclipses differ?"
+- "How do clouds scatter light?"
+
+Record only: cited Visualizer URL, cited page title, answer presence and a
+timestamp. Do not report a rank or traffic number until repeat observations
+exist. No paid API is required or authorized for this baseline.
+
+The live baseline remains BLOCKED from this automation session because it
+requires an authenticated AI interface or an authorized search endpoint.
+Crawler reachability is not citation evidence.
+
+## Legacy Worker build triggers
+
+The legacy Worker build failure is isolated from public production if the active
+`visualizer-prod` route remains separate. Do not disable the production
+deployment worker or rollback versions. The safe dashboard recommendation is:
+
+- remove redundant legacy PR/preview build triggers once no branch depends on them
+- retain build access for `main` or a separate staging worker
+- keep `visualizer-prod` and all recorded versions intact
+- remove a trigger only after the owner confirms the dashboard and OAuth scope
