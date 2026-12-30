@@ -1,0 +1,165 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-humidity",
+  "topic": "Humidity",
+  "wikipediaTitle": "Humidity",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is humidity, and why does it feel muggy?",
+  "seoTitle": "What Is Humidity? Relative Humidity vs Dew Point Explained",
+  "metaDescription": "Humidity is the water vapour in the air. Learn how relative humidity and dew point differ, why forecasters prefer dew point, and why humid air feels sticky.",
+  "primaryQuery": "what is humidity",
+  "relatedQueries": [
+    "what is relative humidity",
+    "dew point vs humidity",
+    "what dew point is uncomfortable",
+    "why does humidity feel hotter"
+  ],
+  "answer": "Humidity is the amount of water vapour in the air. Relative humidity compares that amount with the most the air could hold at its current temperature. The dew point is the temperature the air must cool to before it becomes saturated.",
+  "body": [
+    "Absolute humidity is the actual amount of water vapour, measured in grams per cubic metre. Warm air can hold more water vapour than cold air, so the same moisture gives a lower relative humidity on a hot afternoon than on a cool morning. That is why relative humidity is usually highest at dawn and lowest in the afternoon.",
+    "Forecasters treat the dew point as the more reliable measure of moisture, because it does not depend on the air temperature. The US National Weather Service in Louisville describes dew points in the 50s °F as comfortable for most people, the 60s as somewhat humid and the 70s as very humid.",
+    "When the dew point is high, sweat has a hard time evaporating from your skin, so the air feels muggy. Relative humidity also feeds into the heat index, which estimates how hot it feels."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "100% at the dew point",
+      "text": "When the air temperature and the dew point are both 40°F, relative humidity is 100 per cent.",
+      "source": 0
+    },
+    {
+      "headline": "About 30 grams per cubic metre",
+      "text": "In air in the mid-80s °F, absolute humidity can reach about 30 grams of water vapour per cubic metre.",
+      "source": 0
+    },
+    {
+      "headline": "Low 80s feels oppressive",
+      "text": "Dew points in the low 80s °F are very oppressive, but they are rare.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is the better measure of moisture, relative humidity or dew point?",
+      "a": "The dew point, because relative humidity also changes with the air temperature.",
+      "source": 0
+    },
+    {
+      "q": "Why does humid air feel uncomfortable?",
+      "a": "When the dew point is high, sweat struggles to evaporate from your skin.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"100 per cent humidity means it is raining.\" It means the air has cooled to its dew point and is saturated.",
+  "visual": {
+    "controls": [
+      "Relative humidity",
+      "Dew point"
+    ],
+    "notes": [
+      "Relative humidity is a percentage that changes with temperature.",
+      "Dew point is a temperature that tracks the moisture itself."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Relative humidity",
+          "leftValue": "A percentage",
+          "leftPoints": [
+            "Vapour vs maximum",
+            "Changes with temperature",
+            "Highest at dawn"
+          ],
+          "rightTitle": "Dew point",
+          "rightValue": "A temperature",
+          "rightPoints": [
+            "Saturation point",
+            "Tracks moisture directly",
+            "70s °F feels muggy"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Relative humidity",
+          "leftValue": "A percentage",
+          "leftPoints": [
+            "Vapour vs maximum",
+            "Changes with temperature",
+            "Highest at dawn"
+          ],
+          "rightTitle": "Dew point",
+          "rightValue": "A temperature",
+          "rightPoints": [
+            "Saturation point",
+            "Tracks moisture directly",
+            "70s °F feels muggy"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of relative humidity and dew point.",
+    "brief": "Two ways to measure humidity."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/lmk/humidity",
+      "publisher": "National Weather Service Louisville",
+      "title": "Humidity",
+      "accessed": "2026-12-30",
+      "supports": [
+        "absolute humidity: actual water vapour, grams per cubic metre",
+        "relative humidity compares vapour to the maximum at current temperature",
+        "dew point: temperature air must cool to for saturation",
+        "dew point a more definitive measure of moisture",
+        "dew points 50s comfortable, 60s somewhat uncomfortable, 70s quite uncomfortable, low 80s very oppressive",
+        "40°F with 40°F dew point = 100% RH",
+        "RH highest early morning, lowest afternoon at constant dew point",
+        "absolute humidity about 30 g/m3 at mid-80s °F",
+        "RH used for heat index"
+      ]
+    },
+    {
+      "url": "https://scijinks.gov/what-is-humidity",
+      "publisher": "NOAA SciJinks",
+      "title": "What Is Humidity?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "warm air can hold more water vapour than cold air",
+        "relative humidity compared to the maximum",
+        "high dew point: sweat has a hard time evaporating, muggier"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-heat-index",
+      "how-does-dew-form",
+      "how-do-clouds-form",
+      "what-is-a-monsoon"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

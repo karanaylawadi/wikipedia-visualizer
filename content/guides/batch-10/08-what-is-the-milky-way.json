@@ -1,0 +1,157 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "what-is-the-milky-way",
+  "topic": "Milky Way",
+  "wikipediaTitle": "Milky Way",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is the Milky Way?",
+  "seoTitle": "What Is the Milky Way? Our Home Galaxy in Numbers",
+  "metaDescription": "The Milky Way is a barred spiral galaxy of about 100 billion stars, 100,000 light-years across. See where the Sun sits and why the galaxy looks like a band.",
+  "primaryQuery": "what is the milky way",
+  "relatedQueries": [
+    "how big is the milky way",
+    "how many stars are in the milky way",
+    "where is earth in the milky way",
+    "why is it called the milky way"
+  ],
+  "answer": "The Milky Way is our home galaxy, a large barred spiral of about 100 billion stars in a disk roughly 100,000 light-years across. The Sun sits about 25,000 light-years from its centre.",
+  "body": [
+    "The pale band of light that crosses a dark night sky is the galaxy's disk of stars, seen from inside. That milky look gave the galaxy its name.",
+    "The Sun and its planets travel around the centre of the galaxy, taking about 250 million years to complete one orbit. At the centre lies Sagittarius A*, a black hole with a mass equal to about 4.6 million Suns."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "100 billion stars",
+      "text": "The Milky Way contains roughly 100 billion stars.",
+      "source": 0
+    },
+    {
+      "headline": "One orbit, 250 million years",
+      "text": "The Sun takes about 250 million years to circle the centre of the galaxy once.",
+      "source": 0
+    },
+    {
+      "headline": "4.6 million Suns",
+      "text": "Sagittarius A*, the black hole at the galaxy's centre, has the mass of about 4.6 million Suns.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called the Milky Way?",
+      "a": "Because it appears as a milky band of light across the night sky.",
+      "source": 0
+    },
+    {
+      "q": "Where is Earth in the Milky Way?",
+      "a": "In the galaxy's disk, about 25,000 light-years from the centre.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Milky Way is just a band of stars in our sky.\" The band is our view of the whole galaxy's disk from inside it.",
+  "visual": {
+    "controls": [
+      "Our view",
+      "The galaxy"
+    ],
+    "notes": [
+      "From Earth, we see the disk edge-on as a milky band.",
+      "From outside, it would be a barred spiral about 100,000 light-years wide."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Our view",
+          "leftValue": "A milky band",
+          "leftPoints": [
+            "The disk seen from inside",
+            "Best on dark nights",
+            "Gave the galaxy its name"
+          ],
+          "rightTitle": "The galaxy",
+          "rightValue": "A barred spiral",
+          "rightPoints": [
+            "About 100,000 ly across",
+            "About 100 billion stars",
+            "Sun 25,000 ly from centre"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Our view",
+          "leftValue": "A milky band",
+          "leftPoints": [
+            "The disk seen from inside",
+            "Best on dark nights",
+            "Gave the galaxy its name"
+          ],
+          "rightTitle": "The galaxy",
+          "rightValue": "A barred spiral",
+          "rightPoints": [
+            "About 100,000 ly across",
+            "About 100 billion stars",
+            "Sun 25,000 ly from centre"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of the Milky Way seen from Earth and as a whole galaxy.",
+    "brief": "Two views of our galaxy."
+  },
+  "sources": [
+    {
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+      "publisher": "NASA Imagine the Universe",
+      "title": "The Milky Way Galaxy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "large barred spiral galaxy",
+        "disk about 100,000 light-years across",
+        "approximately 100 billion stars",
+        "Solar System about 25,000 light-years from centre",
+        "250 million years to orbit the centre",
+        "band is the disk seen from inside",
+        "named for its milky band of light"
+      ]
+    },
+    {
+      "url": "https://openstax.org/books/astronomy-2e/pages/25-4-the-center-of-the-galaxy",
+      "publisher": "OpenStax Astronomy 2e",
+      "title": "The Center of the Galaxy",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Sagittarius A*",
+        "black hole with a mass of 4.6 million Suns"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-galaxy",
+      "what-is-a-black-hole",
+      "what-is-a-light-year",
+      "what-is-the-north-star"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

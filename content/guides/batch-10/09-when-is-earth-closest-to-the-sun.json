@@ -1,0 +1,156 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "when-is-earth-closest-to-the-sun",
+  "topic": "Perihelion",
+  "wikipediaTitle": "Apsis",
+  "category": "Space",
+  "cluster": "D. Earth's tilt, seasons and daylight",
+  "title": "When is Earth closest to the Sun?",
+  "seoTitle": "When Is Earth Closest to the Sun? Perihelion in January",
+  "metaDescription": "Earth is closest to the Sun in early January and farthest in early July. See the distances, and why the Northern Hemisphere has winter at its nearest point.",
+  "primaryQuery": "what is perihelion",
+  "relatedQueries": [
+    "when is earth closest to the sun",
+    "what is aphelion",
+    "is earth closer to the sun in summer",
+    "perihelion date"
+  ],
+  "answer": "Earth is closest to the Sun in early January, at a point called perihelion, about 147 million km away. It is farthest in early July, at aphelion, about 152 million km away.",
+  "body": [
+    "Earth's distance from the Sun changes a little over the year. In 2025, for example, perihelion fell on 4 January at about 147 million km, and aphelion on 3 July at about 152 million km.",
+    "That means the Northern Hemisphere has winter while Earth is nearest the Sun. Distance does not cause the seasons; the tilt of Earth's axis does, bringing summer to whichever hemisphere leans toward the Sun. The December solstice falls within about two weeks of perihelion only by coincidence."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Closest in January",
+      "text": "Earth reaches perihelion, its closest point to the Sun, in early January.",
+      "source": 0
+    },
+    {
+      "headline": "5 million km difference",
+      "text": "Earth is about 5 million km farther from the Sun at aphelion (152 million km) than at perihelion (147 million km).",
+      "source": 0
+    },
+    {
+      "headline": "Northern winter at perihelion",
+      "text": "The Northern Hemisphere has winter when Earth is closest to the Sun.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is aphelion?",
+      "a": "The point in Earth's orbit farthest from the Sun, reached in early July at about 152 million km.",
+      "source": 0
+    },
+    {
+      "q": "Does being closest to the Sun cause summer?",
+      "a": "No. The tilt of Earth's axis causes the seasons, and northern winter comes at perihelion.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Summer happens when Earth is closest to the Sun.\" The Northern Hemisphere has winter when Earth is nearest the Sun.",
+  "visual": {
+    "controls": [
+      "Perihelion",
+      "Aphelion"
+    ],
+    "notes": [
+      "Early January: about 147 million km from the Sun.",
+      "Early July: about 152 million km from the Sun."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Perihelion",
+          "leftValue": "About 147 million km",
+          "leftPoints": [
+            "Early January",
+            "Closest to the Sun",
+            "Northern winter"
+          ],
+          "rightTitle": "Aphelion",
+          "rightValue": "About 152 million km",
+          "rightPoints": [
+            "Early July",
+            "Farthest from the Sun",
+            "5 million km farther"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Perihelion",
+          "leftValue": "About 147 million km",
+          "leftPoints": [
+            "Early January",
+            "Closest to the Sun",
+            "Northern winter"
+          ],
+          "rightTitle": "Aphelion",
+          "rightValue": "About 152 million km",
+          "rightPoints": [
+            "Early July",
+            "Farthest from the Sun",
+            "5 million km farther"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of Earth's distance from the Sun at perihelion and aphelion.",
+    "brief": "Nearest and farthest."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2025-january-4-welcome-to-perihelion/",
+      "publisher": "NASA Astronomy Picture of the Day",
+      "title": "Welcome to Perihelion",
+      "accessed": "2026-12-30",
+      "supports": [
+        "perihelion 4 January 2025 at about 147 million km",
+        "aphelion 3 July at about 152 million km",
+        "distance from the Sun doesn't determine the seasons",
+        "December solstice within 14 days of perihelion by coincidence"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/seasons/en",
+      "publisher": "NASA Space Place",
+      "title": "What Causes the Seasons?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Northern Hemisphere has winter when Earth is closest to the Sun",
+        "distance is not the cause of the seasons",
+        "tilt: when the North Pole tilts toward the Sun it is northern summer"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "solstice-vs-equinox",
+      "how-long-does-sunlight-take-to-reach-earth",
+      "how-long-does-it-take-to-get-to-mars"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}
