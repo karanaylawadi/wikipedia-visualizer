@@ -37,7 +37,7 @@
   "facts": [
     {
       "headline": "Shadow periods",
-      "text": "Astrologers also describe pre- and post-shadow periods that can stretch the effect by up to three weeks on each side.",
+      "text": "Astrologers also describe pre- and post-shadow periods of up to three weeks on each side. These are an astrological convention, not a measured effect.",
       "source": 0
     },
     {
@@ -66,9 +66,9 @@
       "Passed"
     ],
     "notes": [
-      "Two weeks before passing, the line of sight from Earth through Mercury points high on the distant star field.",
+      "Weeks before passing, the line of sight from Earth through Mercury points high on the distant star field.",
       "Mercury, on its faster inner orbit, passes between Earth and the Sun.",
-      "Two weeks later the sight line points low: Mercury seems to slide backward against the stars."
+      "Weeks later the sight line points low: Mercury seems to have slid backward against the stars."
     ],
     "spec": {
       "kind": "astronomy",
@@ -90,10 +90,10 @@
           ],
           "rays": [
             {
-              "x1": 137,
-              "y1": 83,
+              "x1": 139,
+              "y1": 78,
               "x2": 395,
-              "y2": 53,
+              "y2": 57,
               "dashed": true
             }
           ],
@@ -102,25 +102,26 @@
               "kind": "sun",
               "x": 215,
               "y": 102,
-              "r": 12
+              "r": 8
             },
             {
               "kind": "earth",
-              "x": 137,
-              "y": 83,
+              "x": 139,
+              "y": 78,
               "r": 7,
               "label": "Earth"
             },
             {
               "kind": "moon",
-              "x": 198,
-              "y": 76,
-              "r": 4
+              "x": 206,
+              "y": 72,
+              "r": 4,
+              "label": "Mercury"
             },
             {
               "kind": "star",
               "x": 395,
-              "y": 53,
+              "y": 57,
               "r": 5,
               "label": "Seen here"
             }
@@ -155,7 +156,7 @@
               "kind": "sun",
               "x": 215,
               "y": 102,
-              "r": 12
+              "r": 8
             },
             {
               "kind": "earth",
@@ -168,7 +169,8 @@
               "kind": "moon",
               "x": 184,
               "y": 102,
-              "r": 4
+              "r": 4,
+              "label": "Mercury"
             },
             {
               "kind": "star",
@@ -196,10 +198,10 @@
           ],
           "rays": [
             {
-              "x1": 137,
-              "y1": 121,
+              "x1": 139,
+              "y1": 126,
               "x2": 395,
-              "y2": 151,
+              "y2": 147,
               "dashed": true
             }
           ],
@@ -208,25 +210,26 @@
               "kind": "sun",
               "x": 215,
               "y": 102,
-              "r": 12
+              "r": 8
             },
             {
               "kind": "earth",
-              "x": 137,
-              "y": 121,
+              "x": 139,
+              "y": 126,
               "r": 7,
               "label": "Earth"
             },
             {
               "kind": "moon",
-              "x": 198,
-              "y": 128,
-              "r": 4
+              "x": 206,
+              "y": 132,
+              "r": 4,
+              "label": "Mercury"
             },
             {
               "kind": "star",
               "x": 395,
-              "y": 151,
+              "y": 147,
               "r": 5,
               "label": "Seen here"
             }
