@@ -8,19 +8,19 @@
   "category": "Space",
   "cluster": "P. Sky calendar 2027 (new)",
   "title": "What are the zodiac signs and their dates?",
-  "seoTitle": "Zodiac Signs Dates and Meanings: All 12 Signs in Order",
+  "seoTitle": "Zodiac Signs Dates and Meanings: All 12 Star Signs in Order",
   "metaDescription": "The 12 zodiac signs run from Aries (21 March) to Pisces (20 March). See each sign's dates and element, and why the signs no longer match their constellations.",
   "primaryQuery": "zodiac signs dates",
   "relatedQueries": [
     "zodiac signs in order",
-    "zodiac signs elements",
+    "star signs dates",
     "zodiac signs dates by month",
     "what is the 13th zodiac sign"
   ],
   "answer": "The 12 zodiac signs, in order, are Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces. Each covers about a month, from Aries on 21 March to Pisces ending on 20 March. Their meanings are astrological traditions, not scientific findings.",
   "body": [
     "Babylonian astronomers drew the zodiac about 3,000 years ago and divided it into 12 equal parts. Western astrology names a sign for each part. Aries starts at the spring equinox, still sometimes called the first point in Aries.",
-    "Each sign is given one of four elements. Aries, Leo and Sagittarius are fire signs, and Taurus, Virgo and Capricorn are earth signs. Gemini, Libra and Aquarius are air, while Cancer, Scorpio and Pisces are water.",
+    "Each sign is also given one of four elements: fire, earth, air or water. They repeat in that order around the wheel, so Aries is fire, Taurus earth, Gemini air and Cancer water.",
     "The sign dates no longer match the star patterns they are named after. Earth's axis wobbles through one full circle about every 26,000 years, so the spring equinox point has moved out of Aries. Around the year 1 it entered Pisces."
   ],
   "bodySources": [
@@ -54,8 +54,8 @@
   ],
   "faq": [
     {
-      "q": "What are the zodiac sign dates for Cancer and Leo?",
-      "a": "Cancer runs from 21 June to 22 July and Leo from 23 July to 22 August in the dates astrologers commonly use.",
+      "q": "What is my zodiac sign?",
+      "a": "Find your birthday in the sign dates. A 1 January birthday falls in Capricorn (22 December to 19 January), and 15 July falls in Cancer (21 June to 22 July).",
       "source": 1
     },
     {
@@ -234,7 +234,8 @@
       "supports": [
         "sign dates: Aries Mar 21-Apr 20 ... Pisces Feb 20-Mar 20",
         "elements: Aries, Leo, Sagittarius fire; Taurus, Virgo, Capricorn earth; Gemini, Libra, Aquarius air; Cancer, Scorpio, Pisces water",
-        "ruling planets, including Scorpio: Mars, Pluto; Pisces: Jupiter, Neptune; Cancer: the Moon"
+        "ruling planets, including Scorpio: Mars, Pluto; Pisces: Jupiter, Neptune; Cancer: the Moon",
+        "Capricorn December 22-January 19; Cancer June 21-July 22"
       ]
     },
     {
@@ -254,6 +255,7 @@
       "what-causes-the-seasons"
     ],
     "batch": [
+      "zodiac-elements",
       "what-is-a-constellation",
       "solstice-vs-equinox",
       "2027-horoscope-all-zodiac-signs",
