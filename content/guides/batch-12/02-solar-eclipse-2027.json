@@ -1,0 +1,207 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "solar-eclipse-2027",
+  "topic": "Solar eclipse 2027",
+  "wikipediaTitle": "Solar eclipse of August 2, 2027",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "When are the solar eclipses in 2027?",
+  "seoTitle": "Solar Eclipse 2027: The 6 February Ring and 2 August Totality",
+  "metaDescription": "2027 has two solar eclipses: an annular ring on 6 February and a total eclipse on 2 August. See where totality falls, how long it lasts and how to watch safely.",
+  "primaryQuery": "solar eclipse 2027",
+  "relatedQueries": [
+    "august 2 2027 solar eclipse",
+    "eclipse 2027 path of totality",
+    "2027 eclipse of the century",
+    "how long is the 2027 total eclipse"
+  ],
+  "answer": "2027 has two solar eclipses. An annular ring of fire on 6 February crosses South America and West Africa, and a total eclipse on 2 August crosses Spain, North Africa and Arabia. Totality lasts up to 6 minutes 23 seconds near Luxor, Egypt.",
+  "body": [
+    "On 2 August the Moon's shadow crosses southern Spain and Gibraltar, Morocco, Algeria, Tunisia, Libya, Egypt and Sudan. It then passes over Saudi Arabia, Yemen and Somalia. The path of totality is about 258 kilometres wide.",
+    "Totality grows longer as the shadow moves east. Tarifa in Spain gets 4 minutes 39 seconds, Benghazi in Libya 6 minutes 7 seconds and Luxor 6 minutes 19 seconds. In Jeddah, Saudi Arabia, 6 minutes 2 seconds of darkness begin around 1:22 pm local time.",
+    "The 6 February eclipse is annular, so a bright ring of Sun stays visible around the Moon. Its path crosses southern Chile, Argentina and Uruguay, then Côte d'Ivoire, Ghana, Togo, Benin and Nigeria. At its longest, the ring phase lasts 7 minutes 51 seconds."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not beaten until 2114",
+      "text": "No total eclipse seen from land will last longer than the 2 August totality until 2114, according to Space.com.",
+      "source": 0
+    },
+    {
+      "headline": "Glasses off only in totality",
+      "text": "Inside the path, NASA says glasses can come off only during totality, when the Moon completely covers the Sun's bright face. They go back on as soon as any bright Sun reappears. Outside the path the eclipse stays partial, so they stay on throughout.",
+      "source": 3
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I watch the 6 February annular eclipse without glasses?",
+      "a": "No. NASA says it is never safe to look at an annular or partial eclipse without proper eye protection, and regular sunglasses are not safe, however dark.",
+      "source": 3
+    },
+    {
+      "q": "What eye protection does the 2027 eclipse need?",
+      "a": "Solar viewers that meet the ISO 12312-2 standard, or an indirect pinhole projector. NASA warns never to look at the Sun through the pinhole itself.",
+      "source": 3
+    }
+  ],
+  "commonMistake": "\"All of North Africa will go dark.\" Only the narrow path does. Cairo, outside it, sees a partial eclipse, so eye protection is needed there the whole time.",
+  "visual": {
+    "controls": [
+      "West",
+      "East"
+    ],
+    "notes": [
+      "Totality in Spain and Morocco on 2 August: Cádiz gets under 3 minutes, Tarifa and Tangier close to 5.",
+      "Further east the eclipse lasts longer: Benghazi, Luxor and Jeddah all get more than 6 minutes, Mecca just over 5."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "min",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Minutes of totality, 2 Aug 2027: Spain and Morocco",
+          "data": [
+            {
+              "label": "Cádiz",
+              "value": 2.85,
+              "display": "2m 51s",
+              "accent": "sage"
+            },
+            {
+              "label": "Tarifa",
+              "value": 4.65,
+              "display": "4m 39s",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Tangier",
+              "value": 4.83,
+              "display": "4m 50s",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Minutes of totality, 2 Aug 2027: Libya, Egypt and Saudi Arabia",
+          "data": [
+            {
+              "label": "Benghazi",
+              "value": 6.12,
+              "display": "6m 7s",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Luxor",
+              "value": 6.32,
+              "display": "6m 19s",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Jeddah",
+              "value": 6.03,
+              "display": "6m 2s",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Mecca",
+              "value": 5.17,
+              "display": "5m 10s",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of totality length on 2 August 2027, from 2 minutes 51 seconds in Cádiz to 6 minutes 19 seconds in Luxor.",
+    "brief": "How long totality lasts in seven cities on 2 August."
+  },
+  "sources": [
+    {
+      "url": "https://www.space.com/total-solar-eclipse-2027-complete-guide-where-when-how-to-see-it",
+      "publisher": "Space.com (Jamie Carter)",
+      "title": "Total solar eclipse 2027: A complete guide to the 'eclipse of the century'",
+      "accessed": "2026-12-31",
+      "supports": [
+        "totality: Tarifa 4m39s at 10:45 CEST; Cadiz 2m51s; Tangier 4m50s; Benghazi 6m7s at 11:27 EET; Luxor 6m19s at 1:02 pm EEST; Jeddah 6m2s at 1:22 pm AST; Mecca 5m10s",
+        "path of totality: Spain (and Gibraltar), Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Saudi Arabia, Yemen, Somalia",
+        "Cairo sees a partial eclipse",
+        "6 minutes 23 seconds of totality, the longest on land until 2114"
+      ]
+    },
+    {
+      "url": "https://www.space.com/stargazing/solar-eclipses/annular-solar-eclipse-2027-everything-you-need-to-know-about-the-ring-of-fire-on-feb-6",
+      "publisher": "Space.com",
+      "title": "Annular solar eclipse 2027: the 'ring of fire' on Feb. 6",
+      "accessed": "2026-12-31",
+      "supports": [
+        "path of annularity crosses southern Chile, Argentina, Uruguay and a sliver of Brazil, then Côte d'Ivoire, Ghana, Togo, Benin and Nigeria",
+        "maximum phase lasting up to 7 minutes 51 seconds"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s",
+        "20 Feb penumbral magnitude 0.9266, umbral magnitude -0.0569, penumbral eclipse 21:12 to 01:13 UT",
+        "18 Jul penumbral eclipse 15:57 to 16:09 UT",
+        "17 Aug penumbral magnitude 0.5456, 05:24 to 09:03 UT",
+        "path width 282 km on 6 Feb and 258 km on 2 Aug"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/eclipses/safety/",
+      "publisher": "NASA Science",
+      "title": "Eclipse Viewing Safety",
+      "accessed": "2026-12-31",
+      "supports": [
+        "safe solar viewers ought to comply with the ISO 12312-2 international standard",
+        "regular sunglasses, no matter how dark, are not safe for viewing the Sun",
+        "view without protection only during the brief totality, when the Moon completely covers the Sun's bright face (you can no longer see any part of the Sun through eclipse glasses); put them back on as soon as any bright Sun reappears",
+        "it is never safe to look at a partial or annular eclipse without proper eye protection",
+        "pinhole projection is indirect: do not look at the Sun through the pinhole"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-not-a-solar-eclipse-every-month",
+      "solar-vs-lunar-eclipses"
+    ],
+    "batch": [
+      "annular-vs-total-solar-eclipse",
+      "umbra-vs-penumbra",
+      "astronomical-events-2027",
+      "lunar-eclipse-2027"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
