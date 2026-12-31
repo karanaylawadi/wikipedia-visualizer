@@ -9,7 +9,7 @@
   "cluster": "O. Physics and energy (new)",
   "title": "What is plasma, the fourth state of matter?",
   "seoTitle": "What Is Plasma? The Fourth State of Matter",
-  "metaDescription": "Plasma is one of the four states of matter, with solids, liquids and gases. It makes up 99 percent of the visible matter in the universe, including stars.",
+  "metaDescription": "Plasma is the fourth state of matter: a gas whose atoms have lost electrons. It conducts electricity, fills stars and makes up 99% of the visible universe.",
   "primaryQuery": "what is plasma",
   "relatedQueries": [
     "what is the fourth state of matter",
@@ -17,12 +17,16 @@
     "is the sun made of plasma",
     "what is plasma used for"
   ],
-  "answer": "Plasma is one of the four states of matter, along with solids, liquids and gases. It makes up 99 percent of the visible matter in the universe.",
+  "answer": "Plasma is the fourth state of matter, alongside solids, liquids and gases. It forms when electrons are stripped from atoms, leaving a mix of positively charged ions and free electrons, and it makes up 99 percent of the visible matter in the universe.",
   "body": [
-    "Stars, including the Sun, contain plasma. Closer to home, ball lightning is a form of plasma, and plasma causes the aurora borealis.",
-    "Studying plasma helps scientists understand matter and work toward fusion energy. Plasma research has also improved how semiconductors are made for phones, computers and cars."
+    "Unlike an ordinary gas, plasma conducts electricity, and its charged particles interact to create waves and instabilities. In space, high-energy photons such as gamma rays can strip atoms, and gravity can squeeze gas until it is superheated, which is also how a star begins.",
+    "Not all plasma is scorching. High-temperature plasmas can exceed 10,000°F with every atom fully ionised, while low-temperature plasmas are only partly ionised and can sit near room temperature.",
+    "Confining hot plasma is the central challenge for fusion reactor designs such as tokamaks and stellarators. Research on high-energy-density plasma also made fusion ignition possible in the laboratory."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,101 +36,406 @@
   ],
   "facts": [
     {
-      "headline": "99 percent",
-      "text": "Plasma makes up 99 percent of the visible matter in the universe.",
+      "headline": "Made in the lab",
+      "text": "Scientists create plasma with high-voltage electricity, lasers or electromagnetic fields.",
       "source": 0
     },
     {
       "headline": "Plasma in your phone",
-      "text": "Plasma research has improved the manufacturing of semiconductors used in phones, computers and cars.",
+      "text": "Plasma research has improved how semiconductors are made, helping researchers control chip-making atom by atom.",
       "source": 0
     },
     {
-      "headline": "Northern lights",
-      "text": "The aurora borealis is caused by plasma.",
+      "headline": "Glowing skies",
+      "text": "The aurora borealis and ball lightning are both forms of plasma.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "What are examples of plasma?",
-      "a": "Stars including the Sun, ball lightning and the aurora borealis.",
+      "q": "Is the Sun made of plasma?",
+      "a": "Yes. Stars, including the Sun, contain plasma.",
       "source": 0
     },
     {
-      "q": "Why do scientists study plasma?",
-      "a": "To understand matter, to work toward fusion energy and to improve semiconductor manufacturing.",
+      "q": "Who funds plasma research in the US?",
+      "a": "The Department of Energy's Office of Science, through its Fusion Energy Sciences and Nuclear Physics programs.",
       "source": 0
     }
   ],
   "commonMistake": "\"There are only three states of matter.\" Plasma is the fourth, and the most common in the visible universe.",
   "visual": {
     "controls": [
-      "Visible matter",
-      "Examples"
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Plasma"
     ],
     "notes": [
-      "About 99 percent of visible matter is plasma.",
-      "Stars, ball lightning and auroras are all plasma."
+      "In a solid, atoms are locked in place.",
+      "In a liquid, atoms stay close but slide past each other.",
+      "In a gas, atoms fly apart and fill their container.",
+      "Add enough energy and electrons are stripped from the atoms. The free electrons and charged ions make plasma, which conducts electricity."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "subtitle": "Visible matter in the universe (%)",
-          "data": [
-            {
-              "label": "Plasma",
-              "value": 99,
-              "display": "99%",
-              "accent": "terracotta"
-            },
-            {
-              "label": "Everything else",
-              "value": 1,
-              "display": "1%",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "rect",
+          "x": 20,
+          "y": 40,
+          "width": 80,
+          "height": 90,
+          "fill": "#E6EEF7",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
         },
         {
-          "subtitle": "Visible matter in the universe (%)",
-          "data": [
-            {
-              "label": "Plasma",
-              "value": 99,
-              "display": "99%",
-              "accent": "terracotta"
-            },
-            {
-              "label": "Everything else",
-              "value": 1,
-              "display": "1%",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "rect",
+          "x": 125,
+          "y": 40,
+          "width": 80,
+          "height": 90,
+          "fill": "#E6EEF7",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 230,
+          "y": 40,
+          "width": 80,
+          "height": 90,
+          "fill": "#E6EEF7",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 335,
+          "y": 40,
+          "width": 80,
+          "height": 90,
+          "fill": "#FBE3D6",
+          "stroke": "#A8411B",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 36,
+          "cy": 60,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 36,
+          "cy": 78,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 36,
+          "cy": 96,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 36,
+          "cy": 114,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 52,
+          "cy": 60,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 52,
+          "cy": 78,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 52,
+          "cy": 96,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 52,
+          "cy": 114,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 68,
+          "cy": 60,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 68,
+          "cy": 78,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 68,
+          "cy": 96,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 68,
+          "cy": 114,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 60,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 78,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 96,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 114,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 80,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 156,
+          "cy": 92,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 172,
+          "cy": 84,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 188,
+          "cy": 100,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 146,
+          "cy": 110,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 164,
+          "cy": 116,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 182,
+          "cy": 118,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 64,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 248,
+          "cy": 56,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 292,
+          "cy": 70,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 262,
+          "cy": 104,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 298,
+          "cy": 118,
+          "r": 6,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 352,
+          "cy": 58,
+          "r": 6,
+          "fill": "#D9534F"
+        },
+        {
+          "type": "circle",
+          "cx": 396,
+          "cy": 74,
+          "r": 6,
+          "fill": "#D9534F"
+        },
+        {
+          "type": "circle",
+          "cx": 362,
+          "cy": 108,
+          "r": 6,
+          "fill": "#D9534F"
+        },
+        {
+          "type": "circle",
+          "cx": 400,
+          "cy": 116,
+          "r": 6,
+          "fill": "#D9534F"
+        },
+        {
+          "type": "circle",
+          "cx": 372,
+          "cy": 64,
+          "r": 2.5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 384,
+          "cy": 90,
+          "r": 2.5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 350,
+          "cy": 88,
+          "r": 2.5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 406,
+          "cy": 96,
+          "r": 2.5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 380,
+          "cy": 122,
+          "r": 2.5,
+          "fill": "#1C3D82"
         }
       ],
-      "unit": "%"
+      "callouts": [
+        {
+          "x": 60,
+          "y": 130,
+          "labelX": 60,
+          "labelY": 170,
+          "label": "Solid",
+          "anchor": "middle"
+        },
+        {
+          "x": 165,
+          "y": 130,
+          "labelX": 165,
+          "labelY": 170,
+          "label": "Liquid",
+          "anchor": "middle"
+        },
+        {
+          "x": 270,
+          "y": 130,
+          "labelX": 270,
+          "labelY": 170,
+          "label": "Gas",
+          "anchor": "middle"
+        },
+        {
+          "x": 375,
+          "y": 130,
+          "labelX": 375,
+          "labelY": 170,
+          "label": "Plasma",
+          "anchor": "middle"
+        }
+      ]
     },
-    "altText": "Bar chart of plasma's share of visible matter.",
-    "brief": "The most common state of matter."
+    "altText": "Four boxes showing the states of matter: tightly packed atoms in a solid, loosely packed atoms in a liquid, scattered atoms in a gas, and in plasma red charged ions with tiny free electrons moving among them.",
+    "brief": "Compares plasma with the three familiar states of matter."
   },
   "sources": [
     {
       "url": "https://www.energy.gov/science/doe-explainsplasma",
       "publisher": "U.S. Department of Energy",
       "title": "DOE Explains...Plasma",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
-        "one of four states of matter with gases, liquids, solids",
-        "99% of visible matter in the universe",
-        "contained within stars including the Sun",
-        "ball lightning is plasma",
-        "aurora borealis caused by plasma",
-        "helps understand matter; progress toward fusion energy",
-        "improved semiconductor manufacturing for phones, computers, cars"
+        "fourth state of matter; ions and electrons",
+        "99 percent of visible matter",
+        "conducts electricity, unlike gas; waves and instabilities",
+        "gamma rays strip atoms; gravity superheats gas, the beginning of a star",
+        "high-temperature over 10,000°F fully ionized; low-temperature partially ionized near room temperature",
+        "confinement key for tokamaks and stellarators; HED plasma enabled fusion ignition",
+        "created with high voltage, lasers or electromagnetic fields",
+        "semiconductor manufacturing improved; atom-by-atom control",
+        "ball lightning and aurora borealis; Sun contains plasma",
+        "Fusion Energy Sciences and Nuclear Physics programs"
       ]
     }
   ],
@@ -148,7 +457,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

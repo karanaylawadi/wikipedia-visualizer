@@ -9,7 +9,7 @@
   "cluster": "A. Sky and stars",
   "title": "What is a supernova?",
   "seoTitle": "What Is a Supernova? The Biggest Explosions in Space",
-  "metaDescription": "A supernova is a star exploding. It can outshine its whole galaxy for days or months, and it spreads newly made elements through space. Two kinds explain most.",
+  "metaDescription": "A supernova is a star's explosion, bright enough to outshine its galaxy. It forges gold and uranium and can leave a neutron star like the Crab Nebula's pulsar.",
   "primaryQuery": "what is a supernova",
   "relatedQueries": [
     "what causes a supernova",
@@ -17,12 +17,16 @@
     "what is left after a supernova",
     "types of supernova"
   ],
-  "answer": "A supernova is the explosion of a star, the biggest explosion humans have ever seen. One kind happens when a dying massive star blows apart. Another happens when a white dwarf takes on too much matter from a neighbour, or collides with another white dwarf, and explodes.",
+  "answer": "A supernova is the explosion of a star, the biggest explosion humans have ever seen. It happens when a dying star at least five times the Sun's mass collapses and blows apart, or when a white dwarf explodes after pulling too much matter from a companion or colliding with another white dwarf.",
   "body": [
-    "Supernovae can be so bright that they outshine their entire galaxy for a few days or even months. Astronomers think about two or three happen each century in a galaxy like the Milky Way.",
-    "After the explosion, a very dense core is usually left behind, surrounded by an expanding cloud of hot gas called a nebula. The blast spreads elements the star stored up and newly created ones through space."
+    "A supernova can outshine its whole galaxy for days or even months. Astronomers think two or three happen each century in a galaxy like the Milky Way, but space dust hides most of ours, so they observe a few hundred a year in other galaxies.",
+    "The blast seeds space with new material. Stars build heavier elements such as carbon and nitrogen from hydrogen, but only massive stars make gold, silver and uranium, and supernovae scatter them.",
+    "What remains is usually a very dense core inside an expanding cloud of hot gas called a nebula. Stars more than about 10 times the Sun's size may leave a black hole instead."
   ],
   "bodySources": [
+    [
+      0
+    ],
     [
       0
     ],
@@ -32,30 +36,30 @@
   ],
   "facts": [
     {
-      "headline": "Brighter than a galaxy",
-      "text": "A supernova can outshine its entire galaxy for a few days or even months.",
-      "source": 0
+      "headline": "A guest star in 1054",
+      "text": "Chinese astronomers recorded a 'guest star' in 1054 that was visible in daylight for nearly a month. Its remains are the Crab Nebula, 6,500 light-years away.",
+      "source": 1
     },
     {
-      "headline": "Two or three a century",
-      "text": "Astronomers believe about two or three supernovae occur each century in galaxies like the Milky Way.",
-      "source": 0
+      "headline": "Spinning 30 times a second",
+      "text": "A neutron star at the Crab Nebula's heart sweeps beams of radiation that seem to pulse 30 times per second.",
+      "source": 1
     },
     {
-      "headline": "Spreading the elements",
-      "text": "Supernovae spread both stored-up and newly created elements throughout space.",
+      "headline": "A cosmic ruler",
+      "text": "Supernovae from exploding white dwarfs are used as a ruler to measure distances in space.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "What causes a supernova?",
-      "a": "Either the collapse of a dying massive star, or a white dwarf exploding after colliding with another or pulling too much matter from a nearby star.",
-      "source": 0
+      "q": "How big is the Crab Nebula?",
+      "a": "About six light-years wide, and its bright wisps move outward at about half the speed of light.",
+      "source": 1
     },
     {
-      "q": "What is left after a supernova?",
-      "a": "Usually a very dense core, surrounded by an expanding cloud of hot gas called a nebula.",
+      "q": "Which telescopes study supernovae?",
+      "a": "NASA uses several kinds, including NuSTAR, which observes supernovae and young nebulae in X-rays.",
       "source": 0
     }
   ],
@@ -63,50 +67,168 @@
   "visual": {
     "controls": [
       "Massive star",
-      "White dwarf"
+      "White dwarf",
+      "Nebula",
+      "Neutron star"
     ],
     "notes": [
-      "A dying massive star makes its last hurrah and explodes.",
-      "A white dwarf explodes after colliding with another or pulling too much matter from a neighbour."
+      "A star at least five times the Sun's mass collapses at the end of its life and its outer layers explode.",
+      "A white dwarf can explode after pulling too much matter from a companion star or colliding with another white dwarf.",
+      "The blast leaves an expanding cloud of hot gas, a nebula, spreading new elements into space.",
+      "At the centre there is usually a very dense core. In the Crab Nebula it is a neutron star spinning 30 times a second."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "Massive star dies",
-          "causeDetail": "Runs out of fuel",
-          "bridge": "Last hurrah",
-          "effect": "Supernova",
-          "effectDetail": "Dense core left",
-          "tone": "terracotta"
+          "type": "circle",
+          "cx": 60,
+          "cy": 70,
+          "r": 28,
+          "fill": "#E0603A"
         },
         {
-          "cause": "White dwarf",
-          "causeDetail": "Takes on matter",
-          "bridge": "Too much mass",
-          "effect": "Supernova",
-          "effectDetail": "Star explodes",
-          "tone": "cobalt"
+          "type": "circle",
+          "cx": 60,
+          "cy": 70,
+          "r": 18,
+          "fill": "#F4A25A"
+        },
+        {
+          "type": "circle",
+          "cx": 46,
+          "cy": 160,
+          "r": 6,
+          "fill": "#F4F4EF"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 156,
+          "r": 16,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "path",
+          "d": "M70 154 Q58 150 52 158",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M130 20 L130 190",
+          "stroke": "#3A4A6B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 102,
+          "r": 70,
+          "fill": "none",
+          "stroke": "#E0603A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 102,
+          "r": 56,
+          "fill": "none",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M260 70 Q280 90 270 120 M330 60 Q320 90 345 110 M280 140 Q300 130 320 150",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M282 84 L318 120 M318 84 L282 120",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 1.2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 102,
+          "r": 5,
+          "fill": "#FFFFFF"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 70,
+          "labelX": 60,
+          "labelY": 22,
+          "label": "Massive star",
+          "anchor": "middle"
+        },
+        {
+          "x": 46,
+          "y": 160,
+          "labelX": 60,
+          "labelY": 200,
+          "label": "White dwarf",
+          "anchor": "middle"
+        },
+        {
+          "x": 310,
+          "y": 33,
+          "labelX": 330,
+          "labelY": 20,
+          "label": "Nebula",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 102,
+          "labelX": 300,
+          "labelY": 190,
+          "label": "Neutron star",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the two ways a supernova happens.",
-    "brief": "Two roads to a supernova."
+    "altText": "Left: a large red star and a small white dwarf drawing gas from a companion, the two ways a supernova starts. Right: the aftermath, an expanding ring-shaped nebula with a bright neutron star at its centre.",
+    "brief": "Shows the two routes to a supernova and what the explosion leaves behind."
   },
   "sources": [
     {
       "url": "https://spaceplace.nasa.gov/supernova/en/",
       "publisher": "NASA Space Place",
       "title": "What Is a Supernova?",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
-        "biggest explosion humans have seen",
-        "last hurrah of a dying massive star",
-        "white dwarf collides or pulls too much matter, explodes",
-        "outshine entire galaxies for days or months",
-        "two or three each century in galaxies like ours",
-        "dense core left with expanding nebula",
-        "distribute stored-up and newly created elements"
+        "biggest explosion humans have seen; dying star at least five times the Sun's mass; white dwarf colliding or pulling too much matter",
+        "outshine entire galaxy for days or months",
+        "two or three per century in galaxies like the Milky Way; dust blocks most; few hundred a year outside",
+        "stars make carbon and nitrogen; only massive stars make gold, silver, uranium",
+        "dense core and expanding nebula; more than about 10 times the Sun may leave a black hole",
+        "Crab Nebula remnant 6,500 light-years away, seen in 1054",
+        "white-dwarf supernovas used as a ruler for distances",
+        "NuSTAR uses X-ray vision"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+      "publisher": "NASA Science",
+      "title": "Messier 1 (The Crab Nebula)",
+      "accessed": "2026-12-31",
+      "supports": [
+        "6,500 light-years away in Taurus",
+        "Chinese astronomers' guest star in 1054 visible in daytime for nearly a month",
+        "six light-years wide",
+        "pulsar appears to pulse 30 times per second",
+        "wisps move outward at half the speed of light"
       ]
     }
   ],
@@ -115,7 +237,8 @@
     "batch": [
       "what-is-a-nebula",
       "what-is-a-black-hole",
-      "how-old-is-the-universe"
+      "how-old-is-the-universe",
+      "what-is-plasma"
     ]
   },
   "provenance": [
@@ -127,7 +250,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

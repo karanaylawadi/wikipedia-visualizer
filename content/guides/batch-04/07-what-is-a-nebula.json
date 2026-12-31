@@ -9,7 +9,7 @@
   "cluster": "A. Sky and stars",
   "title": "What is a nebula?",
   "seoTitle": "What Is a Nebula? The Clouds Where Stars Are Born",
-  "metaDescription": "A nebula is a giant cloud of dust and gas in space, mostly hydrogen and helium. Some are left by dying stars; others are star nurseries where new stars form.",
+  "metaDescription": "A nebula is a giant cloud of gas and dust, mostly hydrogen and helium. Some are star nurseries, like the Eagle Nebula's three-light-year Pillars of Creation.",
   "primaryQuery": "what is a nebula",
   "relatedQueries": [
     "how are stars born",
@@ -17,97 +17,182 @@
     "what is a nebula made of",
     "how does a nebula form"
   ],
-  "answer": "A nebula is a giant cloud of dust and gas in space, made mostly of hydrogen and helium. Some nebulae come from the material thrown out when a dying star explodes. Others are regions where new stars are beginning to form.",
+  "answer": "A nebula is a giant cloud of dust and gas in space, made mostly of hydrogen and helium. Some are the remains of dying stars, and others are 'star nurseries' where new stars are forming.",
   "body": [
-    "Inside a nebula, gravity can slowly pull clumps of dust and gas together. As a clump grows, it eventually collapses under its own gravity, and its hot core is the beginning of a star.",
-    "Because stars are born there, some nebulae are called star nurseries. The famous Pillars of Creation are towers of dust and gas in the Eagle Nebula, part of an active star-forming region."
+    "Stars form when gravity slowly pulls dust and gas into clumps. As a clump grows it collapses under its own weight, and the hot core at its centre becomes a star.",
+    "The best-known example is the Pillars of Creation in the Eagle Nebula, made famous by the Hubble Space Telescope in 1995. The four pillars are mostly cool molecular hydrogen and dust, and the tallest stretches about three light-years, three-quarters of the way from the Sun to the next nearest star.",
+    "The pillars are slowly being worn away by fierce winds and ultraviolet light from nearby hot, young stars. Finger-like knobs at their tips, each larger than our solar system, can hold embryonic stars."
   ],
   "bodySources": [
     [
       0
     ],
     [
-      0
+      1
+    ],
+    [
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Pillars of Creation",
-      "text": "The Pillars of Creation are towers of cosmic dust and gas in the Eagle Nebula, where stars are forming.",
+      "headline": "A dying-star nebula",
+      "text": "The Helix Nebula, about 700 light-years away in Aquarius, is what remains of a dying star, possibly one like the Sun.",
       "source": 0
     },
     {
-      "headline": "Made of the simplest stuff",
-      "text": "Nebulae are made of dust and gases, mostly hydrogen and helium.",
-      "source": 0
-    },
-    {
-      "headline": "Star nurseries",
-      "text": "Some nebulae are called star nurseries because new stars form inside them.",
-      "source": 0
+      "headline": "Seeing through the dust",
+      "text": "Hubble sees objects glowing at thousands of degrees, while the Webb telescope's infrared vision picks out cooler objects and stars hidden inside the pillars.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "How does a star form in a nebula?",
-      "a": "Gravity pulls clumps of dust and gas together until a clump collapses under its own gravity; its hot core is the beginning of a star.",
-      "source": 0
-    },
-    {
-      "q": "Where do nebulae come from?",
-      "a": "Some form from material thrown out by exploding dying stars; others are regions where new stars are forming.",
+      "q": "Where are nebulae found?",
+      "a": "In interstellar space, the space between the stars.",
       "source": 0
     }
   ],
   "commonMistake": "\"A nebula is a galaxy.\" A nebula is a cloud of dust and gas; a galaxy holds billions of stars.",
   "visual": {
     "controls": [
-      "Cloud",
-      "Clump",
-      "New star"
+      "Gas and dust",
+      "Collapsing clump",
+      "Hot young stars",
+      "Eroding pillar"
     ],
     "notes": [
-      "A nebula is a giant cloud of dust and gas.",
-      "Gravity pulls clumps of dust and gas together.",
-      "A clump collapses under its own gravity; its hot core becomes a star."
+      "A nebula is mostly hydrogen and helium gas mixed with dust.",
+      "Where a clump grows dense enough, it collapses under its own gravity and its hot core becomes a new star.",
+      "Hot, young stars nearby blast out fierce winds and ultraviolet light.",
+      "That radiation slowly wears the pillars away, like the Pillars of Creation in the Eagle Nebula."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "label": "Cloud",
-          "sublabel": "Dust and gas",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M150 204 Q160 140 180 100 Q190 60 206 46 Q222 56 218 90 Q214 140 232 204 Z",
+          "fill": "#7A5A48"
         },
         {
-          "label": "Clump",
-          "sublabel": "Gravity pulls",
-          "accent": "sage"
+          "type": "path",
+          "d": "M250 204 Q262 150 268 110 Q276 86 290 90 Q300 110 292 150 Q290 180 300 204 Z",
+          "fill": "#6B4E3E"
         },
         {
-          "label": "New star",
-          "sublabel": "Core collapses",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M0 204 Q60 170 120 190 Q160 200 200 204 Z",
+          "fill": "#5A4A6E"
+        },
+        {
+          "type": "circle",
+          "cx": 206,
+          "cy": 50,
+          "r": 3,
+          "fill": "#FFF4C2"
+        },
+        {
+          "type": "circle",
+          "cx": 362,
+          "cy": 30,
+          "r": 9,
+          "fill": "#E6F0FF"
+        },
+        {
+          "type": "path",
+          "d": "M346 40 L320 60 M350 46 L330 74 M340 34 L310 44",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 30,
+          "r": 1.5,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 100,
+          "cy": 60,
+          "r": 1.2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 400,
+          "cy": 120,
+          "r": 1.5,
+          "fill": "#FFFFFF"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 160,
+          "y": 160,
+          "labelX": 90,
+          "labelY": 190,
+          "label": "Gas and dust",
+          "anchor": "end"
+        },
+        {
+          "x": 206,
+          "y": 50,
+          "labelX": 120,
+          "labelY": 30,
+          "label": "Collapsing clump",
+          "anchor": "end"
+        },
+        {
+          "x": 362,
+          "y": 30,
+          "labelX": 350,
+          "labelY": 80,
+          "label": "Hot young stars",
+          "anchor": "end"
+        },
+        {
+          "x": 282,
+          "y": 110,
+          "labelX": 300,
+          "labelY": 170,
+          "label": "Eroding pillar",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of a star forming inside a nebula.",
-    "brief": "How a nebula makes a star."
+    "altText": "Two dark pillars of gas and dust rising from a cloud, a tiny bright embryonic star at the tip of the taller one, and a hot young star at the top right sending radiation toward the pillars.",
+    "brief": "Shows how stars are born inside a nebula and how nearby young stars sculpt it."
   },
   "sources": [
     {
       "url": "https://spaceplace.nasa.gov/nebula/en/",
       "publisher": "NASA Space Place",
       "title": "What Is a Nebula?",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
-        "giant cloud of dust and gas",
-        "some from dying star explosions",
-        "regions where new stars form; star nurseries",
-        "mostly hydrogen and helium",
-        "gravity pulls clumps together; collapses; hot core beginning of a star",
-        "Eagle Nebula; Pillars of Creation, active star-forming region"
+        "giant cloud of dust and gas, mostly hydrogen and helium",
+        "some from dying star explosions such as supernovae; others star nurseries",
+        "gravity pulls dust and gas into clumps; collapse; hot core becomes a star",
+        "Helix Nebula about 700 light-years away in Aquarius, remnant of a dying star possibly like the Sun",
+        "nebulae exist in interstellar space"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/missions/hubble/new-hubble-webb-pillars-of-creation-visualization/",
+      "publisher": "NASA Science",
+      "title": "New Hubble and Webb Pillars of Creation Visualization",
+      "accessed": "2026-12-31",
+      "supports": [
+        "made famous in 1995 by Hubble",
+        "four pillars of cool molecular hydrogen and dust",
+        "tallest stretches three light-years, three-quarters of the distance to the next star",
+        "eroded by winds and ultraviolet light from hot young stars",
+        "finger-like structures larger than the solar system contain embryonic stars",
+        "Hubble: thousands of degrees; Webb infrared: cooler objects, stars inside pillars"
       ]
     }
   ],
@@ -116,13 +201,14 @@
     "batch": [
       "what-is-a-supernova",
       "what-is-a-galaxy",
-      "what-color-is-the-sun"
+      "what-color-is-the-sun",
+      "what-is-the-james-webb-space-telescope"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

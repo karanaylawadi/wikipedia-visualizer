@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What is upwelling?",
   "seoTitle": "What Is Upwelling? How Wind Brings Cold Water to the Surface",
-  "metaDescription": "Upwelling is when deep, cold, nutrient-rich water rises toward the surface after wind pushes surface water away. It feeds sea life and good fishing grounds.",
+  "metaDescription": "Upwelling brings deep, cold, nutrient-rich water to the ocean surface when wind pushes surface water away. It feeds rich fisheries and even San Francisco's fog.",
   "primaryQuery": "what is upwelling",
   "relatedQueries": [
     "what causes upwelling",
@@ -17,96 +17,186 @@
     "upwelling vs downwelling",
     "where does upwelling happen"
   ],
-  "answer": "Upwelling is a process in which deep, cold water rises toward the ocean surface. It happens when wind pushes surface water away and water from below rises to replace it.",
+  "answer": "Upwelling is the rise of deep, cold water toward the ocean surface. It happens when wind pushes surface water away and water from below moves up to replace it, in the open ocean and along coasts.",
   "body": [
-    "The water that rises is colder and rich in nutrients. Those nutrients fertilise surface waters, so good fishing grounds are typically found where upwelling is common.",
-    "Upwelling happens in the open ocean and along coastlines. Along coasts it works best when the wind blows parallel to the shore.",
-    "Downwelling is the reverse. When wind piles surface water up against a coast, that water sinks."
+    "The rising water is colder and rich in nutrients, so it fertilises the sunlit surface and fuels high biological productivity. That is why good fishing grounds are typically found where upwelling is common, and along coasts it works best when winds blow along the shore.",
+    "The reverse, downwelling, happens when wind piles surface water against a coast and that water sinks. The US West Coast switches between the two: in winter, winds blowing from south to north cause downwelling, while in summer winds from north to south push water offshore and cause upwelling."
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
     ],
     [
-      0
-    ],
-    [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Wind-powered fertiliser",
-      "text": "Upwelling brings cold, nutrient-rich water to the surface, which is why good fishing grounds are often found where it happens.",
-      "source": 0
+      "headline": "Fog from the deep",
+      "text": "Summer upwelling cools the coastal water near San Francisco, which contributes to the city's frequent summer fog.",
+      "source": 1
     },
     {
-      "headline": "Parallel winds work best",
-      "text": "Along coastlines, upwelling is strongest when winds blow parallel to the shore.",
-      "source": 0
+      "headline": "Year-round fisheries",
+      "text": "Year-round coastal upwelling supports the rich fishing grounds off West Africa and South America.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What causes upwelling?",
-      "a": "Wind pushes surface water away, and deeper water rises to replace it.",
-      "source": 0
-    },
-    {
-      "q": "What is downwelling?",
-      "a": "The opposite: wind piles surface water against a coast, and the water sinks.",
+      "q": "Why does upwelling make the sea so productive?",
+      "a": "Deep water carries nutrients that have built up below the sunlit layer. Brought to the surface, they fertilise it, so far more life can grow there.",
       "source": 0
     }
   ],
   "commonMistake": "\"Cold coastal water means polluted or lifeless water.\" Upwelled cold water is often the richest in nutrients and sea life.",
   "visual": {
     "controls": [
-      "Wind pushes",
-      "Deep water rises",
-      "Life thrives"
+      "Wind",
+      "Surface water",
+      "Cold water rises",
+      "Rich fishing"
     ],
     "notes": [
-      "Wind pushes surface water away.",
-      "Deep, cold water rises to replace it.",
-      "Its nutrients feed sea life, making good fishing grounds."
+      "Wind sets the surface water moving. Along a coast, upwelling works best when the wind blows along the shore.",
+      "The surface layer is pushed away from the shore.",
+      "Deep, cold, nutrient-rich water rises to take its place.",
+      "The nutrients fertilise the sunlit surface, which is why upwelling zones make good fishing grounds."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Wind pushes",
-          "sublabel": "Surface water",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 80,
+          "width": 340,
+          "height": 124,
+          "fill": "#2F6FA8"
         },
         {
-          "label": "Water rises",
-          "sublabel": "Cold, deep",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 150,
+          "width": 340,
+          "height": 54,
+          "fill": "#1C3D6E"
         },
         {
-          "label": "Life thrives",
-          "sublabel": "Nutrients",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M340 80 L340 70 L430 60 L430 204 L300 204 Q330 150 340 80 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M310 40 L200 40",
+          "stroke": "#17212B",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M208 34 L199 40 L208 46",
+          "stroke": "#17212B",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M310 92 L140 92",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M148 86 L139 92 L148 98",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M110 190 Q250 190 300 112",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M290 116 L301 110 L302 123",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M168 122 Q180 114 194 122 Q180 130 168 122 L160 116 L160 128 Z",
+          "fill": "#E0A64A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 255,
+          "y": 40,
+          "labelX": 255,
+          "labelY": 22,
+          "label": "Wind",
+          "anchor": "middle"
+        },
+        {
+          "x": 220,
+          "y": 92,
+          "labelX": 220,
+          "labelY": 72,
+          "label": "Surface water",
+          "anchor": "middle"
+        },
+        {
+          "x": 270,
+          "y": 152,
+          "labelX": 320,
+          "labelY": 185,
+          "label": "Cold water rises",
+          "anchor": "start"
+        },
+        {
+          "x": 178,
+          "y": 122,
+          "labelX": 90,
+          "labelY": 150,
+          "label": "Rich fishing",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of coastal upwelling.",
-    "brief": "How upwelling works."
+    "altText": "Cross-section of a coast: wind above the sea, an arrow showing surface water moving away from the shore, a curved arrow of deep cold water rising toward the coast, and a fish in the nutrient-rich water.",
+    "brief": "Shows how wind-driven upwelling lifts cold, nutrient-rich water to the surface along a coast."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/upwelling.html",
       "publisher": "NOAA National Ocean Service",
-      "title": "What Is Upwelling?",
-      "accessed": "2026-12-27",
+      "title": "What is upwelling?",
+      "accessed": "2026-12-31",
       "supports": [
-        "deep, cold water rises toward the surface",
-        "winds push surface water away, water rises from beneath",
-        "colder, rich in nutrients, fertilize surface waters",
-        "good fishing grounds where upwelling common",
-        "open ocean and along coastlines; winds parallel to shore",
-        "downwelling: wind piles water against coast, sinks"
+        "winds push surface water away; water rises from beneath to replace it",
+        "deep, cold water; open ocean and coastlines; optimal when winds blow along the shore",
+        "colder, nutrient-rich water fertilizes surface waters; high productivity; good fishing grounds",
+        "downwelling when wind piles water against a coast and it sinks"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Currents Tutorial: Upwelling and Downwelling",
+      "accessed": "2026-12-31",
+      "supports": [
+        "year-round upwelling supports fishing grounds off West Africa and South America",
+        "US West Coast: south-to-north winter winds cause downwelling; north-to-south summer winds cause upwelling",
+        "summer upwelling cools water near San Francisco and contributes to summer fog"
       ]
     }
   ],
@@ -115,13 +205,14 @@
     "batch": [
       "what-is-el-nino",
       "what-causes-red-tide",
-      "what-causes-ocean-waves"
+      "what-is-an-ocean-gyre",
+      "what-is-the-global-ocean-conveyor-belt"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

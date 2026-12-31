@@ -9,7 +9,7 @@
   "cluster": "B. Solar system",
   "title": "What is Enceladus?",
   "seoTitle": "What Is Enceladus? Saturn's Icy Moon With Ocean Geysers",
-  "metaDescription": "Enceladus is a small, icy moon of Saturn that sprays water vapour and ice into space from a global ocean. It is the most reflective body in the solar system.",
+  "metaDescription": "Enceladus is a 500 km icy moon of Saturn whose south-pole jets are fed by a global ocean. Cassini found salts, organics and phosphates in its spray.",
   "primaryQuery": "what is enceladus",
   "relatedQueries": [
     "does enceladus have an ocean",
@@ -17,10 +17,11 @@
     "could there be life on enceladus",
     "how big is enceladus"
   ],
-  "answer": "Enceladus is a small, icy moon of Saturn, only about 500 kilometres across. Geyser-like jets spray water vapour and ice particles into space, and scientists found they are fed by a global ocean inside the moon.",
+  "answer": "Enceladus is a small, icy moon of Saturn, about 500 kilometres (310 miles) across. Jets of water vapour and ice erupt from cracks near its south pole, fed by a global ocean beneath its icy shell.",
   "body": [
-    "NASA's Cassini spacecraft found that the jets shoot icy particles and gas from the surface at about 800 miles per hour. Scientists determined the jets are supplied by a global ocean inside the moon.",
-    "Enceladus has most of the chemical ingredients needed for life. It is also the most reflective body in the solar system."
+    "NASA's Cassini spacecraft discovered the jets in 2005, erupting at about 800 miles per hour. They rise from warm fractures nicknamed 'tiger stripes', where the ice is as thin as 1 to 5 kilometres, compared with 20 to 25 kilometres on average.",
+    "Much of the spray ends up in Saturn's E ring, inside which Enceladus orbits every 32.9 hours. Tiny silica grains in the ring point to hydrothermal activity in the ocean at temperatures above about 90°C.",
+    "Cassini found water vapour, carbon dioxide, methane, salts and organic material in the plume. In 2023, scientists reanalysing its dust data reported phosphates, and lab work suggests the ocean holds phosphorus at least 100 times as concentrated as Earth's oceans."
   ],
   "bodySources": [
     [
@@ -28,85 +29,210 @@
     ],
     [
       0
+    ],
+    [
+      0,
+      1
     ]
   ],
   "facts": [
     {
       "headline": "Brightest in the solar system",
-      "text": "Enceladus is the most reflective body in the solar system.",
+      "text": "Enceladus is the most reflective body in the solar system, and its surface sits at about −201°C (−330°F).",
       "source": 0
     },
     {
-      "headline": "800 mph jets",
-      "text": "Icy particles and gas gush from Enceladus at about 800 miles per hour.",
+      "headline": "Spotted in 1789",
+      "text": "William Herschel discovered Enceladus on 28 August 1789.",
       "source": 0
     },
     {
-      "headline": "Life's ingredients",
-      "text": "Enceladus has most of the chemical ingredients needed for life.",
+      "headline": "Two laps per Dione orbit",
+      "text": "Enceladus is tidally locked to Saturn and completes two orbits for every one made by the moon Dione.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "Does Enceladus have an ocean?",
-      "a": "Yes. Scientists determined that its jets are supplied by a global ocean inside the moon.",
-      "source": 0
+      "q": "Could there be life on Enceladus?",
+      "a": "No life has been found. Its ocean has many of life's ingredients, including phosphorus, but scientists say whether life could have started there remains an open question.",
+      "source": 1
     },
     {
-      "q": "How big is Enceladus?",
-      "a": "About 500 kilometres (310 miles) across.",
+      "q": "How far is Enceladus from Saturn?",
+      "a": "About 238,000 kilometres (148,000 miles), between the orbits of the moons Mimas and Tethys.",
       "source": 0
     }
   ],
   "commonMistake": "\"Small moons are frozen solid and inactive.\" Enceladus is tiny yet has a global ocean and active jets.",
   "visual": {
     "controls": [
-      "Ocean",
-      "Jets"
+      "Ice shell",
+      "Global ocean",
+      "Jets",
+      "Seafloor heat"
     ],
     "notes": [
-      "A global ocean lies inside the moon.",
-      "Jets spray water vapour and ice into space at about 800 mph."
+      "The icy shell averages 20 to 25 kilometres thick but thins to 1 to 5 kilometres at the south pole, shown at the top here.",
+      "A global ocean of liquid salt water lies under the ice.",
+      "Jets of vapour and ice burst through the 'tiger stripe' cracks at about 800 miles per hour.",
+      "Silica grains in the spray point to hydrothermal activity in the ocean at temperatures above about 90°C."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "Global ocean",
-          "causeDetail": "Inside the moon",
-          "bridge": "Supplies jets",
-          "effect": "Geysers",
-          "effectDetail": "Vapour and ice",
-          "tone": "cobalt"
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 260,
+          "fill": "#DDE8F2"
         },
         {
-          "cause": "Jets",
-          "causeDetail": "About 800 mph",
-          "bridge": "Into space",
-          "effect": "Icy spray",
-          "effectDetail": "Studied by Cassini",
-          "tone": "sage"
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 228,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 195,
+          "fill": "#6B5A48"
+        },
+        {
+          "type": "path",
+          "d": "M200 86 L208 72 L214 86",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M222 86 L230 70 L236 86",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M206 70 L190 12",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M215 70 L215 6",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M228 70 L246 12",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 196,
+          "cy": 30,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "circle",
+          "cx": 234,
+          "cy": 24,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "circle",
+          "cx": 212,
+          "cy": 18,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "path",
+          "d": "M190 138 q6 -8 12 0 q6 -8 12 0 q6 -8 12 0",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 104,
+          "labelX": 60,
+          "labelY": 60,
+          "label": "Ice shell",
+          "anchor": "end"
+        },
+        {
+          "x": 290,
+          "y": 132,
+          "labelX": 300,
+          "labelY": 195,
+          "label": "Global ocean",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 40,
+          "labelX": 300,
+          "labelY": 30,
+          "label": "Jets: ~800 mph",
+          "anchor": "start"
+        },
+        {
+          "x": 208,
+          "y": 136,
+          "labelX": 120,
+          "labelY": 190,
+          "label": "Seafloor heat",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of Enceladus's hidden ocean feeding its jets.",
-    "brief": "From hidden ocean to space."
+    "altText": "Cutaway of Enceladus's south pole: a white ice shell that thins at the top, a blue global ocean beneath it, a rocky core, and jets of vapour spraying out through cracks.",
+    "brief": "Shows the layers that feed Enceladus's jets, from rocky core to ocean to cracked ice shell."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/saturn/moons/enceladus/",
       "publisher": "NASA Science",
       "title": "Enceladus",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
         "about 310 miles (500 km) across",
-        "geyser-like jets of water vapor and ice",
-        "jets supplied by a global ocean",
-        "about 800 mph",
-        "most reflective body in solar system",
-        "E ring mostly ice droplets",
-        "most chemical ingredients for life"
+        "jets at about 800 mph discovered by Cassini in 2005; global ocean",
+        "tiger stripes; ice 1 to 5 km thick at south pole; 20 to 25 km average",
+        "orbits in the E ring every 32.9 hours; two orbits per Dione orbit",
+        "silica nanograins imply hydrothermal activity above about 90°C",
+        "plume: water vapor, CO2, methane, salts, silica, organics",
+        "most reflective body; about -330°F (-201°C)",
+        "discovered by William Herschel, Aug. 28, 1789",
+        "148,000 miles (238,000 km) from Saturn between Mimas and Tethys"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "title": "NASA's Cassini Data Reveals Building Block for Life in Enceladus' Ocean",
+      "accessed": "2026-12-31",
+      "supports": [
+        "phosphates in E-ring ice grains from Cosmic Dust Analyzer data",
+        "phosphorus at least 100 times Earth's oceans",
+        "published June 14, 2023",
+        "whether life could have originated remains an open question"
       ]
     }
   ],
@@ -115,7 +241,8 @@
     "batch": [
       "what-is-titan",
       "why-does-saturn-have-rings",
-      "what-is-the-largest-moon-in-the-solar-system"
+      "does-europa-have-an-ocean",
+      "how-many-moons-does-saturn-have"
     ]
   },
   "provenance": [
@@ -127,7 +254,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }
