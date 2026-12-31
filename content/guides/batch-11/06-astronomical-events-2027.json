@@ -1,0 +1,221 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "astronomical-events-2027",
+  "topic": "Astronomical events in 2027",
+  "wikipediaTitle": "Solar eclipse of August 2, 2027",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What are the biggest astronomical events of 2027?",
+  "seoTitle": "Astronomical Events 2027: Eclipses, Mars and Meteor Showers",
+  "metaDescription": "The top sky events of 2027: a 6-minute total solar eclipse on 2 August, a ring of fire on 6 February, Mars at opposition and the best meteor-shower nights.",
+  "primaryQuery": "astronomical events 2027",
+  "relatedQueries": [
+    "eclipse 2027 path of totality",
+    "2027 eclipse of the century",
+    "meteor showers 2027",
+    "mars opposition 2027"
+  ],
+  "answer": "The biggest sky event of 2027 is the total solar eclipse on 2 August, with up to 6 minutes 23 seconds of darkness near Luxor, Egypt. The year also brings a ring-of-fire eclipse on 6 February, Mars at opposition on 19 February and three faint lunar eclipses.",
+  "body": [
+    "On 2 August, the Moon's shadow crosses Spain, North Africa, Saudi Arabia, Yemen and Somalia. It is the longest total eclipse visible from land between 2009 and 2114.",
+    "On 6 February, an annular eclipse leaves a ring of Sun around the Moon for up to 7 minutes 51 seconds. Its path crosses Chile, Argentina and Uruguay, then Côte d'Ivoire, Ghana, Togo, Benin and Nigeria.",
+    "Mars reaches opposition on 19 February and comes closest the next day, about 101 million kilometres away. The lunar eclipses on 20 February, 18 July and 17 August are all penumbral, so the Moon only dims slightly."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A barely-there eclipse",
+      "text": "The 18 July lunar eclipse has a penumbral magnitude of only 0.0014, so the Moon barely touches Earth's outer shadow.",
+      "source": 2
+    },
+    {
+      "headline": "A small Mars",
+      "text": "Mars is near the far point of its orbit at this opposition, so it looks only 13.8 arcseconds across.",
+      "source": 3
+    },
+    {
+      "headline": "Dark skies for May",
+      "text": "The Eta Aquariids peak on 5 to 6 May with the Moon just 2 per cent lit, while a full Moon washes out the Geminids.",
+      "source": 4
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the UAE in the path of the 2 August 2027 total eclipse?",
+      "a": "No. The path of totality crosses Saudi Arabia, Yemen and Somalia, but not the UAE.",
+      "source": 0
+    },
+    {
+      "q": "Which 2027 meteor shower has the best moonlight conditions?",
+      "a": "The Eta Aquariids in May, with a 2 per cent Moon, then the Quadrantids on 3 to 4 January with an 18 per cent Moon.",
+      "source": 4
+    }
+  ],
+  "commonMistake": "\"The 6 February eclipse is a total eclipse.\" It is annular: the Moon is too far away to cover the Sun, so a bright ring stays visible and eye protection is needed throughout.",
+  "visual": {
+    "controls": [
+      "Early year",
+      "Late year"
+    ],
+    "notes": [
+      "Moonlight at the peaks of the Quadrantids, Lyrids and Eta Aquariids. Lower is darker sky.",
+      "Moonlight at the peaks of the Perseids, Orionids, Leonids and Geminids. Bright Moons wash out fainter meteors."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "%",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Moon lit at shower peak, Jan to May 2027",
+          "data": [
+            {
+              "label": "Quadrantids",
+              "value": 18,
+              "display": "18%",
+              "accent": "sage"
+            },
+            {
+              "label": "Lyrids",
+              "value": 100,
+              "display": "100%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Eta Aquariids",
+              "value": 2,
+              "display": "2%",
+              "accent": "sage"
+            }
+          ]
+        },
+        {
+          "subtitle": "Moon lit at shower peak, Aug to Dec 2027",
+          "data": [
+            {
+              "label": "Perseids",
+              "value": 79,
+              "display": "79%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Orionids",
+              "value": 67,
+              "display": "67%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Leonids",
+              "value": 94,
+              "display": "94%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Geminids",
+              "value": 100,
+              "display": "100%",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of how much of the Moon is lit at each major 2027 meteor shower peak, from 2 per cent for the Eta Aquariids to 100 per cent for the Lyrids and Geminids.",
+    "brief": "Which 2027 meteor showers get dark, moonless skies."
+  },
+  "sources": [
+    {
+      "url": "https://www.space.com/where-will-total-solar-eclipse-2027-be-visible-maps",
+      "publisher": "Space.com",
+      "title": "Where will the 'eclipse of the century' be visible on Aug. 2, 2027?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "path of totality spans Spain, Morocco, Algeria, Tunisia, Libya, Egypt and Sudan, then Saudi Arabia, Yemen and Somalia",
+        "6 minutes 23 seconds of totality at greatest eclipse, just southeast of Luxor, Egypt",
+        "longest total solar eclipse visible from land since 2009 and until 2114"
+      ]
+    },
+    {
+      "url": "https://www.space.com/stargazing/solar-eclipses/annular-solar-eclipse-2027-everything-you-need-to-know-about-the-ring-of-fire-on-feb-6",
+      "publisher": "Space.com",
+      "title": "Annular solar eclipse 2027: the 'ring of fire' on Feb. 6",
+      "accessed": "2026-12-31",
+      "supports": [
+        "path of annularity crosses southern Chile, Argentina, Uruguay and a sliver of Brazil, then Côte d'Ivoire, Ghana, Togo, Benin and Nigeria",
+        "maximum phase lasting up to 7 minutes 51 seconds"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s"
+      ]
+    },
+    {
+      "url": "https://alpo-astronomy.org/jbeish/2027_MARS.htm",
+      "publisher": "Association of Lunar and Planetary Observers",
+      "title": "The 2026-2027 Aphelic Apparition of Mars",
+      "accessed": "2026-12-31",
+      "supports": [
+        "opposition at 15:45 UT on 19 February 2027",
+        "closest approach 20 February at 0.678 AU, 101,415,244 km",
+        "apparent diameter 13.8 arcseconds",
+        "aphelic apparition"
+      ]
+    },
+    {
+      "url": "https://www.amsmeteors.org/calendar/?y=2027",
+      "publisher": "American Meteor Society",
+      "title": "Meteor Shower Calendar 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Quadrantids Jan 3-4, about 25 per hour, Moon 18% lit",
+        "Lyrids Apr 21-22, Moon 100% lit",
+        "Eta Aquariids May 5-6, Moon 2% lit",
+        "Perseids Aug 12-13, 30-50 per hour, Moon 79% lit",
+        "Orionids Oct 21-22, Moon 67% lit",
+        "Leonids Nov 16-17, Moon 94% lit",
+        "Geminids Dec 13-14, usually the strongest shower of the year, Moon 100% lit"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "solar-vs-lunar-eclipses",
+      "why-not-a-solar-eclipse-every-month"
+    ],
+    "batch": [
+      "annular-vs-total-solar-eclipse",
+      "what-causes-meteor-showers",
+      "mercury-retrograde-2027-dates",
+      "how-big-is-mars"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

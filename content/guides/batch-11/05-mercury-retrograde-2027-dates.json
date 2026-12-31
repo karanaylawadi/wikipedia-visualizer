@@ -1,0 +1,288 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "mercury-retrograde-2027-dates",
+  "topic": "Mercury retrograde 2027",
+  "wikipediaTitle": "Apparent retrograde motion",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "When is Mercury retrograde in 2027?",
+  "seoTitle": "Mercury Retrograde 2027 Dates: Calendar and What Really Happens",
+  "metaDescription": "Mercury retrograde 2027 dates: 9 Feb to 3 Mar, 10 Jun to 4 Jul and 7 to 28 Oct. See why Mercury seems to move backward and what the evidence says.",
+  "primaryQuery": "mercury retrograde 2027",
+  "relatedQueries": [
+    "mercury retrograde 2027 dates",
+    "mercury retrograde 2027 calendar",
+    "mercury retrograde 2027 signs",
+    "why does mercury go retrograde"
+  ],
+  "answer": "Mercury appears to move backward three times in 2027: 9 February to 3 March, 10 June to 4 July and 7 to 28 October (US Eastern Time). It is an optical illusion caused by Mercury overtaking Earth on its faster, inner orbit. There is no scientific evidence that it affects people.",
+  "body": [
+    "Planets closer to the Sun move faster in their orbits. Mercury catches up with Earth and passes it three to four times a year. Each time, it seems to drift backward against the stars for about three weeks.",
+    "Astrologers place each 2027 retrograde in two signs. February runs from Pisces back into Aquarius, June from Cancer into Gemini, and October from Scorpio into Libra.",
+    "Mercury never actually reverses; the backward drift comes from the changing angle between the two planets. Astronomers explain the motion, while astrologers interpret what it means for daily life."
+  ],
+  "bodySources": [
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Shadow periods",
+      "text": "Astrologers also describe pre- and post-shadow periods that can stretch the effect by up to three weeks on each side.",
+      "source": 0
+    },
+    {
+      "headline": "Sign changes mid-retrograde",
+      "text": "Astrologers note Mercury backs from Pisces into Aquarius on 18 February, Cancer into Gemini on 26 June and Scorpio into Libra on 16 October.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many times is Mercury retrograde in 2027?",
+      "a": "Three times. In some years there are four, because Mercury overtakes Earth three to four times a year.",
+      "source": 2
+    },
+    {
+      "q": "Does Mercury retrograde affect phones or travel?",
+      "a": "There is no scientific evidence that any planet's apparent retrograde motion affects you.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Mercury stops and spins backward in its orbit.\" Mercury keeps moving forward around the Sun; only its position as seen from Earth seems to reverse.",
+  "visual": {
+    "controls": [
+      "Catching up",
+      "Overtaking",
+      "Passed"
+    ],
+    "notes": [
+      "Two weeks before passing, the line of sight from Earth through Mercury points high on the distant star field.",
+      "Mercury, on its faster inner orbit, passes between Earth and the Sun.",
+      "Two weeks later the sight line points low: Mercury seems to slide backward against the stars."
+    ],
+    "spec": {
+      "kind": "astronomy",
+      "states": [
+        {
+          "orbits": [
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 31,
+              "ry": 31
+            },
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 80,
+              "ry": 80
+            }
+          ],
+          "rays": [
+            {
+              "x1": 137,
+              "y1": 83,
+              "x2": 395,
+              "y2": 53,
+              "dashed": true
+            }
+          ],
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 102,
+              "r": 12
+            },
+            {
+              "kind": "earth",
+              "x": 137,
+              "y": 83,
+              "r": 7,
+              "label": "Earth"
+            },
+            {
+              "kind": "moon",
+              "x": 198,
+              "y": 76,
+              "r": 4
+            },
+            {
+              "kind": "star",
+              "x": 395,
+              "y": 53,
+              "r": 5,
+              "label": "Seen here"
+            }
+          ]
+        },
+        {
+          "orbits": [
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 31,
+              "ry": 31
+            },
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 80,
+              "ry": 80
+            }
+          ],
+          "rays": [
+            {
+              "x1": 135,
+              "y1": 102,
+              "x2": 395,
+              "y2": 102,
+              "dashed": true
+            }
+          ],
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 102,
+              "r": 12
+            },
+            {
+              "kind": "earth",
+              "x": 135,
+              "y": 102,
+              "r": 7,
+              "label": "Earth"
+            },
+            {
+              "kind": "moon",
+              "x": 184,
+              "y": 102,
+              "r": 4
+            },
+            {
+              "kind": "star",
+              "x": 395,
+              "y": 102,
+              "r": 5,
+              "label": "Seen here"
+            }
+          ]
+        },
+        {
+          "orbits": [
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 31,
+              "ry": 31
+            },
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 80,
+              "ry": 80
+            }
+          ],
+          "rays": [
+            {
+              "x1": 137,
+              "y1": 121,
+              "x2": 395,
+              "y2": 151,
+              "dashed": true
+            }
+          ],
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 102,
+              "r": 12
+            },
+            {
+              "kind": "earth",
+              "x": 137,
+              "y": 121,
+              "r": 7,
+              "label": "Earth"
+            },
+            {
+              "kind": "moon",
+              "x": 198,
+              "y": 128,
+              "r": 4
+            },
+            {
+              "kind": "star",
+              "x": 395,
+              "y": 151,
+              "r": 5,
+              "label": "Seen here"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Top-down view of Earth and Mercury orbiting the Sun, with the line of sight from Earth through Mercury swinging from high to low on the distant stars as Mercury overtakes Earth.",
+    "brief": "Why a faster inner planet seems to move backward."
+  },
+  "sources": [
+    {
+      "url": "https://www.almanac.com/content/mercury-retrograde-dates",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "Mercury Retrograde Dates",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 retrogrades (Eastern Time): 9 Feb to 3 Mar, 10 Jun to 4 Jul, 7 to 28 Oct",
+        "retrograde is an optical illusion from the positions and speeds of Earth and Mercury; Mercury does not actually move backward",
+        "astronomers explain the motion; astrologers interpret what the periods mean",
+        "three to four times a year, about 3 weeks each; shadow periods of up to 3 weeks either side"
+      ]
+    },
+    {
+      "url": "https://astrostyle.com/2027-mercury-retrogrades-dates-zodiac-signs/",
+      "publisher": "Astrostyle (The AstroTwins)",
+      "title": "2027 Mercury Retrogrades: Dates, Zodiac Signs",
+      "accessed": "2026-12-31",
+      "supports": [
+        "astrologers' sign placements: Feb 9-18 Pisces, Feb 18-Mar 3 Aquarius; Jun 10-26 Cancer, Jun 26-Jul 4 Gemini; Oct 7-16 Scorpio, Oct 16-28 Libra"
+      ]
+    },
+    {
+      "url": "https://www.planetary.org/articles/what-does-mercury-in-retrograde-actually-mean",
+      "publisher": "The Planetary Society",
+      "title": "What does \"Mercury in retrograde\" actually mean?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the closer a planet is to the Sun, the faster it moves in its orbit",
+        "Mercury overtakes Earth three to four times a year and appears to move backward for about three weeks",
+        "no scientific evidence that any planet's apparent retrograde motion affects you"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-mercury-day-so-long",
+      "2027-horoscope-all-zodiac-signs",
+      "astronomical-events-2027"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

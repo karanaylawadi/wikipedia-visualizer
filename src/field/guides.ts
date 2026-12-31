@@ -867,6 +867,12 @@ import raw197 from "../../content/guides/batch-10/07-what-is-the-north-star.json
 import raw198 from "../../content/guides/batch-10/08-what-is-the-milky-way.json" with { type: "json" };
 import raw199 from "../../content/guides/batch-10/09-when-is-earth-closest-to-the-sun.json" with { type: "json" };
 import raw200 from "../../content/guides/batch-10/10-how-long-does-it-take-to-get-to-mars.json" with { type: "json" };
+import raw201 from "../../content/guides/batch-11/01-2027-horoscope-all-zodiac-signs.json" with { type: "json" };
+import raw202 from "../../content/guides/batch-11/02-2027-numerology-meaning.json" with { type: "json" };
+import raw203 from "../../content/guides/batch-11/03-chinese-zodiac-2027-year-of-the-fire-goat.json" with { type: "json" };
+import raw204 from "../../content/guides/batch-11/04-zodiac-signs-dates-and-meanings.json" with { type: "json" };
+import raw205 from "../../content/guides/batch-11/05-mercury-retrograde-2027-dates.json" with { type: "json" };
+import raw206 from "../../content/guides/batch-11/06-astronomical-events-2027.json" with { type: "json" };
 
 interface RawBatchGuide {
   slug: string;
@@ -1100,6 +1106,12 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw198 as unknown as RawBatchGuide,
   raw199 as unknown as RawBatchGuide,
   raw200 as unknown as RawBatchGuide,
+  raw201 as unknown as RawBatchGuide,
+  raw202 as unknown as RawBatchGuide,
+  raw203 as unknown as RawBatchGuide,
+  raw204 as unknown as RawBatchGuide,
+  raw205 as unknown as RawBatchGuide,
+  raw206 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -1304,6 +1316,12 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-the-milky-way",
   "when-is-earth-closest-to-the-sun",
   "how-long-does-it-take-to-get-to-mars",
+  "2027-horoscope-all-zodiac-signs",
+  "2027-numerology-meaning",
+  "chinese-zodiac-2027-year-of-the-fire-goat",
+  "zodiac-signs-dates-and-meanings",
+  "mercury-retrograde-2027-dates",
+  "astronomical-events-2027",
 ]);
 
 // Slug-based related guides for legacy entries, so they can point at batch guides.

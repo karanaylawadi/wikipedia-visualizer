@@ -1,0 +1,218 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "2027-horoscope-all-zodiac-signs",
+  "topic": "2027 horoscope",
+  "wikipediaTitle": "Horoscope",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What is a 2027 horoscope based on?",
+  "seoTitle": "2027 Horoscope for All 12 Signs: The Real Sky Events Behind It",
+  "metaDescription": "2027 horoscopes for all 12 zodiac signs are built on real sky events: two solar eclipses and three Mercury retrogrades. See the dates and what science says.",
+  "primaryQuery": "2027 horoscope",
+  "relatedQueries": [
+    "horoscope 2027 by date of birth",
+    "2027 horoscopes for all signs",
+    "2027 eclipses astrology",
+    "is astrology scientific"
+  ],
+  "answer": "A 2027 horoscope is an astrological forecast written for each of the 12 Sun signs. Astrologers base it on real 2027 sky events, such as solar eclipses on 6 February and 2 August and three Mercury retrogrades. Controlled tests have found astrology predicts no better than chance.",
+  "body": [
+    "Your Sun sign depends on where the Sun sits along the zodiac on your birthday. Western astrology splits that path into 12 equal signs, and Aries begins at the March equinox. In 2027 that equinox falls on 20 March at 20:25 UTC.",
+    "The two solar eclipses fall in different signs. The 6 February eclipse happens while the Sun is in Aquarius, and the 2 August eclipse while it is in Leo. Mercury turns retrograde in Pisces in February, Cancer in June and Scorpio in October.",
+    "These are real astronomical events, but the meanings given to them are beliefs. In a double-blind test published in Nature in 1985, astrologers tried to match birth charts to personality profiles. They did no better than chance."
+  ],
+  "bodySources": [
+    [
+      0,
+      1,
+      2,
+      7
+    ],
+    [
+      3,
+      4,
+      1
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Babylonian slices",
+      "text": "Babylonian astronomers drew the zodiac about 3,000 years ago and divided it into 12 equal parts, like a pizza cut into 12 slices.",
+      "source": 0
+    },
+    {
+      "headline": "Eclipse peak in Leo",
+      "text": "The 2 August eclipse peaks at 10:07 UT, inside the Leo dates of 23 July to 22 August that astrologers use.",
+      "source": 3
+    },
+    {
+      "headline": "Personality test used",
+      "text": "The 1985 test measured each volunteer's personality with the California Personality Inventory before astrologers tried to match charts.",
+      "source": 6
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a 2027 horoscope scientific?",
+      "a": "No. Astrology is not a science, unlike astronomy, which measures where the Sun, Moon and planets will be.",
+      "source": 0
+    },
+    {
+      "q": "Why doesn't this page give a forecast for my sign?",
+      "a": "A forecast cannot be checked against any source, so we list the verified 2027 sky dates that astrologers use instead.",
+      "source": 3
+    }
+  ],
+  "commonMistake": "\"My sign shows where the Sun is among the stars.\" Western sign dates follow the seasons. Earth's slow wobble has moved the equinox point out of the constellation Aries since ancient times.",
+  "visual": {
+    "controls": [
+      "6 Feb",
+      "9 Feb",
+      "2 Aug",
+      "7 Oct"
+    ],
+    "notes": [
+      "Annular solar eclipse on 6 February, with the Sun in Aquarius.",
+      "Mercury's first retrograde begins on 9 February (US Eastern Time) in Pisces.",
+      "Total solar eclipse on 2 August, with the Sun in Leo.",
+      "Mercury's last retrograde of the year begins on 7 October in Scorpio."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "6 Feb",
+          "title": "Eclipse in Aquarius",
+          "accent": "cobalt"
+        },
+        {
+          "date": "9 Feb",
+          "title": "Mercury retrograde",
+          "accent": "terracotta"
+        },
+        {
+          "date": "2 Aug",
+          "title": "Total eclipse in Leo",
+          "accent": "cobalt"
+        },
+        {
+          "date": "7 Oct",
+          "title": "Mercury retrograde",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of four 2027 sky events astrologers use: eclipses on 6 February and 2 August, and Mercury retrogrades beginning 9 February and 7 October.",
+    "brief": "The real 2027 sky dates behind every sign's horoscope."
+  },
+  "sources": [
+    {
+      "url": "https://www.smithsonianmag.com/smart-news/nasa-didnt-change-your-astrological-sign-stars-did-180960584/",
+      "publisher": "Smithsonian Magazine",
+      "title": "NASA Didn't Change Your Astrological Sign, the Stars Did",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Babylonians drew the zodiacal constellations about 3,000 years ago",
+        "they divided the zodiac into 12 equal parts, like a pizza cut into 12 slices",
+        "Ophiuchus would fit between November 30 and December 17 and is left out of astrology",
+        "NASA: \"We didn't change any zodiac signs, we did the math\"",
+        "unlike astronomy, astrology is not a science"
+      ]
+    },
+    {
+      "url": "https://www.almanac.com/12-astrology-zodiac-signs",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "The 12 Astrology Zodiac Signs",
+      "accessed": "2026-12-31",
+      "supports": [
+        "sign dates: Aries Mar 21-Apr 20 ... Pisces Feb 20-Mar 20",
+        "elements: Aries, Leo, Sagittarius fire; Taurus, Virgo, Capricorn earth; Gemini, Libra, Aquarius air; Cancer, Scorpio, Pisces water",
+        "ruling planets, including Scorpio: Mars, Pluto; Pisces: Jupiter, Neptune; Cancer: the Moon"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/dvn/Climate_Astronomical_Seasons",
+      "publisher": "National Weather Service, Quad Cities",
+      "title": "Astronomical Seasons",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 March equinox 20 March 20:25 UT; June solstice 21 June 14:11 UT; September equinox 23 September 06:02 UT; December solstice 22 December 02:42 UT"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s"
+      ]
+    },
+    {
+      "url": "https://astrostyle.com/2027-mercury-retrogrades-dates-zodiac-signs/",
+      "publisher": "Astrostyle (The AstroTwins)",
+      "title": "2027 Mercury Retrogrades: Dates, Zodiac Signs",
+      "accessed": "2026-12-31",
+      "supports": [
+        "astrologers' sign placements: Feb 9-18 Pisces, Feb 18-Mar 3 Aquarius; Jun 10-26 Cancer, Jun 26-Jul 4 Gemini; Oct 7-16 Scorpio, Oct 16-28 Libra"
+      ]
+    },
+    {
+      "url": "https://ui.adsabs.harvard.edu/abs/1985Natur.318..419C/abstract",
+      "publisher": "NASA Astrophysics Data System",
+      "title": "A double-blind test of astrology (Nature, December 1985)",
+      "accessed": "2026-12-31",
+      "supports": [
+        "two double-blind tests of whether natal charts can describe personality traits, published in Nature in December 1985"
+      ]
+    },
+    {
+      "url": "https://www.science-frontiers.com/sf044/sf044p09.htm",
+      "publisher": "Science Frontiers",
+      "title": "Astrology fails double-blind test",
+      "accessed": "2026-12-31",
+      "supports": [
+        "astrologers tried to match birth charts to personality profiles from the California Personality Inventory",
+        "astrology failed to perform at a level better than chance"
+      ]
+    },
+    {
+      "url": "https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm",
+      "publisher": "NASA Goddard (From Stargazers to Starships)",
+      "title": "Precession",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Earth's axis precesses about one full circle in 26,000 years",
+        "the spring equinox point was in Aries in ancient times; around the year 1 it moved into Pisces and is now in transition to Aquarius",
+        "the point is still sometimes called the first point in Aries"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-not-a-solar-eclipse-every-month"
+    ],
+    "batch": [
+      "zodiac-signs-dates-and-meanings",
+      "mercury-retrograde-2027-dates",
+      "astronomical-events-2027",
+      "what-is-a-constellation"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
