@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { guides, origin } from "@/field/guides";
+import { relatedExplainersForGuide } from "@/field/explainers";
 import { Cards } from "@/field/Cards";
 import { ArticleSections } from "@/field/ArticleSections";
 import Link from "next/link";
@@ -32,6 +33,8 @@ export async function generateMetadata(props: Props) {
 
 export default async function Page(props: Props) {
   const g = await get(props);
+  const guideIndex = guides.indexOf(g);
+  const relatedExplainers = guideIndex >= 0 ? relatedExplainersForGuide(guideIndex) : [];
   const sources = g.sources?.length
     ? g.sources
     : [{ url: g.source, publisher: g.publisher }];
@@ -78,10 +81,10 @@ export default async function Page(props: Props) {
         <h1>{g.title}</h1>
         <ArticleSections guide={g} />
       </article>
-      {g.links.length > 0 && (
+      {(g.links.length > 0 || relatedExplainers.length > 0) && (
         <section aria-labelledby="keep-exploring-heading">
           <h2 id="keep-exploring-heading">Keep exploring</h2>
-          <Cards ids={g.links} />
+          <Cards ids={g.links} explainers={relatedExplainers} />
         </section>
       )}
     </main>
