@@ -1,0 +1,269 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "zodiac-signs-dates-and-meanings",
+  "topic": "Zodiac signs",
+  "wikipediaTitle": "Astrological sign",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What are the zodiac signs and their dates?",
+  "seoTitle": "Zodiac Signs Dates and Meanings: All 12 Signs in Order",
+  "metaDescription": "The 12 zodiac signs run from Aries (21 March) to Pisces (20 March). See each sign's dates and element, and why the signs no longer match their constellations.",
+  "primaryQuery": "zodiac signs dates",
+  "relatedQueries": [
+    "zodiac signs in order",
+    "zodiac signs elements",
+    "zodiac signs dates by month",
+    "what is the 13th zodiac sign"
+  ],
+  "answer": "The 12 zodiac signs, in order, are Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius and Pisces. Each covers about a month, from Aries on 21 March to Pisces ending on 20 March. Their meanings are astrological traditions, not scientific findings.",
+  "body": [
+    "Babylonian astronomers drew the zodiac about 3,000 years ago and divided it into 12 equal parts. Western astrology names a sign for each part. Aries starts at the spring equinox, still sometimes called the first point in Aries.",
+    "Each sign is given one of four elements. Aries, Leo and Sagittarius are fire signs, and Taurus, Virgo and Capricorn are earth signs. Gemini, Libra and Aquarius are air, while Cancer, Scorpio and Pisces are water.",
+    "The sign dates no longer match the star patterns they are named after. Earth's axis wobbles through one full circle about every 26,000 years, so the spring equinox point has moved out of Aries. Around the year 1 it entered Pisces."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The left-out constellation",
+      "text": "The Sun also crosses Ophiuchus, the serpent bearer, which would fit between 30 November and 17 December, but astrology gives it no sign.",
+      "source": 0
+    },
+    {
+      "headline": "NASA did the math",
+      "text": "When stories claimed NASA had added Ophiuchus, the agency replied: \"We didn't change any zodiac signs, we did the math.\"",
+      "source": 0
+    },
+    {
+      "headline": "Signs with two rulers",
+      "text": "Astrologers give some signs two ruling planets, such as Mars and Pluto for Scorpio and Jupiter and Neptune for Pisces.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the zodiac sign dates for Cancer and Leo?",
+      "a": "Cancer runs from 21 June to 22 July and Leo from 23 July to 22 August in the dates astrologers commonly use.",
+      "source": 1
+    },
+    {
+      "q": "Is astrology a science?",
+      "a": "No. Unlike astronomy, which measures where the Sun and stars are, astrology is not a science.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Ophiuchus is a new 13th sign.\" It is an old constellation that the Sun has always crossed; astrology simply never gave it a sign.",
+  "visual": {
+    "controls": [
+      "Aries",
+      "Cancer",
+      "Libra",
+      "Capricorn"
+    ],
+    "notes": [
+      "Aries begins at the March equinox, around 21 March. Fire signs are orange.",
+      "Cancer begins at the June solstice, around 21 June. Water signs are blue.",
+      "Libra begins at the September equinox, around 23 September. Air signs are pale blue.",
+      "Capricorn begins at the December solstice, around 22 December. Earth signs are green."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M301.0 102.0 A86 86 0 0 0 289.5 59.0 L249.6 82.0 A40 40 0 0 1 255.0 102.0 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M289.5 59.0 A86 86 0 0 0 258.0 27.5 L235.0 67.4 A40 40 0 0 1 249.6 82.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M258.0 27.5 A86 86 0 0 0 215.0 16.0 L215.0 62.0 A40 40 0 0 1 235.0 67.4 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M215.0 16.0 A86 86 0 0 0 172.0 27.5 L195.0 67.4 A40 40 0 0 1 215.0 62.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M172.0 27.5 A86 86 0 0 0 140.5 59.0 L180.4 82.0 A40 40 0 0 1 195.0 67.4 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M140.5 59.0 A86 86 0 0 0 129.0 102.0 L175.0 102.0 A40 40 0 0 1 180.4 82.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M129.0 102.0 A86 86 0 0 0 140.5 145.0 L180.4 122.0 A40 40 0 0 1 175.0 102.0 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M140.5 145.0 A86 86 0 0 0 172.0 176.5 L195.0 136.6 A40 40 0 0 1 180.4 122.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M172.0 176.5 A86 86 0 0 0 215.0 188.0 L215.0 142.0 A40 40 0 0 1 195.0 136.6 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M215.0 188.0 A86 86 0 0 0 258.0 176.5 L235.0 136.6 A40 40 0 0 1 215.0 142.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M258.0 176.5 A86 86 0 0 0 289.5 145.0 L249.6 122.0 A40 40 0 0 1 235.0 136.6 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M289.5 145.0 A86 86 0 0 0 301.0 102.0 L255.0 102.0 A40 40 0 0 1 249.6 122.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 14,
+          "fill": "#F2B04F"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 301,
+          "y": 102,
+          "labelX": 330,
+          "labelY": 80,
+          "label": "Aries from 21 Mar",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 16,
+          "labelX": 252,
+          "labelY": 20,
+          "label": "Cancer from 21 Jun",
+          "anchor": "start"
+        },
+        {
+          "x": 129,
+          "y": 102,
+          "labelX": 100,
+          "labelY": 80,
+          "label": "Libra from 23 Sep",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 188,
+          "labelX": 252,
+          "labelY": 200,
+          "label": "Capricorn from 22 Dec",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A wheel of 12 equal zodiac segments coloured by element, with Aries, Cancer, Libra and Capricorn marked at the equinoxes and solstices.",
+    "brief": "The 12-part zodiac wheel and the four seasonal starting points."
+  },
+  "sources": [
+    {
+      "url": "https://www.smithsonianmag.com/smart-news/nasa-didnt-change-your-astrological-sign-stars-did-180960584/",
+      "publisher": "Smithsonian Magazine",
+      "title": "NASA Didn't Change Your Astrological Sign, the Stars Did",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Babylonians drew the zodiacal constellations about 3,000 years ago",
+        "they divided the zodiac into 12 equal parts, like a pizza cut into 12 slices",
+        "Ophiuchus would fit between November 30 and December 17 and is left out of astrology",
+        "NASA: \"We didn't change any zodiac signs, we did the math\"",
+        "unlike astronomy, astrology is not a science"
+      ]
+    },
+    {
+      "url": "https://www.almanac.com/12-astrology-zodiac-signs",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "The 12 Astrology Zodiac Signs",
+      "accessed": "2026-12-31",
+      "supports": [
+        "sign dates: Aries Mar 21-Apr 20 ... Pisces Feb 20-Mar 20",
+        "elements: Aries, Leo, Sagittarius fire; Taurus, Virgo, Capricorn earth; Gemini, Libra, Aquarius air; Cancer, Scorpio, Pisces water",
+        "ruling planets, including Scorpio: Mars, Pluto; Pisces: Jupiter, Neptune; Cancer: the Moon"
+      ]
+    },
+    {
+      "url": "https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm",
+      "publisher": "NASA Goddard (From Stargazers to Starships)",
+      "title": "Precession",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Earth's axis precesses about one full circle in 26,000 years",
+        "the spring equinox point was in Aries in ancient times; around the year 1 it moved into Pisces and is now in transition to Aquarius",
+        "the point is still sometimes called the first point in Aries"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "what-is-a-constellation",
+      "solstice-vs-equinox",
+      "2027-horoscope-all-zodiac-signs",
+      "what-is-the-north-star"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
