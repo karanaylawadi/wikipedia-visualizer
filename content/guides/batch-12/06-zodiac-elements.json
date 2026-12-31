@@ -1,0 +1,332 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "zodiac-elements",
+  "topic": "Zodiac elements",
+  "wikipediaTitle": "Classical element",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What are the four zodiac elements?",
+  "seoTitle": "Zodiac Elements: Which Signs Are Fire, Earth, Air and Water?",
+  "metaDescription": "The 12 zodiac signs form four element groups: fire, earth, air and water. See which signs share each, where the idea comes from and what the evidence says.",
+  "primaryQuery": "zodiac elements",
+  "relatedQueries": [
+    "zodiac signs elements",
+    "fire signs",
+    "what element is my zodiac sign",
+    "cardinal fixed mutable signs"
+  ],
+  "answer": "Astrology groups the 12 zodiac signs into four elements. Fire is Aries, Leo and Sagittarius; earth is Taurus, Virgo and Capricorn; air is Gemini, Libra and Aquarius; and water is Cancer, Scorpio and Pisces. The traits linked to each element are traditional beliefs, not measured personality types.",
+  "body": [
+    "The elements repeat in a fixed order around the zodiac: fire, earth, air, water. So every fourth sign shares an element. Because the zodiac has 12 equal parts, the three signs of each element sit evenly spaced around the wheel, forming a triangle.",
+    "The idea of four elements is older than horoscope astrology. Empedocles of Acragas, in Sicily, described four roots in the 5th century BCE: air, water, earth and fire. Aristotle credited him as the first to clearly distinguish the four.",
+    "Modern astrologers link fire with energy, earth with practicality, air with ideas and water with emotion. The Old Farmer's Almanac calls these traditional associations. In a double-blind test published in 1985, astrologers matched birth charts to personality profiles no better than chance."
+  ],
+  "bodySources": [
+    [
+      0,
+      4
+    ],
+    [
+      2
+    ],
+    [
+      0,
+      5
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One sign per season",
+      "text": "Each element has a sign at the start of a season, one in the middle and one at the end. Astrologers call these cardinal, fixed and mutable signs.",
+      "source": 0
+    },
+    {
+      "headline": "Love and Strife",
+      "text": "Empedocles said two forces, Love and Strife, bring the four roots together and pull them apart.",
+      "source": 2
+    },
+    {
+      "headline": "Ptolemy used winds",
+      "text": "Ptolemy's Tetrabiblos grouped Aries, Leo and Sagittarius as a triangle ruled by the Sun and Jupiter, and described it by winds, not by fire.",
+      "source": 3
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are the cardinal, fixed and mutable signs?",
+      "a": "Cardinal signs are Aries, Cancer, Libra and Capricorn. Fixed signs are Taurus, Leo, Scorpio and Aquarius, and mutable signs are Gemini, Virgo, Sagittarius and Pisces.",
+      "source": 0
+    },
+    {
+      "q": "Did Ptolemy call the signs fire, earth, air and water?",
+      "a": "Not in his chapter on the triangles. It describes the four qualities hot, cold, moist and dry instead of naming the four elements.",
+      "source": 3
+    }
+  ],
+  "commonMistake": "\"Fire signs are the summer signs.\" Each element has one sign in three different seasons: Aries falls in spring, Leo in summer and Sagittarius in autumn (northern seasons).",
+  "visual": {
+    "controls": [
+      "Fire",
+      "Earth",
+      "Air",
+      "Water"
+    ],
+    "notes": [
+      "Fire: Aries, Leo and Sagittarius, every fourth sign around the wheel.",
+      "Earth: Taurus, Virgo and Capricorn.",
+      "Air: Gemini, Libra and Aquarius.",
+      "Water: Cancer, Scorpio and Pisces."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M301.0 102.0 A86 86 0 0 0 289.5 59.0 L249.6 82.0 A40 40 0 0 1 255.0 102.0 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M289.5 59.0 A86 86 0 0 0 258.0 27.5 L235.0 67.4 A40 40 0 0 1 249.6 82.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M258.0 27.5 A86 86 0 0 0 215.0 16.0 L215.0 62.0 A40 40 0 0 1 235.0 67.4 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M215.0 16.0 A86 86 0 0 0 172.0 27.5 L195.0 67.4 A40 40 0 0 1 215.0 62.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M172.0 27.5 A86 86 0 0 0 140.5 59.0 L180.4 82.0 A40 40 0 0 1 195.0 67.4 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M140.5 59.0 A86 86 0 0 0 129.0 102.0 L175.0 102.0 A40 40 0 0 1 180.4 82.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M129.0 102.0 A86 86 0 0 0 140.5 145.0 L180.4 122.0 A40 40 0 0 1 175.0 102.0 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M140.5 145.0 A86 86 0 0 0 172.0 176.5 L195.0 136.6 A40 40 0 0 1 180.4 122.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M172.0 176.5 A86 86 0 0 0 215.0 188.0 L215.0 142.0 A40 40 0 0 1 195.0 136.6 Z",
+          "fill": "#E8835A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M215.0 188.0 A86 86 0 0 0 258.0 176.5 L235.0 136.6 A40 40 0 0 1 215.0 142.0 Z",
+          "fill": "#8FA86A",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M258.0 176.5 A86 86 0 0 0 289.5 145.0 L249.6 122.0 A40 40 0 0 1 235.0 136.6 Z",
+          "fill": "#BFD9E6",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M289.5 145.0 A86 86 0 0 0 301.0 102.0 L255.0 102.0 A40 40 0 0 1 249.6 122.0 Z",
+          "fill": "#5E8FB8",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M251.7 92.2 L188.1 75.1 L205.2 138.7 Z",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M241.9 75.1 L178.3 92.2 L224.8 138.7 Z",
+          "fill": "none",
+          "stroke": "#26604D",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M224.8 65.3 L178.3 111.8 L241.9 128.9 Z",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M205.2 65.3 L188.1 128.9 L251.7 111.8 Z",
+          "fill": "none",
+          "stroke": "#0E3B66",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 5,
+          "fill": "#F2B04F"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 275.9,
+          "y": 85.7,
+          "labelX": 330,
+          "labelY": 120,
+          "label": "Fire",
+          "anchor": "start"
+        },
+        {
+          "x": 259.5,
+          "y": 57.5,
+          "labelX": 330,
+          "labelY": 40,
+          "label": "Earth",
+          "anchor": "start"
+        },
+        {
+          "x": 231.3,
+          "y": 41.1,
+          "labelX": 290,
+          "labelY": 14,
+          "label": "Air",
+          "anchor": "start"
+        },
+        {
+          "x": 198.7,
+          "y": 41.1,
+          "labelX": 140,
+          "labelY": 14,
+          "label": "Water",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Zodiac wheel of 12 segments coloured by element, with a triangle joining the three signs of each element.",
+    "brief": "Every fourth sign shares an element, forming four triangles."
+  },
+  "sources": [
+    {
+      "url": "https://www.almanac.com/zodiac-elements-fire-earth-air-water-explained",
+      "publisher": "The Old Farmer's Almanac (Theresa Reed)",
+      "title": "Zodiac Elements: Fire, Earth, Air and Water Explained",
+      "accessed": "2026-12-31",
+      "supports": [
+        "fire: Aries, Leo, Sagittarius; earth: Taurus, Virgo, Capricorn; air: Gemini, Libra, Aquarius; water: Cancer, Scorpio, Pisces",
+        "elements linked to energy (fire), practicality (earth), ideas (air) and emotion (water); these are traditional associations",
+        "cardinal signs fall at the start of a season, fixed in the middle, mutable at the end",
+        "cardinal: Aries, Cancer, Libra, Capricorn; fixed: Taurus, Leo, Scorpio, Aquarius; mutable: Gemini, Virgo, Sagittarius, Pisces"
+      ]
+    },
+    {
+      "url": "https://www.almanac.com/12-astrology-zodiac-signs",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "The 12 Astrology Zodiac Signs",
+      "accessed": "2026-12-31",
+      "supports": [
+        "sign dates: Aries Mar 21-Apr 20 ... Pisces Feb 20-Mar 20",
+        "elements: Aries, Leo, Sagittarius fire; Taurus, Virgo, Capricorn earth; Gemini, Libra, Aquarius air; Cancer, Scorpio, Pisces water",
+        "ruling planets, including Scorpio: Mars, Pluto; Pisces: Jupiter, Neptune; Cancer: the Moon",
+        "Cancer June 21-July 22; Leo July 23-August 22; Sagittarius November 23-December 21; Capricorn December 22-January 19"
+      ]
+    },
+    {
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/empedocles/",
+      "publisher": "Stanford Encyclopedia of Philosophy (Richard Parry)",
+      "title": "Empedocles",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Empedocles of Acragas in Sicily, born in the early fifth century BCE",
+        "four roots: air, water, earth and fire",
+        "Love and Strife are the active principles that bring the roots together and separate them",
+        "Aristotle credits Empedocles as the first to distinguish the four elements clearly"
+      ]
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Ptolemy/Tetrabiblos/1B%2A.html",
+      "publisher": "LacusCurtius (University of Chicago), Loeb Classical Library 1940",
+      "title": "Ptolemy, Tetrabiblos Book I, ch. 18: Of the Triangles",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the first triangle, Aries, Leo and Sagittarius, is composed of three masculine signs and was assigned to the Sun and Jupiter",
+        "the triangles are described by their planets and winds; the four qualities used are hot, cold, moist and dry, not fire, earth, air and water elements"
+      ]
+    },
+    {
+      "url": "https://www.smithsonianmag.com/smart-news/nasa-didnt-change-your-astrological-sign-stars-did-180960584/",
+      "publisher": "Smithsonian Magazine",
+      "title": "NASA Didn't Change Your Astrological Sign, the Stars Did",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Babylonians drew the zodiacal constellations about 3,000 years ago",
+        "they divided the zodiac into 12 equal parts, like a pizza cut into 12 slices",
+        "Ophiuchus would fit between November 30 and December 17 and is left out of astrology",
+        "NASA: \"We didn't change any zodiac signs, we did the math\"",
+        "unlike astronomy, astrology is not a science"
+      ]
+    },
+    {
+      "url": "https://www.science-frontiers.com/sf044/sf044p09.htm",
+      "publisher": "Science Frontiers",
+      "title": "Astrology fails double-blind test",
+      "accessed": "2026-12-31",
+      "supports": [
+        "astrologers tried to match birth charts to personality profiles from the California Personality Inventory",
+        "astrology failed to perform at a level better than chance"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "zodiac-signs-dates-and-meanings",
+      "2027-horoscope-all-zodiac-signs",
+      "what-is-mercury-retrograde",
+      "what-is-a-constellation"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

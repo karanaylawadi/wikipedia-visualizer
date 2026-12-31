@@ -12,10 +12,10 @@
   "metaDescription": "The top sky events of 2027: a 6-minute total solar eclipse on 2 August, a ring of fire on 6 February, Mars at opposition and the best meteor-shower nights.",
   "primaryQuery": "astronomical events 2027",
   "relatedQueries": [
-    "eclipse 2027 path of totality",
-    "2027 eclipse of the century",
+    "astronomy calendar 2027",
     "meteor showers 2027",
-    "mars opposition 2027"
+    "mars opposition 2027",
+    "sky events 2027"
   ],
   "answer": "The biggest sky event of 2027 is the total solar eclipse on 2 August, with up to 6 minutes 23 seconds of darkness near Luxor, Egypt. The year also brings a ring-of-fire eclipse on 6 February, Mars at opposition on 19 February and three faint lunar eclipses.",
   "body": [
@@ -206,6 +206,9 @@
       "why-not-a-solar-eclipse-every-month"
     ],
     "batch": [
+      "solar-eclipse-2027",
+      "lunar-eclipse-2027",
+      "full-moon-calendar-2027",
       "annular-vs-total-solar-eclipse",
       "what-causes-meteor-showers",
       "mercury-retrograde-2027-dates",
