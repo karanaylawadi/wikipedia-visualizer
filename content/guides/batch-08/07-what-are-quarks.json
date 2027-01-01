@@ -9,7 +9,7 @@
   "cluster": "O. Physics and energy (new)",
   "title": "What are quarks?",
   "seoTitle": "What Are Quarks? The Building Blocks of Protons and Neutrons",
-  "metaDescription": "Quarks and gluons are the building blocks of protons and neutrons. There are six kinds of quark, held together so tightly they can't easily be separated.",
+  "metaDescription": "Quarks are elementary particles that, with gluons, build protons and neutrons. Meet the six kinds, their fractional charges and colour charges.",
   "primaryQuery": "what are quarks",
   "relatedQueries": [
     "how many types of quarks are there",
@@ -17,114 +17,178 @@
     "what is the strong force",
     "what is quark-gluon plasma"
   ],
-  "answer": "Quarks are tiny, indivisible particles that, together with gluons, build protons and neutrons. There are six kinds of quark: up, down, charm, strange, top and bottom.",
+  "answer": "Quarks are elementary particles that, together with gluons, make up protons and neutrons, the building blocks of atomic nuclei. There are six kinds, called up, down, charm, strange, top and bottom.",
   "body": [
-    "Quarks are held together by the strong nuclear force, carried by gluons, which have no electric charge. This force makes it extremely difficult to separate quarks and gluons, so they stay bound inside larger particles.",
-    "The only way to free them is to create a state of matter called quark-gluon plasma. It is so hot and dense that protons and neutrons melt."
+    "Quarks are the only elementary particles with a fractional electric charge. They also carry one of three 'colour' charges, which are just names and have nothing to do with real colours, and they only combine into colourless objects.",
+    "The six quarks come in three generations. Up and down form the first generation and are the lightest and most stable, and all stable matter in the universe is built from first-generation particles.",
+    "Gluons carry the strong force, the strongest of the four fundamental interactions, which makes quarks extremely hard to pull apart. The interaction between quarks and gluons also accounts for almost all of the mass of protons and neutrons."
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
     ],
     [
-      0
+      1
+    ],
+    [
+      0,
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Six flavours",
-      "text": "There are six kinds of quark: up, down, charm, strange, top and bottom.",
+      "headline": "From idea to top quark",
+      "text": "The quark idea was proposed in 1964, evidence appeared at SLAC in 1968, and the heaviest quark, top, was first observed at Fermilab in 1995.",
       "source": 0
     },
     {
-      "headline": "Melting protons",
-      "text": "In quark-gluon plasma, temperature and density are so high that protons and neutrons melt.",
-      "source": 0
-    },
-    {
-      "headline": "Chargeless glue",
-      "text": "Gluons, which carry the strong force between quarks, have no electric charge.",
+      "headline": "A melted early universe",
+      "text": "Until a fraction of a second after the Big Bang, the universe was filled with quark-gluon plasma, so hot and dense that protons and neutrons melt.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "How many types of quarks are there?",
-      "a": "Six: up, down, charm, strange, top and bottom.",
-      "source": 0
-    },
-    {
       "q": "Can quarks be separated?",
-      "a": "Only by creating quark-gluon plasma; otherwise they stay bound inside particles.",
+      "a": "Not under ordinary conditions. Freeing them takes quark-gluon plasma, which scientists recreate at the Relativistic Heavy Ion Collider at Brookhaven National Laboratory.",
       "source": 0
     }
   ],
   "commonMistake": "\"Protons are the smallest particles.\" Protons are built from quarks and gluons.",
   "visual": {
     "controls": [
-      "Bound",
-      "Freed"
+      "Quarks",
+      "Gluons",
+      "Colour charge",
+      "Most of the mass"
     ],
     "notes": [
-      "Normally the strong force keeps quarks bound inside protons and neutrons.",
-      "In quark-gluon plasma, protons and neutrons melt and quarks are freed."
+      "A proton holds three quarks, each with a fractional electric charge.",
+      "Gluons carry the strong force that binds the quarks so tightly they cannot be pulled out.",
+      "Each quark carries one of three 'colour' charges, and together they make a colourless particle.",
+      "Almost all of a proton's mass comes from the interaction between its quarks and gluons, not the quarks themselves."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Bound",
-          "leftValue": "Inside protons",
-          "leftPoints": [
-            "Held by gluons",
-            "Strong force",
-            "Hard to separate"
-          ],
-          "rightTitle": "Freed",
-          "rightValue": "Quark-gluon plasma",
-          "rightPoints": [
-            "Extreme heat",
-            "Extreme density",
-            "Protons melt"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 215,
+          "cy": 110,
+          "r": 78,
+          "fill": "#F3E7CF",
+          "stroke": "#B8A27A",
+          "strokeWidth": 2
         },
         {
-          "leftTitle": "Bound",
-          "leftValue": "Inside protons",
-          "leftPoints": [
-            "Held by gluons",
-            "Strong force",
-            "Hard to separate"
-          ],
-          "rightTitle": "Freed",
-          "rightValue": "Quark-gluon plasma",
-          "rightPoints": [
-            "Extreme heat",
-            "Extreme density",
-            "Protons melt"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M186 86 l6 6 l-6 6 l6 6 l-6 6 l6 6 l-6 6 l6 6 l-4 4",
+          "stroke": "#5C6470",
+          "strokeWidth": 1.8,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M194 80 l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6",
+          "stroke": "#5C6470",
+          "strokeWidth": 1.8,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M244 88 l-6 6 l6 6 l-6 6 l6 6 l-6 6 l6 6 l-6 6 l2 4",
+          "stroke": "#5C6470",
+          "strokeWidth": 1.8,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 182,
+          "cy": 80,
+          "r": 12,
+          "fill": "#D9534F"
+        },
+        {
+          "type": "circle",
+          "cx": 248,
+          "cy": 80,
+          "r": 12,
+          "fill": "#4E9A5B"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 142,
+          "r": 12,
+          "fill": "#3F6FC4"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 182,
+          "y": 80,
+          "labelX": 120,
+          "labelY": 50,
+          "label": "Quark",
+          "anchor": "end"
+        },
+        {
+          "x": 190,
+          "y": 112,
+          "labelX": 120,
+          "labelY": 130,
+          "label": "Gluon",
+          "anchor": "end"
+        },
+        {
+          "x": 248,
+          "y": 80,
+          "labelX": 310,
+          "labelY": 50,
+          "label": "Three colours",
+          "anchor": "start"
+        },
+        {
+          "x": 282,
+          "y": 140,
+          "labelX": 310,
+          "labelY": 175,
+          "label": "Most of the mass",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of bound quarks and quark-gluon plasma.",
-    "brief": "Bound or freed."
+    "altText": "A proton drawn as a large circle containing three coloured quarks, red, green and blue, joined by wavy gluon lines.",
+    "brief": "Shows what is inside a proton: three quarks with colour charge bound by gluons."
   },
   "sources": [
     {
       "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons",
       "publisher": "U.S. Department of Energy",
       "title": "DOE Explains...Quarks and Gluons",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
-        "building blocks of protons and neutrons",
-        "indivisible",
-        "six kinds: up, down, charm, strange, top, bottom",
-        "strong nuclear force connects color charges",
-        "gluons have no electric charge",
-        "extremely difficult to separate; bound inside composite particles",
-        "quark-gluon plasma; protons and neutrons melt"
+        "quarks and gluons make up protons and neutrons",
+        "six types: up, down, charm, strange, top, bottom",
+        "only elementary particles with fractional charge; gluons have no electric charge",
+        "three colour charge states, just names",
+        "quark-gluon interaction accounts for almost all mass of protons and neutrons",
+        "quark-gluon plasma: protons and neutrons melt; filled the early universe; studied at RHIC",
+        "proposed 1964; SLAC evidence 1968; top quark at Fermilab 1995"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/physics/standard-model",
+      "publisher": "CERN",
+      "title": "The Standard Model",
+      "accessed": "2026-12-31",
+      "supports": [
+        "six quarks in three generations; up and down form the first",
+        "first generation lightest and most stable; all stable matter from first generation",
+        "quarks come in three colours and form colourless objects",
+        "strong force carried by the gluon; strongest of the four interactions"
       ]
     }
   ],
@@ -133,13 +197,14 @@
     "batch": [
       "what-is-the-standard-model",
       "what-is-plasma",
-      "how-do-particle-accelerators-work"
+      "how-do-particle-accelerators-work",
+      "bosons-vs-fermions"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }
