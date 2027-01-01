@@ -1,0 +1,156 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 2,
+  "slug": "what-is-post-quantum-cryptography",
+  "topic": "What is post-quantum cryptography",
+  "wikipediaTitle": "Post-quantum cryptography",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is post-quantum cryptography?",
+  "seoTitle": "What Is Post-Quantum Cryptography? NIST's New Standards Explained",
+  "metaDescription": "Post-quantum cryptography swaps RSA-style public-key methods for math quantum computers should not crack. See NIST's new standards and its 2030 to 2035 plan.",
+  "primaryQuery": "what is post-quantum cryptography",
+  "relatedQueries": [
+    "post-quantum cryptography nist",
+    "what is ml-kem",
+    "harvest now decrypt later",
+    "quantum-safe encryption"
+  ],
+  "answer": "Post-quantum cryptography is public-key encryption and digital signatures built on math problems that quantum computers are not expected to solve. NIST finalised the first three standards on 13 August 2024 and plans to stop allowing today's quantum-vulnerable public-key methods after 2035.",
+  "body": [
+    "Public-key methods such as RSA have resisted attacks from ordinary computers for decades. A large enough quantum computer could break them, and NIST notes that some experts expect such a machine within a decade. That would expose the encryption behind much of what people do online.",
+    "NIST called for replacement candidates in 2016 and assessed 82 algorithms from 25 countries. The first winners became FIPS 203 (ML-KEM, formerly CRYSTALS-Kyber) for sharing keys, plus FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) for digital signatures. In March 2025 NIST added HQC, based on error-correcting codes, as a backup to ML-KEM.",
+    "The urgency comes from a threat called harvest now, decrypt later: attackers record encrypted data today and unlock it once quantum computers mature. NIST's final transition plan, published in October 2026, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035. The most sensitive US federal systems must adopt post-quantum key establishment by 31 December 2030."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A final HQC standard in 2027",
+      "text": "NIST planned a draft standard for HQC about a year after choosing it in March 2025, with the final version expected in 2027.",
+      "source": 1
+    },
+    {
+      "headline": "Switches take 10 to 20 years",
+      "text": "NIST notes that moving an algorithm from a published standard to full use in real systems has historically taken 10 to 20 years, so the switch must start early.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are digital signatures at risk from harvest now, decrypt later?",
+      "a": "No. NIST explains that an authentication check stays secure as long as its algorithm is unbroken at the moment the check runs. Signatures still need replacing before a code-breaking quantum computer exists.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Post-quantum cryptography means using a quantum computer.\" It does not. NIST describes it as new cryptographic methods that protect data against both today's conventional computers and future quantum ones.",
+  "visual": {
+    "controls": [
+      "Call for ideas",
+      "First standards",
+      "Backup pick",
+      "Old methods end"
+    ],
+    "notes": [
+      "2016: NIST asks the world for quantum-resistant algorithms and later assesses 82 entries from 25 countries.",
+      "13 August 2024: NIST finalises FIPS 203, 204 and 205, built on ML-KEM, ML-DSA and SLH-DSA.",
+      "11 March 2025: NIST picks HQC as a backup to ML-KEM, with a final standard expected in 2027.",
+      "After 2030 RSA and elliptic-curve methods are deprecated; after 2035 they are disallowed."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "2016",
+          "title": "Call for candidates",
+          "accent": "cobalt"
+        },
+        {
+          "date": "Aug 2024",
+          "title": "First 3 standards",
+          "accent": "sage"
+        },
+        {
+          "date": "Mar 2025",
+          "title": "HQC chosen",
+          "accent": "sage"
+        },
+        {
+          "date": "After 2035",
+          "title": "RSA and ECC disallowed",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of NIST's post-quantum work: the 2016 call for candidates, the first three standards in August 2024, HQC chosen in March 2025, and quantum-vulnerable public-key methods disallowed after 2035.",
+    "brief": "Ten years from NIST's call for candidates to retiring RSA."
+  },
+  "sources": [
+    {
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "publisher": "NIST",
+      "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+      "accessed": "2027-01-01",
+      "supports": [
+        "released 13 August 2024",
+        "FIPS 203 uses CRYSTALS-Kyber, renamed ML-KEM; FIPS 204 uses CRYSTALS-Dilithium, renamed ML-DSA; FIPS 205 uses SPHINCS+, renamed SLH-DSA",
+        "some experts predict a device able to break current encryption could appear within a decade",
+        "quantum computers could break the encryption that protects just about everything we do online",
+        "the initial 2016 call for submissions; 82 algorithms from 25 countries assessed"
+      ]
+    },
+    {
+      "url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
+      "publisher": "NIST",
+      "title": "NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption",
+      "accessed": "2027-01-01",
+      "supports": [
+        "announced 11 March 2025",
+        "HQC is based on error-correcting codes and is a backup for ML-KEM, which remains the recommended choice",
+        "a draft standard in about a year, with a finalised standard expected in 2027"
+      ]
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final",
+      "publisher": "NIST Computer Security Resource Center",
+      "title": "NIST IR 8547, Transition to Post-Quantum Cryptography Standards (final, October 2026)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "published October 2026 (final, 27 October 2026)",
+        "the algorithms have proved strong against conventional computers for decades; future quantum computing may break them",
+        "PQC: new methods that protect data from both current conventional computers and future quantum computers",
+        "harvest now, decrypt later: adversaries collect encrypted data now to decrypt once quantum technology matures",
+        "standardisation to full integration has historically taken 10 to 20 years",
+        "quantum-vulnerable public-key cryptography deprecated after 2030 and disallowed after 2035",
+        "high value assets and high impact systems must adopt PQC for key establishment by 31 December 2030 and signatures by 31 December 2031 (EO 14412, OMB M-26-15)",
+        "authentication remains secure as long as the algorithms are secure when authentication is performed; signatures are not vulnerable to HNDL"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-does-encryption-work",
+      "what-is-quantum-computing"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

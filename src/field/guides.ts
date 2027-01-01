@@ -777,6 +777,11 @@ import raw212 from "../../content/guides/batch-12/06-zodiac-elements.json" with 
 import raw213 from "../../content/guides/batch-13/01-what-is-a-bomb-cyclone.json" with { type: "json" };
 import raw214 from "../../content/guides/batch-13/02-what-is-the-south-atlantic-anomaly.json" with { type: "json" };
 import raw215 from "../../content/guides/batch-13/03-what-is-aqi.json" with { type: "json" };
+import raw216 from "../../content/guides/batch-14/01-how-does-encryption-work.json" with { type: "json" };
+import raw217 from "../../content/guides/batch-14/02-what-is-post-quantum-cryptography.json" with { type: "json" };
+import raw218 from "../../content/guides/batch-14/03-what-is-wind-chill.json" with { type: "json" };
+import raw219 from "../../content/guides/batch-14/04-what-is-a-drought.json" with { type: "json" };
+import raw220 from "../../content/guides/batch-14/05-does-groundhog-day-predict-the-weather.json" with { type: "json" };
 
 interface RawBatchGuide {
   slug: string;
@@ -1025,6 +1030,11 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw213 as unknown as RawBatchGuide,
   raw214 as unknown as RawBatchGuide,
   raw215 as unknown as RawBatchGuide,
+  raw216 as unknown as RawBatchGuide,
+  raw217 as unknown as RawBatchGuide,
+  raw218 as unknown as RawBatchGuide,
+  raw219 as unknown as RawBatchGuide,
+  raw220 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -1244,6 +1254,11 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-a-bomb-cyclone",
   "what-is-the-south-atlantic-anomaly",
   "what-is-aqi",
+  "how-does-encryption-work",
+  "what-is-post-quantum-cryptography",
+  "what-is-wind-chill",
+  "what-is-a-drought",
+  "does-groundhog-day-predict-the-weather",
 ]);
 
 // Slug-based related guides for legacy entries, so they can point at batch guides.
@@ -1253,6 +1268,7 @@ const LEGACY_RELATED_SLUGS: Record<string, string[]> = {
     "solstice-vs-equinox",
     "why-is-the-equator-hotter-than-the-poles",
     "why-does-uranus-spin-on-its-side",
+    "does-groundhog-day-predict-the-weather",
   ],
   "spring-tides-vs-neap-tides": [
     "what-causes-tides",

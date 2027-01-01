@@ -1,0 +1,210 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 3,
+  "slug": "what-is-wind-chill",
+  "topic": "What is wind chill",
+  "wikipediaTitle": "Wind chill",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is wind chill?",
+  "seoTitle": "What Is Wind Chill? How Cold It Really Feels, Explained",
+  "metaDescription": "Wind chill is how cold wind makes exposed skin feel. See the formula, how fast frostbite can set in, and why your car never gets colder than the air itself.",
+  "primaryQuery": "what is wind chill",
+  "relatedQueries": [
+    "wind chill meaning",
+    "how is wind chill calculated",
+    "wind chill vs actual temperature",
+    "does wind chill affect cars"
+  ],
+  "answer": "Wind chill is how cold people and animals feel outside when wind pulls heat from exposed skin. At 0°F with a 15 mph wind, the wind chill is -19°F and exposed skin can freeze in 30 minutes. It is only defined at 50°F or below, with winds above 3 mph.",
+  "body": [
+    "The National Weather Service bases wind chill on the rate of heat loss from exposed skin caused by wind and cold. The stronger the wind, the faster heat leaves the body, so the same air feels colder. The United States and Canada share the index.",
+    "Today's index grew out of human trials in early summer 2001 at the Defence and Civil Institute of Environmental Medicine in Toronto. Twelve volunteers, six men and six women, took part. Relative humidity changed the result by less than one degree.",
+    "The NWS formula is 35.74 + 0.6215T - 35.75V^0.16 + 0.4275TV^0.16, with air temperature T in °F and wind speed V in mph. Most of the chill arrives with the first gusts: at 0°F, going from 5 to 15 mph drops the wind chill by 8 degrees, while going from 45 to 60 mph drops it only 3 more."
+  ],
+  "bodySources": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Your car stays at air temperature",
+      "text": "Wind chill applies only to people and animals. At -5°F with a -31°F wind chill, a car radiator cools faster but will not drop below -5°F.",
+      "source": 0
+    },
+    {
+      "headline": "Canada counts in minutes",
+      "text": "On Canada’s Celsius scale, skin can freeze in 10 to 30 minutes at a wind chill of -28 to -39, and in under 2 minutes at -55 or colder.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What did the 2001 update change?",
+      "a": "Among other changes, it lowered the calm-wind threshold from 4 mph to 3 mph, so a wind chill is worked out in lighter winds than before.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Wind chill can freeze pipes when the air is above freezing.\" Wind only brings objects down to the actual air temperature faster, so a pipe in 35°F air cannot freeze whatever the wind chill says.",
+  "visual": {
+    "controls": [
+      "Air at 30°F",
+      "Air at 0°F"
+    ],
+    "notes": [
+      "At 30°F, a 5 mph breeze makes it feel like 25°F; a 60 mph gale makes it feel like 10°F.",
+      "At 0°F, the wind chill falls from -11°F at 5 mph to -33°F at 60 mph. The first 10 mph do the most."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "°F",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Wind chill at 30°F air (bar: degrees colder)",
+          "data": [
+            {
+              "label": "5 mph",
+              "value": 5,
+              "display": "25°F",
+              "accent": "sage"
+            },
+            {
+              "label": "15 mph",
+              "value": 11,
+              "display": "19°F",
+              "accent": "sage"
+            },
+            {
+              "label": "30 mph",
+              "value": 15,
+              "display": "15°F",
+              "accent": "cobalt"
+            },
+            {
+              "label": "45 mph",
+              "value": 18,
+              "display": "12°F",
+              "accent": "cobalt"
+            },
+            {
+              "label": "60 mph",
+              "value": 20,
+              "display": "10°F",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Wind chill at 0°F air (bar: degrees colder)",
+          "data": [
+            {
+              "label": "5 mph",
+              "value": 11,
+              "display": "-11°F",
+              "accent": "cobalt"
+            },
+            {
+              "label": "15 mph",
+              "value": 19,
+              "display": "-19°F",
+              "accent": "terracotta"
+            },
+            {
+              "label": "30 mph",
+              "value": 26,
+              "display": "-26°F",
+              "accent": "terracotta"
+            },
+            {
+              "label": "45 mph",
+              "value": 30,
+              "display": "-30°F",
+              "accent": "terracotta"
+            },
+            {
+              "label": "60 mph",
+              "value": 33,
+              "display": "-33°F",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of how much colder the air feels at five wind speeds, labelled with the wind chill. At 30°F air: 25, 19, 15, 12 and 10°F for 5, 15, 30, 45 and 60 mph. At 0°F air: -11, -19, -26, -30 and -33°F.",
+    "brief": "How the same air feels colder as the wind picks up."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/safety/cold-wind-chill-chart",
+      "publisher": "National Weather Service (NOAA)",
+      "title": "Understanding Wind Chill",
+      "accessed": "2027-01-01",
+      "supports": [
+        "wind chill is how cold people and animals feel when outside, based on the rate of heat loss from exposed skin caused by wind and cold",
+        "formula: 35.74 + 0.6215T - 35.75(V^0.16) + 0.4275T(V^0.16), T in °F, V in mph",
+        "only defined at or below 50°F and wind speeds above 3 mph",
+        "0°F and 15 mph gives -19°F; exposed skin can freeze in 30 minutes",
+        "wind chill applies only to people and animals; a radiator at -5°F air and -31°F wind chill will not drop below -5°F",
+        "frostbite only if the actual air temperature near the skin is below freezing",
+        "12 test subjects; relative humidity affected the result by less than 1 degree"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/ama/windchill",
+      "publisher": "National Weather Service, Amarillo forecast office",
+      "title": "Wind Chill",
+      "accessed": "2027-01-01",
+      "supports": [
+        "human trials in early summer 2001 at the Defence and Civil Institute of Environmental Medicine in Toronto; twelve volunteers, six men and six women",
+        "the new index is used in Canada and the United States",
+        "lowers the calm wind threshold from 4 mph to 3 mph"
+      ]
+    },
+    {
+      "url": "https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html",
+      "publisher": "Environment and Climate Change Canada",
+      "title": "Wind chill and the Wind Chill Index",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the wind chill index calculates the feeling of cold from the wind; it affects how fast the body and objects lose heat",
+        "wind chill does not make things colder than the real air temperature: at -20°C air and a -30 wind chill, objects cool only to -20°C",
+        "at a wind chill of -28 to -39, exposed skin can freeze in 10 to 30 minutes; at -55 or colder, in less than 2 minutes",
+        "Canada shows wind chill only when the temperature is zero or below and the wind is 5 km/h or higher"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-heat-index",
+      "what-is-the-polar-vortex",
+      "what-is-a-blizzard",
+      "does-groundhog-day-predict-the-weather"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "chart values and the 8-degree and 3-degree drops",
+      "resolution": "Computed from the NWS formula in source 0 and rounded to whole degrees. Bar heights are air temperature minus wind chill; bar labels are the wind chill itself. The 0°F, 15 mph result (-19°F) matches the NWS example."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

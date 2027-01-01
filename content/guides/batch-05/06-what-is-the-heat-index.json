@@ -132,10 +132,10 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-wind-chill",
+      "what-is-humidity",
       "why-is-the-equator-hotter-than-the-poles",
-      "what-is-a-flash-flood",
-      "what-is-fog",
-      "what-is-humidity"
+      "what-is-fog"
     ]
   },
   "provenance": [

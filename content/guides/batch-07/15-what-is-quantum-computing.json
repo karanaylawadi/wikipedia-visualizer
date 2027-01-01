@@ -266,9 +266,9 @@
     "live": [],
     "batch": [
       "what-is-superconductivity",
-      "how-do-batteries-work",
-      "what-is-the-higgs-boson",
-      "what-are-quarks"
+      "how-does-encryption-work",
+      "what-is-post-quantum-cryptography",
+      "how-do-batteries-work"
     ]
   },
   "provenance": [],

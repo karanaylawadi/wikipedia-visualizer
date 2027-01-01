@@ -71,7 +71,7 @@ test("loadWorkerCatalog includes all guides and all explainers (approved + held)
   const catalog = loadWorkerCatalog();
   const guideCount = catalog.filter((c) => c.kind === "guide").length;
   const explainerCount = catalog.filter((c) => c.kind === "explainer").length;
-  assert.equal(guideCount, 225);
+  assert.equal(guideCount, 230);
   assert.equal(explainerCount, 21);
 });
 
