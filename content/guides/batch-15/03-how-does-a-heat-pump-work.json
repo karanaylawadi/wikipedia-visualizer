@@ -1,0 +1,337 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 3,
+  "slug": "how-does-a-heat-pump-work",
+  "topic": "How does a heat pump work",
+  "wikipediaTitle": "Heat pump",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How does a heat pump work?",
+  "seoTitle": "How Does a Heat Pump Work? Moving Heat Instead of Making It",
+  "metaDescription": "A heat pump moves heat from cold outdoor air into your home instead of burning fuel. See the refrigerant loop, the reversing valve and the real limits.",
+  "primaryQuery": "how does a heat pump work",
+  "relatedQueries": [
+    "how do heat pumps work in winter",
+    "do heat pumps work in cold weather",
+    "heat pump vs electric heater",
+    "what is a reversing valve"
+  ],
+  "answer": "A heat pump moves heat rather than making it. In winter, refrigerant in the outdoor coil absorbs heat from the air and evaporates, then gives that heat up indoors as it condenses. A well-installed unit can deliver up to three times more heat energy than the electricity it uses.",
+  "body": [
+    "Pressure does the work. At low pressure the refrigerant absorbs heat and evaporates, and at high pressure it releases heat and condenses back to a liquid. That lets it pull heat from outdoor air on a cold day, since even cold air still holds some heat energy.",
+    "A reversing valve near the compressor flips the direction the refrigerant flows. In summer the system runs like an air conditioner, taking heat out of the house and releasing it outdoors. The same valve runs a defrost cycle that clears ice from the outdoor coil in winter.",
+    "Air-source heat pumps can cut the electricity used for heating by up to 75% compared with electric resistance heating. Cold-climate models are designed to work at temperatures as low as 5°F (-15°C). Ground-source systems swap heat with the earth instead of the air."
+  ],
+  "bodySources": [
+    [
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Ground loops last 50 years",
+      "text": "In a geothermal heat pump, the indoor parts can last up to 24 years, while the loop buried in the ground can last more than 50.",
+      "source": 0
+    },
+    {
+      "headline": "The number to compare",
+      "text": "Heating efficiency is rated as HSPF: the heat delivered over a season in Btu, divided by the electricity used in watt-hours. In colder climates, the US Department of Energy advises choosing the highest HSPF you can.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the refrigerant charge matter?",
+      "a": "Too much or too little refrigerant lowers a heat pump's performance. Split systems are charged on site, so they are more likely to be off than packaged units filled at the factory.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A heat pump is just an electric heater.\" An electric heater turns electricity into heat. A heat pump uses electricity to move heat that already exists, which is how it can deliver more heat than the energy it uses.",
+  "visual": {
+    "controls": [
+      "Outdoor coil",
+      "Compressor",
+      "Indoor coil",
+      "Pressure drop"
+    ],
+    "notes": [
+      "Cold, low-pressure refrigerant in the outdoor coil absorbs heat from outdoor air and evaporates.",
+      "The compressor squeezes the refrigerant vapour to high pressure, which makes it hot.",
+      "Indoors, the hot refrigerant releases its heat into the house and condenses to a liquid.",
+      "The liquid passes through a narrow valve, its pressure falls, and it returns outside cold enough to absorb heat again."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 176,
+          "width": 430,
+          "height": 28,
+          "fill": "#C9C2B2"
+        },
+        {
+          "type": "path",
+          "d": "M236 92 L326 44 L416 92 Z",
+          "fill": "#8C6D53"
+        },
+        {
+          "type": "rect",
+          "x": 246,
+          "y": 92,
+          "width": 160,
+          "height": 84,
+          "fill": "#F3F1EC",
+          "stroke": "#8C6D53",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 34,
+          "y": 110,
+          "width": 80,
+          "height": 64,
+          "fill": "#D6DAE0",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 74,
+          "cy": 142,
+          "r": 22,
+          "fill": "#BCC3CC",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 122 L74 162 M54 142 L94 142",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "rect",
+          "x": 330,
+          "y": 110,
+          "width": 60,
+          "height": 34,
+          "fill": "#F9EFEA",
+          "stroke": "#A8411B",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M336 118 L384 118 M336 127 L384 127 M336 136 L384 136",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "rect",
+          "x": 160,
+          "y": 150,
+          "width": 44,
+          "height": 26,
+          "fill": "#4A5562",
+          "rx": 6
+        },
+        {
+          "type": "path",
+          "d": "M204 163 L300 163 L300 128 L330 128",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M384 110 L384 97 L242 97",
+          "fill": "none",
+          "stroke": "#D9906F",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M222 97 L94 97 L94 110",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M114 150 L140 150 L140 163 L160 163",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 222,
+          "y": 90,
+          "width": 20,
+          "height": 14,
+          "fill": "#FFFFFF",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M14 124 L24.7 128.8",
+          "fill": "none",
+          "stroke": "#8FB3E6",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M32 132 L22.9 132.9 L26.5 124.6 Z",
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "path",
+          "d": "M14 152 L24.4 148.5",
+          "fill": "none",
+          "stroke": "#8FB3E6",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M32 146 L25.8 152.8 L23.0 144.3 Z",
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "path",
+          "d": "M340 152 L345.8 161.2",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M350 168 L341.9 163.6 L349.6 158.8 Z",
+          "fill": "#A8411B"
+        },
+        {
+          "type": "path",
+          "d": "M380 152 L374.2 161.2",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M370 168 L370.4 158.8 L378.1 163.6 Z",
+          "fill": "#A8411B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 128,
+          "labelX": 20,
+          "labelY": 80,
+          "label": "Outdoor coil",
+          "anchor": "start"
+        },
+        {
+          "x": 182,
+          "y": 176,
+          "labelX": 182,
+          "labelY": 200,
+          "label": "Compressor",
+          "anchor": "middle"
+        },
+        {
+          "x": 336,
+          "y": 118,
+          "labelX": 258,
+          "labelY": 120,
+          "label": "Indoor coil",
+          "anchor": "start"
+        },
+        {
+          "x": 232,
+          "y": 90,
+          "labelX": 190,
+          "labelY": 48,
+          "label": "Pressure drop",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Schematic of a heat pump in heating mode: an outdoor unit draws in cold air, a compressor sends hot refrigerant (red pipe) to a coil inside the house that gives off heat, and cold refrigerant (blue pipe) returns through a pressure-drop valve to the outdoor coil. Not to scale.",
+    "brief": "The refrigerant loop that carries outdoor heat into a house in winter."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/energysaver/heat-pump-systems",
+      "publisher": "US Department of Energy, Energy Saver",
+      "title": "Heat pump systems",
+      "accessed": "2027-01-01",
+      "supports": [
+        "heat pumps use electricity to transfer heat from a cool space to a warm space; they transfer heat rather than generate it",
+        "air-source heat pumps can reduce electricity use for heating by up to 75% compared with electric resistance heating",
+        "cold climate models are designed to perform in temperatures as low as 5°F",
+        "ground-source (geothermal) heat pumps transfer heat between the house and the ground",
+        "geothermal components last up to 24 years inside and 50+ years for the ground loop"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/energysaver/air-source-heat-pumps",
+      "publisher": "US Department of Energy, Energy Saver",
+      "title": "Air-source heat pumps",
+      "accessed": "2027-01-01",
+      "supports": [
+        "liquid refrigerant in the outdoor coil absorbs heat from the air and evaporates; the indoor coil releases heat as the refrigerant condenses",
+        "can deliver up to three times more heat energy than the electrical energy it consumes",
+        "a reversing valve near the compressor changes the direction of refrigerant flow for cooling and defrosting",
+        "HSPF is heat provided in Btu divided by electricity used in watt-hours over a season; in colder climates choose the highest HSPF feasible",
+        "too much or too little refrigerant reduces performance; split systems charged in the field are more likely to be off than packaged units"
+      ]
+    },
+    {
+      "url": "https://www.energystar.gov/products/ask-the-experts/how-does-heat-pump-work",
+      "publisher": "ENERGY STAR (US EPA and DOE)",
+      "title": "How does a heat pump work?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "controlling refrigerant pressure: at low pressure it absorbs heat and evaporates; at high pressure it releases heat and condenses",
+        "in summer it works like an air conditioner; in winter the cycle runs in reverse, pulling heat from outdoor air",
+        "even when it is really cold out, there is still some heat energy in the air"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-cold-wave",
+      "how-do-touchscreens-work",
+      "how-do-solar-panels-work"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "-15°C",
+      "resolution": "Converted from the 5°F in source 0."
+    },
+    {
+      "claim": "diagram: compressor raises pressure and heat; a valve drops the pressure",
+      "resolution": "Source 2 gives the low- and high-pressure halves of the cycle and source 1 places the compressor in the loop. The pressure-drop valve is drawn to show where the high-pressure liquid returns to low pressure; no source names the part, so the label stays generic."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

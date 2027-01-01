@@ -782,6 +782,11 @@ import raw217 from "../../content/guides/batch-14/02-what-is-post-quantum-crypto
 import raw218 from "../../content/guides/batch-14/03-what-is-wind-chill.json" with { type: "json" };
 import raw219 from "../../content/guides/batch-14/04-what-is-a-drought.json" with { type: "json" };
 import raw220 from "../../content/guides/batch-14/05-does-groundhog-day-predict-the-weather.json" with { type: "json" };
+import raw221 from "../../content/guides/batch-15/01-how-do-touchscreens-work.json" with { type: "json" };
+import raw222 from "../../content/guides/batch-15/02-what-is-the-doomsday-clock.json" with { type: "json" };
+import raw223 from "../../content/guides/batch-15/03-how-does-a-heat-pump-work.json" with { type: "json" };
+import raw224 from "../../content/guides/batch-15/04-what-is-a-cold-wave.json" with { type: "json" };
+import raw225 from "../../content/guides/batch-15/05-what-is-lake-effect-snow.json" with { type: "json" };
 
 interface RawBatchGuide {
   slug: string;
@@ -1035,6 +1040,11 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw218 as unknown as RawBatchGuide,
   raw219 as unknown as RawBatchGuide,
   raw220 as unknown as RawBatchGuide,
+  raw221 as unknown as RawBatchGuide,
+  raw222 as unknown as RawBatchGuide,
+  raw223 as unknown as RawBatchGuide,
+  raw224 as unknown as RawBatchGuide,
+  raw225 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -1259,6 +1269,11 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "what-is-wind-chill",
   "what-is-a-drought",
   "does-groundhog-day-predict-the-weather",
+  "how-do-touchscreens-work",
+  "what-is-the-doomsday-clock",
+  "how-does-a-heat-pump-work",
+  "what-is-a-cold-wave",
+  "what-is-lake-effect-snow",
 ]);
 
 // Slug-based related guides for legacy entries, so they can point at batch guides.
