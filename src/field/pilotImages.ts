@@ -34,16 +34,35 @@ export function isPilotImageSlug(slug: string): boolean {
   return PILOT_SET.has(slug);
 }
 
+export function pilotDiagramAlt(guide: {
+  title: string;
+  topic?: string;
+  altText?: string;
+  notes?: string[];
+  defaultState?: number;
+}): string {
+  const defaultIdx =
+    guide.defaultState ?? (guide.topic === "Lunar phase" ? 1 : 0);
+  const note = guide.notes?.[defaultIdx] ?? "";
+  if (guide.altText) {
+    return `${guide.altText} ${note}`.trim();
+  }
+  return note || `Explanatory diagram for ${guide.title}`;
+}
+
 export function pilotImageForGuide(guide: {
   slug: string;
   title: string;
+  topic?: string;
   altText?: string;
+  notes?: string[];
+  defaultState?: number;
 }): PilotImageMeta | undefined {
   if (!PILOT_SET.has(guide.slug)) return undefined;
   return {
     slug: guide.slug,
     path: `/images/guides/${guide.slug}-diagram.svg`,
-    alt: guide.altText ?? `Visual diagram illustrating ${guide.title}`,
+    alt: pilotDiagramAlt(guide),
     title: guide.title,
   };
 }
