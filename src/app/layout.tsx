@@ -26,11 +26,11 @@ const lato = Lato({
 export const metadata = {
   metadataBase: new URL(origin),
   title: {
-    default: "Visualizer.wiki — Wikipedia search and visual guides",
+    default: "Visualizer.wiki — Sourced visual guides to science and nature",
     template: "%s | Visualizer.wiki",
   },
   description:
-    "Explore a topic in a few lines or try an interactive explanation of the natural world.",
+    "Short, sourced visual guides to space, oceans, weather and everyday science, each with a diagram you can explore.",
   verification: { google: "bvKGYR_AZdGrVDgA68Cupls_CPMOrR6ijdFfA1AirkE" },
   other: { "google-adsense-account": "ca-pub-4829369000566167" },
   manifest: "/manifest.json",
@@ -93,6 +93,7 @@ export default function RootLayout({
               <Link href="/featured">Visual Guides</Link>
               {explainers.length > 0 && <Link href="/explained">Explained</Link>}
               <Link href="/about">About &amp; sources</Link>
+              <Link href="/about#contact">Contact</Link>
               <Link href="/privacy">Privacy</Link>
             </div>
           </div>

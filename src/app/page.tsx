@@ -1,42 +1,62 @@
 import Link from "next/link";
 import { Search } from "@/field/Search";
 import Diagram from "@/field/Diagram";
+import { Cards } from "@/field/Cards";
 import { guides } from "@/field/guides";
 
 export const metadata = { alternates: { canonical: "/" } };
+
+// Hand-picked guides rebuilt with two or more sources and a labelled diagram.
+const START_HERE = [
+  "why-is-the-sky-blue",
+  "why-are-clouds-white",
+  "how-do-double-rainbows-form",
+  "what-is-a-black-hole",
+  "what-is-io",
+  "first-airplane-flight",
+];
+const TRY_GUIDES = ["what-is-titan", "what-causes-the-seasons", "why-does-the-moon-change-shape"];
+
+function guideIndexes(slugs: string[]) {
+  return slugs
+    .map((slug) => guides.findIndex((g) => g.slug === slug))
+    .filter((i) => i >= 0);
+}
 
 export default function Home() {
   const spotlight = guides[0];
   const featuredFact = spotlight.facts[0];
   const categories = [...new Set(guides.map((g) => g.category))];
+  const startHere = guideIndexes(START_HERE);
+  const tryGuides = guideIndexes(TRY_GUIDES).map((i) => guides[i]);
 
   return (
     <main className="home-main">
       <section className="home-hero" aria-labelledby="home-heading">
         <div className="home-hero-copy">
           <div className="home-eyebrow">
-            <span className="pill-badge">Interactive Discovery</span>
+            <span className="pill-badge">Visual guides</span>
           </div>
           <h1 id="home-heading">
             Stay <em>curious.</em>
           </h1>
           <p className="home-subtitle">
-            Search any Wikipedia topic in a few clear lines, or explore an
-            interactive visual guide.
+            {guides.length} short visual guides to space, oceans, weather and
+            everyday science. Each one answers a real question with a diagram
+            you can explore and the sources behind every fact.
           </p>
-          <Search />
+          <div className="home-actions">
+            <Link href="/featured" className="btn-primary">
+              Browse all guides <span aria-hidden="true">→</span>
+            </Link>
+          </div>
           <div className="try">
-            <span>Try</span>
-            {["Black holes", "Marie Curie", "Dinosaurs"].map((t) => (
-              <Link key={t} href={"/results?topic=" + encodeURIComponent(t)}>
-                {t}
+            <span>Start with</span>
+            {tryGuides.map((g) => (
+              <Link key={g.slug} href={"/guide/" + g.slug}>
+                {g.title}
               </Link>
             ))}
-          </div>
-          <div className="home-actions">
-            <Link href="/featured" className="btn-secondary">
-              Browse Visual Guides <span aria-hidden="true">→</span>
-            </Link>
           </div>
         </div>
 
@@ -74,6 +94,13 @@ export default function Home() {
         </section>
       )}
 
+      {startHere.length > 0 && (
+        <section className="home-start" aria-labelledby="start-heading">
+          <h2 id="start-heading">Start here</h2>
+          <Cards ids={startHere} />
+        </section>
+      )}
+
       <section
         className="home-directory-strip"
         aria-labelledby="directory-strip-heading"
@@ -88,6 +115,15 @@ export default function Home() {
         <Link href="/featured" className="btn-secondary">
           Explore all guides <span aria-hidden="true">→</span>
         </Link>
+      </section>
+
+      <section className="home-lookup" aria-labelledby="lookup-heading">
+        <h2 id="lookup-heading">Look up a Wikipedia topic</h2>
+        <p>
+          Search any subject for a short excerpt from English Wikipedia, with a
+          link to the full article. Topics we have a guide for open the guide.
+        </p>
+        <Search />
       </section>
     </main>
   );
