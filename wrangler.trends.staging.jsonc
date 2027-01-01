@@ -12,8 +12,8 @@
   "d1_databases": [
     {
       "binding": "TRENDS_DB",
-      "database_name": "visualizer-trends-db",
-      "database_id": "c19669ae-1255-4765-b10f-c5e8b7c7ceff"
+      "database_name": "visualizer-trends-staging-db",
+      "database_id": "6c6db377-944d-48bb-a8e9-807f2031d24a"
     }
   ],
   "observability": {

@@ -117,6 +117,8 @@ test("trends-worker persists coherent D1 snapshot, /health reads D1 directly, an
   let capturedSignal = null;
   const poll1 = await runIngestion(env, {
     nowIso: "2027-01-01T07:00:00.000Z",
+    retryDelayMs: 0,
+    staggerMs: 0,
     catalog: [],
     fetchImpl: async (url, init) => {
       capturedSignal = init?.signal;
@@ -140,6 +142,8 @@ test("trends-worker persists coherent D1 snapshot, /health reads D1 directly, an
 
   const totalFailure = await runIngestion(env, {
     nowIso: "2027-01-01T08:30:00.000Z",
+    retryDelayMs: 0,
+    staggerMs: 0,
     catalog: [],
     fetchImpl: async () => new Response("blocked", { status: 403 }),
   });
@@ -198,6 +202,8 @@ test("trends-worker resolves cross-isolate D1 CAS conflicts without losing obser
   const isolateAPromise = runIngestion(env, {
     bypassQueue: true,
     nowIso: "2027-01-01T09:00:00.000Z",
+    retryDelayMs: 0,
+    staggerMs: 0,
     catalog: [],
     fetchImpl: async (url) => {
       if (url.includes("geo=US")) {
@@ -216,6 +222,8 @@ test("trends-worker resolves cross-isolate D1 CAS conflicts without losing obser
   const isolateB = await runIngestion(env, {
     bypassQueue: true,
     nowIso: "2027-01-01T09:00:02.000Z",
+    retryDelayMs: 0,
+    staggerMs: 0,
     catalog: [],
     fetchImpl: async (url) => {
       if (url.includes("geo=GB")) {
@@ -240,3 +248,66 @@ test("trends-worker resolves cross-isolate D1 CAS conflicts without losing obser
   assert.equal(queueJson.snapshotVersion, 2);
   assert.equal(queueJson.queuedCount, 2);
 });
+
+test("trends-worker retries transient geo failures once, records geoErrors, and queues eligible sourced topics", async () => {
+  const db = createMemoryD1();
+  const env = {
+    TRENDS_DB: db,
+    TRENDS_HANDOFF_TOKEN: "secret-handoff-token",
+    TRENDS_POLL_MINUTES: "45",
+  };
+  let usAttempts = 0;
+
+  const result = await runIngestion(env, {
+    nowIso: "2027-01-01T10:00:00.000Z",
+    retryDelayMs: 0,
+    staggerMs: 0,
+    catalog: [],
+    fetchImpl: async (url) => {
+      if (url.includes("geo=US")) {
+        usAttempts += 1;
+        if (usAttempts === 1) return new Response("rate limited", { status: 429 });
+        return new Response(
+          makeRss([
+            {
+              title: "Total solar eclipse 2027",
+              traffic: "100,000+",
+              newsTitle: "NASA previews August 2027 total solar eclipse path",
+            },
+          ]),
+          { status: 200 },
+        );
+      }
+      if (url.includes("geo=GB")) return new Response("not xml", { status: 200 });
+      return new Response("blocked", { status: 403 });
+    },
+  });
+
+  assert.equal(usAttempts, 2);
+  assert.equal(result.ok, true);
+  assert.deepEqual(result.report.geosPolled, ["US"]);
+  assert.deepEqual(result.report.failedGeos, ["IN", "GB", "AE", "CA"]);
+  assert.equal(
+    result.report.geoErrors.find((e) => e.geo === "GB")?.reason,
+    "invalid-rss",
+  );
+  assert.equal(
+    result.report.geoErrors.find((e) => e.geo === "CA")?.reason,
+    "http-403",
+  );
+  assert.equal(result.report.queuedCount, 1);
+  assert.equal(result.report.queue[0].status, "queued-for-claude");
+  assert.equal(result.report.queue[0].topic, "Total solar eclipse 2027");
+  assert.equal(result.report.queue[0].matchedDomain, "astronomy-space");
+  assert.ok(result.report.queue[0].opportunityScore >= 50);
+  const stateJson = await (
+    await worker.fetch(
+      new Request("https://internal/state", {
+        headers: { Authorization: "Bearer secret-handoff-token" },
+      }),
+      env,
+    )
+  ).json();
+  assert.equal(stateJson.topics[0].newsItems[0].source, "NASA");
+});
+

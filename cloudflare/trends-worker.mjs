@@ -139,10 +139,52 @@ async function commitWithD1Cas(db, buildSnapshotForBase, maxAttempts = 5) {
   throw new Error("Cross-isolate CAS conflict exceeded max retries");
 }
 
+async function fetchGeoFeedWithRetry(geo, fetchImpl, nowIso, delayMs = 250) {
+  const url = buildTrendingFeedUrl(geo);
+  let lastReason = "unknown-error";
+  let lastStatus = null;
+
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      const res = await fetchImpl(url, {
+        signal: AbortSignal.timeout(12_000),
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (compatible; VisualizerWiki-TrendsIngest/1.0; +https://www.visualizer.wiki)",
+          Accept: "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+        },
+      });
+      lastStatus = res.status;
+      if (!res.ok) {
+        lastReason = `http-${res.status}`;
+      } else {
+        const xml = await res.text();
+        if (!/<rss\b/i.test(xml) || !/<\/rss\s*>/i.test(xml)) {
+          lastReason = "invalid-rss";
+        } else {
+          return { ok: true, items: parseTrendsRss(xml, geo, nowIso), attempts: attempt };
+        }
+      }
+    } catch (err) {
+      lastStatus = null;
+      lastReason = err?.name === "TimeoutError" || err?.name === "AbortError" ? "timeout" : "network-error";
+    }
+
+    if (attempt < 2 && delayMs > 0) {
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
+    }
+  }
+
+  return { ok: false, geo, reason: lastReason, status: lastStatus, attempts: 2 };
+}
+
 async function executeIngestion(env, options = {}) {
   const fetchImpl = options.fetchImpl ?? fetch;
   const nowIso = options.nowIso ?? new Date().toISOString();
   const pollMinutes = clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45));
+  const retryDelayMs = options.retryDelayMs ?? 250;
+  const staggerMs = options.staggerMs ?? 120;
   const db = env?.TRENDS_DB ?? null;
   if (!db) {
     throw new Error("TRENDS_DB D1 binding is required");
@@ -151,35 +193,34 @@ async function executeIngestion(env, options = {}) {
   const rawItems = [];
   const geosPolled = [];
   const failedGeos = [];
+  const geoErrors = [];
 
-  const settled = await Promise.allSettled(
-    TREND_GEOS.map(async (geo) => {
-      const res = await fetchImpl(buildTrendingFeedUrl(geo), {
-        signal: AbortSignal.timeout(12_000),
-        headers: { "User-Agent": "VisualizerWiki-TrendsIngest/1.0 (+https://www.visualizer.wiki)" },
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const xml = await res.text();
-      if (!/<rss\b/i.test(xml) || !/<\/rss\s*>/i.test(xml)) throw new Error("Invalid RSS");
-      return parseTrendsRss(xml, geo, nowIso);
-    }),
-  );
-
-  settled.forEach((result, i) => {
+  for (let i = 0; i < TREND_GEOS.length; i += 1) {
     const geo = TREND_GEOS[i];
-    if (result.status === "fulfilled") {
+    if (i > 0 && staggerMs > 0) {
+      await new Promise((resolve) => setTimeout(resolve, staggerMs));
+    }
+    const result = await fetchGeoFeedWithRetry(geo, fetchImpl, nowIso, retryDelayMs);
+    if (result.ok) {
       geosPolled.push(geo);
-      rawItems.push(...result.value);
+      rawItems.push(...result.items);
     } else {
       failedGeos.push(geo);
+      geoErrors.push({
+        geo,
+        reason: result.reason,
+        status: result.status,
+        attempts: result.attempts,
+      });
     }
-  });
+  }
 
   if (geosPolled.length === 0) {
     return {
       ok: false,
       preservedPrevious: true,
       failedGeos,
+      geoErrors,
       persisted: false,
       generatedAt: nowIso,
     };
@@ -187,7 +228,7 @@ async function executeIngestion(env, options = {}) {
 
   const catalog = options.catalog ?? loadWorkerCatalog();
   const cutoff = Date.parse(nowIso) - 72 * 60 * 60 * 1000;
-  const status = { failedGeos, degraded: failedGeos.length > 0 };
+  const status = { failedGeos, geoErrors, degraded: failedGeos.length > 0 };
 
   const buildSnapshotForBase = (previousSnapshot) => {
     const previousRecords = Array.isArray(previousSnapshot?.state?.topics)
@@ -309,6 +350,7 @@ const worker = {
             queuedCount: result.report.queuedCount,
             degraded: result.report.degraded,
             failedGeos: result.report.failedGeos,
+            geoErrors: result.report.geoErrors ?? [],
           },
           { headers: PRIVATE_HEADERS },
         );
