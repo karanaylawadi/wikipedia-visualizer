@@ -21,7 +21,7 @@
   "body": [
     "Neither looks like Earth's round Moon. Both are thought to be captured asteroids or debris from early in the solar system, and Deimos is dark, reddish and lumpy, smooth apart from its newest craters.",
     "Phobos, the larger moon, orbits only 3,700 miles (6,000 kilometres) above the Martian surface. It races around Mars three times a day, while the more distant Deimos takes 30 hours per orbit.",
-    "That closeness dooms Phobos. It is creeping toward Mars by about six feet (1.8 metres) per century, and in about 50 million years it will crash into the planet or break up into a ring."
+    "That closeness dooms Phobos. It is creeping toward Mars by about six feet (1.8 metres) per century. At that rate, it will crash into the planet or break up into a ring in about 50 million years."
   ],
   "bodySources": [
     [
@@ -70,7 +70,7 @@
       "Mars, shown much larger than its moons. Distances are not to scale.",
       "Phobos orbits just 3,700 miles above the surface and goes around three times a day.",
       "Deimos orbits farther out and takes 30 hours to go around once.",
-      "Phobos is drifting about six feet closer every century and will crash or break into a ring in about 50 million years."
+      "Phobos is drifting about six feet closer every century. At that rate it will crash or break into a ring in about 50 million years."
     ],
     "spec": {
       "kind": "labelled-diagram",

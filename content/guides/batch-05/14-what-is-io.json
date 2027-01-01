@@ -178,18 +178,18 @@
         {
           "x": 150,
           "y": 108,
-          "labelX": 170,
-          "labelY": 170,
+          "labelX": 190,
+          "labelY": 152,
           "label": "Surface flexes 100 m",
           "anchor": "start"
         },
         {
-          "x": 60,
-          "y": 136,
-          "labelX": 40,
+          "x": 110,
+          "y": 127,
+          "labelX": 125,
           "labelY": 190,
           "label": "Plasma torus",
-          "anchor": "middle"
+          "anchor": "start"
         }
       ]
     },
