@@ -9,7 +9,7 @@
   "cluster": "B. Solar system",
   "title": "How far away is the Moon?",
   "seoTitle": "How Far Away Is the Moon? 384,400 km on Average",
-  "metaDescription": "The Moon is on average 384,400 km (238,855 miles) from Earth, and it drifts about an inch farther away every year. It orbits Earth once every 27 days.",
+  "metaDescription": "The Moon is 384,400 km (238,855 miles) away on average and drifts 3.8 cm farther each year. See how laser pulses bounced off Apollo mirrors measure it.",
   "primaryQuery": "how far away is the moon",
   "relatedQueries": [
     "distance from earth to moon in miles",
@@ -17,93 +17,221 @@
     "how big is the moon",
     "how long does the moon take to orbit earth"
   ],
-  "answer": "The Moon is an average of 384,400 kilometres (238,855 miles) from Earth. Its orbit is not a perfect circle, so the distance changes a little through the month. It is also slowly drifting away, by about an inch a year.",
+  "answer": "The Moon is an average of 384,400 kilometres (238,855 miles) from Earth. Its orbit is not a perfect circle, so the distance changes through each month, and the Moon is slowly drifting away by about 3.8 centimetres (1.5 inches) a year.",
   "body": [
-    "The Moon makes a complete orbit around Earth in 27 days. It is less than a third of Earth's width, with a radius of about 1,740 kilometres.",
-    "The slow drift means the Moon was closer in the distant past. At an inch a year, the change is far too small to notice in a lifetime."
+    "Scientists know the distance so precisely because astronauts left mirrors on the surface. Apollo 11 placed the first laser reflector in the Sea of Tranquillity in 1969, and observatories in Texas and France time laser pulses as they bounce back.",
+    "The returning light is extremely faint. Even in good conditions only about one photon arrives back every few seconds, yet modern measurements are accurate to about two centimetres.",
+    "The same laser data show that the tides the Moon raises in Earth's oceans directly affect its orbit. Over billions of years the slow drift adds up, so the Moon was closer in the distant past."
   ],
   "bodySources": [
     [
-      0
+      1,
+      2
     ],
     [
-      0
+      2
+    ],
+    [
+      1,
+      2
     ]
   ],
   "facts": [
     {
-      "headline": "An inch a year",
-      "text": "The Moon is moving away from Earth by about an inch each year.",
-      "source": 0
+      "headline": "100 tiny corner mirrors",
+      "text": "The Apollo 11 reflector array is built from 100 fused-silica half-cubes, called corner cubes.",
+      "source": 1
     },
     {
-      "headline": "Under a third of Earth",
-      "text": "With a radius of about 1,740 kilometres, the Moon is less than a third the width of Earth.",
-      "source": 0
+      "headline": "A French mirror, Soviet rover",
+      "text": "After Apollo 11, two later Apollo crews left reflectors, and the Soviet Lunokhod 2 rover carried a French-built one.",
+      "source": 2
     },
     {
-      "headline": "27-day lap",
-      "text": "The Moon completes one orbit of Earth in 27 days.",
+      "headline": "Born in a collision",
+      "text": "The Moon probably formed after a Mars-sized body hit Earth several billion years ago, and debris from both bodies gathered into our satellite.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "How far is the Moon in miles?",
-      "a": "About 238,855 miles on average.",
+      "q": "How long does the Moon take to orbit Earth?",
+      "a": "27 days for one full orbit. Seen from Earth, which is also moving around the Sun, the Moon appears to orbit every 29 days.",
       "source": 0
     },
     {
-      "q": "Is the Moon moving away from Earth?",
-      "a": "Yes, slowly, by about an inch farther each year.",
+      "q": "Why do we only see one side of the Moon?",
+      "a": "Earth and the Moon are tidally locked. The Moon's rotation is so in step with its orbit that the same face always points toward us.",
+      "source": 0
+    },
+    {
+      "q": "How big is the Moon compared with Earth?",
+      "a": "Its radius is about 1,740 kilometres (1,080 miles), less than a third of Earth's width.",
       "source": 0
     }
   ],
   "commonMistake": "\"The Moon is always the same distance away.\" The distance varies along its orbit, and the Moon is slowly drifting farther away.",
   "visual": {
     "controls": [
-      "Distance",
-      "Drift"
+      "Laser station",
+      "Apollo 11 mirror",
+      "Average distance",
+      "Yearly drift"
     ],
     "notes": [
-      "The Moon averages 384,400 km from Earth.",
-      "It drifts about an inch (2.5 cm) farther away each year."
+      "Observatories in Texas and France fire laser pulses through telescopes at the Moon.",
+      "The Apollo 11 reflector, made of 100 corner cubes, sends the light back. Timing the round trip gives the distance.",
+      "On average the Moon is 384,400 kilometres away. The drawing is not to scale.",
+      "Laser ranging shows the Moon moving about 3.8 centimetres farther away each year."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "Average distance",
-          "causeDetail": "384,400 km",
-          "bridge": "27-day orbit",
-          "effect": "238,855 miles",
-          "effectDetail": "From Earth",
-          "tone": "cobalt"
+          "type": "circle",
+          "cx": 46,
+          "cy": 110,
+          "r": 40,
+          "fill": "#3D7DCA"
         },
         {
-          "cause": "Slow drift",
-          "causeDetail": "About 1 inch a year",
-          "bridge": "Adds up slowly",
-          "effect": "Farther away",
-          "effectDetail": "Too small to notice",
-          "tone": "sage"
+          "type": "path",
+          "d": "M24 92 Q40 84 52 98 Q46 112 30 108 Z",
+          "fill": "#5FA36A"
+        },
+        {
+          "type": "circle",
+          "cx": 372,
+          "cy": 110,
+          "r": 22,
+          "fill": "#C9C5BC"
+        },
+        {
+          "type": "circle",
+          "cx": 364,
+          "cy": 104,
+          "r": 4,
+          "fill": "#A7A39A"
+        },
+        {
+          "type": "circle",
+          "cx": 378,
+          "cy": 118,
+          "r": 3,
+          "fill": "#A7A39A"
+        },
+        {
+          "type": "path",
+          "d": "M86 104 L350 104",
+          "stroke": "#F27A54",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M350 116 L86 116",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M340 98 L350 104 L340 110",
+          "stroke": "#F27A54",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M400 150 L420 150",
+          "stroke": "#F4B860",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M413 144 L421 150 L413 156",
+          "stroke": "#F4B860",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 86,
+          "y": 100,
+          "labelX": 86,
+          "labelY": 40,
+          "label": "Laser station",
+          "anchor": "middle"
+        },
+        {
+          "x": 352,
+          "y": 104,
+          "labelX": 340,
+          "labelY": 52,
+          "label": "Apollo 11 mirror",
+          "anchor": "middle"
+        },
+        {
+          "x": 220,
+          "y": 104,
+          "labelX": 220,
+          "labelY": 82,
+          "label": "384,400 km average",
+          "anchor": "middle"
+        },
+        {
+          "x": 410,
+          "y": 150,
+          "labelX": 395,
+          "labelY": 190,
+          "label": "Drifts 3.8 cm a year",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the Moon's average distance and its slow drift away.",
-    "brief": "How far, and getting farther."
+    "altText": "Not-to-scale drawing of Earth on the left and the Moon on the right, joined by an outgoing and returning laser beam, with labels for the laser station, the Apollo 11 mirror, the 384,400 km average distance and the Moon's yearly drift of 3.8 cm.",
+    "brief": "Shows how the Earth–Moon distance is measured with lasers and mirrors left by astronauts."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/moon/facts/",
       "publisher": "NASA Science",
       "title": "Earth's Moon: Facts",
-      "accessed": "2026-12-27",
+      "accessed": "2026-12-31",
       "supports": [
-        "average 238,855 miles (384,400 km)",
-        "about an inch farther each year",
+        "average 238,855 miles (384,400 km); about an inch farther each year",
         "radius about 1,080 miles (1,740 km), less than a third of Earth's width",
-        "complete orbit in 27 days"
+        "orbit 27 days; appears to orbit every 29 days",
+        "Earth and Moon are tidally locked",
+        "likely formed after a Mars-sized body collided with Earth"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Measuring the Moon's Distance",
+      "accessed": "2026-12-31",
+      "supports": [
+        "first laser ranging retroreflector placed by Apollo 11 in 1969",
+        "reflector of 100 fused silica half-cubes (corner cubes)",
+        "receding about 3.8 cm per year",
+        "ocean tides on Earth directly influence the Moon's orbit"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "title": "Apollo 11 Experiment Continues to Return Valuable Data",
+      "accessed": "2026-12-31",
+      "supports": [
+        "receding about 3.8 cm (1.5 inches) every year",
+        "McDonald Observatory in Texas and Observatoire de la Cote d'Azur in France",
+        "one photon every few seconds in good conditions",
+        "accurate to about two centimeters",
+        "two later Apollo reflectors and a French-built one on Lunokhod 2"
       ]
     }
   ],
@@ -126,7 +254,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

@@ -9,56 +9,51 @@
   "cluster": "B. Solar system",
   "title": "Asteroid vs. comet: what is the difference?",
   "seoTitle": "Asteroid vs Comet: What Is the Difference?",
-  "metaDescription": "Asteroids are small rocky objects orbiting the Sun, mostly between Mars and Jupiter. Comets are made of ice and dust, and grow glowing tails near the Sun.",
+  "metaDescription": "Asteroids are rocky or metallic bodies, mostly in the belt between Mars and Jupiter. Comets are icy 'dirty snowballs' that grow tails near the Sun.",
   "primaryQuery": "asteroid vs comet",
   "relatedQueries": [
     "what is the difference between an asteroid and a comet",
     "why do comets have tails",
     "what is a meteoroid"
   ],
-  "answer": "Asteroids and comets both orbit the Sun, but they are made of different stuff. An asteroid is a small rocky object. A comet is made of ice and dust, and when it nears the Sun the ice vaporises into a glowing tail.",
+  "answer": "Asteroids and comets both orbit the Sun, but they are made of different stuff. An asteroid is a small rocky or metallic body, while a comet is a 'dirty snowball' of ice and dust that grows a glowing coma and tails as it nears the Sun.",
   "body": [
-    "Most asteroids in our solar system are in the main asteroid belt, between Mars and Jupiter. Some follow orbits that bring them near Earth.",
-    "When a comet's orbit brings it close to the Sun, it heats up. Its ice and dust vaporise, and that material becomes the comet's tail.",
-    "Small pieces that break off asteroids are called meteoroids. Meteoroids can also come from comets."
+    "Most asteroids orbit in the main belt between Mars and Jupiter, which holds an estimated 1.1 to 1.9 million asteroids larger than a kilometre. Even so, all asteroids combined have less mass than Earth's Moon, and the largest, Vesta, is about 530 kilometres across.",
+    "Comets come from the icy outer solar system, including the Kuiper Belt beyond Neptune and the distant Oort Cloud. Short-period comets go around the Sun in less than 200 years, but some from the Oort Cloud take as long as 30 million years.",
+    "A comet's nucleus is often just a few miles across, yet near the Sun its coma of gas and dust may stretch hundreds of thousands of kilometres. It also grows two tails, one of dust and one of ionised gas."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
-      0
+      2
     ],
     [
-      0
+      2
     ]
   ],
   "facts": [
     {
-      "headline": "Rock vs. ice",
-      "text": "Asteroids are rocky; comets are made of ice and dust, not rock.",
-      "source": 0
+      "headline": "Nudging an asteroid",
+      "text": "On 26 September 2022, NASA's DART spacecraft deliberately struck the small moonlet Dimorphos and changed its orbit.",
+      "source": 1
     },
     {
-      "headline": "Between Mars and Jupiter",
-      "text": "Most asteroids are found in the main asteroid belt, between the orbits of Mars and Jupiter.",
-      "source": 0
-    },
-    {
-      "headline": "Shooting-star seeds",
-      "text": "Meteoroids, the bits that become meteors, can come from asteroids or comets.",
-      "source": 0
+      "headline": "Three kinds of asteroid",
+      "text": "Most asteroids are dark C-types of clay and silicate rock. Others are stony S-types or metallic M-types made of nickel-iron.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "Why do comets have tails?",
-      "a": "Near the Sun a comet heats up, and its vaporised ice and dust form the tail.",
-      "source": 0
+      "q": "Can asteroids hit Earth?",
+      "a": "Some pass close. NASA calls an asteroid potentially hazardous if it is at least 140 metres wide and comes within 7.5 million kilometres of Earth's orbit.",
+      "source": 1
     },
     {
-      "q": "Where are most asteroids?",
-      "a": "In the main asteroid belt between Mars and Jupiter.",
+      "q": "Where do shooting stars come from?",
+      "a": "From meteoroids, small pieces that break off asteroids or come from comets.",
       "source": 0
     }
   ],
@@ -66,67 +61,191 @@
   "visual": {
     "controls": [
       "Asteroid",
-      "Comet"
+      "Main belt",
+      "Comet nucleus",
+      "Two tails"
     ],
     "notes": [
-      "An asteroid is a small rocky object orbiting the Sun, mostly in the belt between Mars and Jupiter.",
-      "A comet is made of ice and dust; near the Sun its ice vaporises into a tail."
+      "An asteroid is a small rocky or metallic body. The largest, Vesta, is about 530 kilometres across.",
+      "Most asteroids orbit in the main belt between Mars and Jupiter.",
+      "A comet's icy nucleus is often only a few miles across.",
+      "Near the Sun a comet grows two tails: one of dust and one of ionised gas."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Asteroid",
-          "leftValue": "Rocky",
-          "leftPoints": [
-            "Orbits the Sun",
-            "Mostly Mars–Jupiter belt",
-            "No tail"
-          ],
-          "rightTitle": "Comet",
-          "rightValue": "Ice and dust",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Ice vaporises near Sun",
-            "Grows a tail"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": -20,
+          "cy": 102,
+          "r": 52,
+          "fill": "#F4B860"
         },
         {
-          "leftTitle": "Asteroid",
-          "leftValue": "Rocky",
-          "leftPoints": [
-            "Orbits the Sun",
-            "Mostly Mars–Jupiter belt",
-            "No tail"
-          ],
-          "rightTitle": "Comet",
-          "rightValue": "Ice and dust",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Ice vaporises near Sun",
-            "Grows a tail"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 126,
+          "cy": 20,
+          "r": 2,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 132,
+          "cy": 44,
+          "r": 2.5,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 124,
+          "cy": 84,
+          "r": 2,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 134,
+          "cy": 104,
+          "r": 3,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 126,
+          "cy": 124,
+          "r": 2,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 132,
+          "cy": 150,
+          "r": 2.5,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 124,
+          "cy": 176,
+          "r": 2,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "circle",
+          "cx": 138,
+          "cy": 190,
+          "r": 2,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "path",
+          "d": "M120 54 Q128 48 138 54 Q142 64 134 70 Q122 72 118 64 Z",
+          "fill": "#8C7E6A"
+        },
+        {
+          "type": "path",
+          "d": "M304 104 Q360 96 420 72",
+          "stroke": "#F2E3C4",
+          "strokeWidth": 7,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M304 112 L424 112",
+          "stroke": "#7FB6E6",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 12,
+          "fill": "#DDE8F2"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 5,
+          "fill": "#5C6470"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 130,
+          "y": 60,
+          "labelX": 170,
+          "labelY": 40,
+          "label": "Asteroid: rock or metal",
+          "anchor": "start"
+        },
+        {
+          "x": 130,
+          "y": 140,
+          "labelX": 60,
+          "labelY": 190,
+          "label": "Main belt",
+          "anchor": "end"
+        },
+        {
+          "x": 300,
+          "y": 110,
+          "labelX": 300,
+          "labelY": 170,
+          "label": "Icy nucleus",
+          "anchor": "middle"
+        },
+        {
+          "x": 400,
+          "y": 80,
+          "labelX": 395,
+          "labelY": 50,
+          "label": "Dust and gas tails",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Comparison of an asteroid and a comet.",
-    "brief": "Rock versus ice."
+    "altText": "The Sun at the left edge, a vertical scatter of rocky asteroids in the main belt with one lumpy asteroid highlighted, and a comet on the right with a small icy nucleus, a glowing coma and two tails pointing away from the Sun.",
+    "brief": "Puts an asteroid and a comet side by side to show what each is made of and where it lives."
   },
   "sources": [
     {
       "url": "https://spaceplace.nasa.gov/asteroid-or-meteor/en/",
       "publisher": "NASA Space Place",
-      "title": "What's the Difference Between an Asteroid, Comet, Meteoroid, Meteor and Meteorite?",
-      "accessed": "2026-12-27",
+      "title": "What's the Difference Between Asteroids, Comets, Meteors and Meteorites?",
+      "accessed": "2026-12-31",
       "supports": [
-        "asteroid small rocky object orbiting the Sun",
-        "comets orbit the Sun; made of ice and dust, not rock",
-        "vaporised ice and dust become the tail",
-        "most asteroids in main belt between Mars and Jupiter",
-        "some asteroids orbit near Earth",
-        "pieces are meteoroids; meteoroids also from comets"
+        "asteroids rocky; comets ice and dust with a tail near the Sun",
+        "meteoroids break off asteroids or come from comets"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+      "publisher": "NASA Science",
+      "title": "Asteroids: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "1.1 to 1.9 million main-belt asteroids larger than 1 km",
+        "total mass less than the Moon",
+        "Vesta largest, about 530 km",
+        "C, S and M types",
+        "potentially hazardous: at least 140 m, within 7.5 million km of Earth's orbit",
+        "DART hit Dimorphos Sept. 26, 2022, changing its orbit"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/comets/facts/",
+      "publisher": "NASA Science",
+      "title": "Comets: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "'dirty snowballs' of ice coated with dark organic material",
+        "Kuiper Belt beyond Neptune; Oort Cloud about 100,000 AU",
+        "short-period under 200 years; Oort Cloud comets up to 30 million years",
+        "nucleus often a few miles across; coma hundreds of thousands of km",
+        "dust tail and ion tail"
       ]
     }
   ],
@@ -142,7 +261,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What is marine snow?",
   "seoTitle": "What Is Marine Snow? The Ocean's Falling Food",
-  "metaDescription": "Marine snow is a shower of organic material sinking from the upper ocean to the deep sea. Some flakes fall for weeks, feeding deep-sea scavengers on the way.",
+  "metaDescription": "Marine snow is organic debris drifting from the sunlit ocean to the deep sea. It feeds deep-sea animals and builds seafloor ooze up to 6 m per million years.",
   "primaryQuery": "what is marine snow",
   "relatedQueries": [
     "what is marine snow made of",
@@ -17,14 +17,20 @@
     "what eats marine snow",
     "what is deep sea ooze"
   ],
-  "answer": "Marine snow is a shower of organic material falling from the upper ocean to the deep sea. It includes bits of dead animals and plants, fecal matter, sand, soot and other dust.",
+  "answer": "Marine snow is a steady shower of organic debris drifting from the upper ocean down to the deep sea. It is made of dead and decaying plants and animals, fecal matter, sand, soot and other dust, and looks like white, fluffy flakes.",
   "body": [
-    "The flakes grow as they fall, some reaching several centimetres across. Some fall for weeks before they reach the ocean floor.",
-    "Marine snow carries plenty of carbon and nitrogen, feeding many scavengers in the deep sea. What is left settles as a thick, smooth ooze that covers about three-quarters of the deep ocean floor and builds up by as much as six metres every million years."
+    "Most of it begins with phytoplankton and microbes near the surface. The particles clump together and grow as they sink, which makes them fall faster, and some reach several centimetres across.",
+    "The trip to the bottom can take weeks. Along the way many deep-sea animals filter flakes from the water or scavenge them from the seabed, and NOAA scientists found enough carbon and nitrogen in marine snow to feed many scavengers.",
+    "The small fraction that is not eaten becomes muddy ooze on the seafloor. This ooze covers about three-quarters of the deep ocean floor and builds up by as much as six metres every million years."
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
+    ],
+    [
+      0,
+      1
     ],
     [
       0
@@ -32,83 +38,236 @@
   ],
   "facts": [
     {
-      "headline": "Weeks to fall",
-      "text": "Some flakes of marine snow fall for weeks before reaching the ocean floor.",
-      "source": 0
+      "headline": "Burying shipwrecks",
+      "text": "Marine snow is likely to start covering a shipwreck within a few years, and can hide it completely over hundreds to thousands of years.",
+      "source": 1
     },
     {
-      "headline": "Ooze everywhere",
-      "text": "About three-quarters of the deep ocean floor is covered in ooze built from marine snow.",
-      "source": 0
-    },
-    {
-      "headline": "Six metres per million years",
-      "text": "Seafloor ooze collects as much as six metres every million years.",
-      "source": 0
+      "headline": "Heavy and light snowfalls",
+      "text": "How much falls depends on how much phytoplankton grows at the surface, how much is eaten or breaks down on the way, and the currents.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What is marine snow made of?",
-      "a": "Dead animals and plants, fecal matter, sand, soot and other inorganic dust.",
+      "q": "Is marine snow frozen?",
+      "a": "No. It is falling organic material, named for its resemblance to white, fluffy snowflakes.",
       "source": 0
     },
     {
-      "q": "Why does marine snow matter?",
-      "a": "It feeds many deep-sea scavengers with carbon and nitrogen.",
-      "source": 0
+      "q": "Does marine snow come from land too?",
+      "a": "Some does. Along with ocean plankton, it includes silt and organic material carried from land into the sea.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Marine snow is frozen water.\" It is falling organic material, not ice.",
   "visual": {
     "controls": [
-      "Surface",
-      "Falling",
-      "Seafloor"
+      "Sunlit surface",
+      "Growing flakes",
+      "Scavengers",
+      "Seafloor ooze"
     ],
     "notes": [
-      "Organic debris forms near the surface.",
-      "Flakes grow as they sink, some for weeks.",
-      "Leftovers settle as ooze on the deep seafloor."
+      "Phytoplankton and microbes in the sunlit surface layer are the main source of marine snow.",
+      "Particles clump together as they sink, growing larger and falling faster. Some take weeks to reach the bottom.",
+      "Deep-sea animals filter flakes from the water or scavenge them from the seabed.",
+      "Uneaten snow builds a muddy ooze that covers about three-quarters of the deep ocean floor."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "label": "Surface",
-          "sublabel": "Debris forms",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 40,
+          "fill": "#2F7FB8"
         },
         {
-          "label": "Falling",
-          "sublabel": "Flakes grow",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 40,
+          "width": 430,
+          "height": 134,
+          "fill": "#0F2A4A"
         },
         {
-          "label": "Seafloor",
-          "sublabel": "Ooze builds",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 174,
+          "width": 430,
+          "height": 30,
+          "fill": "#6B5A45"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 18,
+          "r": 2.5,
+          "fill": "#9BD37A"
+        },
+        {
+          "type": "circle",
+          "cx": 62,
+          "cy": 26,
+          "r": 2,
+          "fill": "#9BD37A"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 14,
+          "r": 2.5,
+          "fill": "#9BD37A"
+        },
+        {
+          "type": "circle",
+          "cx": 108,
+          "cy": 24,
+          "r": 2,
+          "fill": "#9BD37A"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 16,
+          "r": 2.5,
+          "fill": "#9BD37A"
+        },
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 56,
+          "r": 1.5,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 62,
+          "r": 1.5,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 80,
+          "r": 2,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 132,
+          "cy": 92,
+          "r": 2.3,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 70,
+          "cy": 104,
+          "r": 2.6,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 118,
+          "cy": 118,
+          "r": 3,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 90,
+          "cy": 136,
+          "r": 3.4,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 150,
+          "r": 3.8,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "circle",
+          "cx": 64,
+          "cy": 160,
+          "r": 4,
+          "fill": "#E9EEF2"
+        },
+        {
+          "type": "path",
+          "d": "M282 172 Q292 156 312 160 Q326 164 324 172 Z",
+          "fill": "#C9786A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 84,
+          "y": 16,
+          "labelX": 200,
+          "labelY": 60,
+          "label": "Plankton at the surface",
+          "anchor": "start"
+        },
+        {
+          "x": 118,
+          "y": 118,
+          "labelX": 200,
+          "labelY": 110,
+          "label": "Flakes grow as they sink",
+          "anchor": "start"
+        },
+        {
+          "x": 304,
+          "y": 162,
+          "labelX": 320,
+          "labelY": 135,
+          "label": "Scavengers feed",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 182,
+          "labelX": 100,
+          "labelY": 200,
+          "label": "Seafloor ooze",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of marine snow sinking to the seafloor.",
-    "brief": "Snow in the deep sea."
+    "altText": "Depth column of the ocean: green plankton in a light-blue surface band, white flakes that grow larger as they sink through dark water, a sea cucumber feeding on the seafloor and a brown layer of ooze at the bottom.",
+    "brief": "Follows marine snow from the sunlit surface to the seafloor ooze."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/marinesnow.html",
       "publisher": "NOAA National Ocean Service",
-      "title": "What Is Marine Snow?",
-      "accessed": "2026-12-27",
+      "title": "What is marine snow?",
+      "accessed": "2026-12-31",
       "supports": [
-        "shower of organic material falling to the deep ocean",
-        "dead animals, plants, fecal matter, sand, soot, inorganic dust",
-        "flakes grow, several centimeters",
-        "some fall for weeks",
-        "carbon and nitrogen feed deep-sea scavengers",
-        "three-quarters of deep floor covered in ooze",
-        "six meters every million years"
+        "organic debris falling from upper ocean to deep; dead plants and animals, fecal matter, sand, soot, dust",
+        "flakes grow as they fall, some several centimeters",
+        "some take weeks to reach the floor",
+        "deep-sea creatures filter or scavenge it; enough carbon and nitrogen to feed many scavengers",
+        "ooze covers about three-quarters of the deep ocean floor; up to six meters per million years"
+      ]
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/?p=1939",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What is marine snow?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "mostly phytoplankton and microbes, plus silt and material from land",
+        "particles grow as they sink and fall faster; weeks to reach the deep",
+        "density depends on surface production, consumption, decomposition and currents",
+        "shipwrecks start being covered within a few years; obscured over hundreds to tens of hundreds of years"
       ]
     }
   ],
@@ -117,13 +276,14 @@
     "batch": [
       "what-are-plankton",
       "what-are-microplastics",
-      "what-are-hydrothermal-vents"
+      "what-are-hydrothermal-vents",
+      "how-deep-is-the-ocean"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }

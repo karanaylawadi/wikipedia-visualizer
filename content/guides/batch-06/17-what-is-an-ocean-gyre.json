@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What is an ocean gyre?",
   "seoTitle": "What Is an Ocean Gyre? The Five Great Rotating Currents",
-  "metaDescription": "A gyre is a large system of rotating ocean currents. There are five major ones, in the North and South Pacific, North and South Atlantic and Indian oceans.",
+  "metaDescription": "A gyre is a giant loop of ocean currents. Wind drives it, Earth's rotation bends it, and it spins clockwise north of the equator and counterclockwise south.",
   "primaryQuery": "what is an ocean gyre",
   "relatedQueries": [
     "how many ocean gyres are there",
@@ -17,91 +17,227 @@
     "names of the five gyres",
     "gyres and plastic"
   ],
-  "answer": "A gyre is a large system of rotating ocean currents. There are five major gyres: the North and South Pacific, the North and South Atlantic, and the Indian Ocean subtropical gyres.",
+  "answer": "A gyre is a large system of rotating ocean currents. There are five major subtropical gyres, in the North and South Pacific, the North and South Atlantic and the Indian Ocean.",
   "body": [
-    "Ocean currents, and the gyres they form, are driven by wind, tides, and differences in water temperature and salinity. Each major gyre sits in one of the big ocean basins.",
-    "Sometimes the word 'gyre' is used for collections of plastic waste and other debris found in high concentrations in certain parts of the ocean. Traditionally, though, it simply means a large, rotating system of currents."
+    "Wind is the main force that sets surface currents moving, and Earth's rotation steers them. The Coriolis effect deflects moving water about 45 degrees to the right in the Northern Hemisphere and to the left in the Southern, bending currents into giant loops.",
+    "As a result, gyres turn clockwise in the Northern Hemisphere and counterclockwise in the Southern. Their western edges carry some of the fastest non-tidal currents on Earth, such as the Gulf Stream in the North Atlantic and the Kuroshio in the North Pacific.",
+    "Gyre currents also slowly push floating debris toward the middle of the ocean. That is why 'gyre' is increasingly used for areas where plastic and other litter gather, although it traditionally means the rotating currents themselves."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
-      0
+      1
+    ],
+    [
+      0,
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Five great gyres",
-      "text": "There are five major ocean gyres: North and South Pacific, North and South Atlantic, and Indian Ocean.",
-      "source": 0
+      "headline": "Eddies spin off",
+      "text": "Swirling eddies can form almost anywhere in a current, but they are especially pronounced along fast western boundary currents.",
+      "source": 1
     },
     {
-      "headline": "Not just plastic",
-      "text": "'Gyre' traditionally means a rotating system of currents, though it is now also used for areas where plastic debris gathers.",
+      "headline": "Not only wind",
+      "text": "Tides and differences in water temperature and salinity also help drive ocean currents.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "How many ocean gyres are there?",
-      "a": "Five major ones.",
-      "source": 0
-    },
-    {
-      "q": "What drives ocean gyres?",
-      "a": "Wind, tides, and differences in water temperature and salinity drive the currents that form them.",
-      "source": 0
+      "q": "Is a gyre the same as a garbage patch?",
+      "a": "No. The gyre is the loop of moving water. A garbage patch is an area inside one where litter has built up, and it can harm marine life.",
+      "source": 1
     }
   ],
   "commonMistake": "\"A gyre is a pile of floating rubbish.\" It is a huge rotating current system; debris sometimes collects in it.",
   "visual": {
     "controls": [
-      "Pacific",
-      "Atlantic",
-      "Indian"
+      "Clockwise loop",
+      "Gulf Stream",
+      "Debris collects",
+      "Coriolis turn"
     ],
     "notes": [
-      "The North and South Pacific gyres.",
-      "The North and South Atlantic gyres.",
-      "The Indian Ocean gyre."
+      "The North Atlantic gyre turns clockwise, like every Northern Hemisphere gyre.",
+      "Along the gyre's western edge runs the Gulf Stream, one of the fastest non-tidal currents on Earth.",
+      "The currents slowly carry floating debris toward the centre of the loop.",
+      "Earth's rotation deflects moving water about 45 degrees to the right in the north, bending currents into a loop."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Pacific",
-          "sublabel": "North and South",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#BFDCEB"
         },
         {
-          "label": "Atlantic",
-          "sublabel": "North and South",
-          "accent": "sage"
+          "type": "path",
+          "d": "M0 0 L70 0 L84 40 L74 80 L96 120 L80 160 L60 204 L0 204 Z",
+          "fill": "#D8C9A3"
         },
         {
-          "label": "Indian",
-          "sublabel": "One gyre",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M430 0 L372 0 L356 36 L366 70 L350 110 L372 150 L384 204 L430 204 Z",
+          "fill": "#D8C9A3"
+        },
+        {
+          "type": "path",
+          "d": "M95 110 C95 30 335 30 335 110 C335 190 95 190 95 110",
+          "stroke": "#1C5F9E",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M88 120 L95 106 L102 120",
+          "stroke": "#1C5F9E",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M206 44 L220 50 L206 56",
+          "stroke": "#1C5F9E",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M342 100 L335 114 L328 100",
+          "stroke": "#1C5F9E",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M224 164 L210 170 L224 176",
+          "stroke": "#1C5F9E",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 205,
+          "cy": 104,
+          "r": 2.5,
+          "fill": "#C0612B"
+        },
+        {
+          "type": "circle",
+          "cx": 216,
+          "cy": 112,
+          "r": 2,
+          "fill": "#C0612B"
+        },
+        {
+          "type": "circle",
+          "cx": 226,
+          "cy": 102,
+          "r": 2.5,
+          "fill": "#C0612B"
+        },
+        {
+          "type": "circle",
+          "cx": 212,
+          "cy": 96,
+          "r": 2,
+          "fill": "#C0612B"
+        },
+        {
+          "type": "circle",
+          "cx": 222,
+          "cy": 118,
+          "r": 2,
+          "fill": "#C0612B"
+        },
+        {
+          "type": "path",
+          "d": "M280 150 L300 150 Q312 150 316 140",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M309 142 L316 138 L318 146",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 50,
+          "labelX": 215,
+          "labelY": 26,
+          "label": "Clockwise loop",
+          "anchor": "middle"
+        },
+        {
+          "x": 96,
+          "y": 96,
+          "labelX": 80,
+          "labelY": 150,
+          "label": "Gulf Stream",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 108,
+          "labelX": 215,
+          "labelY": 140,
+          "label": "Debris collects",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 150,
+          "labelX": 330,
+          "labelY": 190,
+          "label": "Veers right",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Diagram of the five major ocean gyres by ocean.",
-    "brief": "Five gyres, three oceans."
+    "altText": "Simplified map of the North Atlantic between the Americas and Europe and Africa, with a clockwise loop of currents, the Gulf Stream on the western side, debris gathering in the middle and a small arrow showing water veering right.",
+    "brief": "Shows how wind and Earth's rotation turn currents into a clockwise North Atlantic gyre."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/gyre.html",
       "publisher": "NOAA National Ocean Service",
-      "title": "What Is a Gyre?",
-      "accessed": "2026-12-27",
+      "title": "What is a gyre?",
+      "accessed": "2026-12-31",
       "supports": [
         "large system of rotating ocean currents",
-        "five major gyres: N and S Pacific, N and S Atlantic, Indian Ocean subtropical",
-        "wind, tides, temperature and salinity drive currents",
-        "sometimes refers to collections of plastic waste and debris",
-        "traditionally simply large rotating currents"
+        "five major subtropical gyres listed",
+        "wind, tides, temperature and salinity differences drive currents",
+        "term increasingly used for plastic debris collections; traditionally means rotating currents"
+      ]
+    },
+    {
+      "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-circulation/currents-gyres-eddies/",
+      "publisher": "Woods Hole Oceanographic Institution",
+      "title": "Currents, Gyres, & Eddies",
+      "accessed": "2026-12-31",
+      "supports": [
+        "wind is the primary force; Earth's rotation steers",
+        "Coriolis deflects about 45 degrees right in the Northern Hemisphere, left in the Southern",
+        "gyres turn clockwise in the north, counterclockwise in the south",
+        "western boundary currents among the fastest non-tidal currents: Gulf Stream, Kuroshio",
+        "eddies especially pronounced in western boundary currents",
+        "floating debris drifts toward the center, forming patches that harm marine life"
       ]
     }
   ],
@@ -109,14 +245,15 @@
     "live": [],
     "batch": [
       "what-is-the-great-pacific-garbage-patch",
-      "how-many-oceans-are-there",
+      "how-fast-is-the-gulf-stream",
+      "what-is-the-sargasso-sea",
       "what-is-upwelling"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2026-12-31",
     "blockers": []
   }
 }
