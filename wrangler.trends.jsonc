@@ -4,7 +4,7 @@
   "main": "cloudflare/trends-worker.mjs",
   "compatibility_date": "2026-12-26",
   "compatibility_flags": ["nodejs_compat"],
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false,
   "vars": {
     "TRENDS_POLL_MINUTES": "60"
