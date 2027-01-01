@@ -36,28 +36,22 @@
   ],
   "facts": [
     {
-      "headline": "Predicted from gravity",
-      "text": "Edmond Halley used Newton's gravity to predict the comet's 1758 return, and he was right.",
-      "source": 0
+      "headline": "Hit by a speck",
+      "text": "A one-gram dust grain knocked Giotto spinning seconds before closest approach; its camera never worked again.",
+      "source": 1
     },
     {
-      "headline": "Two showers a year",
-      "text": "Debris from Halley's Comet causes the Eta Aquarids in May and the Orionids in October.",
-      "source": 0
+      "headline": "A darker heart",
+      "text": "Giotto found the nucleus surprisingly dark, with bright jets of gas and dust bursting from it.",
+      "source": 1
     },
     {
-      "headline": "Giotto's close-up",
-      "text": "In 1986 the European spacecraft Giotto photographed Halley's nucleus up close.",
-      "source": 0
+      "headline": "Just 596 kilometres",
+      "text": "The closest pass came on 14 March 1986, only 596 kilometres from the comet's nucleus.",
+      "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "When was Halley's Comet last seen?",
-      "a": "In 1986.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Edmond Halley discovered the comet.\" He showed that sightings over the years were one periodic comet and predicted its return.",
   "visual": {
     "controls": [
@@ -111,6 +105,18 @@
         "about 15 by 8 km",
         "Giotto 1986 encountered and photographed nucleus"
       ]
+    },
+    {
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Giotto_overview",
+      "publisher": "European Space Agency",
+      "title": "Giotto overview",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched 2 July 1985 on Ariane 1",
+        "encountered Halley 14 March 1986; within 596 km of nucleus",
+        "surface very dark; bright jets of gas and dust",
+        "one-gram dust particle sent it spinning 7.6 s before closest approach; contact restored over 32 minutes; camera disabled"
+      ]
     }
   ],
   "links": {
@@ -124,7 +130,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

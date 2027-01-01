@@ -66,49 +66,48 @@
     ],
     "notes": [
       "Earth's day is 23.9 hours and its year 365.25 days.",
-      "Mars is about half Earth's size, with a 24.6-hour day and a 687-day year."
+      "Mars is about half Earth's size, with a radius of about 3,390 km, a 24.6-hour day and a 687-day year."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Earth",
-          "leftValue": "Full size",
-          "leftPoints": [
-            "23.9-hour day",
-            "365.25-day year",
-            "One moon"
-          ],
-          "rightTitle": "Mars",
-          "rightValue": "About half size",
-          "rightPoints": [
-            "24.6-hour sol",
-            "687-day year",
-            "Two small moons"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 120,
+          "cy": 102,
+          "r": 80,
+          "fill": "#4F7FD0"
         },
         {
-          "leftTitle": "Earth",
-          "leftValue": "Full size",
-          "leftPoints": [
-            "23.9-hour day",
-            "365.25-day year",
-            "One moon"
-          ],
-          "rightTitle": "Mars",
-          "rightValue": "About half size",
-          "rightPoints": [
-            "24.6-hour sol",
-            "687-day year",
-            "Two small moons"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 330,
+          "cy": 130,
+          "r": 43,
+          "fill": "#C1502E"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 176,
+          "y": 45,
+          "labelX": 190,
+          "labelY": 20,
+          "label": "Earth",
+          "anchor": "start"
+        },
+        {
+          "x": 350,
+          "y": 92,
+          "labelX": 340,
+          "labelY": 54,
+          "label": "Mars: about half as wide",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Comparison of Earth and Mars.",
-    "brief": "Mars next to Earth."
+    "altText": "Earth and Mars drawn to scale side by side: Mars is a red disc about half as wide as the blue Earth.",
+    "brief": "Shows the real size difference between Earth and Mars."
   },
   "sources": [
     {

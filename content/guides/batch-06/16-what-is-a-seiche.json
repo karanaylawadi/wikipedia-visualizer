@@ -41,14 +41,14 @@
       "source": 0
     },
     {
-      "headline": "22 feet high",
-      "text": "Lake Erie's 1844 seiche rose 22 feet, breached a 14-foot sea wall and killed 78 people.",
-      "source": 0
+      "headline": "Chicago, 1954",
+      "text": "On 26 June 1954 the water at Chicago's Montrose Harbor rose more than 10 feet in minutes, sweeping eight fishermen off a breakwater.",
+      "source": 1
     },
     {
-      "headline": "Mistaken for tides",
-      "text": "A seiche's high and low can be four to seven hours apart, so it is often mistaken for a tide.",
-      "source": 0
+      "headline": "Out of a calm lake",
+      "text": "The 1954 Chicago seiche followed an earlier squall and rose suddenly from a placid Lake Michigan.",
+      "source": 1
     }
   ],
   "faq": [
@@ -116,6 +116,18 @@
         "Lake Pontchartrain",
         "high to low four to seven hours; mistaken for tide"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/lot/top20events_1900to1999",
+      "publisher": "NOAA National Weather Service, Chicago",
+      "title": "Top 20 Weather Events of the Century for Chicago and northeast Illinois",
+      "accessed": "2027-01-01",
+      "supports": [
+        "26 June 1954 seiche on Lake Michigan",
+        "water at Montrose harbor rose more than 10 feet within minutes",
+        "eight fishermen swept off a breakwater and died",
+        "caused by an earlier squall; rose suddenly from a placid lake"
+      ]
     }
   ],
   "links": {
@@ -129,7 +141,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

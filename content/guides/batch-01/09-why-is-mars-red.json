@@ -45,11 +45,6 @@
       "q": "Is Mars actually red?",
       "a": "Up close its surface shows brown, gold and tan. Rusty dust kicked into the air makes the planet look mostly red from a distance.",
       "source": 1
-    },
-    {
-      "q": "Is Mars red because of rust?",
-      "a": "Broadly yes. Its dust contains iron oxides, the family that includes rust. The leading candidate is ferrihydrite.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Mars is red because it is hot.\" Mars is a cold desert world. The colour comes from iron minerals in its dust.",

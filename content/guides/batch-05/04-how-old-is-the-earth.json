@@ -19,31 +19,28 @@
   ],
   "answer": "Earth is about 4.54 billion years old, with an uncertainty of less than 1 percent. Scientists worked this out by measuring radioactive decay in meteorites and in Earth's oldest lead ores, because the planet's first rocks have long since been recycled.",
   "body": [
-    "Plate tectonics has destroyed or reworked Earth's earliest crust, so no rock survives from the planet's birth. The oldest rocks and crystals show only that Earth is at least 4.3 billion years old.",
-    "Meteorites fill the gap. They formed with the rest of the solar system, and they date its birth to between 4.53 and 4.58 billion years ago.",
-    "The oldest known Earth rocks are the Acasta Gneisses of northwestern Canada, at about 4.03 billion years. Zircon crystals from Western Australia are older still, at up to 4.3 billion years."
+    "Plate tectonics has destroyed or reworked Earth's earliest crust, so no rock survives from the planet's birth. Meteorites fill the gap: they formed with the rest of the solar system and date its birth to between 4.53 and 4.58 billion years ago.",
+    "The oldest known Earth rocks are the Acasta Gneisses of northwestern Canada, at about 4.03 billion years. Tiny zircon crystals from the Jack Hills of Western Australia are older still, about 4.4 billion years."
   ],
   "bodySources": [
     [
       0
     ],
     [
-      0
-    ],
-    [
-      0
+      0,
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Older than any rock",
-      "text": "Earth's oldest known rocks, the Acasta Gneisses in Canada, are about 4.03 billion years old, half a billion years younger than the planet.",
-      "source": 0
+      "headline": "An early ocean?",
+      "text": "The Jack Hills zircons formed at about 680 °C, the temperature at which wet rock melts, a clue that liquid water existed on the young Earth.",
+      "source": 1
     },
     {
-      "headline": "4.3-billion-year crystals",
-      "text": "Zircon crystals from Western Australia, up to 4.3 billion years old, are the oldest materials found on Earth.",
-      "source": 0
+      "headline": "Sediment from the seafloor",
+      "text": "Oxygen in the zircons leans toward the heavy isotope oxygen-18, which fits magma made from sediments on an ancient ocean floor.",
+      "source": 1
     },
     {
       "headline": "Moon rocks agree",
@@ -51,18 +48,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How do scientists know how old the Earth is?",
-      "a": "By radiometric dating, measuring how much long-lived radioactive isotopes have decayed in meteorites and Earth's oldest lead ores.",
-      "source": 0
-    },
-    {
-      "q": "What is the oldest rock on Earth?",
-      "a": "The Acasta Gneisses near Great Slave Lake in Canada, about 4.03 billion years old.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The age of Earth comes from dating its oldest rock.\" Those rocks are younger than Earth; the 4.54-billion-year figure comes from meteorites and lead ores.",
   "visual": {
     "controls": [
@@ -119,6 +105,18 @@
         "Western Australia zircons up to 4.3 billion, oldest materials",
         "radiometric dating of long-lived isotopes"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean/",
+      "publisher": "NASA Earth Observatory",
+      "title": "Ancient Crystals Suggest Earlier Ocean",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Jack Hills zircons 4.4 billion years old",
+        "Jack Hills in Western Australia, about 800 km from Perth",
+        "crystals formed about 680 C, temperature at which water-saturated rock melts: points to liquid water",
+        "oxygen isotopes consistent with ancient ocean floor"
+      ]
     }
   ],
   "links": {
@@ -132,7 +130,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

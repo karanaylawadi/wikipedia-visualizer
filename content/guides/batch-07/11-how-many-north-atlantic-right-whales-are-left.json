@@ -17,16 +17,12 @@
     "where do right whales give birth",
     "what are callosities"
   ],
-  "answer": "About 380 North Atlantic right whales are left, according to NOAA's latest estimate. Only about 70 of them are females able to reproduce.",
+  "answer": "Only about 370 North Atlantic right whales are left. The latest NOAA Fisheries estimate, for 2023, is 372 whales, and fewer than 70 of them are females old enough to reproduce.",
   "body": [
     "The two leading causes of death are entanglement in fishing gear and collisions with ships. NOAA estimates that more than 85 percent of right whales have been entangled at least once.",
-    "Whalers called them the 'right' whales to hunt because they floated after being killed. The species has been listed as endangered since 1970.",
-    "Each whale has rough white patches on its head called callosities, which look white because whale lice cover them. Scientists use their patterns to identify individual whales."
+    "Whalers called them the 'right' whales to hunt because they floated after being killed. The species has been listed as endangered since 1970, and scientists identify each whale by the pattern of rough patches, called callosities, on its head."
   ],
   "bodySources": [
-    [
-      0
-    ],
     [
       0
     ],
@@ -36,18 +32,18 @@
   ],
   "facts": [
     {
-      "headline": "Only 70 mothers",
-      "text": "Of roughly 380 North Atlantic right whales, only about 70 are reproductively active females.",
-      "source": 0
+      "headline": "151 whales in trouble",
+      "text": "Since June 2017, scientists have logged 151 right whales dead, seriously injured or sick, more than a fifth of the population.",
+      "source": 1
     },
     {
-      "headline": "85 percent entangled",
-      "text": "More than 85 percent of North Atlantic right whales have been entangled in fishing gear at least once.",
-      "source": 0
+      "headline": "20 calves in 2024",
+      "text": "Observers counted 20 right whale mothers with calves in 2024.",
+      "source": 1
     },
     {
-      "headline": "The 'right' whale",
-      "text": "Whalers named them right whales because they floated when killed, making them the 'right' whale to hunt.",
+      "headline": "Lice-white patches",
+      "text": "The white callosities on a right whale's head get their colour from the whale lice that cover them.",
       "source": 0
     }
   ],
@@ -55,11 +51,6 @@
     {
       "q": "Where do right whales give birth?",
       "a": "Pregnant females travel to shallow coastal waters off North Carolina, South Carolina, Georgia and Florida.",
-      "source": 0
-    },
-    {
-      "q": "What are callosities?",
-      "a": "Rough patches of skin on the head, made white by whale lice, that help scientists identify individual whales.",
       "source": 0
     }
   ],
@@ -113,6 +104,19 @@
         "calving off NC, SC, Georgia, Florida",
         "endangered since 1970"
       ]
+    },
+    {
+      "url": "https://www.mmc.gov/priority-topics/species-of-concern/north-atlantic-right-whale/",
+      "publisher": "Marine Mammal Commission",
+      "title": "North Atlantic Right Whale",
+      "accessed": "2027-01-01",
+      "supports": [
+        "NMFS estimated 372 individuals for 2023 (95% interval 360-383)",
+        "fewer than 70 reproductive-age females",
+        "entanglement and vessel strikes greatest threat",
+        "Unusual Mortality Event since June 2017: 151 cases by 10 Jan 2025 (41 deaths, 39 serious injuries, 71 morbidity), more than 20% of population",
+        "20 mother/calf pairs in 2024"
+      ]
     }
   ],
   "links": {
@@ -126,7 +130,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

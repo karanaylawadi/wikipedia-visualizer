@@ -40,13 +40,7 @@
       "source": 2
     }
   ],
-  "faq": [
-    {
-      "q": "Why is there a high tide on the side away from the Moon?",
-      "a": "The Moon's tidal force stretches Earth's water into two bulges, one facing the Moon and one opposite it.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"High tide only happens on the side facing the Moon.\" There is a second bulge on the far side of Earth.",
   "visual": {
     "controls": [

@@ -32,19 +32,14 @@
   ],
   "facts": [
     {
-      "headline": "Second largest on Earth",
-      "text": "The northern Gulf of America has the second-largest dead zone in the world.",
-      "source": 0
+      "headline": "Layers that don't mix",
+      "text": "Each summer, fresh river water from the Mississippi and Atchafalaya floats on top of denser salt water, blocking the mixing that would bring oxygen down.",
+      "source": 1
     },
     {
-      "headline": "2026 measurement",
-      "text": "The 2026 Gulf hypoxic zone covered 1,332 square miles, the second smallest in 40 years of records.",
-      "source": 0
-    },
-    {
-      "headline": "Decay steals oxygen",
-      "text": "When algae fed by nutrient pollution sink and decompose, they use up the oxygen in the water.",
-      "source": 0
+      "headline": "Record size in 2017",
+      "text": "The largest Gulf dead zone on record, in 2017, covered more than 22,000 square kilometres.",
+      "source": 1
     }
   ],
   "faq": [
@@ -68,32 +63,119 @@
     ],
     "notes": [
       "Runoff and wastewater carry extra nutrients into the water.",
-      "The nutrients make algae grow out of control.",
-      "Algae sink and decompose, using up oxygen."
+      "The nutrients make algae grow out of control near the surface.",
+      "Algae sink and decompose, using up oxygen in the water near the bottom."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Nutrients",
-          "sublabel": "From runoff",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 60,
+          "width": 430,
+          "height": 126,
+          "fill": "#A9C8DD"
         },
         {
-          "label": "Algae bloom",
-          "sublabel": "Overgrowth",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 60,
+          "width": 430,
+          "height": 30,
+          "fill": "#DCEEF7"
         },
         {
-          "label": "Oxygen lost",
-          "sublabel": "Decay uses it",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M0 42 L88 42 L108 60 L0 60 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M120 186 Q260 140 430 158 L430 186 Z",
+          "fill": "#E8B9A2"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 186,
+          "width": 430,
+          "height": 18,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M40 52 L140 66",
+          "fill": "none",
+          "stroke": "#8C6D53",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 65,
+          "r": 4,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 195,
+          "cy": 67,
+          "r": 4,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 230,
+          "cy": 64,
+          "r": 4,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 265,
+          "cy": 66,
+          "r": 4,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 65,
+          "r": 4,
+          "fill": "#5E8C4A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 52,
+          "labelX": 90,
+          "labelY": 30,
+          "label": "River brings nutrients",
+          "anchor": "start"
+        },
+        {
+          "x": 265,
+          "y": 64,
+          "labelX": 290,
+          "labelY": 42,
+          "label": "Algae grow fast",
+          "anchor": "start"
+        },
+        {
+          "x": 330,
+          "y": 166,
+          "labelX": 300,
+          "labelY": 130,
+          "label": "Low-oxygen bottom water",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of how nutrient pollution creates a dead zone.",
-    "brief": "How a dead zone forms."
+    "altText": "Cross-section of a coastal sea: a river adds nutrients, green algae grow at the surface, and a shaded low-oxygen layer spreads along the sea floor.",
+    "brief": "Shows how nutrient pollution at the surface leads to low oxygen at the bottom."
   },
   "sources": [
     {
@@ -110,6 +192,17 @@
         "hypoxic = 2 mg/L or lower at seafloor",
         "second largest dead zone in the world, northern Gulf of America"
       ]
+    },
+    {
+      "url": "https://www.epa.gov/ms-htf/hypoxia-101",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "Hypoxia 101",
+      "accessed": "2027-01-01",
+      "supports": [
+        "hypoxia less than 2-3 mg of oxygen per liter",
+        "largest Gulf dead zone over 22,000 km2 in 2017",
+        "each summer freshwater from Mississippi/Atchafalaya sits above denser saltwater, blocking mixing"
+      ]
     }
   ],
   "links": {
@@ -123,7 +216,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

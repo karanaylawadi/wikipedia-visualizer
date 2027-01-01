@@ -51,13 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is the dew point?",
-      "a": "The temperature at which water vapour in the air starts to turn into liquid droplets.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Dew falls from the sky like light rain.\" It forms on the spot, from water vapour in the air right next to a cold surface.",
   "visual": {
     "controls": [

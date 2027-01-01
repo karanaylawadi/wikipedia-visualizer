@@ -36,18 +36,13 @@
   ],
   "facts": [
     {
-      "headline": "1.8 billion-year-old rock",
-      "text": "The oldest rocks exposed in the Grand Canyon are about 1.8 billion years old.",
-      "source": 0
+      "headline": "Three sets of rock",
+      "text": "Geologists group the canyon's walls into three sets: ancient basement rocks, the tilted Grand Canyon Supergroup and the flat Paleozoic layers on top.",
+      "source": 1
     },
     {
       "headline": "Lava dams",
       "text": "Lava flows dammed the Colorado River at least 13 times, starting about 630,000 years ago; one dam was over 2,000 feet high.",
-      "source": 0
-    },
-    {
-      "headline": "277 river miles",
-      "text": "The Colorado River flows 277 miles through the Grand Canyon.",
       "source": 0
     }
   ],
@@ -114,6 +109,18 @@
         "averages about 300 feet wide",
         "lava dams at least 13 times from about 630,000 years ago; one over 2,000 feet"
       ]
+    },
+    {
+      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-grand-canyon-national-park",
+      "publisher": "U.S. Geological Survey",
+      "title": "Geology of Grand Canyon National Park",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Vishnu Basement Rocks about 1.7 billion years old",
+        "canyon formed about five million years ago, carved by Colorado River",
+        "youngest layers a little less than 300 million years old",
+        "three groups: basement rocks, Grand Canyon Supergroup, Paleozoic strata"
+      ]
     }
   ],
   "links": {
@@ -127,7 +134,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

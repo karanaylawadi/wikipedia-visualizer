@@ -37,11 +37,6 @@ const legacyGuides: GuideWithVisual[] = [
         "q": "Why is the sky black on the Moon?",
         "a": "The Moon has almost no atmosphere, so sunlight is not scattered and the sky looks black even in daytime. On Earth, air scatters blue light toward you from every direction.",
         "source": 1
-      },
-      {
-        "q": "Why are sunsets red and orange?",
-        "a": "Low sunlight crosses far more air to reach you. Most of its blue scatters out of the beam on the way, so the light that arrives looks red and orange.",
-        "source": 0
       }
     ],
     source: "https://spaceplace.nasa.gov/blue-sky/en/",
@@ -102,16 +97,6 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Does Earth's shadow cause the phases of the Moon?",
-        "a": "No. Phases come from our changing view of the Moon's sunlit half. Earth's shadow reaches the Moon only during a lunar eclipse.",
-        "source": 2
-      },
-      {
-        "q": "What are the 8 phases of the Moon?",
-        "a": "New Moon, waxing crescent, first quarter, waxing gibbous, full Moon, waning gibbous, third quarter and waning crescent.",
-        "source": 1
-      },
       {
         "q": "How long does the Moon take to go through all its phases?",
         "a": "About 29.5 days from one new Moon to the next. That is a little longer than the Moon's 27.3-day orbit around Earth.",
@@ -178,21 +163,7 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Do spring tides only happen in spring?",
-        "a": "No. The name comes from the tide \"springing forth\". Spring tides happen twice every lunar month in every season.",
-        "source": 0
-      },
-      {
-        "q": "When do neap tides happen?",
-        "a": "Around the first and third quarter Moon, when the Moon looks half full and the Sun and Moon pull at right angles to each other.",
-        "source": 0
-      },
-      {
-        "q": "Why are some spring tides bigger than others?",
-        "a": "Tidal ranges are larger than average when the Moon is closest to Earth in its orbit, and slightly larger again around early January, when Earth is closest to the Sun.",
-        "source": 1
-      }
+      
     ],
     commonMistake: "\"Spring tides only happen in spring.\" They happen twice a month in every season.",
     source: "https://oceanservice.noaa.gov/facts/springtide.html",
@@ -247,11 +218,6 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Is summer caused by Earth being closer to the Sun?",
-        "a": "No. Earth's distance from the Sun varies by only about 3 percent, and Earth is closest in January, during northern winter.",
-        "source": 1
-      },
       {
         "q": "How much is Earth's axis tilted?",
         "a": "About 23.5 degrees. Because of that tilt, the noon Sun passes directly overhead at about 23 degrees north on the June solstice and 23 degrees south on the December solstice.",
@@ -322,21 +288,7 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "How often do eclipses happen?",
-        "a": "Four to seven times a year, the Sun, Earth and Moon line up closely enough for a solar or lunar eclipse.",
-        "source": 0
-      },
-      {
-        "q": "Why isn't there a lunar eclipse every full Moon?",
-        "a": "The same 5-degree tilt. At most full Moons, the Moon passes above or below Earth's shadow.",
-        "source": 0
-      },
-      {
-        "q": "How long can a total solar eclipse last?",
-        "a": "No more than about 7 minutes at any one place.",
-        "source": 1
-      }
+      
     ],
     commonMistake: "\"The Moon orbits in the same flat plane as Earth.\" Its orbit is tilted about 5 degrees, which is why most new Moons pass without an eclipse.",
     source: "https://science.nasa.gov/moon/eclipses/",
@@ -394,16 +346,6 @@ const legacyGuides: GuideWithVisual[] = [
       {
         "q": "What is the color order of a double rainbow?",
         "a": "The primary bow runs red, orange, yellow, green, blue, indigo and violet from the outside in. The secondary bow reverses that order, with violet on the outside.",
-        "source": 0
-      },
-      {
-        "q": "Why is the second rainbow upside down?",
-        "a": "Its colors are reversed, not the arc itself. Light reflects twice inside each drop instead of once, and the extra reflection flips the color order.",
-        "source": 1
-      },
-      {
-        "q": "Why is the sky darker between the two bows?",
-        "a": "That strip is Alexander's band. Raindrops in that part of the sky send no sunlight toward you, so it looks darker than the sky around it.",
         "source": 0
       },
       {
@@ -465,26 +407,7 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Why are some clouds darker than others?",
-        "a": "Thickness and droplet size. A thicker cloud lets less sunlight reach its base, and rain clouds have bigger droplets near the bottom, so less light comes out of the underside.",
-        "source": 0
-      },
-      {
-        "q": "What is a white cloud made of?",
-        "a": "Tiny water droplets or ice crystals. They are large enough to scatter all colours of sunlight strongly and absorb very little, so the scattered light looks white.",
-        "source": 1
-      },
-      {
-        "q": "Why do rain clouds look dark?",
-        "a": "A deep rain cloud reflects or absorbs most sunlight before it reaches the base. The larger droplets that form just before rain absorb more light too.",
-        "source": 1
-      },
-      {
-        "q": "Why do clouds turn orange or red at sunset?",
-        "a": "Low sunlight passes through so much air that most of its blue is scattered away. Clouds reflect the red and orange light that remains.",
-        "source": 1
-      }
+      
     ],
     commonMistake: "\"Grey clouds are made of dirtier water.\" Grey bases are made of the same droplets as white tops. Less sunlight gets through to the underside, so it looks darker.",
     source: "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white",
@@ -545,21 +468,7 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Can everyone see a lunar eclipse?",
-        "a": "Everyone on the night side of Earth can, so each lunar eclipse is visible from half the planet.",
-        "source": 1
-      },
-      {
-        "q": "Is it safe to look at a solar eclipse?",
-        "a": "Only during the brief total phase. While any part of the Sun is uncovered, use safe eclipse glasses or a pinhole projector.",
-        "source": 1
-      },
-      {
-        "q": "How long does a lunar eclipse last?",
-        "a": "Totality can last up to 1 hour and 40 minutes, and each partial phase lasts at least an hour.",
-        "source": 1
-      }
+      
     ],
     source: "https://science.nasa.gov/moon/eclipses/",
     publisher: "NASA Science",
@@ -619,21 +528,7 @@ const legacyGuides: GuideWithVisual[] = [
       }
     ],
     faq: [
-      {
-        "q": "Is the ocean blue because it reflects the sky?",
-        "a": "Not mainly. Water absorbs colours in the red part of sunlight, which leaves the blue for us to see.",
-        "source": 0
-      },
-      {
-        "q": "Why is the sea sometimes green or brown?",
-        "a": "Light bounces off floating sediments and particles, which can give the water green, red or other hues.",
-        "source": 0
-      },
-      {
-        "q": "How deep does sunlight reach in the ocean?",
-        "a": "Hardly any light gets below 200 metres, and none below 1,000 metres.",
-        "source": 0
-      }
+      
     ],
     commonMistake: "\"The sea is blue only because it reflects the sky.\" Water itself absorbs red light, which leaves the blue we see.",
     source: "https://oceanservice.noaa.gov/facts/oceanblue.html",

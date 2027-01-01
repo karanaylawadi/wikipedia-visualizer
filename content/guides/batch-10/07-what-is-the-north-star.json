@@ -57,11 +57,6 @@
       "q": "Can you see the North Star from the Southern Hemisphere?",
       "a": "Generally not. Its height matches your latitude, so it sits on the horizon at the equator and is hidden farther south.",
       "source": 2
-    },
-    {
-      "q": "Why do the other stars circle Polaris?",
-      "a": "Earth's spin axis points almost straight at Polaris, so as the planet turns every other star seems to wheel around it.",
-      "source": 1
     }
   ],
   "commonMistake": "\"The North Star is the brightest star in the sky.\" It isn't; it matters because it barely moves while the sky turns.",

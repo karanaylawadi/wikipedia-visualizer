@@ -61,6 +61,16 @@
       "q": "Who funds plasma research in the US?",
       "a": "The Department of Energy's Office of Science, through its Fusion Energy Sciences and Nuclear Physics programs.",
       "source": 0
+    },
+    {
+      "q": "Where do astronauts meet plasma?",
+      "a": "During re-entry, the heat and pressure around a returning spacecraft strip electrons from air molecules and form plasma.",
+      "source": 1
+    },
+    {
+      "q": "Can plasma push a spacecraft?",
+      "a": "NASA is researching plasmas for ion propulsion systems to drive spacecraft.",
+      "source": 1
     }
   ],
   "commonMistake": "\"There are only three states of matter.\" Plasma is the fourth, and the most common in the visible universe.",
@@ -437,6 +447,18 @@
         "ball lightning and aurora borealis; Sun contains plasma",
         "Fusion Energy Sciences and Nuclear Physics programs"
       ]
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/k-12/BGP/state.html",
+      "publisher": "NASA Glenn Research Center",
+      "title": "States of Matter",
+      "accessed": "2027-01-01",
+      "supports": [
+        "plasma is a fourth state: matter heated to very high temperature and pressure, as on the Sun or during re-entry",
+        "mixture of neutral atoms, free electrons and charged ions",
+        "a fluid like a liquid or gas, but responds to and generates electromagnetic forces",
+        "NASA researching plasmas for ion propulsion"
+      ]
     }
   ],
   "links": {
@@ -457,7 +479,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

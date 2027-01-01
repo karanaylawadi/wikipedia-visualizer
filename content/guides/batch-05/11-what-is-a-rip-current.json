@@ -41,9 +41,9 @@
       "source": 0
     },
     {
-      "headline": "Tens of thousands rescued",
-      "text": "Lifeguards in the United States rescue tens of thousands of people from rip currents every year.",
-      "source": 0
+      "headline": "Calm days are not safe days",
+      "text": "Rip currents often form on calm, sunny days, when the sea looks inviting.",
+      "source": 1
     },
     {
       "headline": "Great Lakes too",
@@ -51,7 +51,13 @@
       "source": 0
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "Are lifeguarded beaches really safer?",
+      "a": "Yes. The US Lifesaving Association puts the chance of drowning at a beach with lifeguards at 1 in 18 million.",
+      "source": 1
+    }
+  ],
   "commonMistake": "\"Rip currents pull you under.\" They pull you away from shore; the danger comes from exhaustion while fighting them.",
   "visual": {
     "controls": [
@@ -119,6 +125,17 @@
         "tens of thousands rescued yearly; about 100 killed",
         "rip tides are tidal currents through inlets and estuary mouths"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/safety/ripcurrent",
+      "publisher": "NOAA National Weather Service",
+      "title": "Rip Current Safety",
+      "accessed": "2027-01-01",
+      "supports": [
+        "chance of drowning at a beach with lifeguards is 1 in 18 million (USLA)",
+        "rip currents often form on calm, sunny days",
+        "check beach forecast; talk to lifeguard; swim at lifeguarded beaches"
+      ]
     }
   ],
   "links": {
@@ -132,7 +149,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -41,14 +41,14 @@
       "source": 0
     },
     {
-      "headline": "Inside your MRI",
-      "text": "MRI scanners use superconducting magnets to create their strong magnetic fields.",
-      "source": 0
+      "headline": "4.2 kelvin",
+      "text": "Mercury, the first superconductor, loses all electrical resistance below 4.2 kelvin, or -269 °C.",
+      "source": 1
     },
     {
-      "headline": "Warmer in 1986",
-      "text": "In 1986, copper-oxide materials were found that superconduct at much warmer temperatures.",
-      "source": 0
+      "headline": "'High' means -193 °C",
+      "text": "So-called high-temperature superconductors still work only at around 80 kelvin (-193 °C) and above.",
+      "source": 1
     }
   ],
   "faq": [
@@ -104,6 +104,19 @@
         "some above liquid nitrogen (-321°F)",
         "wound coils for powerful magnets; MRI; accelerators"
       ]
+    },
+    {
+      "url": "https://home.cern/science/engineering/superconductivity",
+      "publisher": "CERN",
+      "title": "Superconductivity",
+      "accessed": "2027-01-01",
+      "supports": [
+        "1911: Kamerlingh Onnes found mercury's resistance drops to zero",
+        "mercury superconducts below 4.2 K (-269 C)",
+        "superconductors offer no resistance to current",
+        "high-temperature superconductors around 80 K (-193 C) and above",
+        "type-II superconductors enabled accelerator magnets"
+      ]
     }
   ],
   "links": {
@@ -117,7 +130,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

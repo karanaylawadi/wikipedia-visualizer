@@ -37,9 +37,9 @@
       "source": 0
     },
     {
-      "headline": "Action and reaction",
-      "text": "Rocket thrust is produced according to Newton's third law of motion.",
-      "source": 0
+      "headline": "Jet engines do it too",
+      "text": "Jet engines work on the same law: pushing hot exhaust out of the back creates an equal and opposite force that drives the engine forward.",
+      "source": 1
     },
     {
       "headline": "Mass flow matters",
@@ -105,6 +105,16 @@
         "no external air brought on board",
         "thrust in a vacuum"
       ]
+    },
+    {
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+      "publisher": "NASA Glenn Research Center",
+      "title": "Newton's Laws of Motion",
+      "accessed": "2027-01-01",
+      "supports": [
+        "third law: whenever one object exerts a force on a second, the second exerts an equal and opposite force on the first",
+        "jet engine pushes hot exhaust out the back; reaction pushes engine forward"
+      ]
     }
   ],
   "links": {
@@ -118,7 +128,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

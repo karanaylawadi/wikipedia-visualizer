@@ -21,7 +21,7 @@
   "body": [
     "The fuel is uranium, pressed into small ceramic pellets and stacked inside sealed metal tubes called fuel rods. More than 200 rods are bundled into an assembly, and a reactor core holds a couple of hundred assemblies.",
     "The rods sit in water that acts as both a coolant and a moderator, slowing neutrons so the chain reaction continues. Operators insert control rods to slow the reaction and withdraw them to speed it up.",
-    "All US commercial reactors are light-water reactors of two types: pressurised water reactors and boiling water reactors. The United States has 94 commercial reactors, and more than 65 percent are pressurised water reactors."
+    "All US commercial reactors are light-water reactors of two types: pressurised water reactors and boiling water reactors. More than 65 percent are pressurised water reactors."
   ],
   "bodySources": [
     [
@@ -36,19 +36,19 @@
   ],
   "facts": [
     {
-      "headline": "Ceramic fuel",
-      "text": "Reactor fuel is uranium pressed into small ceramic pellets, stacked in sealed metal fuel rods.",
-      "source": 0
+      "headline": "A pellet worth 150 gallons",
+      "text": "Each ceramic uranium fuel pellet produces about as much energy as 150 gallons of oil.",
+      "source": 1
     },
     {
-      "headline": "Water does two jobs",
-      "text": "In US reactors, water acts as both coolant and moderator, slowing neutrons to sustain the chain reaction.",
-      "source": 0
+      "headline": "A fifth of US power",
+      "text": "Nuclear reactors have supplied about 20 percent of US electricity every year since 1990.",
+      "source": 1
     },
     {
-      "headline": "94 reactors",
-      "text": "The United States has 94 commercial nuclear reactors.",
-      "source": 0
+      "headline": "93 reactors, 28 states",
+      "text": "As of August 2023, 93 reactors were operating at 54 nuclear power plants in 28 US states.",
+      "source": 1
     }
   ],
   "faq": [
@@ -109,6 +109,20 @@
         "light-water reactors: PWR and BWR",
         "94 commercial reactors; over 65% PWR"
       ]
+    },
+    {
+      "url": "https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php",
+      "publisher": "U.S. Energy Information Administration",
+      "title": "Nuclear power plants",
+      "accessed": "2027-01-01",
+      "supports": [
+        "fission: a neutron slams into a larger atom and splits it",
+        "heat boils water to make steam",
+        "uranium formed into ceramic pellets; each about as much energy as 150 gallons of oil",
+        "pellets stacked in 12-foot fuel rods",
+        "nuclear about 20% of US electricity since 1990",
+        "as of 1 Aug 2023, 93 reactors at 54 plants in 28 states"
+      ]
     }
   ],
   "links": {
@@ -122,7 +136,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

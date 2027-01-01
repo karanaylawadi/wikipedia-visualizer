@@ -36,14 +36,14 @@
   ],
   "facts": [
     {
-      "headline": "Half of all reports",
-      "text": "Severe thunderstorm wind damage makes up half of all severe weather reports in the lower 48 states.",
-      "source": 0
+      "headline": "Derechos",
+      "text": "When straight-line wind damage runs for more than 240 miles with gusts of at least 58 mph, forecasters call the storm a derecho.",
+      "source": 1
     },
     {
-      "headline": "Up to 100 mph",
-      "text": "Straight-line winds can reach 100 mph, with damage paths hundreds of miles long.",
-      "source": 0
+      "headline": "June 2012",
+      "text": "A derecho on 29 June 2012 raced from the upper Midwest to the mid-Atlantic coast in hours, producing almost 1,200 damaging-wind reports.",
+      "source": 1
     },
     {
       "headline": "Not a tornado",
@@ -132,6 +132,18 @@
         "half of all severe reports in lower 48; more common than tornado damage",
         "mobile homes; anchored homes damaged above 80 mph"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/lmk/derecho",
+      "publisher": "NOAA National Weather Service, Louisville",
+      "title": "Derechos",
+      "accessed": "2027-01-01",
+      "supports": [
+        "derecho: widespread, long-lived wind storm with fast-moving thunderstorms",
+        "damage swath more than 240 miles (about 400 km) with gusts of at least 58 mph",
+        "29 June 2012 derecho: upper Midwest to mid-Atlantic coast in hours; almost 1,200 damaging-wind reports",
+        "form from bow echoes; cold pool and gust front keep system going"
+      ]
     }
   ],
   "links": {
@@ -145,7 +157,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

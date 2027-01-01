@@ -32,21 +32,21 @@
   ],
   "facts": [
     {
-      "headline": "96 feels like 121",
-      "text": "At 96°F and 65 percent relative humidity, the heat index, or how hot it feels, is 121°F.",
-      "source": 0
+      "headline": "Four danger levels",
+      "text": "Forecasters rate the heat index as Caution from 80°F, Extreme Caution from 90°F, Danger from 103°F and Extreme Danger at 125°F or higher.",
+      "source": 1
     },
     {
-      "headline": "Sun adds 15 degrees",
-      "text": "Full sunshine can raise heat index values by up to 15°F above the shaded figure.",
-      "source": 0
+      "headline": "Also called apparent temperature",
+      "text": "The National Weather Service also calls the heat index the apparent temperature: what the air feels like to your body.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "Why does humidity make it feel hotter?",
-      "a": "The heat index adds the effect of humidity to the air temperature, so humid days feel hotter than the thermometer shows.",
-      "source": 0
+      "q": "Is a heat index of 103°F dangerous?",
+      "a": "Yes. The National Weather Service puts 103°F to 124°F in its Danger category, and 125°F or more in Extreme Danger.",
+      "source": 1
     }
   ],
   "commonMistake": "\"The heat index is the real temperature.\" It is how hot it feels; the thermometer reading is lower.",
@@ -115,6 +115,18 @@
         "devised for shady, light wind conditions",
         "full sunshine can increase values by up to 15°F"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/ama/heatindex",
+      "publisher": "NOAA National Weather Service, Amarillo",
+      "title": "Heat Index",
+      "accessed": "2027-01-01",
+      "supports": [
+        "heat index also known as apparent temperature",
+        "chart values for shady locations",
+        "direct sunlight can raise heat index by up to 15F",
+        "Caution 80-90F; Extreme Caution 90-103F; Danger 103-124F; Extreme Danger 125F or higher"
+      ]
     }
   ],
   "links": {
@@ -135,7 +147,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

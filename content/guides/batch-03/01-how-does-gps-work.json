@@ -58,11 +58,6 @@
   ],
   "faq": [
     {
-      "q": "How many satellites does GPS need to find your location?",
-      "a": "Distances from at least three satellites give a position on Earth's surface. Receivers can often see many more.",
-      "source": 0
-    },
-    {
       "q": "Who runs GPS?",
       "a": "The U.S. Space Force operates and maintains it.",
       "source": 2

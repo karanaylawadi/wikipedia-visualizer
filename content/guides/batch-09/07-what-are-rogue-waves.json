@@ -41,26 +41,26 @@
       "source": 0
     },
     {
-      "headline": "From folklore to fact",
-      "text": "Rogue waves were long part of sailors' folklore and accepted as real by scientists only in recent decades.",
-      "source": 0
+      "headline": "The Draupner wave",
+      "text": "In 1995 instruments on the Draupner E oil platform in the North Sea recorded a rogue wave 25.6 metres (84 feet) high.",
+      "source": 1
     },
     {
-      "headline": "60 feet in light wind",
-      "text": "A rogue wave estimated at 60 feet was photographed off Charleston while surface winds were light.",
-      "source": 0
+      "headline": "Not the main ship-killer",
+      "text": "Research suggests most ships lost at sea are destroyed by very extreme storms, not rogue waves, which usually appear in moderate seas.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "How do rogue waves form?",
-      "a": "Through constructive interference of swells, or when storm waves running against a strong current focus their energy.",
-      "source": 0
-    },
-    {
       "q": "Are rogue waves real?",
       "a": "Yes. Scientists now accept them, though measurements are rare.",
       "source": 0
+    },
+    {
+      "q": "How do scientists measure rogue waves?",
+      "a": "With difficulty. Ship recorders are reliable only up to about 9 metres, so researchers combine readings from oil platforms and satellite altimeters.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Rogue waves are a myth.\" Scientists now accept that they are real.",
@@ -112,6 +112,20 @@
         "focusing against currents such as Gulf Stream, Agulhas",
         "18.3 m (60 ft) off Charleston, light winds 15 knots"
       ]
+    },
+    {
+      "url": "https://www.earthdata.nasa.gov/news/feature-articles/heavy-weather-high-seas",
+      "publisher": "NASA Earthdata",
+      "title": "Heavy Weather, High Seas",
+      "accessed": "2027-01-01",
+      "supports": [
+        "rogue wave roughly twice as high as surrounding waves",
+        "Draupner E platform 1995 measured 25.6 m (84 ft)",
+        "MS Munchen, 200 m ship, lost in December 1978; cause unknown",
+        "ship-mounted recorders reliable only to 9 m",
+        "GlobWave combined altimeter data from seven satellites",
+        "very extreme sea states, not rogue waves, destroy most ships; most rogue waves occur in low sea states"
+      ]
     }
   ],
   "links": {
@@ -125,7 +139,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

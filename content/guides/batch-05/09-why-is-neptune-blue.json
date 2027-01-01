@@ -35,19 +35,19 @@
   ],
   "facts": [
     {
-      "headline": "Found with maths",
-      "text": "Neptune was the first planet located by mathematical prediction; Johann Galle found it in 1846 on his first night of searching.",
-      "source": 0
+      "headline": "Only one visitor",
+      "text": "Voyager 2, in 1989, is the first and only spacecraft to have studied Neptune up close.",
+      "source": 1
     },
     {
-      "headline": "2,000 km/h winds",
-      "text": "Winds on Neptune can reach more than 2,000 kilometres per hour.",
-      "source": 0
+      "headline": "Triton came fast",
+      "text": "Triton was spotted by William Lassell on 10 October 1846, just weeks after Neptune itself was found.",
+      "source": 1
     },
     {
-      "headline": "A backwards moon",
-      "text": "Neptune's largest moon, Triton, travels in a retrograde orbit, opposite to the planet's rotation.",
-      "source": 0
+      "headline": "30 times farther out",
+      "text": "Neptune lies more than 30 times farther from the Sun than Earth does.",
+      "source": 1
     }
   ],
   "faq": [],
@@ -130,6 +130,18 @@
         "4.5 billion km; year about 165 Earth years",
         "Triton retrograde orbit"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/neptune/",
+      "publisher": "NASA Science",
+      "title": "Neptune",
+      "accessed": "2027-01-01",
+      "supports": [
+        "more than 30 times as far from the Sun as Earth",
+        "supersonic winds",
+        "16 known moons; Triton discovered by William Lassell Oct. 10, 1846",
+        "Voyager 2 first and only spacecraft to study Neptune up close, 1989"
+      ]
     }
   ],
   "links": {
@@ -151,7 +163,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

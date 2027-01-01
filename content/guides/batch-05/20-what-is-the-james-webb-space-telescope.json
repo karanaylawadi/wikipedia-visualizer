@@ -41,23 +41,22 @@
       "source": 0
     },
     {
-      "headline": "1.5 million km away",
-      "text": "Webb orbits the Sun about 1.5 million kilometres from Earth, at the second Lagrange point.",
-      "source": 0
+      "headline": "A 6.5-metre golden eye",
+      "text": "Webb's main mirror is 6.5 metres across, made of 18 hexagonal beryllium segments that each weigh about 20 kilograms.",
+      "source": 1
     },
     {
-      "headline": "Five-layer shade",
-      "text": "A five-layer sunshield protects Webb from the infrared radiation of the Sun, Earth and Moon.",
-      "source": 0
-    }
-  ],
-  "faq": [
+      "headline": "Gold thinner than a bubble",
+      "text": "The mirrors are coated with a layer of gold just 100 nanometres thick, vaporised onto the surface in a vacuum.",
+      "source": 1
+    },
     {
-      "q": "Where is the James Webb Space Telescope?",
-      "a": "Orbiting the Sun about 1.5 million kilometres from Earth, at the second Lagrange point (L2).",
-      "source": 0
+      "headline": "Folded for launch",
+      "text": "The mirror folds like a drop-leaf table, with two wings of three segments tucked away to fit inside the rocket.",
+      "source": 1
     }
   ],
+  "faq": [],
   "commonMistake": "\"Webb orbits Earth like Hubble.\" Webb orbits the Sun, about 1.5 million kilometres from Earth.",
   "visual": {
     "controls": [
@@ -107,6 +106,18 @@
         "NASA/ESA/CSA",
         "studies every phase of history from first glows after big bang to our solar system"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+      "publisher": "NASA Science",
+      "title": "Webb's Mirrors",
+      "accessed": "2027-01-01",
+      "supports": [
+        "primary mirror 6.5 m (21 ft 4 in)",
+        "18 hexagonal beryllium segments, 1.32 m each, about 20 kg each",
+        "gold coating 100 nanometres thick by vacuum vapour deposition",
+        "folds like a drop-leaf table; two wings of three segments stowed for launch"
+      ]
     }
   ],
   "links": {
@@ -127,7 +138,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
