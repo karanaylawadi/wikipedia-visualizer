@@ -68,67 +68,88 @@
   "commonMistake": "\"The equator is hotter because it is closer to the Sun.\" NASA puts the difference down to Earth's round shape and the angle of the sunlight.",
   "visual": {
     "controls": [
-      "By latitude",
-      "Whole planet"
+      "Equator",
+      "Near the poles"
     ],
     "notes": [
-      "At an equinox: equator 100%, tropics about 90%, mid-latitudes about 70%, polar circles about 40%.",
-      "About 1,360 W/m² arrives facing the Sun, but averaged over the whole globe it is about 340 W/m²."
+      "At the equator sunlight strikes steeply, so its energy lands on a small area.",
+      "Toward the poles the same beam arrives at a slant and spreads over a larger area. At an equinox the polar circles get about 40 percent of the equator's solar energy."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "subtitle": "Solar energy vs equator, at equinox (%)",
-          "data": [
-            {
-              "label": "Equator",
-              "value": 100,
-              "display": "100%",
-              "accent": "terracotta"
-            },
-            {
-              "label": "Tropics",
-              "value": 90,
-              "display": "~90%",
-              "accent": "terracotta"
-            },
-            {
-              "label": "45°",
-              "value": 70,
-              "display": "~70%",
-              "accent": "sage"
-            },
-            {
-              "label": "Polar circles",
-              "value": 40,
-              "display": "~40%",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "circle",
+          "cx": 120,
+          "cy": 102,
+          "r": 90,
+          "fill": "#4F7FD0"
         },
         {
-          "subtitle": "Sunlight at top of atmosphere (W/m²)",
-          "data": [
-            {
-              "label": "Facing the Sun",
-              "value": 1360,
-              "display": "1,360",
-              "accent": "terracotta"
-            },
-            {
-              "label": "Global average",
-              "value": 340,
-              "display": "340",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "path",
+          "d": "M430 92 L210 92",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M430 112 L210 112",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M430 28 L171 28",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M430 48 L192 48",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M210 92 L210 112",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 5
+        },
+        {
+          "type": "path",
+          "d": "M171 28 Q185 36 192 48",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 210,
+          "y": 102,
+          "labelX": 250,
+          "labelY": 130,
+          "label": "Steep rays: small, hot patch",
+          "anchor": "start"
+        },
+        {
+          "x": 180,
+          "y": 36,
+          "labelX": 240,
+          "labelY": 20,
+          "label": "Slanted rays spread out",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar charts of solar energy by latitude and of sunlight facing the Sun versus averaged over Earth.",
-    "brief": "How much sunlight each latitude gets, and the global average."
+    "altText": "Earth lit by parallel sunbeams from the right. Two beams of equal width land on a short patch at the equator and a longer, slanted patch near the pole.",
+    "brief": "Shows how the same beam of sunlight spreads over more ground toward the poles."
   },
   "sources": [
     {

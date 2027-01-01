@@ -77,28 +77,66 @@
       "In shallow water they slow down and build higher and higher."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Sudden shove",
-          "sublabel": "Quake, slide, eruption",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M0 70 L430 70 L430 90 L360 110 Q300 170 200 180 L0 180 Z",
+          "fill": "#5B8DB8"
         },
         {
-          "label": "Deep water",
-          "sublabel": "Fast, low waves",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M0 204 L0 180 L200 180 Q300 170 360 110 L430 90 L430 204 Z",
+          "fill": "#C9B48A"
         },
         {
-          "label": "Near shore",
-          "sublabel": "Slower, taller",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M40 70 Q80 58 120 70 Z",
+          "fill": "#5B8DB8"
+        },
+        {
+          "type": "path",
+          "d": "M340 70 Q375 20 410 70 Z",
+          "fill": "#3E6F9E"
+        },
+        {
+          "type": "path",
+          "d": "M50 181 L70 173",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 176,
+          "labelX": 70,
+          "labelY": 22,
+          "label": "Seafloor jolt lifts water",
+          "anchor": "start"
+        },
+        {
+          "x": 80,
+          "y": 62,
+          "labelX": 100,
+          "labelY": 50,
+          "label": "Fast and low in deep water",
+          "anchor": "start"
+        },
+        {
+          "x": 372,
+          "y": 46,
+          "labelX": 366,
+          "labelY": 22,
+          "label": "Grows tall near shore",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of a tsunami forming, crossing deep water and growing near shore.",
-    "brief": "Tsunami life cycle from trigger to coast."
+    "altText": "Side view of the ocean: a jolt on the seafloor lifts the water, a low wave crosses deep water, and it rises into a tall wave as the seabed shallows near the coast.",
+    "brief": "Shows why a tsunami is low and fast in deep water but slows and grows tall near the shore."
   },
   "sources": [
     {

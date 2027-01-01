@@ -66,46 +66,136 @@
       "Pluto passes two of the three. It has not cleared its orbit."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Planet",
-          "leftValue": "3 of 3 tests",
-          "leftPoints": [
-            "Orbits the Sun",
-            "Nearly round",
-            "Has cleared its orbit"
-          ],
-          "rightTitle": "Dwarf planet: Pluto",
-          "rightValue": "2 of 3 tests",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Nearly round",
-            "Has not cleared its orbit"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 20,
+          "cy": 102,
+          "r": 10,
+          "fill": "#F2C14E"
         },
         {
-          "leftTitle": "Planet",
-          "leftValue": "3 of 3 tests",
-          "leftPoints": [
-            "Orbits the Sun",
-            "Nearly round",
-            "Has cleared its orbit"
-          ],
-          "rightTitle": "Dwarf planet: Pluto",
-          "rightValue": "2 of 3 tests",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Nearly round",
-            "Has not cleared its orbit"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M200 0 Q250 102 200 204",
+          "fill": "none",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 225,
+          "cy": 102,
+          "r": 7,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "path",
+          "d": "M180 20 Q380 40 330 190",
+          "fill": "none",
+          "stroke": "#C9B48A",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 60,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 312,
+          "cy": 110,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 350,
+          "cy": 140,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 150,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 340,
+          "cy": 40,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 395,
+          "cy": 130,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 280,
+          "cy": 120,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 360,
+          "cy": 175,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 320,
+          "cy": 70,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 385,
+          "cy": 55,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 91,
+          "r": 4,
+          "fill": "#C9B48A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 225,
+          "y": 102,
+          "labelX": 200,
+          "labelY": 132,
+          "label": "Planet: orbit cleared",
+          "anchor": "end"
+        },
+        {
+          "x": 330,
+          "y": 91,
+          "labelX": 345,
+          "labelY": 100,
+          "label": "Dwarf planet",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of the three planet tests for a planet and for Pluto.",
-    "brief": "Side-by-side checklist: planet versus dwarf planet."
+    "altText": "Top-down sketch of the outer solar system: Neptune alone on its orbit, and Pluto on a tilted orbit among many small icy bodies.",
+    "brief": "Shows the test Pluto fails: it shares its orbit's neighbourhood with many other objects."
   },
   "sources": [
     {
