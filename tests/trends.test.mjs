@@ -7,6 +7,7 @@ import {
   clampPollIntervalMinutes,
   formatEditorialQueueMarkdown,
   mergeTrendObservations,
+  normalizeTopicKey,
   parseTrendsRss,
   parseVolumeBand,
 } from "../src/lib/trends/ingestion.ts";
@@ -144,4 +145,20 @@ test("buildEditorialQueue ranks novel science topics, flags covered ones, and fi
   const md = formatEditorialQueueMarkdown(report);
   assert.match(md, /Ranked Queue for Claude/);
   assert.match(md, /Never auto-publish/);
+});
+
+test("multilingual trends retain distinct keys and dedupe repeated observations", () => {
+  assert.equal(normalizeTopicKey("Café"), "cafe");
+  assert.equal(normalizeTopicKey("दुष्काळ"), "दुष्काळ");
+  assert.notEqual(normalizeTopicKey("й"), normalizeTopicKey("и"));
+  const titles = ["दुष्काळ", "भूकंप", "كسوف الشمس", "زلزال", "தமிழ்", "й", "и", "!!!"];
+  const xml = "<rss><channel>" + titles.map(title =>
+    "<item><title>" + title + "</title><ht:approx_traffic>1,000+</ht:approx_traffic></item>"
+  ).join("") + "</channel></rss>";
+  const raw = parseTrendsRss(xml, "IN", "2027-01-01T07:00:00.000Z");
+  const duplicate = parseTrendsRss("<rss><channel><item><title>كسوف الشمس</title></item></channel></rss>", "AE", "2027-01-01T07:01:00.000Z");
+  const merged = mergeTrendObservations([...raw, ...duplicate]);
+  assert.equal(merged.length, 7);
+  assert.deepEqual(merged.find(t => t.topic === "كسوف الشمس").geos, ["IN", "AE"]);
+  assert.ok(merged.every(t => t.normalizedKey));
 });
