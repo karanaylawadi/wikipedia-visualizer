@@ -1,0 +1,242 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 4,
+  "slug": "what-is-a-drought",
+  "topic": "What is a drought",
+  "wikipediaTitle": "Drought",
+  "category": "Earth",
+  "cluster": "H. Air and climate",
+  "title": "What is a drought?",
+  "seoTitle": "What Is a Drought? Types, Causes and Drought Levels Explained",
+  "metaDescription": "A drought is a long shortage of rain that leaves too little water for people, crops or nature. See the five types, D0 to D4 levels and how flash droughts hit.",
+  "primaryQuery": "what is a drought",
+  "relatedQueries": [
+    "what causes drought",
+    "types of drought",
+    "what is a flash drought",
+    "drought monitor categories"
+  ],
+  "answer": "A drought is a shortage of rain or snow over an extended period, usually a season or more, that leaves too little water. NOAA's National Integrated Drought Information System describes five types, from dry weather patterns to low reservoirs, struggling crops and stressed ecosystems.",
+  "body": [
+    "Drought usually starts in the sky. Meteorological drought is when dry weather patterns dominate an area. As the dry spell goes on, agricultural drought hits crops, hydrological drought shows up as low water supply, and ecological drought strains natural ecosystems.",
+    "Socioeconomic drought comes when the shortage affects the supply and demand of goods. The US Drought Monitor grades severity from D0, abnormally dry, to D4, exceptional drought. For most indicators, D4 means conditions in the driest 2 percent of the record, while D1 covers the 10th to 20th percentile.",
+    "Some droughts arrive in weeks rather than seasons. A flash drought intensifies rapidly when low rainfall comes with heat waves, high winds or changes in radiation. Widespread flash droughts in the US are often tied to La Niña events."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "$30 billion in one summer",
+      "text": "A widespread flash drought across the central US in summer 2012 caused damage estimated at more than $30 billion in the central Great Plains.",
+      "source": 2
+    },
+    {
+      "headline": "Fast droughts can turn extreme",
+      "text": "In one study, 5 to 10 percent of flash droughts went on to reach D4, the most intense category on the US Drought Monitor.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is D0 a drought?",
+      "a": "Not officially. The Drought Monitor says it uses four categories of drought, from D1, the least intense, to D4. D0 marks areas that are abnormally dry.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A drought just means no rain.\" The National Weather Service definition quoted by Drought.gov is about impact: a moisture shortage that harms people, animals or vegetation over a sizeable area.",
+  "visual": {
+    "controls": [
+      "Dry weather",
+      "Crops suffer",
+      "Water runs low",
+      "Supply hit"
+    ],
+    "notes": [
+      "Meteorological drought: dry weather patterns dominate an area.",
+      "Agricultural drought: crops become affected by the shortage.",
+      "Hydrological drought: low water supply shows up in rivers and reservoirs.",
+      "Socioeconomic drought: the supply and demand of goods is affected."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 46,
+          "r": 20,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 150,
+          "width": 430,
+          "height": 54,
+          "fill": "#C9A86A"
+        },
+        {
+          "type": "path",
+          "d": "M30 150 C30 136 26 130 20 128 M60 150 C60 134 56 128 50 126 M90 150 C90 136 86 130 80 128 M120 150 C120 134 116 128 110 126",
+          "stroke": "#8A9A6A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M30 138 L38 134 M60 136 L68 132 M90 138 L98 134 M120 136 L128 132",
+          "stroke": "#8A9A6A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M190 150 L206 176 L294 176 L310 150 Z",
+          "fill": "#A88A5A"
+        },
+        {
+          "type": "path",
+          "d": "M194 156 H306",
+          "stroke": "#2D6FA3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 224,
+          "y": 168,
+          "width": 52,
+          "height": 8,
+          "rx": 3,
+          "fill": "#2D6FA3"
+        },
+        {
+          "type": "rect",
+          "x": 340,
+          "y": 116,
+          "width": 22,
+          "height": 34,
+          "fill": "#7D8796"
+        },
+        {
+          "type": "rect",
+          "x": 366,
+          "y": 100,
+          "width": 18,
+          "height": 50,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "rect",
+          "x": 388,
+          "y": 124,
+          "width": 26,
+          "height": 26,
+          "fill": "#7D8796"
+        },
+        {
+          "type": "path",
+          "d": "M338 116 L351 104 L364 116 Z",
+          "fill": "#4A5562"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 46,
+          "labelX": 92,
+          "labelY": 30,
+          "label": "Meteorological: dry weather",
+          "anchor": "start"
+        },
+        {
+          "x": 75,
+          "y": 130,
+          "labelX": 14,
+          "labelY": 104,
+          "label": "Agricultural: crops",
+          "anchor": "start"
+        },
+        {
+          "x": 250,
+          "y": 172,
+          "labelX": 250,
+          "labelY": 124,
+          "label": "Hydrological: low water",
+          "anchor": "middle"
+        },
+        {
+          "x": 375,
+          "y": 100,
+          "labelX": 416,
+          "labelY": 76,
+          "label": "Socioeconomic: supply",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "A dry landscape under a hot sun: wilting crops on the left, a reservoir in the middle whose water has shrunk far below its old line, and a town on the right, labelled with four drought types.",
+    "brief": "Drought spreads from the sky to crops, water supply and people."
+  },
+  "sources": [
+    {
+      "url": "https://www.drought.gov/what-is-drought/drought-basics",
+      "publisher": "Drought.gov (NOAA National Integrated Drought Information System)",
+      "title": "Drought Basics",
+      "accessed": "2027-01-01",
+      "supports": [
+        "drought is a deficiency of precipitation over an extended period of time (usually a season or more), resulting in a water shortage",
+        "NWS: a deficiency of moisture that results in adverse impacts on people, animals, or vegetation over a sizeable area",
+        "five types: meteorological (dry weather patterns dominate), hydrological (low water supply evident in the water system), agricultural (crops affected), socioeconomic (supply and demand of commodities affected), ecological (natural ecosystems affected)"
+      ]
+    },
+    {
+      "url": "https://droughtmonitor.unl.edu/About/AbouttheData/DroughtClassification.aspx",
+      "publisher": "US Drought Monitor (National Drought Mitigation Center, University of Nebraska-Lincoln, with USDA and NOAA)",
+      "title": "Drought Classification",
+      "accessed": "2027-01-01",
+      "supports": [
+        "D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional",
+        "example percentile ranges: D1 10.01-20.00, D4 0.00-2.00",
+        "four categories of drought, from D1, the least intense, to D4, the most"
+      ]
+    },
+    {
+      "url": "https://www.drought.gov/what-is-drought/flash-drought",
+      "publisher": "Drought.gov (NOAA National Integrated Drought Information System)",
+      "title": "Flash Drought",
+      "accessed": "2027-01-01",
+      "supports": [
+        "flash drought is the rapid onset or intensification of drought",
+        "occurs when low precipitation comes with abnormally high temperatures (heat waves), high winds and/or changes in radiation",
+        "2012 central US flash drought: damages in the central Great Plains over $30 billion",
+        "in one study, 5 to 10 percent of flash droughts transitioned to the highest drought category",
+        "widespread flash drought in the US is often tied to La Niña events"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-el-nino",
+      "what-is-groundwater",
+      "what-is-the-water-cycle",
+      "what-is-a-dust-storm"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

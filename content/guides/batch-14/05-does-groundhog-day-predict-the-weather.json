@@ -1,0 +1,175 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 5,
+  "slug": "does-groundhog-day-predict-the-weather",
+  "topic": "Does Groundhog Day predict the weather",
+  "wikipediaTitle": "Groundhog Day",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "Does Groundhog Day predict the weather?",
+  "seoTitle": "Does Groundhog Day Predict the Weather? What NOAA Found",
+  "metaDescription": "Punxsutawney Phil has forecast since 1887, but NOAA's checks put him right only 30 to 35% of the time. See how NOAA grades the groundhogs and who beats Phil.",
+  "primaryQuery": "does groundhog day predict the weather",
+  "relatedQueries": [
+    "how accurate is punxsutawney phil",
+    "groundhog day accuracy",
+    "most accurate groundhog",
+    "punxsutawney phil prediction record"
+  ],
+  "answer": "Not reliably. NOAA's National Centers for Environmental Information say Punxsutawney Phil has been right about 30% of the time over the past 10 years. In NOAA's 20-year ranking of 19 groundhogs and stand-ins, Phil placed 17th at 35%.",
+  "body": [
+    "Groundhog Day has been celebrated in the United States since at least 2 February 1886. Legend says Phil has been forecasting the arrival of spring from his burrow since 1887. His call each year is either six more weeks of winter or an early spring.",
+    "NOAA grades the calls against real temperatures. Its ranking compares each forecast with US average temperatures for February and March, every year from 2006 to 2025. In 2025 Phil called for more winter, but the contiguous US had near-average temperatures in February and much-above-average temperatures in March.",
+    "Other forecasters do better. Staten Island Chuck tops NOAA's latest table at 85%, and Lander Lil, a prairie dog statue, scores 80%. A coin toss would be right half the time, which beats Phil's 35%."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "About 3 right calls in 10",
+      "text": "NCEI's figure of 30% over the past 10 years works out to roughly three correct forecasts in a decade for Punxsutawney Phil.",
+      "source": 1
+    },
+    {
+      "headline": "A tortoise comes last",
+      "text": "NOAA's groundhog ranking also includes a tortoise, which finishes last in the 2026 update at 20%.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Phil is right about half the time.\" NOAA's figures put him at 30% over the last 10 years and 35% over 20 years, worse than tossing a coin.",
+  "visual": {
+    "controls": [
+      "20-year ranking",
+      "Last 10 years"
+    ],
+    "notes": [
+      "NOAA's ranking, 2006 to 2025: Staten Island Chuck 85%, Lander Lil 80%, Punxsutawney Phil 35%, a tortoise 20%. A coin toss would score 50%.",
+      "NCEI's check of Phil alone over the past 10 years: right 30% of the time, against 50% for a coin toss."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "%",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "Correct forecasts, NOAA ranking 2006 to 2025",
+          "data": [
+            {
+              "label": "Chuck",
+              "value": 85,
+              "display": "85%",
+              "accent": "sage"
+            },
+            {
+              "label": "Lander Lil",
+              "value": 80,
+              "display": "80%",
+              "accent": "sage"
+            },
+            {
+              "label": "Coin toss",
+              "value": 50,
+              "display": "50%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Phil",
+              "value": 35,
+              "display": "35%",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Tortoise",
+              "value": 20,
+              "display": "20%",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Phil's correct forecasts, past 10 years (NCEI)",
+          "data": [
+            {
+              "label": "Coin toss",
+              "value": 50,
+              "display": "50%",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Phil",
+              "value": 30,
+              "display": "30%",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of forecast accuracy. NOAA's 20-year ranking: Staten Island Chuck 85%, Lander Lil 80%, coin toss 50%, Punxsutawney Phil 35%, a tortoise 20%. Over the past 10 years Phil scored 30% against a coin toss's 50%.",
+    "brief": "How Phil's record compares with other groundhogs and a coin."
+  },
+  "sources": [
+    {
+      "url": "https://www.noaa.gov/heritage/stories/grading-groundhogs",
+      "publisher": "NOAA",
+      "title": "Grading the groundhogs (updated 2 February 2026)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "accuracy based on the February and March US temperature averages each year from 2006 to 2025 (2026 update)",
+        "nineteen groundhogs and alternative groundhogs ranked",
+        "Punxsutawney Phil 17th at 35%",
+        "Staten Island Chuck 85%, Lander Lil (prairie dog statue) 80% in the 2026 update; a tortoise last at 20%",
+        "Groundhog Day celebrated in the US since at least 2 February 1886; Phil prophesying from his burrow since 1887"
+      ]
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/news/groundhog-day-forecasts-and-climate-history",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "title": "What Will Punxsutawney Phil's Six-Week Weather Prediction Be? (updated 30 January 2026)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "on average Phil has gotten it right 30% of the time over the past 10 years",
+        "forecasting since 1887",
+        "NCEI compares US national temperatures with Phil's forecasts",
+        "2025: Phil saw his shadow and predicted six more weeks of winter; near-average February and much-above-average March temperatures in the contiguous US, so the forecast was incorrect"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "what-is-the-polar-vortex",
+      "what-is-wind-chill"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "coin toss at 50% and 'about 3 right calls in 10'",
+      "resolution": "Arithmetic reference points, not NOAA figures: a fair coin is right half the time, and 30% of 10 years is 3."
+    }
+  ],
+  "readiness": {
+    "status": "checked",
+    "checked": "2027-01-01",
+    "blockers": [
+      "Both sources are NOAA; add an independent record of Phil's calls (for example the Punxsutawney Groundhog Club's list) before publishing.",
+      "Publish in the last week of January so it is indexed before 2 February; needs a unique cover."
+    ]
+  }
+}
