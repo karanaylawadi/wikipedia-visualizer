@@ -36,6 +36,28 @@ export default function Privacy() {
           </a>
           .
         </p>
+        <h2>Advertising</h2>
+        <p>
+          We intend to show ads through Google AdSense. When ads run, third-party
+          vendors, including Google, use cookies to serve ads based on your prior
+          visits to this website or other websites. Google’s use of advertising
+          cookies enables it and its partners to serve ads to you based on your
+          visits to this site and/or other sites on the Internet.
+        </p>
+        <p>
+          You can opt out of personalised advertising in{" "}
+          <a href="https://www.google.com/settings/ads">Google Ads Settings</a>,
+          or opt out of some third-party vendors’ use of cookies for
+          personalised advertising at{" "}
+          <a href="https://www.aboutads.info/choices/">www.aboutads.info</a>.
+          See{" "}
+          <a href="https://policies.google.com/technologies/ads">
+            how Google uses cookies in advertising
+          </a>
+          . In the European Economic Area, the UK and Switzerland, personalised
+          ads will only be shown after you consent through a Google-certified
+          consent tool.
+        </p>
         <p>
           For questions, email{" "}
           <a href="mailto:contact@visualizer.wiki">contact@visualizer.wiki</a>{" "}
