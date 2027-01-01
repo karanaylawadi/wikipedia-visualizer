@@ -56,11 +56,6 @@
       "q": "What do control rods do?",
       "a": "Inserting them slows the chain reaction; withdrawing them speeds it up.",
       "source": 0
-    },
-    {
-      "q": "What is nuclear fission?",
-      "a": "A process in which atoms split and release energy.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Nuclear reactors make electricity directly from radiation.\" Like other power plants, they boil water to spin a turbine.",

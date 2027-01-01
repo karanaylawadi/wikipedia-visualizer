@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How fast does the ISS travel?",
-      "a": "About five miles per second, circling Earth about every 90 minutes.",
-      "source": 0
-    },
-    {
-      "q": "Who runs the ISS?",
-      "a": "An international partnership of five space agencies from 15 countries.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Astronauts float because there is no gravity up there.\" The station is in orbit, continually falling around Earth, as explained in our satellite guide.",
   "visual": {
     "controls": [

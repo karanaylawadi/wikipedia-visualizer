@@ -57,11 +57,6 @@
       "q": "What are Saturn's rings made of?",
       "a": "Billions of chunks of ice and rock, coated with materials such as dust.",
       "source": 0
-    },
-    {
-      "q": "Do other planets have rings?",
-      "a": "Yes, Saturn is not the only one. But no other planet's rings are as splendid.",
-      "source": 1
     }
   ],
   "commonMistake": "\"Saturn's rings are solid sheets.\" They are made of separate chunks, from sand-grain size to mountain size.",

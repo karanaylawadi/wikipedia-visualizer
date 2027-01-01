@@ -44,11 +44,6 @@
   ],
   "faq": [
     {
-      "q": "Does the heat index assume shade?",
-      "a": "Yes. It was devised for shady, light-wind conditions; full sun can add up to 15°F.",
-      "source": 0
-    },
-    {
       "q": "Why does humidity make it feel hotter?",
       "a": "The heat index adds the effect of humidity to the air temperature, so humid days feel hotter than the thermometer shows.",
       "source": 0

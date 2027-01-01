@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What do sperm whales eat?",
-      "a": "Deep-sea squid, sharks, skates and fish.",
-      "source": 0
-    },
-    {
-      "q": "What is spermaceti?",
-      "a": "A waxy substance in the whale's head, in an oil sac that helps focus sound.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The blue whale is the biggest whale with teeth.\" Blue whales are filter feeders; the sperm whale is the largest toothed whale.",
   "visual": {
     "controls": [

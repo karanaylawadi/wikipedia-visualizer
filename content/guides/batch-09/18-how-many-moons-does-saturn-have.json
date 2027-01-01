@@ -56,11 +56,6 @@
       "q": "Which planet has the most moons?",
       "a": "Saturn, with 274 confirmed moons as of March 2025.",
       "source": 0
-    },
-    {
-      "q": "How long is a day on Saturn?",
-      "a": "About 10.7 hours, the second-shortest day in the solar system.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Jupiter has the most moons.\" Saturn's 274 confirmed moons are the most of any planet.",

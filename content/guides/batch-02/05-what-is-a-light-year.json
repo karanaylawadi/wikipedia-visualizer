@@ -52,18 +52,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Is a light-year a measure of time?",
-      "a": "No. It is a distance: how far light travels in one year.",
-      "source": 0
-    },
-    {
-      "q": "How many miles is a light-year?",
-      "a": "About 5.88 trillion miles, or 9.46 trillion kilometres.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"A light-year is a long time.\" It measures distance, the way a mile does.",
   "visual": {
     "controls": [

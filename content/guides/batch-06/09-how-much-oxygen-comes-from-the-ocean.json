@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What produces oxygen in the ocean?",
-      "a": "Mostly phytoplankton, drifting plants, algae and some bacteria that photosynthesise.",
-      "source": 0
-    },
-    {
-      "q": "What is Prochlorococcus?",
-      "a": "The smallest photosynthetic organism on Earth, a bacterium that produces up to 20 percent of the biosphere's oxygen.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Rainforests make most of the oxygen we breathe.\" Roughly half of Earth's oxygen production happens in the ocean.",
   "visual": {
     "controls": [

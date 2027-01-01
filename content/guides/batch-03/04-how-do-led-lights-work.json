@@ -57,11 +57,6 @@
       "q": "Why are LEDs more efficient than incandescent bulbs?",
       "a": "Incandescent bulbs release about 90 percent of their energy as heat. LED lighting can make light up to 90 percent more efficiently.",
       "source": 1
-    },
-    {
-      "q": "How do LEDs make white light?",
-      "a": "By mixing red, green and blue LEDs, or by using a phosphor to convert a coloured LED's light to white.",
-      "source": 0
     }
   ],
   "commonMistake": "\"LEDs burn out like old bulbs.\" They usually fade gradually instead of failing suddenly.",

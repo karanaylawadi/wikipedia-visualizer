@@ -42,16 +42,6 @@
   ],
   "faq": [
     {
-      "q": "Which part of the shadow gives a total solar eclipse?",
-      "a": "The umbra. Inside it, the Moon completely hides the Sun.",
-      "source": 0
-    },
-    {
-      "q": "What is a penumbral lunar eclipse?",
-      "a": "The Moon passes through Earth's faint outer shadow only. It dims slightly but does not go dark or red.",
-      "source": 1
-    },
-    {
       "q": "What is the antumbra?",
       "a": "The part of the Moon's shadow that extends beyond the umbra. People inside it see an annular eclipse.",
       "source": 0

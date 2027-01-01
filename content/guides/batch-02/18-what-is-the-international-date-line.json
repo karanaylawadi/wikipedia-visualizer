@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Do you gain or lose a day crossing the date line?",
-      "a": "Heading west, the date moves one day ahead. Heading east, it goes back one day.",
-      "source": 0
-    },
-    {
-      "q": "Why isn't the date line straight?",
-      "a": "It zigzags around political borders, such as eastern Russia and Alaska's Aleutian Islands.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The date line is a straight line at 180°.\" It bends around borders, and countries decide which side of it they keep.",
   "visual": {
     "controls": [

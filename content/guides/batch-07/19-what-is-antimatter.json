@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What happens when matter meets antimatter?",
-      "a": "They annihilate each other and release energy.",
-      "source": 0
-    },
-    {
-      "q": "What is a positron?",
-      "a": "The antimatter equivalent of an electron.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Antimatter is only science fiction.\" It is real; even bananas give off positrons.",
   "visual": {
     "controls": [

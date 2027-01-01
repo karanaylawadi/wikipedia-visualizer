@@ -53,18 +53,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Are we seeing the Sun as it was 8 minutes ago?",
-      "a": "Yes. Its light takes about 8 minutes 20 seconds to reach Earth.",
-      "source": 0
-    },
-    {
-      "q": "How far away is the Sun?",
-      "a": "About 93 million miles.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Sunlight arrives instantly.\" Light is fast but not instant: it needs a little over 8 minutes to cross the gap.",
   "visual": {
     "controls": [

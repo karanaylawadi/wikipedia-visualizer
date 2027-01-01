@@ -42,18 +42,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where are the horse latitudes?",
-      "a": "About 30 degrees north and south of the equator.",
-      "source": 0
-    },
-    {
-      "q": "Is the horse story true?",
-      "a": "NOAA describes it as a legend about ships stalled in the calm.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The horse latitudes are stormy.\" High pressure there brings calm winds and little rain.",
   "visual": {
     "controls": [

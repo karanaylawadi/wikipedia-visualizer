@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What are the main steps of the water cycle?",
-      "a": "Evaporation, condensation, precipitation, and then runoff or infiltration into the soil.",
-      "source": 0
-    },
-    {
-      "q": "What powers evaporation?",
-      "a": "Energy absorbed from the Sun, the atmosphere or even body heat.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Most of Earth's water is fresh water.\" About 97 percent is in the ocean; fresh water is about 2.5 percent.",
   "visual": {
     "controls": [

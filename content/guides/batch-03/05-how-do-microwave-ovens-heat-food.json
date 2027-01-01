@@ -56,11 +56,6 @@
       "q": "Does microwaving make food radioactive?",
       "a": "No. The FDA says microwave energy does not make food radioactive or contaminated.",
       "source": 0
-    },
-    {
-      "q": "Do microwaves cook food from the inside out?",
-      "a": "No. The outer layers are heated mainly by microwaves, and the inside cooks by heat conduction from those layers.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Microwaves cook food from the inside out.\" They heat the outer layers, and heat moves inward from there.",
