@@ -144,7 +144,7 @@
     "event": "BepiColombo entered Mercury orbit on 21 November 2026, separated on 9 December, and engineers reported Mio's sunshield still attached on 18 December.",
     "eventDate": "2026-12-18",
     "primarySource": 0,
-    "whyNow": "ESA's arrival log was last updated on 23 December with the open sunshield issue.",
+    "whyNow": "ESA's arrival log reported on 18 December 2026 that Mio's sunshield was still attached, and promises an update by mid-January.",
     "timeline": [
       {
         "date": "2026-09-03",
@@ -170,7 +170,7 @@
   },
   "byline": "Team Visualizer.wiki",
   "published": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "proposedCanonicalPath": "/explained/how-does-bepicolombo-put-two-spacecraft-around-mercury",
   "provenance": [],
   "readiness": {
