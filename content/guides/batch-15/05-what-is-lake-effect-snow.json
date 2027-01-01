@@ -309,9 +309,9 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-wind-chill",
       "what-is-a-blizzard",
       "what-is-the-polar-vortex",
-      "why-is-snow-white",
       "what-is-a-cold-wave"
     ]
   },
@@ -326,7 +326,7 @@
     },
     {
       "claim": "overlap",
-      "resolution": "Different cause from what-is-a-blizzard (wind and visibility) and from the wind chill draft in PR #68; links to both."
+      "resolution": "Different cause from what-is-a-blizzard (wind and visibility) and from what-is-wind-chill (live since PR #68); links to both."
     }
   ],
   "readiness": {

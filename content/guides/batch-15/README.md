@@ -25,11 +25,11 @@ Several of these ranges are higher than the India-only ranges in PR #68's opport
 | 1 | how-do-touchscreens-work | MIT Ask an Engineer (Gershenfeld), CERN Courier, BYU Design Review | ready | Labelled cross-section: glass, electrode grid, finger, sensing chip | BYU (a university publication) supports only the resistive-screen fact and the gloves FAQ |
 | 2 | what-is-the-doomsday-clock | Bulletin of the Atomic Scientists (2026 press release, timeline, 2027 announcement notice), University of Chicago News | ready | Clock face with the 1947, 1991 and 2026 settings | **Time-sensitive.** The 2027 setting is announced at 10:00 a.m. EST on 26 January 2027. Publish before then and update from the Bulletin's 2027 statement only |
 | 3 | how-does-a-heat-pump-work | DOE Energy Saver (heat pump systems; air-source), ENERGY STAR | ready | Refrigerant loop in heating mode | Targets the how-it-works query, not the shopping head term |
-| 4 | what-is-a-cold-wave | IMD FAQ, NCDC cold wave advisory, NHRC (23 Oct 2025) | ready | Thermometer with IMD's 15, 10, 4, 2 and 0°C lines | India framing, matching where the search demand comes from. Kept apart from the wind chill draft in PR #68 |
+| 4 | what-is-a-cold-wave | IMD FAQ, NCDC cold wave advisory, NHRC (23 Oct 2025) | ready | Thermometer with IMD's 15, 10, 4, 2 and 0°C lines | India framing, matching where the search demand comes from. Kept apart from `what-is-wind-chill`, which it links to |
 | 5 | what-is-lake-effect-snow | NOAA SciJinks, NWS Duluth, NWS Buffalo (Nov 2014 storm), University at Albany | ready | Cross-section from lake to downwind snow | The 13°C rule is from Albany, because NWS Duluth prints it as 13 F (see provenance) |
 
 ## Links
 
-Internal links point only to guides already on `main`, so this batch passes its check without PR #68. Once PR #68 merges, add `what-is-wind-chill` to the cold wave and lake-effect snow guides. The Doomsday Clock guide has no inbound link from this batch; `how-does-a-nuclear-reactor-work` is the natural place for one when it is published.
+Internal links point only to guides already on `main`. Since PR #68 merged, the cold wave and lake-effect snow guides link to `what-is-wind-chill` first. The Doomsday Clock guide has no inbound link from this batch; `how-does-a-nuclear-reactor-work` is the natural place for one when it is published.
 
 Check: `node scripts/check-content-batch.mjs content/guides/batch-15`

@@ -301,8 +301,8 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-wind-chill",
       "what-is-the-polar-vortex",
-      "what-is-a-blizzard",
       "how-does-a-heat-pump-work",
       "what-is-lake-effect-snow"
     ]
@@ -314,7 +314,7 @@
     },
     {
       "claim": "overlap",
-      "resolution": "Kept apart from the wind chill draft in PR #68: this guide covers India's measured-temperature definition, not how cold wind feels."
+      "resolution": "Kept apart from what-is-wind-chill (live since PR #68) and links to it: this guide covers India's measured-temperature definition, not how cold wind feels."
     }
   ],
   "readiness": {
