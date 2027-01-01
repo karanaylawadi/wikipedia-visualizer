@@ -873,6 +873,15 @@ import raw203 from "../../content/guides/batch-11/03-chinese-zodiac-2027-year-of
 import raw204 from "../../content/guides/batch-11/04-zodiac-signs-dates-and-meanings.json" with { type: "json" };
 import raw205 from "../../content/guides/batch-11/05-mercury-retrograde-2027-dates.json" with { type: "json" };
 import raw206 from "../../content/guides/batch-11/06-astronomical-events-2027.json" with { type: "json" };
+import raw207 from "../../content/guides/batch-12/01-chinese-new-year-2027.json" with { type: "json" };
+import raw208 from "../../content/guides/batch-12/02-solar-eclipse-2027.json" with { type: "json" };
+import raw209 from "../../content/guides/batch-12/03-lunar-eclipse-2027.json" with { type: "json" };
+import raw210 from "../../content/guides/batch-12/04-full-moon-calendar-2027.json" with { type: "json" };
+import raw211 from "../../content/guides/batch-12/05-what-is-mercury-retrograde.json" with { type: "json" };
+import raw212 from "../../content/guides/batch-12/06-zodiac-elements.json" with { type: "json" };
+import raw213 from "../../content/guides/batch-13/01-what-is-a-bomb-cyclone.json" with { type: "json" };
+import raw214 from "../../content/guides/batch-13/02-what-is-the-south-atlantic-anomaly.json" with { type: "json" };
+import raw215 from "../../content/guides/batch-13/03-what-is-aqi.json" with { type: "json" };
 
 interface RawBatchGuide {
   slug: string;
@@ -1112,6 +1121,15 @@ const RAW_BATCH_GUIDES: RawBatchGuide[] = [
   raw204 as unknown as RawBatchGuide,
   raw205 as unknown as RawBatchGuide,
   raw206 as unknown as RawBatchGuide,
+  raw207 as unknown as RawBatchGuide,
+  raw208 as unknown as RawBatchGuide,
+  raw209 as unknown as RawBatchGuide,
+  raw210 as unknown as RawBatchGuide,
+  raw211 as unknown as RawBatchGuide,
+  raw212 as unknown as RawBatchGuide,
+  raw213 as unknown as RawBatchGuide,
+  raw214 as unknown as RawBatchGuide,
+  raw215 as unknown as RawBatchGuide,
 ];
 
 export const PUBLISHED_BATCH_SLUGS = new Set<string>([
@@ -1322,6 +1340,15 @@ export const PUBLISHED_BATCH_SLUGS = new Set<string>([
   "zodiac-signs-dates-and-meanings",
   "mercury-retrograde-2027-dates",
   "astronomical-events-2027",
+  "chinese-new-year-2027",
+  "solar-eclipse-2027",
+  "lunar-eclipse-2027",
+  "full-moon-calendar-2027",
+  "what-is-mercury-retrograde",
+  "zodiac-elements",
+  "what-is-a-bomb-cyclone",
+  "what-is-the-south-atlantic-anomaly",
+  "what-is-aqi",
 ]);
 
 // Slug-based related guides for legacy entries, so they can point at batch guides.

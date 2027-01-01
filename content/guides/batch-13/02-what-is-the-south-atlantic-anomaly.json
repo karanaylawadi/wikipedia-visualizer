@@ -1,0 +1,225 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "number": 2,
+  "slug": "what-is-the-south-atlantic-anomaly",
+  "topic": "What is the South Atlantic Anomaly",
+  "wikipediaTitle": "South Atlantic Anomaly",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "What is the South Atlantic Anomaly?",
+  "seoTitle": "What Is the South Atlantic Anomaly? Earth's Magnetic Weak Spot",
+  "metaDescription": "The South Atlantic Anomaly is a weak patch in Earth's magnetic field over South America. See why it exists, why satellites dread it and how it is changing.",
+  "primaryQuery": "south atlantic anomaly",
+  "relatedQueries": [
+    "what is the south atlantic anomaly",
+    "nasa south atlantic anomaly",
+    "is earth's magnetic field weakening",
+    "south atlantic anomaly satellites"
+  ],
+  "answer": "The South Atlantic Anomaly is an unusually weak region of Earth's magnetic field over South America and the southern Atlantic Ocean. There, charged particles from space dip closer to the surface, so satellites passing through take higher doses of radiation. It causes no visible effects on daily life on the ground.",
+  "body": [
+    "Earth's magnetic field acts like a protective shield, holding charged particles in two doughnut-shaped Van Allen belts. The inner belt normally begins about 400 miles (640 km) above the surface. NASA links the weak spot to the tilt of Earth's magnetic axis and to the flow of molten metal in the outer core.",
+    "A high-energy proton striking a computer chip can cause a glitch called a single event upset. Satellite operators commonly shut down non-essential parts as they pass through the region.",
+    "ESA's Swarm satellites show the weak spot is changing. Between 1970 and 2020 its lowest field strength fell from about 24,000 to 22,000 nanoteslas, while it grew and moved west at around 20 km a year. Since 2014 it has expanded by an area nearly half the size of continental Europe."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A second weak centre",
+      "text": "Over the five years to 2020, a second centre of minimum intensity emerged southwest of Africa, a sign the anomaly could split into two separate cells.",
+      "source": 1
+    },
+    {
+      "headline": "Canada's strong spot shrank",
+      "text": "Swarm data show the strong-field region over Canada shrank by 0.65% of Earth's surface, about the size of India, while Siberia's grew by 0.42%.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the South Atlantic Anomaly dangerous to people?",
+      "a": "Not on the ground. NASA says it creates no visible impacts on daily life at the surface, and astronauts inside the space station are protected and safe as it passes through.",
+      "source": 0
+    },
+    {
+      "q": "Why is the weak spot growing?",
+      "a": "ESA links it to unusual patterns in the magnetic field, called reverse flux patches, at the boundary between Earth's liquid outer core and its rocky mantle.",
+      "source": 2
+    },
+    {
+      "q": "Is Earth's whole magnetic field weakening?",
+      "a": "On a global average, the field has lost around 9% of its strength over the last 200 years, according to ESA.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The anomaly is a hole in the magnetic field.\" The field there is weaker, not missing: its lowest strength was still about 22,000 nanoteslas in 2020.",
+  "visual": {
+    "controls": [
+      "Radiation belt",
+      "Tilted axis",
+      "Weak spot",
+      "Satellite orbit"
+    ],
+    "notes": [
+      "Earth's field holds charged particles in the Van Allen belts, normally hundreds of kilometres up.",
+      "Earth's magnetic axis is tilted, and the flow of molten metal in the core shapes the field.",
+      "Over the South Atlantic the field is weakest, so the inner belt dips closer to the surface.",
+      "Low-orbit satellites cross that region and take higher doses of radiation."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M94.7 70.2 A124 84 12 1 1 337.3 121.8 A124 84 12 1 1 94.7 70.2 Z",
+          "fill": "none",
+          "stroke": "#E8835A",
+          "strokeWidth": 12,
+          "opacity": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 110,
+          "r": 64,
+          "fill": "none",
+          "stroke": "#BCBAC1",
+          "strokeWidth": 1.2,
+          "strokeDasharray": "3 4"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 110,
+          "r": 50,
+          "fill": "#2D6FA3"
+        },
+        {
+          "type": "path",
+          "d": "M176 112 C186 104 198 110 196 124 C194 140 182 152 178 138 C176 130 172 120 176 112 Z",
+          "fill": "#5F8F4F"
+        },
+        {
+          "type": "path",
+          "d": "M214 94 C228 88 240 96 236 112 C232 128 222 132 218 120 C216 112 210 100 214 94 Z",
+          "fill": "#5F8F4F"
+        },
+        {
+          "type": "path",
+          "d": "M188 52 L212 168",
+          "fill": "none",
+          "stroke": "#FFF4BF",
+          "strokeWidth": 1.6,
+          "strokeDasharray": "5 4"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 291.8,
+          "y": 39.8,
+          "labelX": 310,
+          "labelY": 24,
+          "label": "Inner radiation belt",
+          "anchor": "start"
+        },
+        {
+          "x": 189,
+          "y": 57,
+          "labelX": 170,
+          "labelY": 26,
+          "label": "Tilted magnetic axis",
+          "anchor": "end"
+        },
+        {
+          "x": 180,
+          "y": 174,
+          "labelX": 150,
+          "labelY": 196,
+          "label": "Weak spot dips low",
+          "anchor": "end"
+        },
+        {
+          "x": 264,
+          "y": 110,
+          "labelX": 280,
+          "labelY": 196,
+          "label": "Low satellite orbit",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Schematic of Earth inside a tilted, off-centre radiation belt that comes closest to the surface over the South Atlantic, where a low satellite orbit passes through it. Not to scale.",
+    "brief": "Why the radiation belt dips lowest over the South Atlantic."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/missions/icon/nasa-researchers-track-slowly-splitting-dent-in-earths-magnetic-field",
+      "publisher": "NASA",
+      "title": "NASA Researchers Track Slowly Splitting 'Dent' in Earth's Magnetic Field",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the SAA is an unusually weak spot in the field over South America and the southern Atlantic Ocean, letting charged particles dip closer to the surface",
+        "Earth's magnetic field acts like a protective shield; two donut-shaped Van Allen belts; the innermost belt begins about 400 miles from the surface",
+        "the SAA results from the tilt of the magnetic axis and the flow of molten metal in the outer core",
+        "a high-energy proton can cause a single event upset; operators commonly shut down non-essential components in the SAA",
+        "GEDI on the ISS sees blips and has its power boards reset about once a month",
+        "the SAA creates no visible impacts on daily life on the surface; astronauts on the ISS are protected and safe",
+        "the SAA is slowly drifting northwest (SAMPEX) and the minimum region has split into two lobes"
+      ]
+    },
+    {
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_probes_weakening_of_Earth_s_magnetic_field",
+      "publisher": "European Space Agency",
+      "title": "Swarm probes weakening of Earth's magnetic field",
+      "accessed": "2026-12-31",
+      "supports": [
+        "from 1970 to 2020 the minimum field strength in the area dropped from around 24,000 to 22,000 nanoteslas",
+        "the anomaly has grown and moved westward at around 20 km per year",
+        "over the past five years a second centre of minimum intensity emerged southwest of Africa; the SAA could split into two cells",
+        "over the last 200 years the field has lost around 9% of its strength on a global average"
+      ]
+    },
+    {
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_reveals_growing_weak_spot_in_Earth_s_magnetic_field",
+      "publisher": "European Space Agency",
+      "title": "Swarm reveals growing weak spot in Earth's magnetic field",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the SAA has expanded by an area nearly half the size of continental Europe since 2014 (11 years of Swarm data)",
+        "the change is linked to reverse flux patches at the boundary between the liquid outer core and rocky mantle",
+        "a region southwest of Africa has weakened even faster since 2020",
+        "the strong-field region over Canada shrank by 0.65% of Earth's surface (about the size of India); Siberia's grew by 0.42%",
+        "satellites over the region face higher doses of incoming radiation"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "magnetic-north-vs-true-north",
+      "what-was-explorer-1",
+      "what-causes-the-northern-lights",
+      "what-is-the-international-space-station",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

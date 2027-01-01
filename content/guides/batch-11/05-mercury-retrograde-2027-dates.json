@@ -8,14 +8,14 @@
   "category": "Space",
   "cluster": "P. Sky calendar 2027 (new)",
   "title": "When is Mercury retrograde in 2027?",
-  "seoTitle": "Mercury Retrograde 2027 Dates: Calendar and What Really Happens",
+  "seoTitle": "Mercury Retrograde 2027 Dates: Is Mercury in Retrograde Now?",
   "metaDescription": "Mercury retrograde 2027 dates: 9 Feb to 3 Mar, 10 Jun to 4 Jul and 7 to 28 Oct. See why Mercury seems to move backward and what the evidence says.",
   "primaryQuery": "mercury retrograde 2027",
   "relatedQueries": [
+    "is mercury in retrograde",
+    "next mercury retrograde",
     "mercury retrograde 2027 dates",
-    "mercury retrograde 2027 calendar",
-    "mercury retrograde 2027 signs",
-    "why does mercury go retrograde"
+    "mercury retrograde 2027 signs"
   ],
   "answer": "Mercury appears to move backward three times in 2027: 9 February to 3 March, 10 June to 4 July and 7 to 28 October (US Eastern Time). It is an optical illusion caused by Mercury overtaking Earth on its faster, inner orbit. There is no scientific evidence that it affects people.",
   "body": [
@@ -47,6 +47,11 @@
     }
   ],
   "faq": [
+    {
+      "q": "Is Mercury in retrograde right now?",
+      "a": "Only inside the three 2027 windows: 9 February to 3 March, 10 June to 4 July and 7 to 28 October (US Eastern Time). Outside those dates, Mercury is moving forward as seen from Earth.",
+      "source": 0
+    },
     {
       "q": "How many times is Mercury retrograde in 2027?",
       "a": "Three times. In some years there are four, because Mercury overtakes Earth three to four times a year.",
@@ -277,6 +282,7 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-mercury-retrograde",
       "why-is-mercury-day-so-long",
       "2027-horoscope-all-zodiac-signs",
       "astronomical-events-2027"

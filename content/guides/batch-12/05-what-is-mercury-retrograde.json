@@ -1,0 +1,286 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "what-is-mercury-retrograde",
+  "topic": "What is Mercury retrograde",
+  "wikipediaTitle": "Retrograde and prograde motion",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What is Mercury retrograde?",
+  "seoTitle": "What Is Mercury Retrograde? The Optical Illusion Explained",
+  "metaDescription": "Mercury retrograde is when Mercury seems to drift backward across the stars for about three weeks. See why it happens, who recorded it and what science says.",
+  "primaryQuery": "what is mercury retrograde",
+  "relatedQueries": [
+    "mercury retrograde meaning",
+    "why does mercury go retrograde",
+    "is mercury retrograde real",
+    "do other planets go retrograde"
+  ],
+  "answer": "Mercury retrograde is a stretch of about three weeks, three or four times a year, when Mercury seems to drift backward across the stars. It is an optical illusion: Mercury overtakes Earth on its faster inner orbit. There is no scientific evidence that it affects people.",
+  "body": [
+    "The Planetary Society compares the planets to runners on a track. When a faster runner overtakes a slower one, the slower runner seems to move backward for a moment, even though both keep running forward.",
+    "Mercury is not the only planet that does this. Venus has retrograde periods too, and Mars seems to stand still and then drift west when Earth overtakes it. Mercury does it most often, because it laps Earth three to four times a year.",
+    "Babylonian astronomers probably first recorded Mercury's retrograde around the 7th century BC. In 1543 Copernicus proposed a Sun-centred planetary system. National Geographic explains the backward drift as an illusion caused by planets moving at different speeds."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A 1920s comeback",
+      "text": "Horoscope astrology began to resurface around the 1920s, Nicholas Campion told National Geographic.",
+      "source": 1
+    },
+    {
+      "headline": "Three windows in 2027",
+      "text": "In 2027 the backward drift runs from 9 February to 3 March, 10 June to 4 July and 7 to 28 October (US Eastern Time).",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Mercury retrograde real?",
+      "a": "The apparent motion is real, but Mercury never reverses. Astronomers call it an optical illusion, and National Geographic notes that astrology's link to events on Earth is largely refuted as pseudoscience.",
+      "source": 1
+    },
+    {
+      "q": "Does Mercury retrograde affect people?",
+      "a": "The Planetary Society says there is no scientific evidence that any planet's apparent retrograde motion affects you at all.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mercury spins the other way during retrograde.\" Nothing about Mercury's rotation or orbit changes. The backward drift is only in where it appears on our sky, because Earth is moving too.",
+  "visual": {
+    "controls": [
+      "Forward",
+      "Stands still",
+      "Drifts back",
+      "Forward again"
+    ],
+    "notes": [
+      "For most of the year Mercury moves forward against the background stars.",
+      "As it starts to overtake Earth, it seems to stop for a few days.",
+      "For about three weeks it appears to slide backward: the retrograde.",
+      "Once the overtaking is over, it seems to stop again and resumes its forward path."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 30,
+          "cy": 30,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 70,
+          "cy": 182,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 120,
+          "cy": 40,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 186,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 30,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 350,
+          "cy": 180,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 395,
+          "cy": 60,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 20,
+          "cy": 110,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 410,
+          "cy": 140,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 190,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 90,
+          "cy": 96,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "circle",
+          "cx": 345,
+          "cy": 100,
+          "r": 1.4,
+          "fill": "#FFF4BF"
+        },
+        {
+          "type": "path",
+          "d": "M57.9 162.0 L68.1 161.9 L78.3 161.4 L88.4 160.7 L98.3 159.7 L108.2 158.5 L117.8 157.0 L127.2 155.2 L136.4 153.2 L145.2 151.0 L153.8 148.5 L161.9 145.9 L169.8 143.0 L177.2 140.0 L184.2 136.9 L190.7 133.6 L196.8 130.2 L202.5 126.7 L207.6 123.2 L212.3 119.6 L216.5 116.0 L220.1 112.4 L223.3 108.8 L226.0 105.3 L228.3 101.8 L230.0 98.4 L231.3 95.1 L232.2 92.0 L232.6 89.0 L232.6 86.1 L232.3 83.5 L231.6 81.0 L230.6 78.8 L229.3 76.8 L227.8 75.0 L226.0 73.5 L224.0 72.3 L221.9 71.3 L219.7 70.6 L217.3 70.1 L215.0 70.0 L212.7 70.1 L210.3 70.6 L208.1 71.3 L206.0 72.3 L204.0 73.5 L202.2 75.0 L200.7 76.8 L199.4 78.8 L198.4 81.0 L197.7 83.5 L197.4 86.1 L197.4 89.0 L197.8 92.0 L198.7 95.1 L200.0 98.4 L201.7 101.8 L204.0 105.3 L206.7 108.8 L209.9 112.4 L213.5 116.0 L217.7 119.6 L222.4 123.2 L227.5 126.7 L233.2 130.2 L239.3 133.6 L245.8 136.9 L252.8 140.0 L260.2 143.0 L268.1 145.9 L276.2 148.5 L284.8 151.0 L293.6 153.2 L302.8 155.2 L312.2 157.0 L321.8 158.5 L331.7 159.7 L341.6 160.7 L351.7 161.4 L361.9 161.9 L372.1 162.0",
+          "fill": "none",
+          "stroke": "#BCBAC1",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 232.7,
+          "cy": 87.2,
+          "r": 5,
+          "fill": "#E8835A"
+        },
+        {
+          "type": "circle",
+          "cx": 197.3,
+          "cy": 87.2,
+          "r": 5,
+          "fill": "#E8835A"
+        },
+        {
+          "type": "path",
+          "d": "M362 150 L374 163 L357 166",
+          "fill": "none",
+          "stroke": "#BCBAC1",
+          "strokeWidth": 2.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 159.7,
+          "y": 146.6,
+          "labelX": 120,
+          "labelY": 118,
+          "label": "Moving forward",
+          "anchor": "end"
+        },
+        {
+          "x": 236.7,
+          "y": 83.2,
+          "labelX": 300,
+          "labelY": 60,
+          "label": "Stands still",
+          "anchor": "start"
+        },
+        {
+          "x": 215.0,
+          "y": 70.0,
+          "labelX": 215,
+          "labelY": 40,
+          "label": "Drifts back",
+          "anchor": "middle"
+        },
+        {
+          "x": 270.3,
+          "y": 146.6,
+          "labelX": 330,
+          "labelY": 124,
+          "label": "Forward again",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Schematic of Mercury's apparent path against background stars: moving forward, stopping, looping backward for about three weeks, then moving forward again.",
+    "brief": "The loop Mercury seems to trace across the stars."
+  },
+  "sources": [
+    {
+      "url": "https://www.planetary.org/articles/what-does-mercury-in-retrograde-actually-mean",
+      "publisher": "The Planetary Society",
+      "title": "What does \"Mercury in retrograde\" actually mean?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the closer a planet is to the Sun, the faster it moves in its orbit",
+        "Mercury overtakes Earth three to four times a year and appears to move backward for about three weeks",
+        "no scientific evidence that any planet's apparent retrograde motion affects you",
+        "like runners on a track, a faster runner catching up and overtaking a slower one makes the slower one seem to move backward",
+        "retrograde motion works a little differently for Venus and Mercury, which orbit between Earth and the Sun",
+        "when Earth overtakes Mars, Mars seems to stand still and then move west for a while"
+      ]
+    },
+    {
+      "url": "https://www.nationalgeographic.com/history/article/mercury-retrograde-astronomy-history",
+      "publisher": "National Geographic (Eva Botkin-Kowacki)",
+      "title": "What is Mercury retrograde?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Mercury retrograde was probably first documented by Babylonian astronomers around the 7th century B.C.",
+        "in 1543 Copernicus proposed that the planetary system centred on the Sun",
+        "retrograde motion is an optical illusion caused by planets moving at different speeds",
+        "horoscope astrology began to resurface around the 1920s (Nicholas Campion)",
+        "astrology is largely refuted as pseudoscience"
+      ]
+    },
+    {
+      "url": "https://www.almanac.com/content/mercury-retrograde-dates",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "Mercury Retrograde Dates",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 retrogrades (Eastern Time): 9 Feb to 3 Mar, 10 Jun to 4 Jul, 7 to 28 Oct",
+        "retrograde is an optical illusion from the positions and speeds of Earth and Mercury; Mercury does not actually move backward",
+        "astronomers explain the motion; astrologers interpret what the periods mean",
+        "three to four times a year, about 3 weeks each; shadow periods of up to 3 weeks either side"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "mercury-retrograde-2027-dates",
+      "why-is-mercury-day-so-long",
+      "2027-horoscope-all-zodiac-signs",
+      "zodiac-elements"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
