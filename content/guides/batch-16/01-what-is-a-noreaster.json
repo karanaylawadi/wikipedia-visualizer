@@ -1,0 +1,262 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 1,
+  "slug": "what-is-a-noreaster",
+  "topic": "What is a nor'easter",
+  "wikipediaTitle": "Nor'easter",
+  "category": "Weather",
+  "cluster": "B. Weather",
+  "title": "What is a nor'easter?",
+  "seoTitle": "What Is a Nor'easter? The East Coast Storm Named for Its Wind",
+  "metaDescription": "A nor'easter is an East Coast storm named for the northeast wind it drives onshore. See where it forms, what fuels it and how NOAA ranks the worst ones.",
+  "primaryQuery": "what is a nor'easter",
+  "relatedQueries": [
+    "nor'easter vs blizzard",
+    "why is it called a nor'easter",
+    "when is nor'easter season",
+    "nor'easter vs bomb cyclone"
+  ],
+  "answer": "A nor'easter is a storm along the East Coast of North America, named for the winds that blow onshore from the northeast. It usually forms between Georgia and New Jersey and tracks northeast toward New England and Atlantic Canada. Nor'easters are most frequent and most violent between September and April.",
+  "body": [
+    "The wind gets its direction from where the storm sits. The low-pressure centre travels just off the coast, and in the Northern Hemisphere winds flow counterclockwise around low pressure. On the coast, north and west of the centre, that air arrives from the northeast.",
+    "The storm feeds on contrast. The polar jet stream brings cold Arctic air south and then east, while the warm Gulf Stream keeps coastal waters mild. The National Weather Service calls the gap between warm air over the sea and cold air over land the fuel for nor'easters.",
+    "A nor'easter can bring heavy rain or snow, gale-force winds, rough seas and coastal flooding. It is not the same thing as a blizzard or a bomb cyclone. Those labels measure wind and visibility, or how fast pressure falls, so a nor'easter may meet either test or neither."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Ranked by snow and people",
+      "text": "NOAA's Northeast Snowfall Impact Scale rates these storms from Category 1, Notable, to Category 5, Extreme. It weighs snowfall of at least 10 inches, the area it covers and how many people live there.",
+      "source": 1
+    },
+    {
+      "headline": "The January 2016 storm",
+      "text": "The blizzard of January 2016 was rated Category 4, Crippling. Its snow covered about 434,000 square miles, an area home to about 102.8 million people.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which Northeast snowstorms rank highest on NOAA's scale?",
+      "a": "Category 5, the top of the scale, includes the March 1993 storm over the Mid-Atlantic and New England and the January 1996 storm, which also reached the Midwest.",
+      "source": 1
+    },
+    {
+      "q": "How much damage can a nor'easter do?",
+      "a": "Some have caused disastrous coastal flooding and long power cuts. Damage from the worst storms has exceeded a billion dollars.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A nor'easter is a storm that blows in from the northeast.\" The storm itself usually travels toward the northeast, up the coast. The name comes from the wind on the coast, which blows from the northeast as air circles the low-pressure centre offshore.",
+  "visual": {
+    "controls": [
+      "Low-pressure centre",
+      "Northeast wind",
+      "Gulf Stream",
+      "Storm track"
+    ],
+    "notes": [
+      "The storm's low-pressure centre sits just off the coast, usually somewhere between Georgia and New Jersey when it forms.",
+      "Air circles the low counterclockwise, so on the coast to its north and west the wind arrives from the northeast.",
+      "The warm Gulf Stream keeps coastal waters mild. The contrast with cold air over land feeds the storm.",
+      "The storm moves northeast along the coast and usually peaks near New England and Atlantic Canada."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#CFE0EF"
+        },
+        {
+          "type": "path",
+          "d": "M0 0 L300 0 L230 60 L150 120 L60 204 L0 204 Z",
+          "fill": "#C9D6B4",
+          "stroke": "#7F9A6B",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M120 204 C160 168 190 140 230 124 C280 104 340 88 430 76",
+          "fill": "none",
+          "stroke": "#E8835A",
+          "strokeWidth": 9
+        },
+        {
+          "type": "path",
+          "d": "M290 130 A40 40 0 0 0 210 130",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M204 124 L216 124 L210 136 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M210 130 A40 40 0 0 0 290 130",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M284 136 L296 136 L290 124 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 130,
+          "r": 11,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M248 74 L206 102",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "path",
+          "d": "M196 109 L202 96 L211 106 Z",
+          "fill": "#A8411B"
+        },
+        {
+          "type": "path",
+          "d": "M312 104 L366 58",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M376 50 L370 64 L362 55 Z",
+          "fill": "#4A5562"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 250,
+          "y": 130,
+          "labelX": 300,
+          "labelY": 176,
+          "label": "Low-pressure centre",
+          "anchor": "start"
+        },
+        {
+          "x": 220,
+          "y": 93,
+          "labelX": 112,
+          "labelY": 44,
+          "label": "Northeast wind",
+          "anchor": "middle"
+        },
+        {
+          "x": 172,
+          "y": 160,
+          "labelX": 205,
+          "labelY": 198,
+          "label": "Gulf Stream",
+          "anchor": "start"
+        },
+        {
+          "x": 372,
+          "y": 54,
+          "labelX": 380,
+          "labelY": 26,
+          "label": "Storm track",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Map-style diagram of the US East Coast: land to the upper left, ocean to the lower right, the warm Gulf Stream as an orange band offshore, a low-pressure centre with counterclockwise arrows just off the coast, a red arrow showing wind blowing onto the coast from the northeast, and a grey arrow showing the storm moving northeast. Not to scale.",
+    "brief": "Why a storm off the coast sends a northeast wind onshore."
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/safety/winter-noreaster",
+      "publisher": "US National Weather Service",
+      "title": "Nor'easters",
+      "accessed": "2027-01-01",
+      "supports": [
+        "a storm along the East Coast of North America, so called because the winds over the coastal area are typically from the northeast",
+        "can occur any time of year but are most frequent and most violent between September and April",
+        "usually develop between Georgia and New Jersey, within 100 miles east or west of the coast, move northeastward and typically peak near New England and the Maritime Provinces of Canada",
+        "the polar jet stream carries cold Arctic air south and east; the warm Gulf Stream keeps coastal waters mild; the contrast between warm air over the water and cold air over land is the fuel that feeds nor'easters",
+        "heavy rain or snow, gale-force winds, rough seas and occasional coastal flooding; some have caused disastrous flooding and damage from the worst can exceed a billion dollars",
+        "examples: Blizzard of 1888, Ash Wednesday storm of March 1962, New England Blizzard of February 1978, March 1993 Superstorm"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/media-release/january-2016-blizzard-ranked-category-4-on-northeast-snowfall-scale",
+      "publisher": "NOAA",
+      "title": "January 2016 blizzard ranked Category 4 on Northeast snowfall scale (29 January 2016)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "NESIS is based on how much snow falls (at least 10 inches), the size of the area impacted and the population of that area",
+        "developed by Louis Uccellini and Paul Kocin of the National Weather Service",
+        "five categories from Category 1 Notable to Category 5 Extreme",
+        "January 2016 storm rated Category 4, Crippling; about 434 thousand square miles and about 102.8 million people",
+        "Category 5 storms listed: March 1993 and January 1996"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/lmk/basic-fronts",
+      "publisher": "US National Weather Service, Louisville",
+      "title": "Basic discussion on pressure",
+      "accessed": "2027-01-01",
+      "supports": [
+        "in the Northern Hemisphere, winds flow counterclockwise around low pressure and clockwise around high pressure"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-bomb-cyclone",
+      "what-is-a-blizzard",
+      "what-is-storm-surge",
+      "what-is-lake-effect-snow"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "On the coast, north and west of the centre, that air arrives from the northeast.",
+      "resolution": "Follows from source 2 (counterclockwise flow around low pressure) and source 0 (centre within 100 miles of the coast, northeast winds on the coast). No source states the geometry in one sentence."
+    },
+    {
+      "claim": "so a nor'easter may meet either test or neither",
+      "resolution": "Compares the definitions already published in what-is-a-blizzard (NWS wind, visibility and duration test) and what-is-a-bomb-cyclone (pressure-fall test). Not a new factual claim."
+    },
+    {
+      "claim": "434,000 square miles",
+      "resolution": "Source 1 gives about 434 thousand square miles."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

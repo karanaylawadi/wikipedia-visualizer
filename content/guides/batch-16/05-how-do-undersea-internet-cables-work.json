@@ -1,0 +1,364 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 5,
+  "slug": "how-do-undersea-internet-cables-work",
+  "topic": "How do undersea internet cables work",
+  "wikipediaTitle": "Submarine communications cable",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How do undersea internet cables work?",
+  "seoTitle": "How Do Undersea Internet Cables Work? Light Under the Ocean",
+  "metaDescription": "Undersea cables carry about 99% of internet traffic as pulses of light in glass fibres. See what is inside a cable, how it is laid and what breaks it.",
+  "primaryQuery": "undersea internet cables",
+  "relatedQueries": [
+    "how do undersea cables work",
+    "how thick are undersea internet cables",
+    "what damages undersea cables",
+    "how are undersea cables repaired"
+  ],
+  "answer": "Undersea cables carry data as pulses of light through hair-thin glass fibres laid across the seabed. Repeaters along the route boost the signal, powered through a copper layer inside the cable. About 99% of the world's internet traffic travels this way.",
+  "body": [
+    "In the deep ocean a cable is about the size of a garden hose, 17 to 20 mm across. At its centre, optical fibres sit in a core wrapped in a layer of wire for strength. A copper conductor and a polyethylene case surround them, and armour wire is added where more protection is needed.",
+    "Cables are usually buried from the coast out to water about 1,000 to 1,500 m deep, most effectively with a sea plough. Deeper than that, they lie on the seabed. Armoured cable in shallow water can be up to 50 mm thick.",
+    "Accidents are the main threat. Fishing gear and ship anchors cause most faults, followed by earthquakes, underwater landslides and tsunamis. More than 170 cable repairs were reported worldwide in 2025, almost four a week."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "12 words a minute in 1866",
+      "text": "The first successful transatlantic cable, in 1866, was a simple copper wire that carried about 12 telegraphed words per minute. The first transoceanic fibre-optic cable followed in 1988, linking the US, UK and France.",
+      "source": 2
+    },
+    {
+      "headline": "A repeater every 70 km",
+      "text": "The optical amplifiers that keep the light strong sit in repeaters, typically spaced about 70 km apart along the cable.",
+      "source": 1
+    },
+    {
+      "headline": "200,000 km laid in 2024",
+      "text": "Nearly 200,000 km of new submarine cable was installed in 2024, and more than 500 cable systems are active or planned.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is a broken undersea cable repaired?",
+      "a": "A repair ship lowers specially designed grapnels to catch the damaged cable on the seabed and lift it to the surface, where the break is fixed.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Most international internet traffic goes by satellite.\" Cables on the seabed carry about 99% of the world's internet traffic, which leaves satellites a small share.",
+  "visual": {
+    "controls": [
+      "Optical fibres",
+      "Strength wires",
+      "Copper conductor",
+      "Polyethylene case"
+    ],
+    "notes": [
+      "Hair-thin glass fibres at the centre carry the data as pulses of light.",
+      "A layer of wire around the core gives the cable its strength.",
+      "A copper layer carries electricity from shore to power the repeaters that boost the light.",
+      "A polyethylene case insulates the cable. In shallow water, extra armour wire is added outside it."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 102,
+          "r": 84,
+          "fill": "#2A2A2A"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 102,
+          "r": 62,
+          "fill": "#C57B3A"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 102,
+          "r": 54,
+          "fill": "#9AA6B4"
+        },
+        {
+          "type": "circle",
+          "cx": 174.0,
+          "cy": 102.0,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 170.7,
+          "cy": 118.8,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 161.1,
+          "cy": 133.1,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 146.8,
+          "cy": 142.7,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 130.0,
+          "cy": 146.0,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 113.2,
+          "cy": 142.7,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 98.9,
+          "cy": 133.1,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 89.3,
+          "cy": 118.8,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 86.0,
+          "cy": 102.0,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 89.3,
+          "cy": 85.2,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 98.9,
+          "cy": 70.9,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 113.2,
+          "cy": 61.3,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 130.0,
+          "cy": 58.0,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 146.8,
+          "cy": 61.3,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 161.1,
+          "cy": 70.9,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 170.7,
+          "cy": 85.2,
+          "r": 7,
+          "fill": "#6B7683"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 102,
+          "r": 30,
+          "fill": "#F3F1EC"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 92,
+          "r": 5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 121,
+          "cy": 107,
+          "r": 5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 139,
+          "cy": 107,
+          "r": 5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 118,
+          "cy": 94,
+          "r": 4,
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "circle",
+          "cx": 142,
+          "cy": 94,
+          "r": 4,
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 114,
+          "r": 4,
+          "fill": "#8FB3E6"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 130,
+          "y": 92,
+          "labelX": 250,
+          "labelY": 30,
+          "label": "Optical fibres",
+          "anchor": "start"
+        },
+        {
+          "x": 170,
+          "y": 88,
+          "labelX": 250,
+          "labelY": 78,
+          "label": "Strength wires",
+          "anchor": "start"
+        },
+        {
+          "x": 188,
+          "y": 102,
+          "labelX": 250,
+          "labelY": 126,
+          "label": "Copper conductor",
+          "anchor": "start"
+        },
+        {
+          "x": 196,
+          "y": 152,
+          "labelX": 250,
+          "labelY": 174,
+          "label": "Polyethylene case",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cross-section of a deep-ocean communications cable as rings: a pale core holding a few optical fibres, a ring of strength wires, a copper layer and a thick black polyethylene outer case. Not to scale; the real cable is about 17 to 20 mm across.",
+    "brief": "What sits inside a cable about the size of a garden hose."
+  },
+  "sources": [
+    {
+      "url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
+      "publisher": "International Telecommunication Union",
+      "title": "Connecting the world and beyond: submarine cable resilience (April 2026)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "cables carry approximately 99% of the world's internet traffic",
+        "more than 500 active and planned submarine cable systems; nearly 200,000 km of new cable installed in 2024",
+        "over 170 cable repairs reported worldwide in 2025 (ICPC), almost four cable failures per week",
+        "main vulnerabilities are accidental human activity such as fishing and anchoring, followed by earthquakes, underwater landslides and tsunamis"
+      ]
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/681380/files/ICPC_UNEP_Cables.pdf",
+      "publisher": "ICPC and UNEP-WCMC (UN Digital Library)",
+      "title": "Submarine cables and the oceans: connecting the world (2009)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "by coding information as light pulses, data can be sent rapidly around the world",
+        "deep-ocean cables are about the size of a garden hose, 17-20 mm across",
+        "a core of hair-like optical fibres surrounded by wire for strength, a copper conductor to power the repeaters, a polyethylene case; wire armour added for protection",
+        "armoured cable in shallow water can be up to 50 mm across",
+        "optical amplifier repeaters typically spaced about 70 km apart",
+        "cables are usually buried from the coast to c.1,000-1,500 m water depth, most effectively by sea plough; deeper, they lie on the seabed",
+        "anchoring and bottom trawl fishing are together responsible for most cable faults",
+        "repair uses specially designed grapnels deployed from a repair vessel to recover the cable to the surface"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/submarine-cables",
+      "publisher": "NOAA Office of General Counsel",
+      "title": "Submarine cables",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the first successful transatlantic cable (1866) was a simple copper wire carrying about 12 telegraphed words per minute",
+        "the first transoceanic fibre-optic cable (1988) linked the US, UK and France"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-much-of-the-ocean-has-been-explored",
+      "what-causes-earthquakes",
+      "how-does-wifi-work"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "up to 50 mm",
+      "resolution": "Source 1 gives 40-50 mm in its introduction and 28-50 mm in chapter 5; the shared upper bound is used."
+    },
+    {
+      "claim": "More than 170 cable repairs were reported worldwide in 2025",
+      "resolution": "Source 0, citing the International Cable Protection Committee."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

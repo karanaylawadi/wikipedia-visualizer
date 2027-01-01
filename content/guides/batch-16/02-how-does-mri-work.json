@@ -1,0 +1,268 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 2,
+  "slug": "how-does-mri-work",
+  "topic": "How does MRI work",
+  "wikipediaTitle": "Magnetic resonance imaging",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How does an MRI scanner work?",
+  "seoTitle": "How Does MRI Work? Magnets, Radio Waves and Hydrogen",
+  "metaDescription": "An MRI scanner reads radio signals from hydrogen in the body's water. See how the magnet, gradient coils and RF coil turn those signals into images.",
+  "primaryQuery": "how does mri work",
+  "relatedQueries": [
+    "how does an mri machine work",
+    "why are mri machines so loud",
+    "does mri use radiation",
+    "what does the magnet in an mri do"
+  ],
+  "answer": "An MRI scanner uses a strong magnet and pulses of radio waves to read signals from hydrogen atoms in your body's water. The pulses tip the atoms' protons out of line, and as they relax back they give off signals that a computer turns into images. It uses no ionizing radiation.",
+  "body": [
+    "Each proton behaves like a tiny bar magnet, and inside the scanner's field the protons line up. A radiofrequency pulse knocks them out of that alignment. As they relax back, they release signals that the RF coil around the body picks up.",
+    "To tell where each signal came from, the scanner switches on magnetic field gradients that vary across the body. It repeats the pulses many times, and a computer combines the signals into images in slices. The gradient coils switching on and off cause the loud banging heard during a scan.",
+    "The main magnet in a clinical scanner can be up to 3 tesla, about 60,000 times the strength of Earth's magnetic field. It is a superconducting electromagnet cooled with liquid helium to about -452°F. Because the field pulls on metal objects, people are screened before they enter the room."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "First human scan in 1977",
+      "text": "Raymond Damadian made the first MRI of a human in July 1977. Paul Lauterbur and Peter Mansfield later shared the 2003 Nobel Prize in Physiology or Medicine.",
+      "source": 1
+    },
+    {
+      "headline": "Burns lead the problem reports",
+      "text": "The FDA receives around 300 adverse event reports a year about MRI scanners and coils. Second-degree burns, from radio energy heating the body, are the patient problem reported most often.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you have an MRI with a pacemaker or other implant?",
+      "a": "Only if the device is identified as MR Safe or MR Conditional. Otherwise, the FDA says, a patient with an implanted medical device should not have the exam.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"An MRI scan exposes you to X-ray radiation.\" MRI images are made with a magnetic field and radio waves, without any ionizing radiation. Its main hazards are metal objects pulled by the magnet and heating from the radio energy.",
+  "visual": {
+    "controls": [
+      "Superconducting magnet",
+      "Gradient coils",
+      "RF coil",
+      "Hydrogen protons"
+    ],
+    "notes": [
+      "The main magnet, up to 3 tesla in clinical scanners, is a superconducting coil kept cold with liquid helium. Its field lines up the protons.",
+      "Three sets of gradient coils vary the field across the body so each signal can be traced to a place. Switching them makes the banging noise.",
+      "The RF coil sends radio pulses that tip the protons out of line, then listens for the signals they give off as they relax.",
+      "The body is mostly water, so hydrogen protons are everywhere. Their signals become the image."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 102,
+          "r": 82,
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 14
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 102,
+          "r": 66,
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 6
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 102,
+          "r": 56,
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 102,
+          "r": 50,
+          "fill": "#F3F1EC"
+        },
+        {
+          "type": "rect",
+          "x": 130,
+          "y": 88,
+          "width": 80,
+          "height": 28,
+          "fill": "#D9B99B",
+          "rx": 14
+        },
+        {
+          "type": "rect",
+          "x": 118,
+          "y": 116,
+          "width": 104,
+          "height": 8,
+          "fill": "#8C6D53"
+        },
+        {
+          "type": "path",
+          "d": "M148 110 L148 96",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M144 98 L152 98 L148 91 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M170 110 L170 96",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M166 98 L174 98 L170 91 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M192 110 L192 96",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M188 98 L196 98 L192 91 Z",
+          "fill": "#1C3D82"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 228,
+          "y": 44,
+          "labelX": 270,
+          "labelY": 30,
+          "label": "Superconducting magnet",
+          "anchor": "start"
+        },
+        {
+          "x": 234,
+          "y": 85,
+          "labelX": 270,
+          "labelY": 78,
+          "label": "Gradient coils",
+          "anchor": "start"
+        },
+        {
+          "x": 216,
+          "y": 134,
+          "labelX": 270,
+          "labelY": 126,
+          "label": "RF coil",
+          "anchor": "start"
+        },
+        {
+          "x": 192,
+          "y": 100,
+          "labelX": 270,
+          "labelY": 172,
+          "label": "Hydrogen protons",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Front view of an MRI scanner as three rings around a patient lying on a table: a thick grey outer ring for the superconducting magnet, a red ring for the gradient coils and a blue ring for the RF coil. Small arrows on the patient show hydrogen protons lined up with the field. Not to scale.",
+    "brief": "The three rings of an MRI scanner and what each does to the body's hydrogen."
+  },
+  "sources": [
+    {
+      "url": "https://www.nist.gov/how-do-you-measure-it/how-does-mri-machine-work",
+      "publisher": "National Institute of Standards and Technology",
+      "title": "How does an MRI machine work? (updated 27 May 2025)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "protons respond to an MRI machine's magnetic fields and radio waves; each acts like a tiny bar magnet and lines up with the field",
+        "a radiofrequency pulse tips the protons out of alignment; as they relax back they release signals the machine detects",
+        "the machine repeats radiofrequency pulses many times and turns on spatially varying magnetic field gradients",
+        "computers combine information from all the signals to create images",
+        "a phantom made at NIST allows MRI machines to be calibrated for accurate, quantitative measurements"
+      ]
+    },
+    {
+      "url": "https://nationalmaglab.org/magnet-academy/read-science-stories/science-simplified/mri-a-guided-tour/",
+      "publisher": "National High Magnetic Field Laboratory",
+      "title": "MRI: a guided tour",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the electromagnet could be up to 3 tesla, 60,000 times the strength of Earth's magnetic field",
+        "the magnet is superconducting and cooled with liquid helium at 452.4 degrees below zero Fahrenheit",
+        "the body is mostly water, so many of its atoms are hydrogen",
+        "the RF coil is a radio transceiver that sends radio waves and receives the signal the protons emit as they relax",
+        "three gradient magnets, rapidly turned on and off, cause the banging noise and let the scanner image in slices",
+        "first MRI on a human made in July 1977 by Raymond Damadian; Lauterbur and Mansfield shared the 2003 Nobel Prize in Physiology or Medicine"
+      ]
+    },
+    {
+      "url": "https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks",
+      "publisher": "US Food and Drug Administration",
+      "title": "MRI: benefits and risks",
+      "accessed": "2027-01-01",
+      "supports": [
+        "MR images are made without using any ionizing radiation",
+        "the strong static field attracts magnetic objects, so careful screening is critical",
+        "radiofrequency energy can heat the body; second-degree burns are the most commonly reported patient problem",
+        "the FDA receives around 300 adverse event reports a year for MRI scanners and coils",
+        "patients with implanted devices should not have an MRI unless the device is identified as MR Safe or MR Conditional"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-superconductivity",
+      "magnetic-north-vs-true-north",
+      "how-does-wifi-work"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "-452°F",
+      "resolution": "Source 1 gives 452.4 degrees below zero Fahrenheit for liquid helium; rounded."
+    },
+    {
+      "claim": "diagram: ring order magnet, gradient coils, RF coil",
+      "resolution": "Source 1 names the three parts. The nesting order from outside to inside is drawn schematically and no sizes are implied."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}
