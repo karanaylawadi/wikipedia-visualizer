@@ -105,6 +105,7 @@ export async function runIngestion(env, options = {}) {
   const settled = await Promise.allSettled(
     TREND_GEOS.map(async (geo) => {
       const res = await fetchImpl(buildTrendingFeedUrl(geo), {
+        signal: AbortSignal.timeout(12_000),
         headers: { "User-Agent": "VisualizerWiki-TrendsIngest/1.0 (+https://www.visualizer.wiki)" },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
