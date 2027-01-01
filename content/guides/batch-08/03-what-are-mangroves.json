@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What are mangroves?",
   "seoTitle": "What Are Mangroves? Trees That Stand on Stilts in the Sea",
-  "metaDescription": "Mangroves are trees and shrubs that grow in tropical coastal tides on stilt-like roots. About 80 species exist, and their forests protect coasts from storms.",
+  "metaDescription": "Mangroves are salt-tolerant trees of tropical coasts that stand on stilt-like roots. They filter salt, breathe through snorkel roots and bury carbon fast.",
   "primaryQuery": "what are mangroves",
   "relatedQueries": [
     "where do mangroves grow",
@@ -17,14 +17,18 @@
     "how many species of mangroves are there",
     "what are prop roots"
   ],
-  "answer": "Mangroves are a group of trees and shrubs that live in the coastal intertidal zone, where the tide rises and falls. Their dense tangle of prop roots makes the trees look as if they are standing on stilts above the water.",
+  "answer": "Mangroves are trees and shrubs that grow in the coastal intertidal zone of tropical and subtropical seas, where the tide rises and falls. Their tangle of prop roots makes them look as if they stand on stilts.",
   "body": [
-    "Mangrove forests only grow at tropical and subtropical latitudes near the equator. There are about 80 different species of mangrove trees.",
-    "Their roots let the trees cope with the daily rise and fall of the tides. The same tangle stabilises the coastline, reducing erosion from storm surges, currents, waves and tides. The roots also attract fish and other animals looking for food and shelter from predators."
+    "Living in salt water takes special tricks. Red mangroves (Rhizophora) block more than 90 percent of the salt at their roots, while black mangroves (Avicennia) let it in and push it out through glands on their leaves.",
+    "Muddy coastal soils hold little oxygen, so many mangroves grow pneumatophores, pencil-like roots that poke up out of the mud like snorkels. Most stand 20 to 50 centimetres tall.",
+    "The forests protect coasts too. Their roots reduce erosion from storm surges, currents, waves and tides, and shelter fish looking for food and cover."
   ],
   "bodySources": [
     [
-      0
+      1
+    ],
+    [
+      1
     ],
     [
       0
@@ -32,72 +36,185 @@
   ],
   "facts": [
     {
-      "headline": "Trees on stilts",
-      "text": "Mangroves' dense prop roots make the trees look like they stand on stilts above the water.",
-      "source": 0
+      "headline": "Carbon in the mud",
+      "text": "Mangroves cover less than 2 percent of marine environments but account for 10 to 15 percent of carbon buried in coastal sediments.",
+      "source": 1
     },
     {
-      "headline": "80 species",
-      "text": "There are about 80 different species of mangrove trees.",
-      "source": 0
+      "headline": "Seeds that sail",
+      "text": "Red mangrove seedlings can stay alive floating for more than a year, letting them drift to new shores.",
+      "source": 1
     },
     {
-      "headline": "Living sea walls",
-      "text": "Mangrove forests reduce coastal erosion from storm surges, currents, waves and tides.",
-      "source": 0
+      "headline": "Tigers in the swamp",
+      "text": "About 500 Bengal tigers live in the Sundarbans, a mangrove forest on the Bay of Bengal.",
+      "source": 1
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Mangroves are a single kind of tree.\" There are about 80 mangrove species.",
+  "faq": [
+    {
+      "q": "What is the biggest threat to mangroves?",
+      "a": "Clearing for shrimp farms has caused at least 35 percent of recent mangrove losses, along with coastal building and pollution.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Mangroves are one kind of tree.\" The name covers about 80 species from many different plant families.",
   "visual": {
     "controls": [
-      "Roots",
-      "Coast",
-      "Wildlife"
+      "Prop roots",
+      "Snorkel roots",
+      "Salt glands",
+      "Floating seedling"
     ],
     "notes": [
-      "Prop roots hold the trees above the tides.",
-      "They stabilise the coast and reduce erosion from storms.",
-      "Fish shelter among the roots."
+      "Red mangroves stand on arching prop roots that hold them up in shifting mud.",
+      "Pneumatophores poke out of the mud so roots can get air.",
+      "Black mangroves push extra salt out through glands on their leaves.",
+      "Seedlings drop into the water and can float for over a year before rooting."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
+          "type": "rect",
+          "x": 0,
+          "y": 120,
+          "width": 430,
+          "height": 84,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#8E7A62"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 50,
+          "r": 40,
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "path",
+          "d": "M110 90 L110 130 M110 110 Q80 130 70 172 M110 110 Q140 130 150 172 M110 120 Q95 145 92 172",
+          "stroke": "#6B4A2A",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 55,
+          "r": 36,
+          "fill": "#2F7A4F"
+        },
+        {
+          "type": "path",
+          "d": "M290 90 L290 172",
+          "stroke": "#6B4A2A",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 172 L250 154 M265 172 L265 150 M315 172 L315 152 M330 172 L330 156",
+          "stroke": "#6B4A2A",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 310,
+          "cy": 40,
+          "r": 3,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 30,
+          "r": 3,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "d": "M390 126 L398 112",
+          "stroke": "#3D8A5C",
+          "strokeWidth": 4,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 150,
+          "labelX": 20,
+          "labelY": 100,
           "label": "Prop roots",
-          "sublabel": "Above the tide",
-          "accent": "sage"
+          "anchor": "start"
         },
         {
-          "label": "Coast",
-          "sublabel": "Less erosion",
-          "accent": "cobalt"
+          "x": 250,
+          "y": 158,
+          "labelX": 200,
+          "labelY": 110,
+          "label": "Snorkel roots",
+          "anchor": "middle"
         },
         {
-          "label": "Wildlife",
-          "sublabel": "Food, shelter",
-          "accent": "terracotta"
+          "x": 310,
+          "y": 40,
+          "labelX": 360,
+          "labelY": 20,
+          "label": "Salt glands",
+          "anchor": "start"
+        },
+        {
+          "x": 394,
+          "y": 120,
+          "labelX": 420,
+          "labelY": 96,
+          "label": "Floating seedling",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of how mangroves protect coasts and wildlife.",
-    "brief": "How mangroves help."
+    "altText": "A red mangrove on arching prop roots beside a black mangrove with pencil-like roots sticking out of the mud, white salt crystals on its leaves and a seedling floating at the water's surface.",
+    "brief": "Labels the features that let mangroves live in salty, muddy tidal water."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/mangroves.html",
-      "publisher": "NOAA National Ocean Service",
-      "title": "What Is a Mangrove Forest?",
-      "accessed": "2026-12-27",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a mangrove forest?",
+      "accessed": "2027-01-01",
       "supports": [
         "trees and shrubs in coastal intertidal zone",
         "dense tangle of prop roots, stilts",
-        "roots handle rise and fall of tides",
         "only tropical and subtropical latitudes near equator",
         "about 80 species",
         "stabilize coastline, reduce erosion from storm surges, currents, waves, tides",
         "roots attract fish seeking food and shelter"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/plants-algae/mangroves",
+      "publisher": "Smithsonian Ocean",
+      "title": "Mangroves",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Rhizophora excludes over 90% of seawater salt; Avicennia excretes salt through leaf glands",
+        "pneumatophores mostly 20-50 cm tall",
+        "under 2% of marine environments but 10-15% of carbon burial",
+        "Rhizophora propagules viable over a year",
+        "about 500 Bengal tigers in the Sundarbans",
+        "shrimp farming at least 35% of losses; development and pollution",
+        "true mangroves belong to 16 families"
       ]
     }
   ],
@@ -106,13 +223,14 @@
     "batch": [
       "what-is-an-estuary",
       "what-is-storm-surge",
-      "is-sea-level-rising"
+      "is-sea-level-rising",
+      "how-do-coral-reefs-form"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

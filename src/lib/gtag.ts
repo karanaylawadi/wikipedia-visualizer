@@ -158,8 +158,10 @@ export function loadAnalyticsTag(onLoad: () => void): () => void {
   }
 
   window.dataLayer = window.dataLayer ?? [];
-  window.gtag = (...args: unknown[]) => {
-    window.dataLayer?.push(args);
+  window.gtag = function gtag() {
+    // gtag.js requires Arguments objects in dataLayer, not plain Arrays.
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer?.push(arguments);
   };
   configureAnalyticsTag(
     window.gtag,

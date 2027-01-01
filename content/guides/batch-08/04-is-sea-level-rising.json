@@ -9,7 +9,7 @@
   "cluster": "H. Air and climate",
   "title": "Is sea level rising?",
   "seoTitle": "Is Sea Level Rising? Yes, and the Rate Is Increasing",
-  "metaDescription": "Sea level is rising at an increasing rate, about an eighth of an inch a year, NOAA says. Warming water expands and melting land ice adds water to the sea.",
+  "metaDescription": "Yes. Global sea level is rising about 3.2 mm a year, nearly double the 20th-century pace, as warming water expands and land ice melts into the ocean.",
   "primaryQuery": "is sea level rising",
   "relatedQueries": [
     "how fast is sea level rising",
@@ -17,14 +17,18 @@
     "how much has sea level risen",
     "will sea level keep rising"
   ],
-  "answer": "Yes. NOAA says sea level is rising at an increasing rate, currently about one-eighth of an inch (3.2 millimetres) a year. In 2014, global sea level was 2.6 inches above the 1993 average, the highest annual average in the satellite record.",
+  "answer": "Yes. Global sea level is rising about one-eighth of an inch (3.2 millimetres) a year, and the rate is increasing. That is almost double the 1.7 millimetres a year seen through most of the 20th century.",
   "body": [
-    "There are two main causes. Water expands as the ocean warms, and melting land ice, such as glaciers and ice sheets, adds more water to the sea.",
-    "The ocean absorbs more than 90 percent of the extra heat trapped in the atmosphere by human emissions. Sea levels will likely keep rising for many centuries, at rates higher than this century's."
+    "Two things add water height. Seawater expands as it warms, and melting glaciers and ice sheets on land pour extra water into the ocean.",
+    "From the 1970s until about a decade ago, those two causes contributed roughly equally. More recently, meltwater has added nearly twice as much as warming expansion.",
+    "The ocean absorbs more than 90 percent of the extra heat trapped by human emissions, so the rise is built in. NOAA expects sea level to keep rising for many centuries, at rates higher than this century's."
   ],
   "bodySources": [
     [
       0
+    ],
+    [
+      1
     ],
     [
       0
@@ -32,70 +36,157 @@
   ],
   "facts": [
     {
-      "headline": "3.2 mm a year",
-      "text": "Global sea level is rising about one-eighth of an inch (3.2 mm) per year.",
-      "source": 0
+      "headline": "A satellite-era record",
+      "text": "In 2014, global sea level was 2.6 inches (67 millimetres) above the 1993 average, the highest annual average in the satellite record at the time.",
+      "source": 1
     },
     {
-      "headline": "90 percent of the heat",
-      "text": "The ocean absorbs more than 90 percent of the extra atmospheric heat from human emissions.",
-      "source": 0
-    }
-  ],
-  "faq": [
+      "headline": "At least 8 inches by 2100",
+      "text": "Scientists are very confident global sea level will rise at least 8 inches (0.2 metres), and no more than 6.6 feet (2 metres), by 2100.",
+      "source": 1
+    },
     {
-      "q": "What causes sea level rise?",
-      "a": "Thermal expansion of warming seawater and melting land ice such as glaciers and ice sheets.",
-      "source": 0
+      "headline": "Floods several times as often",
+      "text": "In many US coastal places, nuisance flooding is 300 to more than 900 percent more frequent than it was 50 years ago.",
+      "source": 1
     }
   ],
-  "commonMistake": "\"Melting sea ice is the main cause of sea level rise.\" The main causes are warming water expanding and melting land ice.",
+  "faq": [],
+  "commonMistake": "\"Sea level is rising at a steady rate.\" The rate has nearly doubled since the 20th century and is still increasing.",
   "visual": {
     "controls": [
-      "Warming water",
-      "Melting land ice"
+      "Warming water expands",
+      "Land ice melts",
+      "Sea level rises",
+      "Coastal flooding"
     ],
     "notes": [
-      "Warmer seawater expands and takes up more space.",
-      "Melting glaciers and ice sheets add water to the ocean."
+      "As seawater warms it expands and takes up more room.",
+      "Glaciers and ice sheets on land melt and drain into the sea. Recently this adds nearly twice as much as expansion.",
+      "Together they raise global sea level about 3.2 millimetres a year.",
+      "Higher seas make high-tide flooding much more frequent on low coasts."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "cause": "Ocean warms",
-          "causeDetail": "Absorbs heat",
-          "bridge": "Water expands",
-          "effect": "Sea level rises",
-          "effectDetail": "~3.2 mm a year",
-          "tone": "terracotta"
+          "type": "path",
+          "d": "M300 60 L430 40 L430 204 L300 204 Z",
+          "fill": "#C9B48A"
         },
         {
-          "cause": "Land ice melts",
-          "causeDetail": "Glaciers, ice sheets",
-          "bridge": "Water added",
-          "effect": "Sea level rises",
-          "effectDetail": "Rate increasing",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M0 120 L330 120",
+          "stroke": "#1C3D6E",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 108,
+          "width": 332,
+          "height": 96,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "path",
+          "d": "M40 106 L330 106",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M350 40 L430 30 L430 60 L360 64 Z",
+          "fill": "#EEF4F8"
+        },
+        {
+          "type": "path",
+          "d": "M370 64 L360 100",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M120 150 L120 130 M112 138 L120 128 L128 138",
+          "stroke": "#F27A54",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 315,
+          "cy": 102,
+          "r": 5,
+          "fill": "#C0532F"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 140,
+          "labelX": 120,
+          "labelY": 60,
+          "label": "Warming water expands",
+          "anchor": "middle"
+        },
+        {
+          "x": 365,
+          "y": 82,
+          "labelX": 360,
+          "labelY": 20,
+          "label": "Land ice melts",
+          "anchor": "middle"
+        },
+        {
+          "x": 200,
+          "y": 106,
+          "labelX": 200,
+          "labelY": 92,
+          "label": "Sea level rises",
+          "anchor": "middle"
+        },
+        {
+          "x": 315,
+          "y": 102,
+          "labelX": 305,
+          "labelY": 60,
+          "label": "Coastal flooding",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the two main causes of sea level rise.",
-    "brief": "Why the sea is rising."
+    "altText": "Cross-section of an ocean meeting a sloping coast. An upward arrow in the water shows expansion, meltwater runs down from an ice cap on land, and a white line above the old sea level shows the new, higher level reaching the shore.",
+    "brief": "Shows the two causes of sea level rise and where the higher water reaches the coast."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/sealevel.html",
-      "publisher": "NOAA National Ocean Service",
-      "title": "Is Sea Level Rising?",
-      "accessed": "2026-12-27",
+      "publisher": "NOAA Ocean Service",
+      "title": "Is sea level rising?",
+      "accessed": "2027-01-01",
       "supports": [
         "rising at an increasing rate",
         "about one-eighth of an inch per year (3.2 mm)",
-        "2014: 2.6 inches above 1993 average, highest in satellite record",
         "thermal expansion and melting land-based ice",
         "ocean absorbs more than 90 percent of increased heat",
         "rise for many centuries at higher rates"
+      ]
+    },
+    {
+      "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-global-sea-level",
+      "publisher": "NOAA Climate.gov",
+      "title": "Climate Change: Global Sea Level",
+      "accessed": "2027-01-01",
+      "supports": [
+        "rate nearly doubled from 1.7 mm/yr in most of the 20th century to 3.2 mm/yr since 1993",
+        "2014: 2.6 inches (67 mm) above 1993 average, highest annual average in satellite record",
+        "very high confidence: at least 8 inches (0.2 m), no more than 6.6 ft (2 m) by 2100",
+        "1970s to last decade thermal expansion and melt roughly equal; past decade melt nearly twice thermal expansion",
+        "nuisance flooding 300% to more than 900% more frequent than 50 years ago"
       ]
     }
   ],
@@ -104,13 +195,14 @@
     "batch": [
       "how-do-glaciers-form",
       "what-is-ocean-acidification",
-      "what-is-storm-surge"
+      "what-is-storm-surge",
+      "what-is-a-king-tide"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

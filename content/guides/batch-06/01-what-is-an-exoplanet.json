@@ -9,7 +9,7 @@
   "cluster": "A. Sky and stars",
   "title": "What is an exoplanet?",
   "seoTitle": "What Is an Exoplanet? Worlds Orbiting Other Stars",
-  "metaDescription": "An exoplanet is any planet beyond our solar system, mostly orbiting other stars. They range from giants bigger than Jupiter to rocky worlds the size of Earth.",
+  "metaDescription": "An exoplanet is a planet outside our solar system. NASA has confirmed over 6,000, many found by the dip in starlight as a planet passes its star.",
   "primaryQuery": "what is an exoplanet",
   "relatedQueries": [
     "how many exoplanets are there",
@@ -17,99 +17,123 @@
     "what is a rogue planet",
     "how many planets are in the milky way"
   ],
-  "answer": "An exoplanet is a planet outside our solar system. Most orbit other stars, and they come in a huge range of sizes, from gas giants larger than Jupiter to small, rocky planets about as big around as Earth or Mars.",
+  "answer": "An exoplanet is a planet outside our solar system. Most orbit other stars, and they range from gas giants larger than Jupiter to small, rocky planets about the size of Earth or Mars.",
   "body": [
-    "Exoplanets can be very different from the planets we know. Some are hot enough to boil metal, while others are locked in a deep freeze.",
-    "Not every exoplanet has a star. Some are sunless rogues that wander through the galaxy in permanent darkness.",
-    "The Milky Way probably contains about 400 billion stars. NASA says the number of planets in our galaxy is likely heading into the trillions."
+    "NASA has confirmed more than 6,000 exoplanets, out of the billions thought to exist. The first found orbiting a Sun-like star, 51 Pegasi b, was announced in October 1995.",
+    "Many are found indirectly. Telescopes such as TESS watch for a tiny dip in a star's light when a planet passes in front of it, an event called a transit."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
-      0
-    ],
-    [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Rogue planets",
+      "headline": "Boiling metal or deep freeze",
+      "text": "Some exoplanets are hot enough to boil metal, while others are locked in a permanent deep freeze.",
+      "source": 0
+    },
+    {
+      "headline": "Planets without suns",
       "text": "Some exoplanets have no star at all and wander through the galaxy in permanent darkness.",
       "source": 0
     },
     {
-      "headline": "Hot enough to boil metal",
-      "text": "Some exoplanets are hot enough to boil metal; others are locked in deep freeze.",
-      "source": 0
+      "headline": "A dozen near-Earths",
+      "text": "Of about 1,030 planets confirmed by the Kepler telescope, a dozen are less than twice Earth's size and orbit in their star's habitable zone.",
+      "source": 1
     },
     {
-      "headline": "Trillions of planets",
-      "text": "With about 400 billion stars in the Milky Way, NASA says the galaxy's planet count is likely in the trillions.",
+      "headline": "Trillions in the Milky Way",
+      "text": "With about 400 billion stars in our galaxy, NASA says its planet count is likely heading into the trillions.",
       "source": 0
     }
   ],
   "faq": [],
-  "commonMistake": "\"Planets are rare in the galaxy.\" NASA estimates the Milky Way's planets likely number in the trillions.",
+  "commonMistake": "\"Astronomers see exoplanets through telescopes like Jupiter.\" Most are spotted indirectly, through their effect on their star's light.",
   "visual": {
     "controls": [
-      "Gas giants",
-      "Rocky worlds"
+      "Star",
+      "Planet crosses",
+      "Light dips"
     ],
     "notes": [
-      "Some exoplanets are gas giants larger than Jupiter.",
-      "Others are small, rocky planets about as big around as Earth or Mars."
+      "A telescope measures the steady brightness of a distant star.",
+      "When a planet passes in front of the star, it blocks a little of the light.",
+      "The star's brightness dips briefly, revealing the planet: a transit."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Gas giants",
-          "leftValue": "Bigger than Jupiter",
-          "leftPoints": [
-            "Huge and gassy",
-            "Some boil metal",
-            "Orbit other stars"
-          ],
-          "rightTitle": "Rocky worlds",
-          "rightValue": "Earth or Mars size",
-          "rightPoints": [
-            "Small and rocky",
-            "Some deep-frozen",
-            "Some are rogues"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 110,
+          "cy": 70,
+          "r": 44,
+          "fill": "#F4B860"
         },
         {
-          "leftTitle": "Gas giants",
-          "leftValue": "Bigger than Jupiter",
-          "leftPoints": [
-            "Huge and gassy",
-            "Some boil metal",
-            "Orbit other stars"
-          ],
-          "rightTitle": "Rocky worlds",
-          "rightValue": "Earth or Mars size",
-          "rightPoints": [
-            "Small and rocky",
-            "Some deep-frozen",
-            "Some are rogues"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 128,
+          "cy": 76,
+          "r": 8,
+          "fill": "#2B2B2B"
+        },
+        {
+          "type": "path",
+          "d": "M220 60 L270 60 L285 90 L315 90 L330 60 L410 60",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M220 110 L410 110",
+          "stroke": "#4A5562",
+          "strokeWidth": 1,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 60,
+          "labelX": 40,
+          "labelY": 20,
+          "label": "Star",
+          "anchor": "middle"
+        },
+        {
+          "x": 128,
+          "y": 76,
+          "labelX": 180,
+          "labelY": 140,
+          "label": "Planet crosses",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 90,
+          "labelX": 320,
+          "labelY": 150,
+          "label": "Light dips",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Comparison of giant and rocky exoplanets.",
-    "brief": "The range of exoplanets."
+    "altText": "A yellow star with a small dark planet crossing its face, next to a light curve that drops while the planet passes and then recovers.",
+    "brief": "Shows the transit method, the most common way exoplanets are found."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
       "publisher": "NASA Science",
       "title": "What Is an Exoplanet?",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "worlds orbiting other stars",
         "gas giants larger than Jupiter to rocky planets about as big as Earth or Mars",
@@ -118,6 +142,18 @@
         "Milky Way about 400 billion stars",
         "planets heading into the trillions"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/exoplanets/",
+      "publisher": "NASA Science",
+      "title": "Exoplanets",
+      "accessed": "2027-01-01",
+      "supports": [
+        "more than 6,000 confirmed, out of billions",
+        "TESS watches for dips in starlight: transit",
+        "51 Pegasi b, first planet around a Sun-like star, October 1995",
+        "of 1,030 Kepler planets, a dozen under twice Earth's size in habitable zone"
+      ]
     }
   ],
   "links": {
@@ -125,13 +161,14 @@
     "batch": [
       "what-is-the-james-webb-space-telescope",
       "what-is-a-galaxy",
-      "what-is-a-constellation"
+      "what-is-a-light-year",
+      "what-is-the-hubble-space-telescope"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -169,7 +169,11 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
       scripts[0].src,
       "https://www.googletagmanager.com/gtag/js?id=G-TESTONLY",
     );
-    assert.deepEqual(globalThis.window.dataLayer[1], [
+    assert.equal(
+      Object.prototype.toString.call(globalThis.window.dataLayer[1]),
+      "[object Arguments]",
+    );
+    assert.deepEqual(Array.from(globalThis.window.dataLayer[1]), [
       "config",
       "G-TESTONLY",
       {
@@ -187,7 +191,11 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
     assert.equal(loaded, true);
     analytics.trackPageView(`/results?topic=${encodeURIComponent(sensitiveText)}`);
     const payloads = globalThis.window.dataLayer;
-    assert.deepEqual(payloads[3], [
+    assert.equal(
+      Object.prototype.toString.call(payloads[3]),
+      "[object Arguments]",
+    );
+    assert.deepEqual(Array.from(payloads[3]), [
       "event",
       "page_view",
       {
@@ -196,14 +204,14 @@ test("mocked tag loading waits for consent and only queues sanitized page views"
         page_title: "/results",
       },
     ]);
-    assert.equal(JSON.stringify(payloads).includes(sensitiveText), false);
+    assert.equal(JSON.stringify(payloads.map((entry) => Array.from(entry))).includes(sensitiveText), false);
 
     analytics.saveAnalyticsConsent("denied");
     stop();
     assert.equal(scripts.length, 0);
-    const revokeCommands = payloads.filter(
-      ([command, action]) => command === "consent" && action === "update",
-    );
+    const revokeCommands = payloads
+      .map((entry) => Array.from(entry))
+      .filter(([command, action]) => command === "consent" && action === "update");
     assert.deepEqual(revokeCommands.at(-1), [
       "consent",
       "update",

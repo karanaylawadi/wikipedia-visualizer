@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "Are mermaids real?",
   "seoTitle": "Are Mermaids Real? What NOAA Says About Sea Legends",
-  "metaDescription": "No evidence of mermaids has ever been found, NOAA says. But mermaid legends appear in maritime cultures worldwide, from Homer's Odyssey to Aboriginal stories.",
+  "metaDescription": "No. NOAA says no evidence of aquatic humanoids has ever been found. Here is where mermaid legends come from, and the real sea cows named after them.",
   "primaryQuery": "are mermaids real",
   "relatedQueries": [
     "where did mermaid legends come from",
@@ -17,99 +17,129 @@
     "what are yawkyawks",
     "oldest mermaid stories"
   ],
-  "answer": "No. NOAA says no evidence of aquatic humanoids has ever been found. Mermaids are legendary sea creatures that have appeared in the stories of maritime cultures for thousands of years.",
+  "answer": "No. NOAA says no evidence of aquatic humanoids has ever been found. Mermaids are legendary sea creatures that have appeared in the stories of seafaring cultures for thousands of years.",
   "body": [
-    "Mermaid-like beings show up around the world. Homer wrote of them in the Odyssey, and in parts of the Far East mermaids were said to be the wives of powerful sea dragons who carried messages to emperors.",
-    "Aboriginal Australians call mermaids yawkyawks, a name that may refer to their mesmerising songs. Images of magical female figures appear in cave paintings from about 30,000 years ago.",
-    "Mermaids belong to a wider family of half-human creatures in myth. Centaurs, satyrs and minotaurs are other examples."
+    "Mermaid-like beings show up around the world. Homer's Odyssey tells of sirens who lured sailors to their deaths, and in parts of the Far East mermaids were said to be the wives of sea dragons who carried messages to emperors.",
+    "The legend lives on in real animals. Manatees and dugongs belong to a group scientists call Sirenia, a name that echoes the mythical sirens. When Christopher Columbus sailed in 1492, he reported a mermaid sighting of his own."
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
     ],
     [
-      0
-    ],
-    [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "No evidence",
-      "text": "NOAA states that no evidence of aquatic humanoids has ever been found.",
+      "headline": "Songs of the yawkyawks",
+      "text": "Aboriginal Australians call mermaids yawkyawks, a name that may refer to their mesmerising songs.",
       "source": 0
     },
     {
-      "headline": "Yawkyawks",
-      "text": "Aboriginal Australians call mermaids yawkyawks, possibly after their mesmerising songs.",
+      "headline": "30,000-year-old images",
+      "text": "Magical female figures appear in cave paintings from the late Paleolithic, about 30,000 years ago.",
       "source": 0
     },
     {
-      "headline": "30,000-year-old roots",
-      "text": "Magical female figures appear in late Paleolithic cave paintings about 30,000 years old.",
+      "headline": "Part of a big family",
+      "text": "Mermaids belong to a wider cast of half-human creatures in myth, alongside centaurs, satyrs and minotaurs.",
       "source": 0
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Unexplored oceans mean mermaids could be hiding there.\" No evidence of aquatic humanoids has ever been found.",
+  "faq": [
+    {
+      "q": "What are dugongs?",
+      "a": "Close relatives of the manatee that share many of the same threats. The IUCN lists them as vulnerable.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The ocean is so unexplored that mermaids could be hiding there.\" No evidence of aquatic humanoids has ever been found.",
   "visual": {
     "controls": [
-      "Legend",
-      "Evidence"
+      "Legend: mermaid",
+      "Real animal: manatee",
+      "Shared name: Sirenia"
     ],
     "notes": [
-      "Mermaid stories appear in cultures around the world.",
-      "Scientists have found no evidence of aquatic humanoids."
+      "Mermaids and sirens are legends told by seafaring cultures for thousands of years.",
+      "Manatees are real, slow-moving sea cows that live in warm coastal waters.",
+      "Scientists named the manatee and dugong group Sirenia after the mythical sirens."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "leftTitle": "Legend",
-          "leftValue": "Worldwide stories",
-          "leftPoints": [
-            "Homer's Odyssey",
-            "Far East sea dragons",
-            "Aboriginal yawkyawks"
-          ],
-          "rightTitle": "Evidence",
-          "rightValue": "None found",
-          "rightPoints": [
-            "No aquatic humanoids",
-            "Myth, not biology",
-            "Like centaurs"
-          ],
-          "highlight": "left"
+          "type": "rect",
+          "x": 0,
+          "y": 100,
+          "width": 430,
+          "height": 104,
+          "fill": "#2F6FA8"
         },
         {
-          "leftTitle": "Legend",
-          "leftValue": "Worldwide stories",
-          "leftPoints": [
-            "Homer's Odyssey",
-            "Far East sea dragons",
-            "Aboriginal yawkyawks"
-          ],
-          "rightTitle": "Evidence",
-          "rightValue": "None found",
-          "rightPoints": [
-            "No aquatic humanoids",
-            "Myth, not biology",
-            "Like centaurs"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 110,
+          "cy": 70,
+          "r": 12,
+          "fill": "#E8C9A8"
+        },
+        {
+          "type": "path",
+          "d": "M100 82 L120 82 L118 120 Q110 150 92 160 Q112 160 122 150 L128 120 Z",
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "path",
+          "d": "M260 140 Q300 110 350 130 Q380 140 390 160 L400 150 L400 174 L386 166 Q340 176 280 166 Q250 160 260 140 Z",
+          "fill": "#8E8A80"
+        },
+        {
+          "type": "path",
+          "d": "M200 40 L200 180",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 110,
+          "y": 70,
+          "labelX": 60,
+          "labelY": 30,
+          "label": "Legend: mermaid",
+          "anchor": "middle"
+        },
+        {
+          "x": 320,
+          "y": 130,
+          "labelX": 330,
+          "labelY": 80,
+          "label": "Real animal: manatee",
+          "anchor": "middle"
+        },
+        {
+          "x": 200,
+          "y": 60,
+          "labelX": 215,
+          "labelY": 20,
+          "label": "Shared name: Sirenia",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of mermaid legends and scientific evidence.",
-    "brief": "Legend versus evidence."
+    "altText": "Split picture: on the left a mythical mermaid with a green tail, on the right a real grey manatee swimming, with a dividing line between legend and reality.",
+    "brief": "Contrasts the mermaid legend with the real manatee whose scientific group is named after sirens."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/mermaids.html",
-      "publisher": "NOAA National Ocean Service",
-      "title": "Are Mermaids Real?",
-      "accessed": "2026-12-27",
+      "publisher": "NOAA Ocean Service",
+      "title": "Are mermaids real?",
+      "accessed": "2027-01-01",
       "supports": [
         "no evidence of aquatic humanoids has ever been found",
         "legendary sea creatures chronicled in maritime cultures",
@@ -119,6 +149,18 @@
         "cave paintings some 30,000 years ago",
         "centaurs, satyrs, minotaurs"
       ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/marine-mammals/mermaids-manatees-myth-and-reality",
+      "publisher": "Smithsonian Ocean",
+      "title": "From Mermaids to Manatees: the Myth and the Reality",
+      "accessed": "2027-01-01",
+      "supports": [
+        "sirens lured sailors to their deaths in Homer's Odyssey",
+        "scientific name for manatees and dugongs is Sirenia",
+        "Columbus set out in 1492 and had a mermaid sighting",
+        "dugongs close relatives of the manatee; IUCN vulnerable"
+      ]
     }
   ],
   "links": {
@@ -126,13 +168,14 @@
     "batch": [
       "how-much-of-the-ocean-has-been-explored",
       "what-causes-sea-foam",
-      "what-is-bioluminescence"
+      "what-is-bioluminescence",
+      "what-is-a-kelp-forest"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

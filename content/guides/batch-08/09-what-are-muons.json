@@ -9,7 +9,7 @@
   "cluster": "O. Physics and energy (new)",
   "title": "What are muons?",
   "seoTitle": "What Are Muons? Heavy Electrons That Rain From the Sky",
-  "metaDescription": "Muons are fundamental particles like electrons but over 207 times heavier. Made by cosmic rays, about one hits each square centimetre a minute.",
+  "metaDescription": "Muons are heavy cousins of the electron, over 207 times its mass, that rain down from the sky and decay in 2.2 microseconds. Here is where they come from.",
   "primaryQuery": "what are muons",
   "relatedQueries": [
     "how long do muons live",
@@ -17,14 +17,14 @@
     "muons and the pyramids",
     "what is the muon g-2 experiment"
   ],
-  "answer": "Muons are fundamental subatomic particles in the lepton family. They are similar to electrons but weigh more than 207 times as much, and they exist for only 2.2 microseconds before decaying.",
+  "answer": "Muons are fundamental subatomic particles in the lepton family. They carry the same electric charge as electrons but weigh more than 207 times as much, and they last only about 2.2 microseconds before decaying.",
   "body": [
-    "The muons that reach the ground are made high in the atmosphere, when cosmic rays, high-energy protons and atomic nuclei from space, collide with particles in the air. At sea level, about one muon hits every square centimetre of Earth every minute.",
-    "Because muons can pass through rock, scientists use them to peer inside large, dense objects such as the pyramids of Egypt. Fermilab's Muon g-2 experiment studies them in detail."
+    "The Standard Model sorts leptons into three generations. The electron belongs to the first, the muon to the second and the heavier tau to the third, each paired with its own neutrino.",
+    "The muons that reach the ground are made high in the atmosphere, when cosmic rays from space smash into particles in the air. At sea level, about one muon passes through every square centimetre each minute. Because they can pass through rock, scientists use them to peer inside large, dense objects such as the pyramids of Egypt."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
       0
@@ -32,72 +32,163 @@
   ],
   "facts": [
     {
-      "headline": "One per minute",
-      "text": "At sea level, about one muon hits every square centimetre of Earth every minute.",
+      "headline": "Electron plus two neutrinos",
+      "text": "When a muon decays, it turns into an electron and two kinds of neutrinos.",
       "source": 0
     },
     {
-      "headline": "Scanning pyramids",
-      "text": "Scientists use muons to see inside large, dense objects such as Egypt's pyramids.",
-      "source": 0
-    },
-    {
-      "headline": "2.2 microseconds",
-      "text": "A muon exists for only 2.2 microseconds before decaying into an electron and two kinds of neutrinos.",
-      "source": 0
+      "headline": "Measuring a wobble",
+      "text": "Fermilab's Muon g-2 experiment set out to measure how muons precess in a magnetic field to 0.14 parts per million, and announced its final result on 3 June 2025.",
+      "source": 2
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Particle physics only happens in labs.\" Muons from cosmic rays pass through us all the time.",
+  "faq": [
+    {
+      "q": "Why don't muons stick around like electrons?",
+      "a": "Heavier particles in the Standard Model quickly decay into lighter, more stable ones; only the first generation, including the electron, is stable.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Muons only exist inside particle accelerators.\" They rain down from the sky all the time and pass through our bodies.",
   "visual": {
     "controls": [
-      "Cosmic ray hits",
-      "Muons rain down",
-      "Decay"
+      "Cosmic ray",
+      "Air shower",
+      "Muons at ground",
+      "Pyramid scan"
     ],
     "notes": [
-      "Cosmic rays collide with particles in the upper atmosphere.",
-      "Muons stream down; about one per square centimetre each minute at sea level.",
-      "Each muon decays after about 2.2 microseconds."
+      "A high-energy cosmic ray from space hits a particle high in the atmosphere.",
+      "The collision makes a shower of particles, including muons.",
+      "About one muon crosses each square centimetre at sea level every minute.",
+      "Because muons pass through rock, scientists use them to peer inside pyramids."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
+          "type": "rect",
+          "x": 0,
+          "y": 176,
+          "width": 430,
+          "height": 28,
+          "fill": "#3D4A5C"
+        },
+        {
+          "type": "path",
+          "d": "M60 10 L120 50",
+          "stroke": "#F4B860",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 120,
+          "cy": 50,
+          "r": 5,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "path",
+          "d": "M120 50 L80 172 M120 50 L110 172 M120 50 L140 172 M120 50 L170 172",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M280 176 L340 96 L400 176 Z",
+          "fill": "#D9C9A8"
+        },
+        {
+          "type": "path",
+          "d": "M320 176 L340 96",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 300,
+          "y": 180,
+          "width": 80,
+          "height": 8,
+          "fill": "#F27A54"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 16,
+          "labelX": 100,
+          "labelY": 20,
           "label": "Cosmic ray",
-          "sublabel": "Hits the air",
-          "accent": "terracotta"
+          "anchor": "start"
         },
         {
-          "label": "Muons fall",
-          "sublabel": "1 / cm² / min",
-          "accent": "cobalt"
+          "x": 120,
+          "y": 50,
+          "labelX": 180,
+          "labelY": 60,
+          "label": "Air shower",
+          "anchor": "start"
         },
         {
-          "label": "Decay",
-          "sublabel": "2.2 μs",
-          "accent": "sage"
+          "x": 140,
+          "y": 172,
+          "labelX": 200,
+          "labelY": 150,
+          "label": "Muons at ground",
+          "anchor": "start"
+        },
+        {
+          "x": 340,
+          "y": 184,
+          "labelX": 300,
+          "labelY": 200,
+          "label": "Pyramid scan",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of how cosmic rays make muons.",
-    "brief": "Muons from the sky."
+    "altText": "A yellow cosmic ray strikes the upper atmosphere and splits into blue muon tracks that rain to the ground, with one track passing through a pyramid to a detector underneath.",
+    "brief": "Shows how cosmic rays make muons and how muons are used to see inside pyramids."
   },
   "sources": [
     {
       "url": "https://www.energy.gov/science/doe-explainsmuons",
       "publisher": "U.S. Department of Energy",
       "title": "DOE Explains...Muons",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "fundamental subatomic particle, lepton",
         "more than 207 times electron mass",
         "2.2 microseconds, decay into electron and two neutrinos",
-        "cosmic rays colliding with atmosphere particles; high-energy protons and nuclei",
+        "cosmic rays colliding with atmosphere particles",
         "about one per square centimeter per minute at sea level",
-        "used to peer inside pyramids",
-        "Muon g-2 at Fermilab"
+        "used to peer inside pyramids"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/physics/standard-model",
+      "publisher": "CERN",
+      "title": "The Standard Model",
+      "accessed": "2027-01-01",
+      "supports": [
+        "leptons in three generations: electron, muon, tau with neutrinos",
+        "electron, muon and tau have electric charge and sizeable mass",
+        "heavier particles quickly decay to more stable level; first generation most stable"
+      ]
+    },
+    {
+      "url": "https://muon-g-2.fnal.gov/",
+      "publisher": "Fermilab",
+      "title": "Muon g-2",
+      "accessed": "2027-01-01",
+      "supports": [
+        "measure precession rate to 0.14 parts per million",
+        "final result unveiled 3 June 2025"
       ]
     }
   ],
@@ -106,13 +197,14 @@
     "batch": [
       "what-are-neutrinos",
       "what-is-the-standard-model",
-      "how-do-particle-accelerators-work"
+      "how-do-particle-accelerators-work",
+      "what-are-quarks"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
