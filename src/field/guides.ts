@@ -1,4 +1,5 @@
 import type { GuideWithVisual, VisualSpec } from "./visuals/types";
+import relatedLinksData from "../../content/hubs/related-links.json" with { type: "json" };
 
 export const origin = "https://www.visualizer.wiki";
 const legacyGuides: GuideWithVisual[] = [
@@ -1360,6 +1361,11 @@ export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWith
     ...readyBatch.map((r) => r.slug),
   ];
   const indexBySlug = new Map<string, number>(allSlugs.map((slug, idx) => [slug, idx]));
+  const maxRelated = relatedLinksData.maxRelated ?? 8;
+  const relatedBySlug = relatedLinksData.related as Record<
+    string,
+    Array<{ slug: string; reason: string }>
+  >;
   const resolveSlugs = (slugs: string[], self: string) =>
     [
       ...new Set(
@@ -1367,14 +1373,16 @@ export function buildPublishedGuides(legacyGuides: GuideWithVisual[]): GuideWith
           .map((slug) => indexBySlug.get(slug))
           .filter((idx): idx is number => idx !== undefined && allSlugs[idx] !== self),
       ),
-    ].slice(0, 4);
+    ].slice(0, maxRelated);
   const linkedLegacy = legacyGuides.map((g) => {
-    const related = resolveSlugs(LEGACY_RELATED_SLUGS[g.slug] ?? [], g.slug);
+    const dataSlugs = relatedBySlug[g.slug]?.map((e) => e.slug);
+    const related = resolveSlugs(dataSlugs ?? LEGACY_RELATED_SLUGS[g.slug] ?? [], g.slug);
     return related.length > 0 ? { ...g, links: related } : g;
   });
 
   const mappedBatch: GuideWithVisual[] = readyBatch.map((raw) => {
-    const candidateSlugs = [
+    const dataSlugs = relatedBySlug[raw.slug]?.map((e) => e.slug);
+    const candidateSlugs = dataSlugs ?? [
       ...(raw.links?.live ?? []),
       ...(raw.links?.batch ?? []),
     ];

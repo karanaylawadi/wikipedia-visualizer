@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 164" width="640" height="328" role="img" aria-label="Diagram comparing short and long paths of sunlight through Earth's atmosphere.">
+  <title>Why is the sky blue?</title>
+  <desc>Diagram comparing short and long paths of sunlight through Earth's atmosphere.</desc>
+  <circle cx="242" cy="45" r="39" fill="none" stroke="#fff4bf" stroke-width="2"/><circle cx="242" cy="45" r="28" fill="#fff4bf"/><g transform="translate(10 58) scale(0.95)"><path d="M0 23Q-2 8 15 7Q22-13 42 1Q60-9 70 12Q85 11 88 25Z" fill="#fff9eb"/></g><g transform="translate(130 26) scale(0.55)"><path d="M0 23Q-2 8 15 7Q22-13 42 1Q60-9 70 12Q85 11 88 25Z" fill="#fff9eb"/></g><path d="M0 130L72 87L140 125L232 97L320 137V164H0Z" fill="#467e93"/><path d="M0 145Q65 123 151 147T320 140V164H0Z" fill="#28627c"/>
+</svg>

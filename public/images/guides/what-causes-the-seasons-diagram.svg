@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 164" width="640" height="328" role="img" aria-label="Diagram comparing Earth's tilt toward the Sun in June and December.">
+  <title>What causes the seasons?</title>
+  <desc>Diagram comparing Earth's tilt toward the Sun in June and December.</desc>
+  <circle cx="160" cy="22" r="25" fill="none" stroke="#ffcc65" stroke-width="2"/><circle cx="160" cy="22" r="14" fill="#ffcc65"/><path d="M0 145L85 68L142 132L220 42L320 146V164H0Z" fill="#aa543e"/><path d="M192 69L220 42L248 72L228 66L221 78L211 65Z" fill="#fff4d5"/><path d="M0 142Q74 110 160 141T320 124V164H0Z" fill="#637949"/><path d="M15 143V85M15 94L2 111H28ZM15 107L-4 130H34Z" fill="#224d49"/>
+</svg>

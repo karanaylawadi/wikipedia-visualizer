@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 164" width="640" height="328" role="img" aria-label="Front view of an MRI scanner as three rings around a patient lying on a table: a thick grey outer ring for the superconducting magnet, a red ring for the gradient coils and a blue ring for the RF coil. Small arrows on the patient show hydrogen protons lined up with the field. Not to scale.">
+  <title>How does an MRI scanner work?</title>
+  <desc>Front view of an MRI scanner as three rings around a patient lying on a table: a thick grey outer ring for the superconducting magnet, a red ring for the gradient coils and a blue ring for the RF coil. Small arrows on the patient show hydrogen protons lined up with the field. Not to scale.</desc>
+  <rect width="320" height="164" fill="#f3f1ec"/><circle cx="160" cy="82" r="66" fill="none" stroke="#4a5562" stroke-width="14"/><circle cx="160" cy="82" r="50" fill="none" stroke="#a8411b" stroke-width="5"/><circle cx="160" cy="82" r="41" fill="none" stroke="#1c3d82" stroke-width="4"/><rect x="128" y="70" width="64" height="22" rx="11" fill="#d9b99b"/><rect x="118" y="92" width="84" height="7" fill="#8c6d53"/>
+</svg>

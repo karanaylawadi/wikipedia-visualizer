@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 164" width="640" height="328" role="img" aria-label="Cross-section comparing light escaping from a thin cloud and being reduced in a thick cloud.">
+  <title>Why are clouds white — or grey?</title>
+  <desc>Cross-section comparing light escaping from a thin cloud and being reduced in a thick cloud.</desc>
+  <circle cx="245" cy="30" r="31" fill="none" stroke="#ffcc65" stroke-width="2"/><circle cx="245" cy="30" r="20" fill="#ffcc65"/><g transform="translate(29 62) scale(1.8)"><path d="M0 23Q-2 8 15 7Q22-13 42 1Q60-9 70 12Q85 11 88 25Z" fill="#fff9eb"/></g><g transform="translate(181 98) scale(1.2)"><path d="M0 23Q-2 8 15 7Q22-13 42 1Q60-9 70 12Q85 11 88 25Z" fill="#728097"/></g><path d="M0 145Q40 127 80 145T160 145T240 145T320 145V164H0Z" fill="#547c8f"/>
+</svg>

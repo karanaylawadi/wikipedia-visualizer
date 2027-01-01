@@ -3,6 +3,7 @@ import { Search } from "@/field/Search";
 import Diagram from "@/field/Diagram";
 import { Cards } from "@/field/Cards";
 import { guides } from "@/field/guides";
+import { hubs } from "@/field/hubs";
 
 export const metadata = { alternates: { canonical: "/" } };
 
@@ -115,6 +116,19 @@ export default function Home() {
         <Link href="/featured" className="btn-secondary">
           Explore all guides <span aria-hidden="true">→</span>
         </Link>
+      </section>
+
+      <section aria-labelledby="browse-topics-heading" style={{ marginTop: "1.5rem" }}>
+        <h2 id="browse-topics-heading" style={{ fontSize: "1.1rem", marginBottom: "0.75rem" }}>
+          Browse by topic
+        </h2>
+        <nav aria-label="Browse by topic" className="filter-pills">
+          {hubs.map((h) => (
+            <Link key={h.slug} href={h.path} className="filter-pill">
+              {h.name}
+            </Link>
+          ))}
+        </nav>
       </section>
 
       <section className="home-lookup" aria-labelledby="lookup-heading">
