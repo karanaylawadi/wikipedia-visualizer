@@ -1,0 +1,5932 @@
+{
+ "version": 1,
+ "generated": "2027-01-01",
+ "maxRelated": 8,
+ "notes": "Ordered: existing links first, then same-section, neighbouring-section and inbound top-up links. Reasons are for review and need not be rendered.",
+ "related": {
+  "why-is-the-sky-blue": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "same section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "how-do-double-rainbows-form",
+    "reason": "neighbouring section: Rainbows and halos"
+   }
+  ],
+  "why-does-the-moon-change-shape": [
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+    "reason": "same section: Moon phases and appearance"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   }
+  ],
+  "spring-tides-vs-neap-tides": [
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   }
+  ],
+  "what-causes-the-seasons": [
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-equator-hotter-than-the-poles",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "existing"
+   },
+   {
+    "slug": "does-groundhog-day-predict-the-weather",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-leap-years",
+    "reason": "neighbouring section: Measuring time"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "neighbouring section: Measuring time"
+   }
+  ],
+  "why-not-a-solar-eclipse-every-month": [
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "umbra-vs-penumbra",
+    "reason": "existing"
+   },
+   {
+    "slug": "annular-vs-total-solar-eclipse",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   }
+  ],
+  "how-do-double-rainbows-form": [
+   {
+    "slug": "what-causes-a-halo-around-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "neighbouring section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "neighbouring section: Colour of sky, clouds and snow"
+   }
+  ],
+  "why-are-clouds-white": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "same section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "same section: Colour of sky, clouds and snow"
+   }
+  ],
+  "solar-vs-lunar-eclipses": [
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "umbra-vs-penumbra",
+    "reason": "existing"
+   },
+   {
+    "slug": "annular-vs-total-solar-eclipse",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   }
+  ],
+  "why-is-the-ocean-blue": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-plankton",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-color-is-the-sun": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-halo-around-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "same section: The Sun"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "same section: The Sun"
+   }
+  ],
+  "umbra-vs-penumbra": [
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "lunar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "annular-vs-total-solar-eclipse",
+    "reason": "existing"
+   }
+  ],
+  "annular-vs-total-solar-eclipse": [
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "umbra-vs-penumbra",
+    "reason": "existing"
+   }
+  ],
+  "why-can-you-see-the-moon-during-the-day": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   }
+  ],
+  "why-does-the-moon-look-upside-down-in-the-southern-hemisphere": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   }
+  ],
+  "solstice-vs-equinox": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-leap-years",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "when-is-earth-closest-to-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-date-line",
+    "reason": "neighbouring section: Measuring time"
+   }
+  ],
+  "what-causes-tides": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "same section: Tides"
+   }
+  ],
+  "why-are-sunsets-blue-on-mars": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mars-red",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "same section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "how-do-double-rainbows-form",
+    "reason": "neighbouring section: Rainbows and halos"
+   }
+  ],
+  "why-is-mars-red": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-mars",
+    "reason": "same section: Mars"
+   },
+   {
+    "slug": "how-many-moons-does-mars-have",
+    "reason": "same section: Mars"
+   },
+   {
+    "slug": "how-long-does-it-take-to-get-to-mars",
+    "reason": "same section: Mars"
+   }
+  ],
+  "what-causes-the-northern-lights": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-coronal-mass-ejection",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-solar-flare",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-sunspots",
+    "reason": "existing"
+   }
+  ],
+  "supermoon-vs-full-moon": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "annular-vs-total-solar-eclipse",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blue-moon",
+    "reason": "same section: Full moon names"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "neighbouring section: Moon phases and appearance"
+   }
+  ],
+  "why-does-ice-float": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-plasma",
+    "reason": "same section: States of matter"
+   },
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "same section: States of matter"
+   }
+  ],
+  "why-is-snow-white": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-ice-float",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-halo-around-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "same section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "how-do-double-rainbows-form",
+    "reason": "neighbouring section: Rainbows and halos"
+   }
+  ],
+  "why-do-we-see-lightning-before-thunder": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-double-rainbows-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-halo-around-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "what-causes-a-halo-around-the-sun": [
+   {
+    "slug": "how-do-double-rainbows-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "neighbouring section: Colour of sky, clouds and snow"
+   },
+   {
+    "slug": "why-are-sunsets-blue-on-mars",
+    "reason": "neighbouring section: Colour of sky, clouds and snow"
+   }
+  ],
+  "why-is-the-ocean-salty": [
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-hydrothermal-vents",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-ice-float",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-causes-earthquakes": [
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-is-earthquake-magnitude-measured",
+    "reason": "same section: Earthquakes and volcanoes"
+   },
+   {
+    "slug": "what-is-the-ring-of-fire",
+    "reason": "same section: Earthquakes and volcanoes"
+   },
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "same section: Earthquakes and volcanoes"
+   }
+  ],
+  "why-do-we-have-leap-years": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-date-line",
+    "reason": "same section: Measuring time"
+   }
+  ],
+  "why-do-we-have-time-zones": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-leap-years",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-date-line",
+    "reason": "same section: Measuring time"
+   }
+  ],
+  "what-is-the-tallest-mountain-on-earth": [
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "what-causes-sinkholes",
+    "reason": "same section: Landforms"
+   }
+  ],
+  "why-do-we-only-see-one-side-of-the-moon": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blue-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "same section: Moon phases and appearance"
+   }
+  ],
+  "how-long-does-sunlight-take-to-reach-earth": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "same section: The Sun"
+   },
+   {
+    "slug": "when-is-earth-closest-to-the-sun",
+    "reason": "same section: The Sun"
+   }
+  ],
+  "why-is-venus-so-hot": [
+   {
+    "slug": "why-is-mars-red",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mercury-day-so-long",
+    "reason": "same section: Mercury and Venus"
+   }
+  ],
+  "why-does-saturn-have-rings": [
+   {
+    "slug": "why-is-venus-so-hot",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-ice-float",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "what-is-a-light-year": [
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "meteor-vs-meteorite": [
+   {
+    "slug": "what-causes-meteor-showers",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "why-is-pluto-not-a-planet": [
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "meteor-vs-meteorite",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "what-is-a-blue-moon": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "full-moon-calendar-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "neighbouring section: Moon phases and appearance"
+   },
+   {
+    "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+    "reason": "neighbouring section: Moon phases and appearance"
+   }
+  ],
+  "what-causes-wind": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-equator-hotter-than-the-poles",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-the-doldrums",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-are-the-horse-latitudes",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "how-do-hurricanes-form": [
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-are-hurricanes-named",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-bomb-cyclone",
+    "reason": "same section: Hurricanes and coastal storms"
+   },
+   {
+    "slug": "what-is-a-noreaster",
+    "reason": "same section: Hurricanes and coastal storms"
+   }
+  ],
+  "what-is-the-jet-stream": [
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-the-doldrums",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-are-the-horse-latitudes",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-is-el-nino",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "how-deep-is-the-ocean": [
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "are-mermaids-real",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "why-is-the-ocean-blue",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-causes-a-tsunami": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-ocean-waves",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "same section: Waves and dangerous water"
+   }
+  ],
+  "how-does-dew-form": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-humidity",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-clouds-form",
+    "reason": "same section: Clouds, rain and humidity"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "same section: Clouds, rain and humidity"
+   }
+  ],
+  "why-do-leaves-change-color-in-fall": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-dew-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-oldest-tree-in-the-world",
+    "reason": "same section: Trees"
+   }
+  ],
+  "magnetic-north-vs-true-north": [
+   {
+    "slug": "what-is-the-south-atlantic-anomaly",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-date-line",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   }
+  ],
+  "why-is-the-equator-hotter-than-the-poles": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "same section: Earth's size, age and magnetism"
+   }
+  ],
+  "what-is-the-international-date-line": [
+   {
+    "slug": "why-do-we-have-time-zones",
+    "reason": "existing"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-have-leap-years",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "neighbouring section: Seasons and the year"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "neighbouring section: Seasons and the year"
+   }
+  ],
+  "how-many-oceans-are-there": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "are-mermaids-real",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-is-a-black-hole": [
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-venus-so-hot",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-nebula",
+    "reason": "same section: How stars live and die"
+   },
+   {
+    "slug": "what-is-a-supernova",
+    "reason": "same section: How stars live and die"
+   }
+  ],
+  "how-does-gps-work": [
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "same section: Networks and navigation"
+   },
+   {
+    "slug": "how-does-encryption-work",
+    "reason": "neighbouring section: Computing and encryption"
+   }
+  ],
+  "how-do-solar-panels-work": [
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-a-heat-pump-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-microwave-ovens-heat-food",
+    "reason": "same section: Energy at home"
+   }
+  ],
+  "how-do-wind-turbines-work": [
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-a-heat-pump-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-microwave-ovens-heat-food",
+    "reason": "inbound top-up: Energy at home"
+   }
+  ],
+  "how-do-led-lights-work": [
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-microwave-ovens-heat-food",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-touchscreens-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "same section: Energy at home"
+   }
+  ],
+  "how-do-microwave-ovens-heat-food": [
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-gps-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "same section: Energy at home"
+   }
+  ],
+  "how-do-satellites-stay-in-orbit": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-gps-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "meteor-vs-meteorite",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-airplanes-fly",
+    "reason": "same section: How things fly"
+   },
+   {
+    "slug": "first-airplane-flight",
+    "reason": "same section: How things fly"
+   }
+  ],
+  "what-is-bioluminescence": [
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-plankton",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "what-is-marine-snow",
+    "reason": "same section: Life in open and deep water"
+   }
+  ],
+  "how-do-coral-reefs-form": [
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-are-mangroves",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "what-causes-coral-bleaching": [
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-el-nino",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-are-mangroves",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "what-is-the-oldest-tree-in-the-world": [
+   {
+    "slug": "why-do-leaves-change-color-in-fall",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-dna",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-birds-migrate",
+    "reason": "existing"
+   }
+  ],
+  "why-do-birds-migrate": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-leaves-change-color-in-fall",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-oldest-tree-in-the-world",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-humpback-whales-migrate",
+    "reason": "same section: Migration"
+   },
+   {
+    "slug": "how-far-do-gray-whales-migrate",
+    "reason": "same section: Migration"
+   }
+  ],
+  "how-do-geysers-work": [
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-is-earthquake-magnitude-measured",
+    "reason": "same section: Earthquakes and volcanoes"
+   },
+   {
+    "slug": "what-is-the-ring-of-fire",
+    "reason": "same section: Earthquakes and volcanoes"
+   }
+  ],
+  "how-are-caves-formed": [
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-glaciers-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "what-causes-sinkholes",
+    "reason": "same section: Landforms"
+   }
+  ],
+  "how-do-glaciers-form": [
+   {
+    "slug": "what-is-permafrost",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "neighbouring section: Landforms"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "neighbouring section: Landforms"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "neighbouring section: Landforms"
+   }
+  ],
+  "what-is-permafrost": [
+   {
+    "slug": "how-do-glaciers-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-ozone-layer",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "neighbouring section: Landforms"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "neighbouring section: Landforms"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "neighbouring section: Landforms"
+   }
+  ],
+  "what-is-the-largest-desert-in-the-world": [
+   {
+    "slug": "what-is-permafrost",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-glaciers-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "what-causes-sinkholes",
+    "reason": "same section: Landforms"
+   }
+  ],
+  "how-do-tornadoes-form": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "what-is-el-nino": [
+   {
+    "slug": "how-do-tornadoes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-drought",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "what-is-the-ozone-layer": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-permafrost",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-aqi",
+    "reason": "same section: Air"
+   },
+   {
+    "slug": "what-causes-acid-rain",
+    "reason": "same section: Air"
+   }
+  ],
+  "what-is-dna": [
+   {
+    "slug": "why-do-leaves-change-color-in-fall",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-birds-migrate",
+    "reason": "existing"
+   }
+  ],
+  "how-does-hail-form": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-tornadoes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "what-are-straight-line-winds",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "what-is-fog": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-dew-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-clouds-form",
+    "reason": "same section: Clouds, rain and humidity"
+   },
+   {
+    "slug": "what-is-humidity",
+    "reason": "same section: Clouds, rain and humidity"
+   }
+  ],
+  "how-is-earthquake-magnitude-measured": [
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-ring-of-fire",
+    "reason": "same section: Earthquakes and volcanoes"
+   }
+  ],
+  "asteroid-vs-comet": [
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "meteor-vs-meteorite",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "when-will-halleys-comet-return",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "what-is-a-galaxy": [
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-dark-matter",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-an-exoplanet",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "how-old-is-the-universe": [
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-supernova",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-dark-matter",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-an-exoplanet",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "what-is-a-nebula": [
+   {
+    "slug": "what-is-a-supernova",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-james-webb-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "same section: How stars live and die"
+   }
+  ],
+  "what-is-a-supernova": [
+   {
+    "slug": "what-is-a-nebula",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-plasma",
+    "reason": "existing"
+   }
+  ],
+  "how-hot-is-the-sun": [
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-sunspots",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "when-is-earth-closest-to-the-sun",
+    "reason": "same section: The Sun"
+   }
+  ],
+  "what-is-jupiters-great-red-spot": [
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "how-do-rockets-work": [
+   {
+    "slug": "how-do-airplanes-fly",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-airplane-flight",
+    "reason": "same section: How things fly"
+   }
+  ],
+  "how-do-airplanes-fly": [
+   {
+    "slug": "how-do-rockets-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-airplane-flight",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "same section: How things fly"
+   }
+  ],
+  "what-is-the-water-cycle": [
+   {
+    "slug": "what-is-groundwater",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-acid-rain",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-drought",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-water-is-on-earth",
+    "reason": "same section: Water on land"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "same section: Water on land"
+   }
+  ],
+  "what-is-groundwater": [
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-drought",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-water-is-on-earth",
+    "reason": "same section: Water on land"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "same section: Water on land"
+   }
+  ],
+  "what-causes-acid-rain": [
+   {
+    "slug": "what-is-aqi",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-ozone-layer",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   }
+  ],
+  "first-moon-landing": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-rockets-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-only-see-one-side-of-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-sputnik",
+    "reason": "same section: The early space age"
+   },
+   {
+    "slug": "what-was-explorer-1",
+    "reason": "same section: The early space age"
+   }
+  ],
+  "first-airplane-flight": [
+   {
+    "slug": "how-do-airplanes-fly",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-was-the-first-person-in-space",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-rockets-work",
+    "reason": "same section: How things fly"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "same section: How things fly"
+   }
+  ],
+  "what-causes-meteor-showers": [
+   {
+    "slug": "meteor-vs-meteorite",
+    "reason": "existing"
+   },
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "existing"
+   },
+   {
+    "slug": "astronomical-events-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "when-will-halleys-comet-return",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "what-is-the-kuiper-belt": [
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "existing"
+   },
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "when-will-halleys-comet-return",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "how-far-away-is-the-moon": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-can-you-see-the-moon-during-the-day",
+    "reason": "same section: Moon phases and appearance"
+   },
+   {
+    "slug": "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+    "reason": "same section: Moon phases and appearance"
+   }
+  ],
+  "what-are-sunspots": [
+   {
+    "slug": "what-is-a-solar-flare",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-coronal-mass-ejection",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "same section: The Sun"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "same section: The Sun"
+   }
+  ],
+  "what-is-the-international-space-station": [
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-rockets-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-hubble-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-james-webb-space-telescope",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "where-is-voyager-1",
+    "reason": "same section: Missions and observatories"
+   }
+  ],
+  "what-causes-sinkholes": [
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-groundwater",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "same section: Landforms"
+   }
+  ],
+  "how-was-the-grand-canyon-formed": [
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-sinkholes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-are-caves-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-tallest-mountain-on-earth",
+    "reason": "same section: Landforms"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "same section: Landforms"
+   }
+  ],
+  "what-is-the-ring-of-fire": [
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-is-earthquake-magnitude-measured",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "same section: Earthquakes and volcanoes"
+   }
+  ],
+  "how-old-is-the-earth": [
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-was-the-grand-canyon-formed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-ring-of-fire",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "what-is-the-south-atlantic-anomaly",
+    "reason": "same section: Earth's size, age and magnetism"
+   }
+  ],
+  "what-is-a-flash-flood": [
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-heat-index",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-monsoon",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "what-is-the-heat-index": [
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-humidity",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-equator-hotter-than-the-poles",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-clouds-form",
+    "reason": "same section: Clouds, rain and humidity"
+   },
+   {
+    "slug": "how-does-dew-form",
+    "reason": "same section: Clouds, rain and humidity"
+   }
+  ],
+  "how-big-is-mars": [
+   {
+    "slug": "why-is-mars-red",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-the-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mercury-day-so-long",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-it-take-to-get-to-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-mars-have",
+    "reason": "same section: Mars"
+   }
+  ],
+  "why-does-uranus-spin-on-its-side": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-discovered-uranus",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-neptune-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "why-is-neptune-blue": [
+   {
+    "slug": "why-is-the-sky-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-was-neptune-discovered",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "why-is-mercury-day-so-long": [
+   {
+    "slug": "mercury-retrograde-2027-dates",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-venus-so-hot",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   }
+  ],
+  "what-is-a-rip-current": [
+   {
+    "slug": "what-causes-ocean-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-is-a-seiche",
+    "reason": "same section: Waves and dangerous water"
+   }
+  ],
+  "how-much-of-the-ocean-has-been-explored": [
+   {
+    "slug": "why-is-the-ocean-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "existing"
+   },
+   {
+    "slug": "are-mermaids-real",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-is-titan": [
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "does-europa-have-an-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-io",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-enceladus",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "same section: Moons with oceans and volcanoes"
+   }
+  ],
+  "what-is-io": [
+   {
+    "slug": "does-europa-have-an-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-titan",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "same section: Moons with oceans and volcanoes"
+   },
+   {
+    "slug": "what-is-enceladus",
+    "reason": "same section: Moons with oceans and volcanoes"
+   }
+  ],
+  "what-causes-red-tide": [
+   {
+    "slug": "what-is-upwelling",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-plankton",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-is-the-great-pacific-garbage-patch",
+    "reason": "same section: Threats to ocean health"
+   }
+  ],
+  "does-europa-have-an-ocean": [
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-io",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-titan",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-enceladus",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "same section: Moons with oceans and volcanoes"
+   }
+  ],
+  "what-causes-ocean-waves": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-rip-current",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-is-a-seiche",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-causes-sea-foam",
+    "reason": "inbound top-up: Waves and dangerous water"
+   }
+  ],
+  "what-is-a-king-tide": [
+   {
+    "slug": "spring-tides-vs-neap-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-tides",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "existing"
+   }
+  ],
+  "what-is-upwelling": [
+   {
+    "slug": "what-is-el-nino",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-global-ocean-conveyor-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-fast-is-the-gulf-stream",
+    "reason": "same section: Currents, circulation and sea level"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "same section: Currents, circulation and sea level"
+   }
+  ],
+  "what-is-the-james-webb-space-telescope": [
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-hubble-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "where-is-voyager-1",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "what-is-the-perseverance-rover",
+    "reason": "same section: Missions and observatories"
+   }
+  ],
+  "how-big-is-the-earth": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "what-is-the-south-atlantic-anomaly",
+    "reason": "same section: Earth's size, age and magnetism"
+   }
+  ],
+  "what-is-a-solar-flare": [
+   {
+    "slug": "what-are-sunspots",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-coronal-mass-ejection",
+    "reason": "same section: Space weather and auroras"
+   }
+  ],
+  "what-is-an-exoplanet": [
+   {
+    "slug": "what-is-the-james-webb-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-hubble-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "what-is-the-asteroid-belt": [
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "when-will-halleys-comet-return",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "what-is-the-largest-moon-in-the-solar-system": [
+   {
+    "slug": "does-europa-have-an-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-titan",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-io",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-enceladus",
+    "reason": "same section: Moons with oceans and volcanoes"
+   }
+  ],
+  "what-is-enceladus": [
+   {
+    "slug": "what-is-titan",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "existing"
+   },
+   {
+    "slug": "does-europa-have-an-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "same section: Moons with oceans and volcanoes"
+   },
+   {
+    "slug": "what-is-io",
+    "reason": "same section: Moons with oceans and volcanoes"
+   }
+  ],
+  "where-is-voyager-1": [
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-neptune-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "what-is-the-hubble-space-telescope",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "what-is-the-james-webb-space-telescope",
+    "reason": "same section: Missions and observatories"
+   }
+  ],
+  "what-is-a-constellation": [
+   {
+    "slug": "what-is-the-north-star",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-meteor-showers",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "astronomical-events-2027",
+    "reason": "same section: Stars and the night sky"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "neighbouring section: Galaxies, distances and other worlds"
+   }
+  ],
+  "when-will-halleys-comet-return": [
+   {
+    "slug": "what-causes-meteor-showers",
+    "reason": "existing"
+   },
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-oort-cloud",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "what-is-the-oort-cloud": [
+   {
+    "slug": "what-is-the-kuiper-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "where-is-voyager-1",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-asteroid-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-pluto-not-a-planet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   },
+   {
+    "slug": "when-will-halleys-comet-return",
+    "reason": "same section: Dwarf planets, asteroids and comets"
+   }
+  ],
+  "how-much-oxygen-comes-from-the-ocean": [
+   {
+    "slug": "what-are-plankton",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "what-is-marine-snow",
+    "reason": "same section: Life in open and deep water"
+   }
+  ],
+  "what-is-the-great-pacific-garbage-patch": [
+   {
+    "slug": "what-are-microplastics",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "same section: Threats to ocean health"
+   }
+  ],
+  "what-is-a-dead-zone": [
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-is-the-great-pacific-garbage-patch",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-are-microplastics",
+    "reason": "same section: Threats to ocean health"
+   }
+  ],
+  "what-is-a-kelp-forest": [
+   {
+    "slug": "what-is-upwelling",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-are-mangroves",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "what-is-ocean-acidification": [
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-acid-rain",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "same section: Threats to ocean health"
+   }
+  ],
+  "what-is-storm-surge": [
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-seiche",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-are-hurricanes-named",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-bomb-cyclone",
+    "reason": "same section: Hurricanes and coastal storms"
+   },
+   {
+    "slug": "what-is-a-noreaster",
+    "reason": "same section: Hurricanes and coastal storms"
+   }
+  ],
+  "what-is-an-estuary": [
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-ocean-salty",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "what-is-a-seiche": [
+   {
+    "slug": "what-causes-ocean-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-is-a-rip-current",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "same section: Waves and dangerous water"
+   }
+  ],
+  "what-is-an-ocean-gyre": [
+   {
+    "slug": "what-is-the-great-pacific-garbage-patch",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-fast-is-the-gulf-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-sargasso-sea",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-upwelling",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-global-ocean-conveyor-belt",
+    "reason": "same section: Currents, circulation and sea level"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "same section: Currents, circulation and sea level"
+   }
+  ],
+  "what-is-the-polar-vortex": [
+   {
+    "slug": "what-is-a-bomb-cyclone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-straight-line-winds",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "how-do-thunderstorms-form": [
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-straight-line-winds",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-tornadoes-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "what-is-a-flash-flood",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "what-is-a-dust-storm",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "what-are-straight-line-winds": [
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-tornadoes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "what-is-a-flash-flood",
+    "reason": "same section: Thunderstorms and tornadoes"
+   }
+  ],
+  "how-much-water-is-on-earth": [
+   {
+    "slug": "what-is-groundwater",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-glaciers-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-drought",
+    "reason": "same section: Water on land"
+   }
+  ],
+  "what-is-a-watershed": [
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-water-is-on-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-groundwater",
+    "reason": "same section: Water on land"
+   },
+   {
+    "slug": "what-is-a-drought",
+    "reason": "same section: Water on land"
+   }
+  ],
+  "how-big-is-a-blue-whale": [
+   {
+    "slug": "why-do-humpback-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-far-do-gray-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-many-north-atlantic-right-whales-are-left",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-long-do-bottlenose-dolphins-live",
+    "reason": "inbound top-up: Whales and dolphins"
+   },
+   {
+    "slug": "how-many-hawaiian-monk-seals-are-left",
+    "reason": "inbound top-up: hub marine-wildlife"
+   }
+  ],
+  "why-do-humpback-whales-migrate": [
+   {
+    "slug": "how-far-do-gray-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-birds-migrate",
+    "reason": "existing"
+   }
+  ],
+  "how-big-do-great-white-sharks-get": [
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-manta-ray",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "what-are-sawfish",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "how-big-do-atlantic-sturgeon-get",
+    "reason": "same section: Sharks, rays and fish"
+   }
+  ],
+  "are-orcas-dolphins": [
+   {
+    "slug": "what-is-the-largest-pacific-salmon",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-do-bottlenose-dolphins-live",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-great-white-sharks-get",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "same section: Whales and dolphins"
+   }
+  ],
+  "why-are-green-sea-turtles-called-green": [
+   {
+    "slug": "why-are-loggerhead-turtles-called-loggerheads",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-did-the-hawksbill-turtle-get-its-name",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-smallest-sea-turtle",
+    "reason": "same section: Sea turtles"
+   }
+  ],
+  "how-deep-do-leatherback-turtles-dive": [
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-manta-ray",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-hawaiian-monk-seals-are-left",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-smallest-sea-turtle",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-green-sea-turtles-called-green",
+    "reason": "same section: Sea turtles"
+   },
+   {
+    "slug": "how-did-the-hawksbill-turtle-get-its-name",
+    "reason": "same section: Sea turtles"
+   }
+  ],
+  "how-deep-do-sperm-whales-dive": [
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-many-north-atlantic-right-whales-are-left",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-big-is-a-steller-sea-lion",
+    "reason": "inbound top-up: hub marine-wildlife"
+   },
+   {
+    "slug": "how-many-vaquitas-are-left",
+    "reason": "inbound top-up: Whales and dolphins"
+   }
+  ],
+  "how-long-do-bottlenose-dolphins-live": [
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "same section: Whales and dolphins"
+   }
+  ],
+  "how-far-do-gray-whales-migrate": [
+   {
+    "slug": "why-do-humpback-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-north-atlantic-right-whales-are-left",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-birds-migrate",
+    "reason": "same section: Migration"
+   }
+  ],
+  "why-are-beluga-whales-white": [
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-do-bottlenose-dolphins-live",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-permafrost",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-big-is-a-steller-sea-lion",
+    "reason": "inbound top-up: hub marine-wildlife"
+   },
+   {
+    "slug": "how-many-vaquitas-are-left",
+    "reason": "inbound top-up: Whales and dolphins"
+   }
+  ],
+  "how-many-north-atlantic-right-whales-are-left": [
+   {
+    "slug": "how-far-do-gray-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-humpback-whales-migrate",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "same section: Whales and dolphins"
+   }
+  ],
+  "how-do-batteries-work": [
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-isotopes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-does-a-heat-pump-work",
+    "reason": "same section: Energy at home"
+   }
+  ],
+  "what-is-nuclear-fusion": [
+   {
+    "slug": "how-does-a-nuclear-reactor-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-isotopes",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "neighbouring section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "neighbouring section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "neighbouring section: Particle physics"
+   }
+  ],
+  "what-is-dark-matter": [
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-an-exoplanet",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "what-is-quantum-computing": [
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-encryption-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-post-quantum-cryptography",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "neighbouring section: Networks and navigation"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "neighbouring section: Networks and navigation"
+   }
+  ],
+  "what-are-neutrinos": [
+   {
+    "slug": "what-is-nuclear-fusion",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-dark-matter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-antimatter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-is-superconductivity": [
+   {
+    "slug": "how-does-mri-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-quantum-computing",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-particle-accelerators-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-ice-float",
+    "reason": "same section: States of matter"
+   },
+   {
+    "slug": "what-is-plasma",
+    "reason": "same section: States of matter"
+   }
+  ],
+  "what-is-the-higgs-boson": [
+   {
+    "slug": "how-do-particle-accelerators-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-antimatter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-is-antimatter": [
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-isotopes",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-are-isotopes": [
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-nuclear-fusion",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-a-nuclear-reactor-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "neighbouring section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "neighbouring section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "neighbouring section: Particle physics"
+   }
+  ],
+  "how-do-particle-accelerators-work": [
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-antimatter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "how-does-a-nuclear-reactor-work": [
+   {
+    "slug": "what-is-nuclear-fusion",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-isotopes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-doomsday-clock",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "neighbouring section: Particle physics"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "neighbouring section: Particle physics"
+   }
+  ],
+  "are-mermaids-real": [
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-sea-foam",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-oceans-are-there",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "same section: Size, depth and the unexplored ocean"
+   }
+  ],
+  "what-causes-sea-foam": [
+   {
+    "slug": "what-causes-red-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-ocean-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-is-a-rip-current",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "same section: Waves and dangerous water"
+   }
+  ],
+  "what-are-mangroves": [
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "is-sea-level-rising": [
+   {
+    "slug": "how-do-glaciers-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-king-tide",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "same section: Currents, circulation and sea level"
+   },
+   {
+    "slug": "what-is-the-global-ocean-conveyor-belt",
+    "reason": "same section: Currents, circulation and sea level"
+   }
+  ],
+  "what-are-hydrothermal-vents": [
+   {
+    "slug": "what-is-the-ring-of-fire",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-geysers-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-marine-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-plankton",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "same section: Life in open and deep water"
+   }
+  ],
+  "what-is-plasma": [
+   {
+    "slug": "what-is-nuclear-fusion",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-coronal-mass-ejection",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-ice-float",
+    "reason": "same section: States of matter"
+   },
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "same section: States of matter"
+   }
+  ],
+  "what-are-quarks": [
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-plasma",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-particle-accelerators-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-are-muons",
+    "reason": "inbound top-up: Particle physics"
+   }
+  ],
+  "what-is-the-standard-model": [
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-muons",
+    "reason": "existing"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-is-antimatter",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-are-muons": [
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-particle-accelerators-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "existing"
+   },
+   {
+    "slug": "bosons-vs-fermions",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-is-the-smallest-sea-turtle": [
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-green-sea-turtles-called-green",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-did-the-hawksbill-turtle-get-its-name",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-loggerhead-turtles-called-loggerheads",
+    "reason": "same section: Sea turtles"
+   }
+  ],
+  "how-big-is-a-manta-ray": [
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-upwelling",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-great-white-sharks-get",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-sawfish",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-atlantic-sturgeon-get",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "what-is-the-largest-pacific-salmon",
+    "reason": "same section: Sharks, rays and fish"
+   }
+  ],
+  "how-many-hawaiian-monk-seals-are-left": [
+   {
+    "slug": "how-big-is-a-steller-sea-lion",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "neighbouring section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "neighbouring section: Whales and dolphins"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "neighbouring section: Whales and dolphins"
+   }
+  ],
+  "how-did-the-hawksbill-turtle-get-its-name": [
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-smallest-sea-turtle",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-green-sea-turtles-called-green",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-loggerhead-turtles-called-loggerheads",
+    "reason": "same section: Sea turtles"
+   }
+  ],
+  "how-big-is-a-steller-sea-lion": [
+   {
+    "slug": "how-many-hawaiian-monk-seals-are-left",
+    "reason": "existing"
+   },
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "neighbouring section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "neighbouring section: Whales and dolphins"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "neighbouring section: Whales and dolphins"
+   }
+  ],
+  "what-are-sawfish": [
+   {
+    "slug": "how-big-is-a-manta-ray",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-mangroves",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-great-white-sharks-get",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-atlantic-sturgeon-get",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "what-is-the-largest-pacific-salmon",
+    "reason": "same section: Sharks, rays and fish"
+   }
+  ],
+  "who-was-the-first-person-in-space": [
+   {
+    "slug": "who-was-the-first-american-in-space",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-sputnik",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-explorer-1",
+    "reason": "same section: The early space age"
+   }
+  ],
+  "who-was-the-first-american-in-space": [
+   {
+    "slug": "who-was-the-first-person-in-space",
+    "reason": "existing"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-rockets-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-explorer-1",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-sputnik",
+    "reason": "same section: The early space age"
+   }
+  ],
+  "what-was-sputnik": [
+   {
+    "slug": "what-was-explorer-1",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-was-the-first-person-in-space",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-was-the-first-american-in-space",
+    "reason": "same section: The early space age"
+   },
+   {
+    "slug": "first-moon-landing",
+    "reason": "same section: The early space age"
+   }
+  ],
+  "what-was-explorer-1": [
+   {
+    "slug": "what-was-sputnik",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-south-atlantic-anomaly",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-satellites-stay-in-orbit",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-was-the-first-person-in-space",
+    "reason": "same section: The early space age"
+   },
+   {
+    "slug": "who-was-the-first-american-in-space",
+    "reason": "same section: The early space age"
+   }
+  ],
+  "what-is-the-hubble-space-telescope": [
+   {
+    "slug": "what-is-the-james-webb-space-telescope",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-nebula",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "where-is-voyager-1",
+    "reason": "same section: Missions and observatories"
+   }
+  ],
+  "what-is-the-perseverance-rover": [
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mars-red",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-it-take-to-get-to-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-airplanes-fly",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "same section: Missions and observatories"
+   },
+   {
+    "slug": "what-is-the-hubble-space-telescope",
+    "reason": "same section: Missions and observatories"
+   }
+  ],
+  "how-are-hurricanes-named": [
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-flash-flood",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-bomb-cyclone",
+    "reason": "same section: Hurricanes and coastal storms"
+   },
+   {
+    "slug": "what-is-a-noreaster",
+    "reason": "same section: Hurricanes and coastal storms"
+   }
+  ],
+  "what-is-the-sargasso-sea": [
+   {
+    "slug": "how-fast-is-the-gulf-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-are-loggerhead-turtles-called-loggerheads",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-global-ocean-conveyor-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-coral-reefs-form",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-causes-coral-bleaching",
+    "reason": "same section: Reefs, forests and coasts"
+   },
+   {
+    "slug": "what-is-a-kelp-forest",
+    "reason": "same section: Reefs, forests and coasts"
+   }
+  ],
+  "what-is-marine-snow": [
+   {
+    "slug": "what-are-plankton",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-microplastics",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-hydrothermal-vents",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-is-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "same section: Life in open and deep water"
+   }
+  ],
+  "what-is-the-global-ocean-conveyor-belt": [
+   {
+    "slug": "how-fast-is-the-gulf-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-upwelling",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-sargasso-sea",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "existing"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "same section: Currents, circulation and sea level"
+   }
+  ],
+  "what-are-microplastics": [
+   {
+    "slug": "what-is-the-great-pacific-garbage-patch",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-plankton",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-marine-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-ocean-acidification",
+    "reason": "same section: Threats to ocean health"
+   },
+   {
+    "slug": "what-is-a-dead-zone",
+    "reason": "same section: Threats to ocean health"
+   }
+  ],
+  "what-are-the-doldrums": [
+   {
+    "slug": "what-are-the-horse-latitudes",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-the-equator-hotter-than-the-poles",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-is-el-nino",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-is-a-monsoon",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "what-are-the-horse-latitudes": [
+   {
+    "slug": "what-are-the-doldrums",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-el-nino",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-is-a-monsoon",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "what-are-rogue-waves": [
+   {
+    "slug": "how-do-noise-cancelling-headphones-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-ocean-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-fast-is-the-gulf-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-a-tsunami",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-rip-current",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-is-a-seiche",
+    "reason": "same section: Waves and dangerous water"
+   },
+   {
+    "slug": "what-causes-sea-foam",
+    "reason": "inbound top-up: Waves and dangerous water"
+   }
+  ],
+  "what-are-plankton": [
+   {
+    "slug": "what-is-marine-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-oxygen-comes-from-the-ocean",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-bioluminescence",
+    "reason": "same section: Life in open and deep water"
+   },
+   {
+    "slug": "what-are-hydrothermal-vents",
+    "reason": "same section: Life in open and deep water"
+   }
+  ],
+  "how-fast-is-the-gulf-stream": [
+   {
+    "slug": "what-is-the-global-ocean-conveyor-belt",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-sargasso-sea",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-ocean-gyre",
+    "reason": "same section: Currents, circulation and sea level"
+   },
+   {
+    "slug": "what-is-upwelling",
+    "reason": "same section: Currents, circulation and sea level"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "same section: Currents, circulation and sea level"
+   }
+  ],
+  "how-many-vaquitas-are-left": [
+   {
+    "slug": "how-big-do-atlantic-sturgeon-get",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-north-atlantic-right-whales-are-left",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-narwhal-tusk",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "same section: Whales and dolphins"
+   }
+  ],
+  "how-big-do-atlantic-sturgeon-get": [
+   {
+    "slug": "what-is-the-largest-pacific-salmon",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-vaquitas-are-left",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-great-white-sharks-get",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "how-big-is-a-manta-ray",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "what-are-sawfish",
+    "reason": "same section: Sharks, rays and fish"
+   }
+  ],
+  "what-is-a-narwhal-tusk": [
+   {
+    "slug": "why-are-beluga-whales-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-sperm-whales-dive",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-a-blue-whale",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "how-many-north-atlantic-right-whales-are-left",
+    "reason": "same section: Whales and dolphins"
+   },
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "same section: Whales and dolphins"
+   }
+  ],
+  "why-are-loggerhead-turtles-called-loggerheads": [
+   {
+    "slug": "why-are-green-sea-turtles-called-green",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-did-the-hawksbill-turtle-get-its-name",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-smallest-sea-turtle",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-sargasso-sea",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-deep-do-leatherback-turtles-dive",
+    "reason": "same section: Sea turtles"
+   }
+  ],
+  "bosons-vs-fermions": [
+   {
+    "slug": "what-is-the-standard-model",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-quarks",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-higgs-boson",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-neutrinos",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-muons",
+    "reason": "same section: Particle physics"
+   },
+   {
+    "slug": "what-is-antimatter",
+    "reason": "same section: Particle physics"
+   }
+  ],
+  "what-is-a-coronal-mass-ejection": [
+   {
+    "slug": "what-is-a-solar-flare",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-plasma",
+    "reason": "existing"
+   }
+  ],
+  "what-is-the-largest-pacific-salmon": [
+   {
+    "slug": "are-orcas-dolphins",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-an-estuary",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-atlantic-sturgeon-get",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-do-great-white-sharks-get",
+    "reason": "same section: Sharks, rays and fish"
+   },
+   {
+    "slug": "how-big-is-a-manta-ray",
+    "reason": "same section: Sharks, rays and fish"
+   }
+  ],
+  "how-big-is-jupiter": [
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-moon-in-the-solar-system",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "who-discovered-uranus",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "how-was-neptune-discovered",
+    "reason": "inbound top-up: Giant planets"
+   }
+  ],
+  "how-many-moons-does-saturn-have": [
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-titan",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-mars-have",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "how-many-moons-does-mars-have": [
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-perseverance-rover",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "existing"
+   },
+   {
+    "slug": "asteroid-vs-comet",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mars-red",
+    "reason": "same section: Mars"
+   },
+   {
+    "slug": "how-long-does-it-take-to-get-to-mars",
+    "reason": "same section: Mars"
+   }
+  ],
+  "how-was-neptune-discovered": [
+   {
+    "slug": "why-is-neptune-blue",
+    "reason": "existing"
+   },
+   {
+    "slug": "who-discovered-uranus",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "who-discovered-uranus": [
+   {
+    "slug": "how-was-neptune-discovered",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-does-uranus-spin-on-its-side",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-jupiter",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-jupiters-great-red-spot",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "why-does-saturn-have-rings",
+    "reason": "same section: Giant planets"
+   },
+   {
+    "slug": "how-many-moons-does-saturn-have",
+    "reason": "same section: Giant planets"
+   }
+  ],
+  "how-do-clouds-form": [
+   {
+    "slug": "why-are-clouds-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-dew-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-humidity",
+    "reason": "same section: Clouds, rain and humidity"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "same section: Clouds, rain and humidity"
+   }
+  ],
+  "what-is-humidity": [
+   {
+    "slug": "what-is-the-heat-index",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-dew-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-clouds-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-monsoon",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-fog",
+    "reason": "same section: Clouds, rain and humidity"
+   }
+  ],
+  "sleet-vs-freezing-rain": [
+   {
+    "slug": "how-does-hail-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "what-is-a-blizzard": [
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-snow-white",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "what-is-a-cold-wave",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "does-groundhog-day-predict-the-weather",
+    "reason": "inbound top-up: Winter weather"
+   }
+  ],
+  "what-is-a-dust-storm": [
+   {
+    "slug": "what-is-a-monsoon",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-are-straight-line-winds",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-largest-desert-in-the-world",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "how-does-hail-form",
+    "reason": "same section: Thunderstorms and tornadoes"
+   },
+   {
+    "slug": "what-is-aqi",
+    "reason": "curated: the AQI guide covers dust as a pollutant source"
+   }
+  ],
+  "what-is-a-monsoon": [
+   {
+    "slug": "what-is-a-dust-storm",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-flash-flood",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-thunderstorms-form",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-wind",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "same section: Winds and global patterns"
+   },
+   {
+    "slug": "what-are-the-doldrums",
+    "reason": "same section: Winds and global patterns"
+   }
+  ],
+  "what-is-the-north-star": [
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-constellation",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-milky-way",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "astronomical-events-2027",
+    "reason": "same section: Stars and the night sky"
+   },
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "neighbouring section: Galaxies, distances and other worlds"
+   }
+  ],
+  "what-is-the-milky-way": [
+   {
+    "slug": "what-is-a-galaxy",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-black-hole",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-light-year",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-north-star",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-old-is-the-universe",
+    "reason": "same section: Galaxies, distances and other worlds"
+   },
+   {
+    "slug": "what-is-dark-matter",
+    "reason": "same section: Galaxies, distances and other worlds"
+   }
+  ],
+  "when-is-earth-closest-to-the-sun": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-sunlight-take-to-reach-earth",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-long-does-it-take-to-get-to-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-color-is-the-sun",
+    "reason": "same section: The Sun"
+   },
+   {
+    "slug": "how-hot-is-the-sun",
+    "reason": "same section: The Sun"
+   }
+  ],
+  "how-long-does-it-take-to-get-to-mars": [
+   {
+    "slug": "how-big-is-mars",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-perseverance-rover",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-far-away-is-the-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "when-is-earth-closest-to-the-sun",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mars-red",
+    "reason": "same section: Mars"
+   },
+   {
+    "slug": "how-many-moons-does-mars-have",
+    "reason": "same section: Mars"
+   }
+  ],
+  "2027-horoscope-all-zodiac-signs": [
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "existing"
+   },
+   {
+    "slug": "mercury-retrograde-2027-dates",
+    "reason": "existing"
+   },
+   {
+    "slug": "astronomical-events-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "2027-numerology-meaning": [
+   {
+    "slug": "why-do-we-have-leap-years",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "existing"
+   },
+   {
+    "slug": "2027-horoscope-all-zodiac-signs",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "zodiac-elements",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "chinese-zodiac-2027-year-of-the-fire-goat": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "2027-numerology-meaning",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blue-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "zodiac-elements",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "zodiac-signs-dates-and-meanings": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-elements",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-constellation",
+    "reason": "existing"
+   },
+   {
+    "slug": "solstice-vs-equinox",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "2027-numerology-meaning",
+    "reason": "inbound top-up: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "mercury-retrograde-2027-dates": [
+   {
+    "slug": "what-is-mercury-retrograde",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mercury-day-so-long",
+    "reason": "existing"
+   },
+   {
+    "slug": "2027-horoscope-all-zodiac-signs",
+    "reason": "existing"
+   },
+   {
+    "slug": "astronomical-events-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "astronomical-events-2027": [
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "lunar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-north-star",
+    "reason": "same section: Stars and the night sky"
+   },
+   {
+    "slug": "what-is-a-constellation",
+    "reason": "same section: Stars and the night sky"
+   }
+  ],
+  "chinese-new-year-2027": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "existing"
+   },
+   {
+    "slug": "full-moon-calendar-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "zodiac-elements",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "2027-numerology-meaning",
+    "reason": "inbound top-up: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "what-is-mercury-retrograde",
+    "reason": "inbound top-up: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "solar-eclipse-2027": [
+   {
+    "slug": "why-not-a-solar-eclipse-every-month",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "annular-vs-total-solar-eclipse",
+    "reason": "existing"
+   },
+   {
+    "slug": "umbra-vs-penumbra",
+    "reason": "existing"
+   },
+   {
+    "slug": "lunar-eclipse-2027",
+    "reason": "same section: 2027 sky calendar"
+   },
+   {
+    "slug": "full-moon-calendar-2027",
+    "reason": "same section: 2027 sky calendar"
+   }
+  ],
+  "lunar-eclipse-2027": [
+   {
+    "slug": "solar-vs-lunar-eclipses",
+    "reason": "existing"
+   },
+   {
+    "slug": "umbra-vs-penumbra",
+    "reason": "existing"
+   },
+   {
+    "slug": "full-moon-calendar-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-eclipse-2027",
+    "reason": "existing"
+   }
+  ],
+  "full-moon-calendar-2027": [
+   {
+    "slug": "why-does-the-moon-change-shape",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blue-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "supermoon-vs-full-moon",
+    "reason": "existing"
+   },
+   {
+    "slug": "lunar-eclipse-2027",
+    "reason": "existing"
+   },
+   {
+    "slug": "solar-eclipse-2027",
+    "reason": "same section: 2027 sky calendar"
+   }
+  ],
+  "what-is-mercury-retrograde": [
+   {
+    "slug": "mercury-retrograde-2027-dates",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-is-mercury-day-so-long",
+    "reason": "existing"
+   },
+   {
+    "slug": "2027-horoscope-all-zodiac-signs",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-elements",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "zodiac-elements": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "zodiac-signs-dates-and-meanings",
+    "reason": "existing"
+   },
+   {
+    "slug": "2027-horoscope-all-zodiac-signs",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-mercury-retrograde",
+    "reason": "existing"
+   },
+   {
+    "slug": "chinese-new-year-2027",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   },
+   {
+    "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+    "reason": "same section: Zodiac and calendar traditions (cultural belief, not science)"
+   }
+  ],
+  "what-is-a-bomb-cyclone": [
+   {
+    "slug": "what-is-a-noreaster",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-jet-stream",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "same section: Hurricanes and coastal storms"
+   },
+   {
+    "slug": "how-are-hurricanes-named",
+    "reason": "same section: Hurricanes and coastal storms"
+   }
+  ],
+  "what-is-the-south-atlantic-anomaly": [
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-was-explorer-1",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-the-northern-lights",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-international-space-station",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-big-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   },
+   {
+    "slug": "how-old-is-the-earth",
+    "reason": "same section: Earth's size, age and magnetism"
+   }
+  ],
+  "what-is-aqi": [
+   {
+    "slug": "what-causes-acid-rain",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dust-storm",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-ozone-layer",
+    "reason": "existing"
+   }
+  ],
+  "how-does-encryption-work": [
+   {
+    "slug": "what-is-post-quantum-cryptography",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-quantum-computing",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "neighbouring section: Networks and navigation"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "neighbouring section: Networks and navigation"
+   },
+   {
+    "slug": "how-does-gps-work",
+    "reason": "neighbouring section: Networks and navigation"
+   }
+  ],
+  "what-is-post-quantum-cryptography": [
+   {
+    "slug": "how-does-encryption-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-quantum-computing",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "neighbouring section: Networks and navigation"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "neighbouring section: Networks and navigation"
+   },
+   {
+    "slug": "how-does-gps-work",
+    "reason": "neighbouring section: Networks and navigation"
+   }
+  ],
+  "what-is-wind-chill": [
+   {
+    "slug": "what-is-the-heat-index",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-cold-wave",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "what-is-a-drought": [
+   {
+    "slug": "what-is-el-nino",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-groundwater",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-water-cycle",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-dust-storm",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-much-water-is-on-earth",
+    "reason": "same section: Water on land"
+   },
+   {
+    "slug": "what-is-a-watershed",
+    "reason": "same section: Water on land"
+   }
+  ],
+  "does-groundhog-day-predict-the-weather": [
+   {
+    "slug": "what-causes-the-seasons",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "how-do-touchscreens-work": [
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-particle-accelerators-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-noise-cancelling-headphones-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-does-mri-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "neighbouring section: Energy at home"
+   }
+  ],
+  "what-is-the-doomsday-clock": [
+   {
+    "slug": "how-does-a-nuclear-reactor-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "is-sea-level-rising",
+    "reason": "existing"
+   }
+  ],
+  "how-does-a-heat-pump-work": [
+   {
+    "slug": "what-is-a-cold-wave",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-touchscreens-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-batteries-work",
+    "reason": "same section: Energy at home"
+   },
+   {
+    "slug": "how-do-led-lights-work",
+    "reason": "same section: Energy at home"
+   }
+  ],
+  "what-is-a-cold-wave": [
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-a-heat-pump-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "what-is-lake-effect-snow": [
+   {
+    "slug": "what-is-wind-chill",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-the-polar-vortex",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-cold-wave",
+    "reason": "existing"
+   },
+   {
+    "slug": "sleet-vs-freezing-rain",
+    "reason": "same section: Winter weather"
+   },
+   {
+    "slug": "does-groundhog-day-predict-the-weather",
+    "reason": "same section: Winter weather"
+   }
+  ],
+  "what-is-a-noreaster": [
+   {
+    "slug": "what-is-a-bomb-cyclone",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-a-blizzard",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-storm-surge",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-is-lake-effect-snow",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-hurricanes-form",
+    "reason": "same section: Hurricanes and coastal storms"
+   },
+   {
+    "slug": "how-are-hurricanes-named",
+    "reason": "same section: Hurricanes and coastal storms"
+   }
+  ],
+  "how-does-mri-work": [
+   {
+    "slug": "what-is-superconductivity",
+    "reason": "existing"
+   },
+   {
+    "slug": "magnetic-north-vs-true-north",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-touchscreens-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-do-noise-cancelling-headphones-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "neighbouring section: Energy at home"
+   }
+  ],
+  "how-do-noise-cancelling-headphones-work": [
+   {
+    "slug": "what-are-rogue-waves",
+    "reason": "existing"
+   },
+   {
+    "slug": "why-do-we-see-lightning-before-thunder",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-touchscreens-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-does-mri-work",
+    "reason": "same section: Devices and medicine"
+   },
+   {
+    "slug": "how-do-solar-panels-work",
+    "reason": "neighbouring section: Energy at home"
+   },
+   {
+    "slug": "how-do-wind-turbines-work",
+    "reason": "neighbouring section: Energy at home"
+   }
+  ],
+  "how-does-wifi-work": [
+   {
+    "slug": "how-does-gps-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-do-undersea-internet-cables-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-mri-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-encryption-work",
+    "reason": "neighbouring section: Computing and encryption"
+   },
+   {
+    "slug": "what-is-post-quantum-cryptography",
+    "reason": "neighbouring section: Computing and encryption"
+   },
+   {
+    "slug": "what-is-quantum-computing",
+    "reason": "neighbouring section: Computing and encryption"
+   }
+  ],
+  "how-do-undersea-internet-cables-work": [
+   {
+    "slug": "how-much-of-the-ocean-has-been-explored",
+    "reason": "existing"
+   },
+   {
+    "slug": "what-causes-earthquakes",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-wifi-work",
+    "reason": "existing"
+   },
+   {
+    "slug": "how-does-gps-work",
+    "reason": "same section: Networks and navigation"
+   },
+   {
+    "slug": "how-does-encryption-work",
+    "reason": "neighbouring section: Computing and encryption"
+   },
+   {
+    "slug": "what-is-post-quantum-cryptography",
+    "reason": "neighbouring section: Computing and encryption"
+   }
+  ]
+ }
+}
