@@ -162,3 +162,28 @@ test("multilingual trends retain distinct keys and dedupe repeated observations"
   assert.deepEqual(merged.find(t => t.topic === "كسوف الشمس").geos, ["IN", "AE"]);
   assert.ok(merged.every(t => t.normalizedKey));
 });
+
+// Synthetic headline fixtures reproduce the false-positive mechanism observed in staging.
+test("editorial relevance requires the trend query itself to match the subject", () => {
+  const examples = [
+    ["icici bank holidays 2027", "Bank holiday calendar and full moon dates"],
+    ["gta 6 online release date", "Gaming comparisons with Mars and NASA"],
+    ["at the races", "Horse racing calendar and zodiac predictions"],
+    ["cryptography", "Post-quantum cryptography research"],
+    ["Total solar eclipse 2027", "NASA previews the eclipse"],
+  ];
+  const xml = "<rss><channel>" + examples.map(([title, headline]) =>
+    "<item><title>" + title + "</title><ht:approx_traffic>10,000+</ht:approx_traffic>" +
+    "<ht:news_item><ht:news_item_title>" + headline + "</ht:news_item_title>" +
+    "<ht:news_item_url>https://example.invalid/fixture</ht:news_item_url></ht:news_item></item>"
+  ).join("") + "</channel></rss>";
+  const now = "2027-01-01T10:00:00.000Z";
+  const report = buildEditorialQueue(mergeTrendObservations(parseTrendsRss(xml, "US", now)), [], { nowIso: now });
+  for (const [title] of examples.slice(0, 3)) {
+    assert.equal(report.queue.find(q => q.topic === title)?.status, "filtered-off-topic", title);
+  }
+  for (const [title] of examples.slice(3)) {
+    assert.equal(report.queue.find(q => q.topic === title)?.status, "queued-for-claude", title);
+  }
+  assert.equal(report.queuedCount, 2);
+});
