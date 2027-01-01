@@ -198,3 +198,8 @@ export const explainers: Explainer[] = EXPLAINERS_PREVIEW
 export function isPublicExplainer(slug: string) {
   return approvedExplainers.some((e) => e.slug === slug);
 }
+
+/** Public explainers that reference a given evergreen guide index. */
+export function relatedExplainersForGuide(guideIndex: number): Explainer[] {
+  return approvedExplainers.filter((e) => e.links.includes(guideIndex));
+}
