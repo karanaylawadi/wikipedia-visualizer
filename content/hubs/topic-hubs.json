@@ -1,0 +1,723 @@
+{
+  "version": 1,
+  "generated": "2027-01-01",
+  "notes": "Primary hub per guide drives the breadcrumb. 'alsoSee' guides are listed on the hub but keep their own primary hub.",
+  "hubs": [
+    {
+      "slug": "moon-eclipses-and-tides",
+      "path": "/topics/moon-eclipses-and-tides",
+      "name": "The Moon, eclipses and tides",
+      "seoTitle": "Moon, eclipses and tides: visual guides",
+      "metaDescription": "Why the Moon changes shape, why eclipses are rare, and how the Moon pulls on the oceans.",
+      "intro": "The Moon's orbit around Earth explains three things people notice most: its changing phases, the eclipses that happen when Sun, Earth and Moon line up, and the daily rise and fall of the tides. These guides start with what you can see from your own window, then move to eclipse shadows and tidal cycles. Each one pairs a short answer with a diagram you can change and links to the agencies behind the numbers. For dates in the coming year, the 2027 eclipse and full moon guides are listed at the end.",
+      "sections": [
+        {
+          "title": "Moon phases and appearance",
+          "guides": [
+            "why-does-the-moon-change-shape",
+            "why-can-you-see-the-moon-during-the-day",
+            "why-does-the-moon-look-upside-down-in-the-southern-hemisphere",
+            "why-do-we-only-see-one-side-of-the-moon",
+            "how-far-away-is-the-moon"
+          ]
+        },
+        {
+          "title": "Full moon names",
+          "guides": [
+            "supermoon-vs-full-moon",
+            "what-is-a-blue-moon"
+          ]
+        },
+        {
+          "title": "Eclipses",
+          "guides": [
+            "solar-vs-lunar-eclipses",
+            "why-not-a-solar-eclipse-every-month",
+            "umbra-vs-penumbra",
+            "annular-vs-total-solar-eclipse"
+          ]
+        },
+        {
+          "title": "Tides",
+          "guides": [
+            "what-causes-tides",
+            "spring-tides-vs-neap-tides",
+            "what-is-a-king-tide"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "solar-eclipse-2027",
+        "lunar-eclipse-2027",
+        "full-moon-calendar-2027",
+        "first-moon-landing",
+        "what-is-the-largest-moon-in-the-solar-system"
+      ]
+    },
+    {
+      "slug": "sun-light-and-colour",
+      "path": "/topics/sun-light-and-colour",
+      "name": "The Sun, light and colour in the sky",
+      "seoTitle": "The Sun, light and colour in the sky: visual guides",
+      "metaDescription": "How the Sun works, what space weather does to Earth, and why the sky, clouds and rainbows look the way they do.",
+      "intro": "Almost every colour in the sky starts with sunlight. These guides explain the Sun itself, from its temperature to sunspots and solar flares, and then follow its light into Earth's atmosphere. There it is scattered into a blue sky, bent into rainbows and halos, and reflected off clouds and snow. The space weather guides show how eruptions on the Sun lead to auroras on Earth. Start with the colour of the Sun if you are new to the topic.",
+      "sections": [
+        {
+          "title": "The Sun",
+          "guides": [
+            "what-color-is-the-sun",
+            "how-hot-is-the-sun",
+            "how-long-does-sunlight-take-to-reach-earth",
+            "when-is-earth-closest-to-the-sun",
+            "what-are-sunspots"
+          ]
+        },
+        {
+          "title": "Space weather and auroras",
+          "guides": [
+            "what-is-a-solar-flare",
+            "what-is-a-coronal-mass-ejection",
+            "what-causes-the-northern-lights"
+          ]
+        },
+        {
+          "title": "Colour of sky, clouds and snow",
+          "guides": [
+            "why-is-the-sky-blue",
+            "why-are-clouds-white",
+            "why-is-snow-white",
+            "why-are-sunsets-blue-on-mars"
+          ]
+        },
+        {
+          "title": "Rainbows and halos",
+          "guides": [
+            "how-do-double-rainbows-form",
+            "what-causes-a-halo-around-the-sun"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "why-is-the-ocean-blue",
+        "why-is-neptune-blue",
+        "why-is-mars-red",
+        "what-is-plasma",
+        "what-is-the-south-atlantic-anomaly"
+      ]
+    },
+    {
+      "slug": "planets-and-moons",
+      "path": "/topics/planets-and-moons",
+      "name": "Planets, moons and small worlds",
+      "seoTitle": "Planets, moons and small worlds: visual guides",
+      "metaDescription": "Guides to the planets of the solar system, the moons that may hide oceans, and the asteroids, comets and dwarf planets beyond.",
+      "intro": "This collection tours the solar system from the inside out. It begins with Mercury, Venus and Mars, moves to the giant planets and the discoveries of Uranus and Neptune, then visits moons such as Titan, Io, Europa and Enceladus. The last section covers the small worlds: Pluto, the asteroid belt, the Kuiper Belt, comets and meteors. Each guide answers one question with a diagram and cites NASA or another primary source.",
+      "sections": [
+        {
+          "title": "Mercury and Venus",
+          "guides": [
+            "why-is-mercury-day-so-long",
+            "why-is-venus-so-hot"
+          ]
+        },
+        {
+          "title": "Mars",
+          "guides": [
+            "why-is-mars-red",
+            "how-big-is-mars",
+            "how-many-moons-does-mars-have",
+            "how-long-does-it-take-to-get-to-mars"
+          ]
+        },
+        {
+          "title": "Giant planets",
+          "guides": [
+            "how-big-is-jupiter",
+            "what-is-jupiters-great-red-spot",
+            "why-does-saturn-have-rings",
+            "how-many-moons-does-saturn-have",
+            "why-does-uranus-spin-on-its-side",
+            "who-discovered-uranus",
+            "why-is-neptune-blue",
+            "how-was-neptune-discovered"
+          ]
+        },
+        {
+          "title": "Moons with oceans and volcanoes",
+          "guides": [
+            "what-is-the-largest-moon-in-the-solar-system",
+            "what-is-titan",
+            "what-is-io",
+            "does-europa-have-an-ocean",
+            "what-is-enceladus"
+          ]
+        },
+        {
+          "title": "Dwarf planets, asteroids and comets",
+          "guides": [
+            "why-is-pluto-not-a-planet",
+            "what-is-the-asteroid-belt",
+            "what-is-the-kuiper-belt",
+            "what-is-the-oort-cloud",
+            "asteroid-vs-comet",
+            "when-will-halleys-comet-return",
+            "meteor-vs-meteorite",
+            "what-causes-meteor-showers"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-is-an-exoplanet",
+        "what-is-the-perseverance-rover",
+        "why-are-sunsets-blue-on-mars"
+      ]
+    },
+    {
+      "slug": "stars-galaxies-and-the-universe",
+      "path": "/topics/stars-galaxies-and-the-universe",
+      "name": "Stars, galaxies and the universe",
+      "seoTitle": "Stars, galaxies and the universe: visual guides",
+      "metaDescription": "How stars form and die, how far away galaxies are, and what astronomers know about the age and contents of the universe.",
+      "intro": "These guides step outward from the night sky to the edge of what telescopes can see. They explain constellations and the North Star, the life of stars from nebulae to supernovae and black holes, and the distances measured in light-years. The final section covers the Milky Way, other galaxies, dark matter, the age of the universe and planets around other stars. The 2027 astronomical events guide lists what to look for this year.",
+      "sections": [
+        {
+          "title": "Stars and the night sky",
+          "guides": [
+            "what-is-the-north-star",
+            "what-is-a-constellation",
+            "astronomical-events-2027"
+          ]
+        },
+        {
+          "title": "How stars live and die",
+          "guides": [
+            "what-is-a-nebula",
+            "what-is-a-supernova",
+            "what-is-a-black-hole"
+          ]
+        },
+        {
+          "title": "Galaxies, distances and other worlds",
+          "guides": [
+            "what-is-the-milky-way",
+            "what-is-a-galaxy",
+            "what-is-a-light-year",
+            "how-old-is-the-universe",
+            "what-is-dark-matter",
+            "what-is-an-exoplanet"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-is-the-james-webb-space-telescope",
+        "what-is-the-hubble-space-telescope",
+        "how-hot-is-the-sun",
+        "what-are-neutrinos",
+        "where-is-voyager-1"
+      ]
+    },
+    {
+      "slug": "flight-and-space-exploration",
+      "path": "/topics/flight-and-space-exploration",
+      "name": "Flight and space exploration",
+      "seoTitle": "Flight and space exploration: visual guides",
+      "metaDescription": "How planes and rockets fly, how satellites stay up, and the missions that took people and telescopes into space.",
+      "intro": "This collection links the physics of flight to the history of getting off the ground. It starts with how wings and rockets work and why satellites stay in orbit. It then follows the early space age, from Sputnik and Explorer 1 to the first people in space and the first Moon landing. The last section covers working missions: the International Space Station, the Hubble and James Webb telescopes, Voyager 1 and the Perseverance rover.",
+      "sections": [
+        {
+          "title": "How things fly",
+          "guides": [
+            "how-do-airplanes-fly",
+            "first-airplane-flight",
+            "how-do-rockets-work",
+            "how-do-satellites-stay-in-orbit"
+          ]
+        },
+        {
+          "title": "The early space age",
+          "guides": [
+            "what-was-sputnik",
+            "what-was-explorer-1",
+            "who-was-the-first-person-in-space",
+            "who-was-the-first-american-in-space",
+            "first-moon-landing"
+          ]
+        },
+        {
+          "title": "Missions and observatories",
+          "guides": [
+            "what-is-the-international-space-station",
+            "what-is-the-hubble-space-telescope",
+            "what-is-the-james-webb-space-telescope",
+            "where-is-voyager-1",
+            "what-is-the-perseverance-rover"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "how-does-gps-work",
+        "how-long-does-it-take-to-get-to-mars",
+        "what-is-the-south-atlantic-anomaly"
+      ]
+    },
+    {
+      "slug": "how-the-ocean-works",
+      "path": "/topics/how-the-ocean-works",
+      "name": "How the ocean works",
+      "seoTitle": "How the ocean works: visual guides",
+      "metaDescription": "How big and deep the ocean is, why it is salty and blue, and what drives its waves, currents and sea level.",
+      "intro": "The ocean covers most of Earth's surface, yet much of it is still unexplored. These guides explain its size, depth, saltiness and colour, then the forces that move it: wind-driven waves, rogue waves, rip currents, tsunamis and seiches. The currents section follows water around ocean gyres, the Gulf Stream and the global conveyor belt, and explains upwelling and sea level rise. For tides, see the Moon, eclipses and tides collection.",
+      "sections": [
+        {
+          "title": "Size, depth and the unexplored ocean",
+          "guides": [
+            "how-many-oceans-are-there",
+            "how-deep-is-the-ocean",
+            "how-much-of-the-ocean-has-been-explored",
+            "are-mermaids-real",
+            "why-is-the-ocean-blue",
+            "why-is-the-ocean-salty"
+          ]
+        },
+        {
+          "title": "Waves and dangerous water",
+          "guides": [
+            "what-causes-ocean-waves",
+            "what-are-rogue-waves",
+            "what-is-a-rip-current",
+            "what-causes-a-tsunami",
+            "what-is-a-seiche",
+            "what-causes-sea-foam"
+          ]
+        },
+        {
+          "title": "Currents, circulation and sea level",
+          "guides": [
+            "what-is-an-ocean-gyre",
+            "what-is-the-global-ocean-conveyor-belt",
+            "how-fast-is-the-gulf-stream",
+            "what-is-upwelling",
+            "is-sea-level-rising"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-causes-tides",
+        "what-is-storm-surge",
+        "what-is-the-sargasso-sea",
+        "what-is-a-king-tide",
+        "how-much-water-is-on-earth"
+      ]
+    },
+    {
+      "slug": "ocean-ecosystems",
+      "path": "/topics/ocean-ecosystems",
+      "name": "Ocean ecosystems and ocean health",
+      "seoTitle": "Ocean ecosystems and ocean health: visual guides",
+      "metaDescription": "Coral reefs, kelp forests, mangroves and the deep sea, and the threats they face from acidification, dead zones and plastic.",
+      "intro": "Ocean life depends on a handful of habitats, from sunlit coral reefs and kelp forests to coastal mangroves, estuaries and deep-sea hydrothermal vents. These guides explain how each habitat works and the role of plankton, which produce much of the oxygen that comes from the ocean. The last section covers the main threats, including coral bleaching, ocean acidification, dead zones, harmful algal blooms and plastic pollution.",
+      "sections": [
+        {
+          "title": "Reefs, forests and coasts",
+          "guides": [
+            "how-do-coral-reefs-form",
+            "what-causes-coral-bleaching",
+            "what-is-a-kelp-forest",
+            "what-are-mangroves",
+            "what-is-an-estuary",
+            "what-is-the-sargasso-sea"
+          ]
+        },
+        {
+          "title": "Life in open and deep water",
+          "guides": [
+            "what-are-plankton",
+            "how-much-oxygen-comes-from-the-ocean",
+            "what-is-bioluminescence",
+            "what-is-marine-snow",
+            "what-are-hydrothermal-vents"
+          ]
+        },
+        {
+          "title": "Threats to ocean health",
+          "guides": [
+            "what-is-ocean-acidification",
+            "what-is-a-dead-zone",
+            "what-causes-red-tide",
+            "what-is-the-great-pacific-garbage-patch",
+            "what-are-microplastics"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-is-upwelling",
+        "what-is-an-ocean-gyre",
+        "why-is-the-ocean-blue",
+        "how-deep-do-sperm-whales-dive"
+      ]
+    },
+    {
+      "slug": "marine-wildlife",
+      "path": "/topics/marine-wildlife",
+      "name": "Whales, turtles and migrating wildlife",
+      "seoTitle": "Whales, turtles and migrating wildlife: visual guides",
+      "metaDescription": "How big whales, sharks and rays grow, how deep they dive, how far they migrate, and how many of the rarest species are left.",
+      "intro": "These guides answer the questions people most often ask about marine animals: how big, how deep, how far and how many. They cover whales and dolphins, sea turtles, seals and sea lions, and sharks, rays and large fish. A migration section compares the journeys of humpback and gray whales with those of birds. Many figures come from NOAA Fisheries, and every guide cites its sources.",
+      "sections": [
+        {
+          "title": "Whales and dolphins",
+          "guides": [
+            "how-big-is-a-blue-whale",
+            "how-deep-do-sperm-whales-dive",
+            "why-are-beluga-whales-white",
+            "what-is-a-narwhal-tusk",
+            "how-many-north-atlantic-right-whales-are-left",
+            "are-orcas-dolphins",
+            "how-long-do-bottlenose-dolphins-live",
+            "how-many-vaquitas-are-left"
+          ]
+        },
+        {
+          "title": "Sea turtles",
+          "guides": [
+            "why-are-green-sea-turtles-called-green",
+            "how-deep-do-leatherback-turtles-dive",
+            "what-is-the-smallest-sea-turtle",
+            "how-did-the-hawksbill-turtle-get-its-name",
+            "why-are-loggerhead-turtles-called-loggerheads"
+          ]
+        },
+        {
+          "title": "Seals and sea lions",
+          "guides": [
+            "how-many-hawaiian-monk-seals-are-left",
+            "how-big-is-a-steller-sea-lion"
+          ]
+        },
+        {
+          "title": "Sharks, rays and fish",
+          "guides": [
+            "how-big-do-great-white-sharks-get",
+            "how-big-is-a-manta-ray",
+            "what-are-sawfish",
+            "how-big-do-atlantic-sturgeon-get",
+            "what-is-the-largest-pacific-salmon"
+          ]
+        },
+        {
+          "title": "Migration",
+          "guides": [
+            "why-do-birds-migrate",
+            "why-do-humpback-whales-migrate",
+            "how-far-do-gray-whales-migrate"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-are-plankton",
+        "what-is-bioluminescence",
+        "how-do-coral-reefs-form",
+        "what-is-a-kelp-forest"
+      ]
+    },
+    {
+      "slug": "weather-and-storms",
+      "path": "/topics/weather-and-storms",
+      "name": "Weather, storms and climate patterns",
+      "seoTitle": "Weather, storms and climate patterns: visual guides",
+      "metaDescription": "How clouds, thunderstorms, hurricanes and blizzards form, and the winds and ocean patterns that steer them.",
+      "intro": "This is the largest collection on the site. It starts with the everyday: clouds, humidity, dew, fog and the heat index. It then covers severe weather, from thunderstorms, hail and tornadoes to hurricanes, storm surge and nor'easters. A winter section explains blizzards, sleet, lake-effect snow, wind chill and the polar vortex. The last section describes the large-scale patterns behind it all, including the jet stream, calm belts such as the doldrums, El Niño and the monsoon.",
+      "sections": [
+        {
+          "title": "Clouds, rain and humidity",
+          "guides": [
+            "how-do-clouds-form",
+            "what-is-humidity",
+            "how-does-dew-form",
+            "what-is-fog",
+            "what-is-the-heat-index"
+          ]
+        },
+        {
+          "title": "Thunderstorms and tornadoes",
+          "guides": [
+            "how-do-thunderstorms-form",
+            "why-do-we-see-lightning-before-thunder",
+            "how-does-hail-form",
+            "how-do-tornadoes-form",
+            "what-are-straight-line-winds",
+            "what-is-a-flash-flood",
+            "what-is-a-dust-storm"
+          ]
+        },
+        {
+          "title": "Hurricanes and coastal storms",
+          "guides": [
+            "how-do-hurricanes-form",
+            "how-are-hurricanes-named",
+            "what-is-storm-surge",
+            "what-is-a-bomb-cyclone",
+            "what-is-a-noreaster"
+          ]
+        },
+        {
+          "title": "Winter weather",
+          "guides": [
+            "what-is-a-blizzard",
+            "sleet-vs-freezing-rain",
+            "what-is-lake-effect-snow",
+            "what-is-wind-chill",
+            "what-is-a-cold-wave",
+            "what-is-the-polar-vortex",
+            "does-groundhog-day-predict-the-weather"
+          ]
+        },
+        {
+          "title": "Winds and global patterns",
+          "guides": [
+            "what-causes-wind",
+            "what-is-the-jet-stream",
+            "what-are-the-doldrums",
+            "what-are-the-horse-latitudes",
+            "what-is-el-nino",
+            "what-is-a-monsoon"
+          ]
+        }
+      ],
+      "alsoSee": []
+    },
+    {
+      "slug": "planet-earth",
+      "path": "/topics/planet-earth",
+      "name": "Planet Earth: land, water and the atmosphere",
+      "seoTitle": "Planet Earth: land, water and air: visual guides",
+      "metaDescription": "How old and how big Earth is, what causes earthquakes, how landforms and glaciers form, and where Earth's water goes.",
+      "intro": "These guides cover the solid Earth and the water and air around it. They begin with Earth's size, age and magnetic field, then explain earthquakes, the Ring of Fire and geysers. The landforms section covers mountains, canyons, caves, sinkholes and deserts, followed by glaciers and permafrost. The water section follows the water cycle through groundwater, watersheds and drought, and the final sections cover the ozone layer, air quality and the oldest trees.",
+      "sections": [
+        {
+          "title": "Earth's size, age and magnetism",
+          "guides": [
+            "how-big-is-the-earth",
+            "how-old-is-the-earth",
+            "magnetic-north-vs-true-north",
+            "what-is-the-south-atlantic-anomaly",
+            "why-is-the-equator-hotter-than-the-poles"
+          ]
+        },
+        {
+          "title": "Earthquakes and volcanoes",
+          "guides": [
+            "what-causes-earthquakes",
+            "how-is-earthquake-magnitude-measured",
+            "what-is-the-ring-of-fire",
+            "how-do-geysers-work"
+          ]
+        },
+        {
+          "title": "Landforms",
+          "guides": [
+            "what-is-the-tallest-mountain-on-earth",
+            "how-was-the-grand-canyon-formed",
+            "how-are-caves-formed",
+            "what-causes-sinkholes",
+            "what-is-the-largest-desert-in-the-world"
+          ]
+        },
+        {
+          "title": "Ice and cold ground",
+          "guides": [
+            "how-do-glaciers-form",
+            "what-is-permafrost"
+          ]
+        },
+        {
+          "title": "Water on land",
+          "guides": [
+            "how-much-water-is-on-earth",
+            "what-is-the-water-cycle",
+            "what-is-groundwater",
+            "what-is-a-watershed",
+            "what-is-a-drought"
+          ]
+        },
+        {
+          "title": "Air",
+          "guides": [
+            "what-is-the-ozone-layer",
+            "what-is-aqi",
+            "what-causes-acid-rain"
+          ]
+        },
+        {
+          "title": "Trees",
+          "guides": [
+            "what-is-the-oldest-tree-in-the-world",
+            "why-do-leaves-change-color-in-fall"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "what-causes-a-tsunami",
+        "what-causes-the-seasons",
+        "is-sea-level-rising"
+      ]
+    },
+    {
+      "slug": "matter-energy-and-particles",
+      "path": "/topics/matter-energy-and-particles",
+      "name": "Matter, energy and particles",
+      "seoTitle": "Matter, energy and particles: visual guides",
+      "metaDescription": "Why ice floats, what plasma and isotopes are, how fusion and reactors work, and the particles of the Standard Model.",
+      "intro": "These guides move from everyday matter to the smallest particles physicists know. They start with states of matter, including ice, plasma and superconductors. The atoms section explains isotopes, nuclear fusion and how a nuclear reactor makes electricity. The particle physics section walks through the Standard Model: quarks, bosons and fermions, the Higgs boson, neutrinos, muons and antimatter, and the accelerators used to study them.",
+      "sections": [
+        {
+          "title": "States of matter",
+          "guides": [
+            "why-does-ice-float",
+            "what-is-plasma",
+            "what-is-superconductivity"
+          ]
+        },
+        {
+          "title": "Atoms and isotopes",
+          "guides": [
+            "what-are-isotopes",
+            "what-is-nuclear-fusion",
+            "how-does-a-nuclear-reactor-work"
+          ]
+        },
+        {
+          "title": "Particle physics",
+          "guides": [
+            "what-is-the-standard-model",
+            "what-are-quarks",
+            "bosons-vs-fermions",
+            "what-is-the-higgs-boson",
+            "what-are-neutrinos",
+            "what-are-muons",
+            "what-is-antimatter",
+            "how-do-particle-accelerators-work"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "how-hot-is-the-sun",
+        "how-does-mri-work",
+        "what-is-quantum-computing",
+        "what-is-dark-matter"
+      ]
+    },
+    {
+      "slug": "everyday-technology",
+      "path": "/topics/everyday-technology",
+      "name": "How everyday technology works",
+      "seoTitle": "How everyday technology works: visual guides",
+      "metaDescription": "How solar panels, heat pumps, batteries, touchscreens, Wi-Fi, GPS and encryption work, explained with diagrams.",
+      "intro": "These guides explain the technology people use every day, one device at a time. The energy section covers solar panels, wind turbines, batteries, heat pumps, LED lights and microwave ovens. Other sections explain touchscreens, noise-cancelling headphones and MRI scanners, then the networks behind Wi-Fi, undersea internet cables and GPS. The last section covers encryption, quantum computing and the new post-quantum methods designed to keep data safe.",
+      "sections": [
+        {
+          "title": "Energy at home",
+          "guides": [
+            "how-do-solar-panels-work",
+            "how-do-wind-turbines-work",
+            "how-do-batteries-work",
+            "how-does-a-heat-pump-work",
+            "how-do-led-lights-work",
+            "how-do-microwave-ovens-heat-food"
+          ]
+        },
+        {
+          "title": "Devices and medicine",
+          "guides": [
+            "how-do-touchscreens-work",
+            "how-do-noise-cancelling-headphones-work",
+            "how-does-mri-work"
+          ]
+        },
+        {
+          "title": "Networks and navigation",
+          "guides": [
+            "how-does-wifi-work",
+            "how-do-undersea-internet-cables-work",
+            "how-does-gps-work"
+          ]
+        },
+        {
+          "title": "Computing and encryption",
+          "guides": [
+            "how-does-encryption-work",
+            "what-is-post-quantum-cryptography",
+            "what-is-quantum-computing"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "how-does-a-nuclear-reactor-work",
+        "what-is-superconductivity",
+        "how-do-satellites-stay-in-orbit"
+      ]
+    },
+    {
+      "slug": "time-calendars-and-2027",
+      "path": "/topics/time-calendars-and-2027",
+      "name": "Time, calendars and the year 2027",
+      "seoTitle": "Time, calendars and the year 2027: guides",
+      "metaDescription": "Why we have seasons, leap years and time zones, the 2027 sky calendar, and the zodiac and calendar traditions of the new year.",
+      "intro": "This collection explains how people measure the year, and what 2027 holds. The science sections cover the seasons, solstices and equinoxes, leap years, time zones and the International Date Line, followed by the dates of the 2027 eclipses and full moons. The final section covers cultural traditions such as the Chinese zodiac, Western astrology and numerology. Those guides explain what each tradition says and where it comes from. They are belief systems, not science, and the guides say so.",
+      "sections": [
+        {
+          "title": "Seasons and the year",
+          "guides": [
+            "what-causes-the-seasons",
+            "solstice-vs-equinox"
+          ]
+        },
+        {
+          "title": "Measuring time",
+          "guides": [
+            "why-do-we-have-leap-years",
+            "why-do-we-have-time-zones",
+            "what-is-the-international-date-line"
+          ]
+        },
+        {
+          "title": "2027 sky calendar",
+          "guides": [
+            "solar-eclipse-2027",
+            "lunar-eclipse-2027",
+            "full-moon-calendar-2027"
+          ]
+        },
+        {
+          "title": "Zodiac and calendar traditions (cultural belief, not science)",
+          "guides": [
+            "chinese-new-year-2027",
+            "chinese-zodiac-2027-year-of-the-fire-goat",
+            "zodiac-signs-dates-and-meanings",
+            "zodiac-elements",
+            "2027-horoscope-all-zodiac-signs",
+            "what-is-mercury-retrograde",
+            "mercury-retrograde-2027-dates",
+            "2027-numerology-meaning"
+          ]
+        }
+      ],
+      "alsoSee": [
+        "astronomical-events-2027",
+        "when-is-earth-closest-to-the-sun",
+        "what-is-a-constellation",
+        "does-groundhog-day-predict-the-weather"
+      ]
+    }
+  ],
+  "unassigned": [
+    {
+      "slug": "what-is-dna",
+      "reason": "No cluster of life-science guides yet; stays in the directory only."
+    },
+    {
+      "slug": "what-is-the-doomsday-clock",
+      "reason": "Science-and-society topic with no cluster; stays in the directory only."
+    }
+  ]
+}

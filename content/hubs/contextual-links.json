@@ -1,0 +1,889 @@
+{
+ "version": 1,
+ "generated": "2027-01-01",
+ "notes": "Candidate in-body links: link the first occurrence of 'anchor' in paragraph index 'paragraph' (0-based) of the guide body. Max 3 per guide. Do not change any text.",
+ "contextual": {
+  "what-causes-the-seasons": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "solstice",
+    "paragraph": 3,
+    "context": "ther usually comes in July and August, weeks after the June solstice."
+   }
+  ],
+  "why-is-the-ocean-blue": [
+   {
+    "target": "what-are-plankton",
+    "anchor": "phytoplankton",
+    "paragraph": 2,
+    "context": "hings change the colour too. Tiny drifting organisms called phytoplankton are plentiful near the surface, and scientists read ocean c"
+   }
+  ],
+  "why-are-sunsets-blue-on-mars": [
+   {
+    "target": "what-is-the-perseverance-rover",
+    "anchor": "Perseverance",
+    "paragraph": 2,
+    "context": "Rovers have photographed this many times. NASA's Perseverance captured a Martian sunset on 9 November 2021, its 257th Mar"
+   }
+  ],
+  "what-causes-the-northern-lights": [
+   {
+    "target": "what-is-a-coronal-mass-ejection",
+    "anchor": "coronal mass ejection",
+    "paragraph": 3,
+    "context": "brightest around midnight. The biggest displays come when a coronal mass ejection from the Sun reaches Earth and sets off a geomagnetic storm"
+   }
+  ],
+  "why-is-snow-white": [
+   {
+    "target": "how-do-glaciers-form",
+    "anchor": "Glacier",
+    "paragraph": 2,
+    "context": "Glacier ice follows the same rule. Ice full of small bubbles looks "
+   }
+  ],
+  "what-causes-earthquakes": [
+   {
+    "target": "what-is-the-ring-of-fire",
+    "anchor": "Ring of Fire",
+    "paragraph": 1,
+    "context": "trike around the rim of the Pacific, in the zone called the Ring of Fire, where ocean plates sink beneath their neighbours."
+   }
+  ],
+  "meteor-vs-meteorite": [
+   {
+    "target": "what-causes-meteor-showers",
+    "anchor": "Meteor showers",
+    "paragraph": 2,
+    "context": "Meteor showers happen when Earth passes through the dusty trail left by a "
+   }
+  ],
+  "why-is-pluto-not-a-planet": [
+   {
+    "target": "what-is-the-kuiper-belt",
+    "anchor": "Kuiper Belt",
+    "paragraph": 0,
+    "context": "astronomers began finding similar worlds farther out in the Kuiper Belt."
+   }
+  ],
+  "how-do-hurricanes-form": [
+   {
+    "target": "how-do-thunderstorms-form",
+    "anchor": "thunderstorms",
+    "paragraph": 0,
+    "context": "ingredients: a weather disturbance to start it, warm water, thunderstorms and low wind shear. Many begin as a tropical wave."
+   }
+  ],
+  "what-causes-a-tsunami": [
+   {
+    "target": "what-causes-earthquakes",
+    "anchor": "earthquake",
+    "paragraph": 0,
+    "context": "A large undersea earthquake can suddenly displace a huge volume of ocean. That disturba"
+   }
+  ],
+  "why-is-the-equator-hotter-than-the-poles": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "equinox",
+    "paragraph": 1,
+    "context": "At an equinox, NASA estimates the tropics get about 90 percent of the equ"
+   }
+  ],
+  "what-is-the-international-date-line": [
+   {
+    "target": "why-do-we-have-time-zones",
+    "anchor": "time zones",
+    "paragraph": 0,
+    "context": "e tells you the hour, not the date. Travel west through the time zones and your clock keeps turning back. Go far enough and you wo"
+   }
+  ],
+  "what-is-a-black-hole": [
+   {
+    "target": "what-is-a-supernova",
+    "anchor": "supernova",
+    "paragraph": 0,
+    "context": "s runs out of fuel in its core, collapses and explodes as a supernova. If the crushed core left behind is more than about three t"
+   },
+   {
+    "target": "what-is-a-light-year",
+    "anchor": "light-years",
+    "paragraph": 2,
+    "context": "d by glowing hot matter in the galaxy M87, about 55 million light-years away."
+   },
+   {
+    "target": "what-is-the-milky-way",
+    "anchor": "Milky Way",
+    "paragraph": 1,
+    "context": "s, sit at the centres of most large galaxies, including the Milky Way. Some black holes pack millions of Suns' worth of mass into"
+   }
+  ],
+  "how-do-solar-panels-work": [
+   {
+    "target": "how-do-batteries-work",
+    "anchor": "battery",
+    "paragraph": 0,
+    "context": "Those electrons build up a voltage, like the terminals of a battery, and current flows when the cell is connected to a circuit."
+   }
+  ],
+  "how-do-satellites-stay-in-orbit": [
+   {
+    "target": "what-is-the-international-space-station",
+    "anchor": "International Space Station",
+    "paragraph": 1,
+    "context": "t 100 to 200 miles of space. A satellite there, such as the International Space Station, goes round in about 90 minutes."
+   }
+  ],
+  "why-do-birds-migrate": [
+   {
+    "target": "what-is-the-north-star",
+    "anchor": "North Star",
+    "paragraph": 1,
+    "context": "ral cues. Indigo buntings learn the star pattern around the North Star, and others use Earth's magnetic field, the setting sun, co"
+   }
+  ],
+  "how-are-caves-formed": [
+   {
+    "target": "what-causes-sinkholes",
+    "anchor": "sinkholes",
+    "paragraph": 2,
+    "context": "Caves, sinking streams and sinkholes together make a landscape called karst. Some of the dissolv"
+   }
+  ],
+  "how-do-tornadoes-form": [
+   {
+    "target": "how-do-thunderstorms-form",
+    "anchor": "thunderstorm",
+    "paragraph": 0,
+    "context": "Inside a big thunderstorm, warm, humid air rises while cool air falls with rain or ha"
+   }
+  ],
+  "what-is-el-nino": [
+   {
+    "target": "what-is-a-drought",
+    "anchor": "droughts",
+    "paragraph": 1,
+    "context": "ings record rainfall to Peru, Chile and Ecuador, and severe droughts to Australia, Indonesia and parts of southern Asia."
+   },
+   {
+    "target": "what-is-upwelling",
+    "anchor": "upwelling",
+    "paragraph": 0,
+    "context": " those winds weaken, the warm water moves back east and the upwelling of cold water weakens."
+   }
+  ],
+  "how-is-earthquake-magnitude-measured": [
+   {
+    "target": "what-causes-earthquakes",
+    "anchor": "earthquake",
+    "paragraph": 1,
+    "context": "Magnitude is not the same as intensity. An earthquake has one magnitude, but many intensity values, because shaki"
+   }
+  ],
+  "asteroid-vs-comet": [
+   {
+    "target": "what-is-the-kuiper-belt",
+    "anchor": "Kuiper Belt",
+    "paragraph": 1,
+    "context": "Comets come from the icy outer solar system, including the Kuiper Belt beyond Neptune and the distant Oort Cloud. Short-period com"
+   },
+   {
+    "target": "what-is-the-oort-cloud",
+    "anchor": "Oort Cloud",
+    "paragraph": 1,
+    "context": "m, including the Kuiper Belt beyond Neptune and the distant Oort Cloud. Short-period comets go around the Sun in less than 200 yea"
+   }
+  ],
+  "what-is-a-galaxy": [
+   {
+    "target": "what-is-a-light-year",
+    "anchor": "light-years",
+    "paragraph": 0,
+    "context": "The Milky Way is about 100,000 light-years across. The Sun sits about 8 kiloparsecs, roughly 26,000 li"
+   },
+   {
+    "target": "what-is-the-milky-way",
+    "anchor": "Milky Way",
+    "paragraph": 0,
+    "context": "The Milky Way is about 100,000 light-years across. The Sun sits about 8 k"
+   }
+  ],
+  "how-old-is-the-universe": [
+   {
+    "target": "what-is-a-supernova",
+    "anchor": "supernovae",
+    "paragraph": 1,
+    "context": "sion is speeding up. In 1998 astronomers found that certain supernovae were fainter than expected, and scientists suspect dark ene"
+   }
+  ],
+  "what-is-a-nebula": [
+   {
+    "target": "what-is-the-hubble-space-telescope",
+    "anchor": "Hubble Space Telescope",
+    "paragraph": 1,
+    "context": "Pillars of Creation in the Eagle Nebula, made famous by the Hubble Space Telescope in 1995. The four pillars are mostly cool molecular hydroge"
+   },
+   {
+    "target": "what-is-a-light-year",
+    "anchor": "light-years",
+    "paragraph": 1,
+    "context": "ar hydrogen and dust, and the tallest stretches about three light-years, three-quarters of the way from the Sun to the next nearest"
+   }
+  ],
+  "what-is-a-supernova": [
+   {
+    "target": "what-is-a-black-hole",
+    "anchor": "black hole",
+    "paragraph": 2,
+    "context": ". Stars more than about 10 times the Sun's size may leave a black hole instead."
+   },
+   {
+    "target": "what-is-a-nebula",
+    "anchor": "nebula",
+    "paragraph": 2,
+    "context": "ry dense core inside an expanding cloud of hot gas called a nebula. Stars more than about 10 times the Sun's size may leave a "
+   },
+   {
+    "target": "what-is-the-milky-way",
+    "anchor": "Milky Way",
+    "paragraph": 0,
+    "context": "think two or three happen each century in a galaxy like the Milky Way, but space dust hides most of ours, so they observe a few h"
+   }
+  ],
+  "what-causes-meteor-showers": [
+   {
+    "target": "what-is-a-constellation",
+    "anchor": "constellation",
+    "paragraph": 0,
+    "context": "Showers are usually named after the star or constellation where their meteors seem to start. The Perseids appear to s"
+   }
+  ],
+  "how-far-away-is-the-moon": [
+   {
+    "target": "first-moon-landing",
+    "anchor": "Apollo 11",
+    "paragraph": 0,
+    "context": "o precisely because astronauts left mirrors on the surface. Apollo 11 placed the first laser reflector in the Sea of Tranquillity"
+   }
+  ],
+  "what-causes-sinkholes": [
+   {
+    "target": "what-is-groundwater",
+    "anchor": "groundwater",
+    "paragraph": 2,
+    "context": "eaking underground pipes, old construction pits and pumping groundwater can all trigger collapses, and they form faster along highw"
+   }
+  ],
+  "what-is-the-ring-of-fire": [
+   {
+    "target": "what-causes-earthquakes",
+    "anchor": "Earthquakes",
+    "paragraph": 2,
+    "context": "renches, which form where the sinking plate bends downward. Earthquakes come from the plates scraping against each other and from t"
+   }
+  ],
+  "what-is-the-heat-index": [
+   {
+    "target": "what-is-humidity",
+    "anchor": "relative humidity",
+    "paragraph": 0,
+    "context": "jump quickly. At an air temperature of 96°F with 65 percent relative humidity, the heat index is 121°F."
+   }
+  ],
+  "why-does-uranus-spin-on-its-side": [
+   {
+    "target": "who-discovered-uranus",
+    "anchor": "William Herschel",
+    "paragraph": 2,
+    "context": "William Herschel discovered Uranus in 1781, at first thinking it was a comet"
+   }
+  ],
+  "what-is-a-rip-current": [
+   {
+    "target": "what-is-an-estuary",
+    "anchor": "estuaries",
+    "paragraph": 2,
+    "context": "are tidal currents flowing through inlets and the mouths of estuaries."
+   }
+  ],
+  "what-is-io": [
+   {
+    "target": "what-is-the-largest-moon-in-the-solar-system",
+    "anchor": "Ganymede",
+    "paragraph": 0,
+    "context": "ity and precisely timed tugs from its neighbours Europa and Ganymede, so tides raise and lower its solid surface by as much as 1"
+   },
+   {
+    "target": "does-europa-have-an-ocean",
+    "anchor": "Europa",
+    "paragraph": 0,
+    "context": "ormous gravity and precisely timed tugs from its neighbours Europa and Ganymede, so tides raise and lower its solid surface by"
+   },
+   {
+    "target": "what-is-plasma",
+    "anchor": "plasma",
+    "paragraph": 2,
+    "context": "l from Io every second. The ionised gas forms a ring-shaped plasma torus of intense radiation that inflates Jupiter's magnetos"
+   }
+  ],
+  "what-causes-red-tide": [
+   {
+    "target": "how-do-hurricanes-form",
+    "anchor": "hurricanes",
+    "paragraph": 0,
+    "context": "ion and high water temperatures help a bloom take hold, and hurricanes, floods and droughts can set one off."
+   },
+   {
+    "target": "what-is-a-drought",
+    "anchor": "droughts",
+    "paragraph": 0,
+    "context": "eratures help a bloom take hold, and hurricanes, floods and droughts can set one off."
+   }
+  ],
+  "what-is-the-largest-moon-in-the-solar-system": [
+   {
+    "target": "what-causes-the-northern-lights",
+    "anchor": "auroras",
+    "paragraph": 1,
+    "context": "which the Galileo spacecraft found in 1996. The field makes auroras glow around its north and south poles."
+   }
+  ],
+  "when-will-halleys-comet-return": [
+   {
+    "target": "what-causes-meteor-showers",
+    "anchor": "meteor showers",
+    "paragraph": 2,
+    "context": "Debris shed by the comet creates two weak meteor showers each year. The Eta Aquarids peak in May and the Orionids in"
+   }
+  ],
+  "what-is-the-oort-cloud": [
+   {
+    "target": "what-is-the-kuiper-belt",
+    "anchor": "Kuiper Belt",
+    "paragraph": 0,
+    "context": "oud lies far beyond Pluto and the most distant edges of the Kuiper Belt. It is so far away that NASA has no direct images of it."
+   }
+  ],
+  "how-much-oxygen-comes-from-the-ocean": [
+   {
+    "target": "what-are-plankton",
+    "anchor": "Phytoplankton",
+    "paragraph": 1,
+    "context": "Phytoplankton need sunlight, carbon dioxide and nutrients, and in large p"
+   }
+  ],
+  "what-is-the-great-pacific-garbage-patch": [
+   {
+    "target": "what-is-an-ocean-gyre",
+    "anchor": "gyres",
+    "paragraph": 0,
+    "context": "Garbage patches form where rotating ocean currents called gyres pull floating debris toward their centres. There are five m"
+   },
+   {
+    "target": "what-are-microplastics",
+    "anchor": "microplastics",
+    "paragraph": 1,
+    "context": "NOAA compares the microplastics in the patch to pepper flakes swirling in a soup. Winds and"
+   }
+  ],
+  "what-is-an-ocean-gyre": [
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 1,
+    "context": "ome of the fastest non-tidal currents on Earth, such as the Gulf Stream in the North Atlantic and the Kuroshio in the North Pacific"
+   }
+  ],
+  "what-is-the-polar-vortex": [
+   {
+    "target": "what-is-the-jet-stream",
+    "anchor": "jet stream",
+    "paragraph": 1,
+    "context": "The jet stream, a band of reliably strong wind, normally helps keep colder"
+   }
+  ],
+  "how-do-thunderstorms-form": [
+   {
+    "target": "what-is-a-flash-flood",
+    "anchor": "flash flooding",
+    "paragraph": 1,
+    "context": "e most dangerous stage, when large hail, damaging winds and flash flooding can occur."
+   }
+  ],
+  "what-are-straight-line-winds": [
+   {
+    "target": "how-do-thunderstorms-form",
+    "anchor": "Thunderstorm",
+    "paragraph": 1,
+    "context": "Thunderstorm wind damage is more common than tornado damage. It makes up"
+   },
+   {
+    "target": "how-do-tornadoes-form",
+    "anchor": "tornado",
+    "paragraph": 1,
+    "context": "Thunderstorm wind damage is more common than tornado damage. It makes up half of all severe weather reports in t"
+   }
+  ],
+  "how-much-water-is-on-earth": [
+   {
+    "target": "how-do-glaciers-form",
+    "anchor": "glaciers",
+    "paragraph": 1,
+    "context": "easy reach. About 68.7 percent of it is frozen in ice caps, glaciers and permanent snow, and another 30 percent is underground."
+   }
+  ],
+  "how-big-is-a-blue-whale": [
+   {
+    "target": "how-deep-do-sperm-whales-dive",
+    "anchor": "sperm whale",
+    "paragraph": 0,
+    "context": "about 165 tons, which is more than three times a large male sperm whale."
+   }
+  ],
+  "what-is-dark-matter": [
+   {
+    "target": "what-is-a-galaxy",
+    "anchor": "galaxies",
+    "paragraph": 0,
+    "context": "stitution found evidence for dark matter while studying how galaxies rotate."
+   }
+  ],
+  "what-are-neutrinos": [
+   {
+    "target": "what-is-nuclear-fusion",
+    "anchor": "nuclear fusion",
+    "paragraph": 2,
+    "context": "They come from nuclear fusion in the Sun, nuclear reactors, particle accelerators and nat"
+   },
+   {
+    "target": "what-are-muons",
+    "anchor": "muon",
+    "paragraph": 1,
+    "context": "There are three known types: the electron, muon and tau neutrino. Neutrinos switch between these types as t"
+   },
+   {
+    "target": "how-do-particle-accelerators-work",
+    "anchor": "particle accelerators",
+    "paragraph": 2,
+    "context": "They come from nuclear fusion in the Sun, nuclear reactors, particle accelerators and natural radioactivity. Even a banana gives off neutrino"
+   }
+  ],
+  "what-is-superconductivity": [
+   {
+    "target": "how-does-mri-work",
+    "anchor": "MRI",
+    "paragraph": 2,
+    "context": "ful magnets. These magnets create the strong fields used in MRI scanners and steer particle beams in accelerators."
+   }
+  ],
+  "what-is-the-higgs-boson": [
+   {
+    "target": "how-do-particle-accelerators-work",
+    "anchor": "Large Hadron Collider",
+    "paragraph": 0,
+    "context": "s proposed the particle in 1964. Confirming it required the Large Hadron Collider at CERN, the largest particle accelerator in the world."
+   }
+  ],
+  "what-is-antimatter": [
+   {
+    "target": "what-is-the-standard-model",
+    "anchor": "Standard Model",
+    "paragraph": 1,
+    "context": "le for every billion matter-antimatter pairs, more than the Standard Model of physics can explain."
+   }
+  ],
+  "is-sea-level-rising": [
+   {
+    "target": "how-do-glaciers-form",
+    "anchor": "glaciers",
+    "paragraph": 0,
+    "context": "add water height. Seawater expands as it warms, and melting glaciers and ice sheets on land pour extra water into the ocean."
+   }
+  ],
+  "what-is-plasma": [
+   {
+    "target": "what-is-nuclear-fusion",
+    "anchor": "fusion",
+    "paragraph": 2,
+    "context": "Confining hot plasma is the central challenge for fusion reactor designs such as tokamaks and stellarators. Research"
+   }
+  ],
+  "what-is-the-standard-model": [
+   {
+    "target": "what-are-quarks",
+    "anchor": "quarks",
+    "paragraph": 0,
+    "context": "The 12 matter particles split into six quarks and six leptons, each set arranged in three generations. Ev"
+   },
+   {
+    "target": "what-is-the-higgs-boson",
+    "anchor": "Higgs boson",
+    "paragraph": 1,
+    "context": "m, and the W and Z bosons carry the weak force. In 2012 the Higgs boson, the final piece of the model, was found at the Large Hadro"
+   },
+   {
+    "target": "how-do-particle-accelerators-work",
+    "anchor": "Large Hadron Collider",
+    "paragraph": 1,
+    "context": "Higgs boson, the final piece of the model, was found at the Large Hadron Collider."
+   }
+  ],
+  "what-are-muons": [
+   {
+    "target": "what-is-the-standard-model",
+    "anchor": "Standard Model",
+    "paragraph": 0,
+    "context": "The Standard Model sorts leptons into three generations. The electron belongs "
+   },
+   {
+    "target": "what-are-neutrinos",
+    "anchor": "neutrino",
+    "paragraph": 0,
+    "context": " and the heavier tau to the third, each paired with its own neutrino."
+   }
+  ],
+  "how-big-is-a-manta-ray": [
+   {
+    "target": "what-is-upwelling",
+    "anchor": "upwelling",
+    "paragraph": 1,
+    "context": "are seasonal visitors to productive coastlines with regular upwelling, gathering at cleaning sites to feed and mate."
+   },
+   {
+    "target": "what-are-plankton",
+    "anchor": "plankton",
+    "paragraph": 0,
+    "context": "and swim with their mouths wide open, channelling water and plankton inside. Their prey includes euphausiids, copepods, mysids, "
+   }
+  ],
+  "who-was-the-first-person-in-space": [
+   {
+    "target": "who-was-the-first-american-in-space",
+    "anchor": "Alan Shepard",
+    "paragraph": 1,
+    "context": "Less than a month later, on 5 May 1961, Alan Shepard became the first American in space. His Freedom 7 flight wa"
+   }
+  ],
+  "what-was-sputnik": [
+   {
+    "target": "what-was-explorer-1",
+    "anchor": "Explorer 1",
+    "paragraph": 2,
+    "context": "The United States responded quickly. Explorer 1 launched on 31 January 1958, and NASA opened for business o"
+   },
+   {
+    "target": "how-do-batteries-work",
+    "anchor": "batteries",
+    "paragraph": 1,
+    "context": "Its batteries ran out on 26 October, and it fell back into the atmosphere"
+   }
+  ],
+  "what-was-explorer-1": [
+   {
+    "target": "what-was-sputnik",
+    "anchor": "Sputnik",
+    "paragraph": 0,
+    "context": "It went up almost four months after the Soviet Sputnik of 4 October 1957, which carried no scientific instruments."
+   }
+  ],
+  "what-is-the-hubble-space-telescope": [
+   {
+    "target": "what-is-a-galaxy",
+    "anchor": "galaxies",
+    "paragraph": 2,
+    "context": " moons around Pluto and supermassive black holes in distant galaxies. More than 23,000 peer-reviewed papers have been published "
+   },
+   {
+    "target": "what-is-a-black-hole",
+    "anchor": "black holes",
+    "paragraph": 2,
+    "context": "shing into Jupiter, new moons around Pluto and supermassive black holes in distant galaxies. More than 23,000 peer-reviewed papers "
+   }
+  ],
+  "what-is-the-sargasso-sea": [
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 0,
+    "context": "rth Atlantic Subtropical Gyre, a huge loop of currents. The Gulf Stream marks its western edge, the North Atlantic Current its nort"
+   },
+   {
+    "target": "what-is-an-ocean-gyre",
+    "anchor": "Gyre",
+    "paragraph": 0,
+    "context": "The sea sits inside the North Atlantic Subtropical Gyre, a huge loop of currents. The Gulf Stream marks its western"
+   }
+  ],
+  "what-is-marine-snow": [
+   {
+    "target": "what-are-plankton",
+    "anchor": "phytoplankton",
+    "paragraph": 0,
+    "context": "Most of it begins with phytoplankton and microbes near the surface. The particles clump together"
+   }
+  ],
+  "what-is-the-global-ocean-conveyor-belt": [
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 0,
+    "context": " in the far North Atlantic. Warm water carried north by the Gulf Stream loses heat to the cold air of the Norwegian Sea, becoming c"
+   },
+   {
+    "target": "what-is-upwelling",
+    "anchor": "upwelling",
+    "paragraph": 1,
+    "context": "ually returns to the surface through mixing and wind-driven upwelling."
+   }
+  ],
+  "what-are-rogue-waves": [
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 1,
+    "context": "d when storm waves run against a strong current such as the Gulf Stream."
+   }
+  ],
+  "how-fast-is-the-gulf-stream": [
+   {
+    "target": "what-is-the-global-ocean-conveyor-belt",
+    "anchor": "conveyor belt",
+    "paragraph": 1,
+    "context": "The Gulf Stream also feeds the global ocean conveyor belt. In the Norwegian Sea its water loses heat to the cold air "
+   }
+  ],
+  "bosons-vs-fermions": [
+   {
+    "target": "what-are-neutrinos",
+    "anchor": "neutrinos",
+    "paragraph": 0,
+    "context": "m into six quarks and six leptons, such as the electron and neutrinos, arranged in three generations, and quarks build protons an"
+   },
+   {
+    "target": "what-are-quarks",
+    "anchor": "quarks",
+    "paragraph": 0,
+    "context": "ions are the particles of matter. CERN groups them into six quarks and six leptons, such as the electron and neutrinos, arrang"
+   },
+   {
+    "target": "what-is-the-higgs-boson",
+    "anchor": "Higgs boson",
+    "paragraph": 1,
+    "context": "rong force and the W and Z bosons the weak force, while the Higgs boson, announced at CERN on 4 July 2012, is linked to mass."
+   }
+  ],
+  "what-is-a-coronal-mass-ejection": [
+   {
+    "target": "what-is-a-solar-flare",
+    "anchor": "solar flare",
+    "paragraph": 2,
+    "context": " reconnection on the Sun. That can also release energy as a solar flare, which then accompanies the CME's launch."
+   }
+  ],
+  "what-is-the-largest-pacific-salmon": [
+   {
+    "target": "what-is-an-estuary",
+    "anchor": "estuaries",
+    "paragraph": 1,
+    "context": "Young Chinook grow in freshwater streams, estuaries and wetlands, eating insects and small crustaceans. They th"
+   }
+  ],
+  "how-big-is-jupiter": [
+   {
+    "target": "what-is-the-largest-moon-in-the-solar-system",
+    "anchor": "Ganymede",
+    "paragraph": 2,
+    "context": "l Union recognises 115 moons of Jupiter, led by Io, Europa, Ganymede and Callisto. Jupiter also has faint rings of small, dark p"
+   },
+   {
+    "target": "where-is-voyager-1",
+    "anchor": "Voyager 1",
+    "paragraph": 2,
+    "context": "lso has faint rings of small, dark particles, discovered by Voyager 1 in 1979."
+   },
+   {
+    "target": "does-europa-have-an-ocean",
+    "anchor": "Europa",
+    "paragraph": 2,
+    "context": "ronomical Union recognises 115 moons of Jupiter, led by Io, Europa, Ganymede and Callisto. Jupiter also has faint rings of sma"
+   }
+  ],
+  "how-do-clouds-form": [
+   {
+    "target": "what-is-humidity",
+    "anchor": "relative humidity",
+    "paragraph": 0,
+    "context": "re. Once it cools to its dew point, it reaches 100 per cent relative humidity."
+   }
+  ],
+  "what-is-humidity": [
+   {
+    "target": "what-is-the-heat-index",
+    "anchor": "heat index",
+    "paragraph": 2,
+    "context": " the air feels muggy. Relative humidity also feeds into the heat index, which estimates how hot it feels."
+   }
+  ],
+  "what-is-a-dust-storm": [
+   {
+    "target": "how-do-thunderstorms-form",
+    "anchor": "thunderstorm",
+    "paragraph": 0,
+    "context": "In a haboob, air sinking from a travelling thunderstorm spreads out ahead of it along the ground. Winds of up to 60"
+   }
+  ],
+  "what-is-the-milky-way": [
+   {
+    "target": "what-is-a-galaxy",
+    "anchor": "galaxy",
+    "paragraph": 0,
+    "context": "The pale band of light that crosses a dark night sky is the galaxy's disk of stars, seen edge-on from inside. That milky look "
+   }
+  ],
+  "when-is-earth-closest-to-the-sun": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "solstice",
+    "paragraph": 1,
+    "context": " to whichever hemisphere leans toward the Sun. The December solstice falls within about two weeks of perihelion only by coincide"
+   }
+  ],
+  "how-long-does-it-take-to-get-to-mars": [
+   {
+    "target": "how-do-rockets-work",
+    "anchor": "rocket",
+    "paragraph": 0,
+    "context": "ears, Earth and Mars are placed so the trip needs the least rocket fuel."
+   }
+  ],
+  "2027-horoscope-all-zodiac-signs": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "equinox",
+    "paragraph": 0,
+    "context": "hat path into 12 equal signs, and Aries begins at the March equinox. In 2027 that equinox falls on 20 March at 20:25 UTC."
+   }
+  ],
+  "chinese-zodiac-2027-year-of-the-fire-goat": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "solstice",
+    "paragraph": 2,
+    "context": "ates Lunar New Year to the second new moon after the winter solstice, which in 2027 is 6 February. Lichun, the solar term called"
+   }
+  ],
+  "zodiac-signs-dates-and-meanings": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "equinox",
+    "paragraph": 0,
+    "context": "logy names a sign for each part. Aries starts at the spring equinox, still sometimes called the first point in Aries."
+   }
+  ],
+  "astronomical-events-2027": [
+   {
+    "target": "annular-vs-total-solar-eclipse",
+    "anchor": "annular eclipse",
+    "paragraph": 1,
+    "context": "On 6 February, an annular eclipse leaves a ring of Sun around the Moon for up to 7 minutes 51"
+   }
+  ],
+  "chinese-new-year-2027": [
+   {
+    "target": "solstice-vs-equinox",
+    "anchor": "solstice",
+    "paragraph": 0,
+    "context": "ar's Day as the day of the second new moon after the winter solstice. The solstice falls on 22 December 2026 in Hong Kong, and t"
+   }
+  ],
+  "lunar-eclipse-2027": [
+   {
+    "target": "umbra-vs-penumbra",
+    "anchor": "penumbra",
+    "paragraph": 0,
+    "context": "s a dark inner part, the umbra, and a faint outer part, the penumbra. In a penumbral eclipse the Moon misses the umbra. NASA war"
+   }
+  ],
+  "full-moon-calendar-2027": [
+   {
+    "target": "annular-vs-total-solar-eclipse",
+    "anchor": "annular eclipse",
+    "paragraph": 2,
+    "context": " moons in between bring both solar eclipses of the year. An annular eclipse falls on 6 February and a total eclipse on 2 August."
+   }
+  ],
+  "what-is-a-bomb-cyclone": [
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 0,
+    "context": "forms off the US East Coast, where warm, moist air over the Gulf Stream sits beside cold air from the continent. When the cold air "
+   }
+  ],
+  "how-does-encryption-work": [
+   {
+    "target": "what-is-quantum-computing",
+    "anchor": "Quantum computers",
+    "paragraph": 2,
+    "context": "Quantum computers threaten these two halves differently. NIST says its symmet"
+   }
+  ],
+  "what-is-post-quantum-cryptography": [
+   {
+    "target": "what-is-quantum-computing",
+    "anchor": "quantum computer",
+    "paragraph": 0,
+    "context": "attacks from ordinary computers for decades. A large enough quantum computer could break them, and NIST notes that some experts expect s"
+   },
+   {
+    "target": "how-does-encryption-work",
+    "anchor": "encryption",
+    "paragraph": 0,
+    "context": "xpect such a machine within a decade. That would expose the encryption behind much of what people do online."
+   }
+  ],
+  "what-is-wind-chill": [
+   {
+    "target": "what-is-humidity",
+    "anchor": "Relative humidity",
+    "paragraph": 1,
+    "context": "ronto. Twelve volunteers, six men and six women, took part. Relative humidity changed the result by less than one degree."
+   }
+  ],
+  "what-is-a-noreaster": [
+   {
+    "target": "what-is-a-bomb-cyclone",
+    "anchor": "bomb cyclone",
+    "paragraph": 2,
+    "context": "astal flooding. It is not the same thing as a blizzard or a bomb cyclone. Those labels measure wind and visibility, or how fast pres"
+   },
+   {
+    "target": "what-is-a-blizzard",
+    "anchor": "blizzard",
+    "paragraph": 2,
+    "context": "gh seas and coastal flooding. It is not the same thing as a blizzard or a bomb cyclone. Those labels measure wind and visibility"
+   },
+   {
+    "target": "how-fast-is-the-gulf-stream",
+    "anchor": "Gulf Stream",
+    "paragraph": 1,
+    "context": " brings cold Arctic air south and then east, while the warm Gulf Stream keeps coastal waters mild. The National Weather Service cal"
+   }
+  ],
+  "how-do-undersea-internet-cables-work": [
+   {
+    "target": "what-causes-earthquakes",
+    "anchor": "earthquakes",
+    "paragraph": 2,
+    "context": "ishing gear and ship anchors cause most faults, followed by earthquakes, underwater landslides and tsunamis. More than 170 cable re"
+   },
+   {
+    "target": "what-causes-a-tsunami",
+    "anchor": "tsunamis",
+    "paragraph": 2,
+    "context": " faults, followed by earthquakes, underwater landslides and tsunamis. More than 170 cable repairs were reported worldwide in 202"
+   }
+  ]
+ }
+}

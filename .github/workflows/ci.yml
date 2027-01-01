@@ -22,6 +22,7 @@ jobs:
       - run: npm ci
       - run: npx tsc --noEmit
       - run: node --test tests/*.test.mjs
+      - run: node scripts/check-topic-hubs.mjs
       - run: NEXT_PUBLIC_GA4_ENABLED=false npm run cf:build
       - run: node scripts/check-guides.mjs
       - run: node scripts/check-guide-routing.mjs
