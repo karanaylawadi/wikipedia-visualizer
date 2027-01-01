@@ -9,6 +9,12 @@
   "vars": {
     "TRENDS_POLL_MINUTES": "60"
   },
+  "kv_namespaces": [
+    {
+      "binding": "TRENDS_KV",
+      "id": "a2a7244bc5e94b38a2bc325f9dca3dfa"
+    }
+  ],
   "triggers": {
     "crons": ["0 * * * *"]
   },
