@@ -1,0 +1,194 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "what-are-jupiters-trojan-asteroids",
+  "topic": "Lucy mission and the Jupiter Trojans",
+  "wikipediaTitle": "Jupiter trojan",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "What are Jupiter's Trojan asteroids, and why visit them?",
+  "seoTitle": "What Are Jupiter's Trojan Asteroids? NASA's Lucy Has Arrived",
+  "metaDescription": "NASA's Lucy reached the Trojan asteroids in October 2026, five years after launch. The Trojans share Jupiter's orbit in two swarms that lead and trail it.",
+  "primaryQuery": "what are jupiter trojan asteroids",
+  "relatedQueries": [
+    "where are the trojan asteroids",
+    "what is nasa's lucy mission",
+    "when will lucy fly past eurybates",
+    "what are lagrange points l4 and l5"
+  ],
+  "answer": "They are two swarms of asteroids that share Jupiter's orbit around the Sun, one ahead of the planet and one behind. NASA's Lucy spacecraft reached the leading swarm in October 2026, five years after launch, to study rocks left over from when the planets formed.",
+  "body": [
+    "The swarms sit near two balance points called L4 and L5, where the pull of the Sun and Jupiter holds objects in a stable pattern. L4 leads Jupiter and L5 trails it, each about 484 million miles from the planet. Despite the word swarm, the asteroids are on average more than 6 million miles apart.",
+    "Lucy launched on 16 October 2021 and had travelled 2.2 billion miles by the time it arrived. It is the first spacecraft to visit the Trojans. Its first target there is Eurybates, on 11 August 2027, and the tour ends with the double asteroid Patroclus–Menoetius in March 2033."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Five Trojan flybys",
+      "text": "Lucy's Trojan tour runs Eurybates, Polymele, Leucus and Orus, then the Patroclus–Menoetius pair.",
+      "source": 0
+    },
+    {
+      "headline": "Leftovers of planet building",
+      "text": "NASA studies the Trojans because they are thought to preserve material from the time the planets formed.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "When will Lucy reach the L5 swarm?",
+      "a": "Its flyby of the Patroclus–Menoetius pair, in the trailing swarm, is planned for March 2033.",
+      "source": 0
+    },
+    {
+      "q": "When does Lucy visit Leucus and Orus?",
+      "a": "Leucus in April 2028 and Orus in November 2028.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Trojans are packed together like a rubble field.\" On average they are more than 6 million miles apart.",
+  "visual": {
+    "controls": [
+      "Leading swarm",
+      "Trailing swarm"
+    ],
+    "notes": [
+      "L4 leads Jupiter along its orbit. Lucy arrived there in October 2026.",
+      "L5 trails Jupiter. Lucy visits Patroclus–Menoetius there in 2033."
+    ],
+    "spec": {
+      "kind": "astronomy",
+      "states": [
+        {
+          "orbits": [
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 150,
+              "ry": 86
+            }
+          ],
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 102,
+              "r": 16
+            },
+            {
+              "kind": "ringed",
+              "x": 365,
+              "y": 102,
+              "r": 9,
+              "label": "Jupiter"
+            },
+            {
+              "kind": "star",
+              "x": 290,
+              "y": 28,
+              "r": 6,
+              "label": "L4 swarm (Lucy 2026)"
+            }
+          ]
+        },
+        {
+          "orbits": [
+            {
+              "cx": 215,
+              "cy": 102,
+              "rx": 150,
+              "ry": 86
+            }
+          ],
+          "bodies": [
+            {
+              "kind": "sun",
+              "x": 215,
+              "y": 102,
+              "r": 16
+            },
+            {
+              "kind": "ringed",
+              "x": 365,
+              "y": 102,
+              "r": 9,
+              "label": "Jupiter"
+            },
+            {
+              "kind": "star",
+              "x": 290,
+              "y": 176,
+              "r": 6,
+              "label": "L5 swarm (2033)"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Diagram of Jupiter's orbit around the Sun with one Trojan swarm ahead of Jupiter and one behind.",
+    "brief": "Two swarms that ride Jupiter's orbit."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/blogs/lucy/2026/10/28/nasas-lucy-reaches-trojan-asteroid-region-5-years-after-launch/",
+      "publisher": "NASA Science",
+      "title": "NASA's Lucy reaches Trojan asteroid region 5 years after launch",
+      "published": "2026-10-28",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Trojans at L4 (leading) and L5 (trailing), ~484 million miles from Jupiter; on average >6 million miles apart",
+        "launched 16 Oct 2021, travelled 2.2 billion miles, first spacecraft there",
+        "flybys Eurybates 11 Aug 2027, Polymele Sep 2027, Leucus Apr 2028, Orus Nov 2028, Patroclus-Menoetius Mar 2033",
+        "purpose: how the planets formed",
+        "Trojans share Jupiter's orbit, distinct from main belt"
+      ],
+      "updated": "2026-10-29"
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-asteroid-belt",
+      "how-big-is-jupiter"
+    ]
+  },
+  "development": {
+    "event": "Lucy entered the Jupiter Trojan region in late October 2026.",
+    "eventDate": "2026-10-28",
+    "primarySource": 0,
+    "whyNow": "Lucy's arrival opens a decade of Trojan flybys, the first in August 2027.",
+    "timeline": [
+      {
+        "date": "2021-10-16",
+        "event": "Lucy launches",
+        "source": 0
+      },
+      {
+        "date": "2026-10-28",
+        "event": "Lucy reaches the Trojan region",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/what-are-jupiters-trojan-asteroids",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

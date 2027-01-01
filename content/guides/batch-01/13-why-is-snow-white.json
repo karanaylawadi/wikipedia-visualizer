@@ -40,18 +40,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why does deep snow look blue?",
-      "a": "Ice absorbs a little more red light than blue. Light that has travelled about a metre through snow comes back mostly blue.",
-      "source": 0
-    },
-    {
-      "q": "Why are glaciers blue?",
-      "a": "Dense glacier ice absorbs other colours more than blue. Bubble-free ice looks bluest.",
-      "source": 2
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Snow is white because it is frozen water with white in it.\" Snow is tiny ice grains surrounded by air, and the grains scatter light back.",
   "visual": {
     "controls": [
@@ -65,36 +54,66 @@
       "Dense, bubble-free glacier ice absorbs other colours and looks the bluest."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "cause": "Many ice grains",
-          "causeDetail": "Air between them",
-          "bridge": "Light bounces out",
-          "effect": "Snow looks white",
-          "effectDetail": "All colours return",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M0 95 Q150 75 300 90 L300 204 L0 204 Z",
+          "fill": "#F4F7FA",
+          "stroke": "#B8C6D4",
+          "strokeWidth": 1
         },
         {
-          "cause": "Light goes deeper",
-          "causeDetail": "About a metre",
-          "bridge": "Red absorbed more",
-          "effect": "Snow looks blue",
-          "effectDetail": "Holes, igloos",
-          "tone": "sage"
+          "type": "path",
+          "d": "M220 88 L280 90 L272 180 L228 180 Z",
+          "fill": "#9CC3E6"
         },
         {
-          "cause": "Bubble-free ice",
-          "causeDetail": "Dense glacier ice",
-          "bridge": "Blue survives",
-          "effect": "Ice looks blue",
-          "effectDetail": "Bubbly ice: whiter",
-          "tone": "terracotta"
+          "type": "rect",
+          "x": 320,
+          "y": 80,
+          "width": 100,
+          "height": 110,
+          "fill": "#4C8CC8"
+        },
+        {
+          "type": "path",
+          "d": "M60 20 L90 100 L110 85 L125 105 L140 60 L160 20",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 140,
+          "y": 60,
+          "labelX": 170,
+          "labelY": 40,
+          "label": "Light bounces straight out",
+          "anchor": "start"
+        },
+        {
+          "x": 255,
+          "y": 150,
+          "labelX": 215,
+          "labelY": 130,
+          "label": "Deep light comes back blue",
+          "anchor": "end"
+        },
+        {
+          "x": 400,
+          "y": 100,
+          "labelX": 390,
+          "labelY": 70,
+          "label": "Bubble-free ice: bluest",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Diagram comparing light passing through clear ice, scattering back from snow, and turning blue deep in snow.",
-    "brief": "Three panels: a clear ice block with a light ray passing through; a snow pile with a ray bouncing between grains and exiting white; a deep snow hole where the returning ray is tinted blue."
+    "altText": "A snowbank with a light ray bouncing off grains near the surface, a deep hole that glows blue, and a block of clear glacier ice that is the deepest blue.",
+    "brief": "Shows why snow looks white at the surface but blue deep inside, and why clear ice is bluest."
   },
   "sources": [
     {

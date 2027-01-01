@@ -1,0 +1,186 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "which-mars-mission-has-lasted-longest",
+  "topic": "Curiosity rover longevity record",
+  "wikipediaTitle": "Curiosity (rover)",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Which Mars mission has worked longest on the surface?",
+  "seoTitle": "Curiosity Is Now the Longest-Working Mission on Mars' Surface",
+  "metaDescription": "On 23 December 2026, sol 5,112, Curiosity passed Opportunity to become the longest-operating mission on the surface of Mars. Here is what it has climbed.",
+  "primaryQuery": "longest operating mars rover",
+  "relatedQueries": [
+    "how long has curiosity been on mars",
+    "how many sols did opportunity last",
+    "how tall is mount sharp",
+    "what has curiosity found on mars"
+  ],
+  "answer": "Curiosity. On 23 December 2026, its 5,112th Martian day, NASA's rover passed Opportunity's record of 5,111 sols and became the longest-operating mission on the surface of Mars. It has been exploring Gale Crater since landing in 2012.",
+  "body": [
+    "Mission time on Mars is counted in sols, or Martian days. Opportunity held the record with 5,111 sols of operation. Curiosity matched that total and moved one sol beyond it two days before Christmas 2026.",
+    "Curiosity has spent most of its life climbing Mount Sharp, a mountain about 5 kilometres tall inside Gale Crater. On 26 August 2026 the rover passed 1 kilometre of total elevation gain, so most of the mountain is still above it.",
+    "It is still drilling. On 7 November it collected the Nazca sample, its 49th drill hole. NASA says it should reach a field of wind-carved ridges called yardangs within 18 months."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A selfie for the record",
+      "text": "Curiosity took a new self-portrait between 11 and 17 December 2026, just before setting the record.",
+      "source": 0
+    },
+    {
+      "headline": "Forty-nine holes",
+      "text": "The Nazca sample of 7 November 2026 was Curiosity's 49th drill hole on Mars.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When did Curiosity land?",
+      "a": "In August 2012, inside Gale Crater.",
+      "source": 0
+    },
+    {
+      "q": "Which rover held the record before?",
+      "a": "Opportunity, with 5,111 sols of operation.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Curiosity has driven farther than any rover.\" Its record is time on the surface; Perseverance now holds the Mars driving-distance record.",
+  "visual": {
+    "controls": [
+      "Opportunity",
+      "Curiosity"
+    ],
+    "notes": [
+      "Opportunity operated for 5,111 sols.",
+      "Curiosity reached sol 5,112 on 23 December 2026."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Sols of surface operation",
+          "data": [
+            {
+              "label": "Opportunity",
+              "value": 5111,
+              "display": "5,111",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Curiosity",
+              "value": 5112,
+              "display": "5,112",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Curiosity elevation gain (m)",
+          "data": [
+            {
+              "label": "By Aug 2026",
+              "value": 1000,
+              "display": "1,000",
+              "accent": "sage"
+            },
+            {
+              "label": "Mount Sharp",
+              "value": 5000,
+              "display": "≈5,000",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts showing Curiosity's 5,112 sols against Opportunity's 5,111, and its 1,000 metres of climbing against Mount Sharp's height of about 5,000 metres.",
+    "brief": "One sol ahead, with most of a mountain still to climb."
+  },
+  "sources": [
+    {
+      "url": "https://nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "publisher": "NASA",
+      "title": "NASA's Curiosity Mars rover becomes longest-operating surface mission",
+      "published": "2026-12-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "record on 23 Dec 2026, sol 5,112, one more than Opportunity",
+        "Gale Crater since 2012",
+        "Mount Sharp about 5 km tall",
+        "1 km elevation gain 26 Aug 2026",
+        "selfie 11-17 Dec"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "publisher": "NASA",
+      "title": "NASA's Mars rovers close out year of records, new science",
+      "published": "2026-12-08",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Opportunity 5,111 sols",
+        "Nazca 49th drill hole 7 Nov",
+        "yardangs within 18 months",
+        "Perseverance distance record"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-mars-red",
+      "how-big-is-mars"
+    ]
+  },
+  "development": {
+    "event": "Curiosity became the longest-operating mission on the Martian surface on 23 December 2026.",
+    "eventDate": "2026-12-23",
+    "primarySource": 0,
+    "whyNow": "NASA announced the record on 23 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-08-26",
+        "event": "Rover passes 1 km of elevation gain",
+        "source": 0
+      },
+      {
+        "date": "2026-11-07",
+        "event": "Nazca sample, the 49th drill hole",
+        "source": 1
+      },
+      {
+        "date": "2026-12-23",
+        "event": "Sol 5,112 passes Opportunity's record",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/which-mars-mission-has-lasted-longest",
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

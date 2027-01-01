@@ -9,7 +9,7 @@
   "cluster": "B. Solar system",
   "title": "What are sunspots?",
   "seoTitle": "What Are Sunspots? Dark Spots and the 11-Year Solar Cycle",
-  "metaDescription": "Sunspots are dark, cooler patches on the Sun where intense magnetic fields push up from inside. Their numbers rise and fall in a cycle of about 11 years.",
+  "metaDescription": "Sunspots are dark, cooler patches on the Sun where strong magnetic fields block heat. Their numbers rise and fall over an 11-year cycle as the Sun's poles flip.",
   "primaryQuery": "what are sunspots",
   "relatedQueries": [
     "why are sunspots dark",
@@ -17,106 +17,135 @@
     "what is solar maximum",
     "do sunspots cause solar flares"
   ],
-  "answer": "Sunspots are dark areas on the Sun's visible surface. They form where intense magnetic fields push up from inside the Sun, leaving patches that are cooler, less dense and darker than their surroundings. Their numbers rise and fall over a cycle of about 11 years.",
+  "answer": "Sunspots are dark areas on the Sun's visible surface. They form where intense magnetic fields push up from inside the Sun and hold back some of the heat, leaving patches that are cooler and darker than their surroundings.",
   "body": [
-    "A sunspot is still extremely hot, around 7,000 °F, but it is cooler than the surface around it. That contrast makes it look dark.",
-    "The peak of sunspot activity is called solar maximum, and the lull is called solar minimum. Sunspots can be many times the size of Earth. Sunspot regions are the most likely sources of big space weather events, such as solar flares and coronal mass ejections."
+    "A sunspot is still extremely hot, around 7,000 °F, but the surface around it is hotter, so the spot looks dark by contrast. A single spot can be many times the size of Earth.",
+    "Sunspot numbers follow a cycle of about 11 years. At solar minimum the Sun has the fewest spots; at solar maximum it has the most. Every 11 years or so, the Sun's magnetic field also flips completely, so its north and south poles swap places."
   ],
   "bodySources": [
     [
       0
     ],
     [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Bigger than Earth",
-      "text": "A single sunspot can be many times the size of Earth.",
+      "headline": "Storm factories",
+      "text": "Sunspot regions are the most likely source of solar flares and coronal mass ejections, the biggest space weather events.",
       "source": 0
     },
     {
-      "headline": "Cool, for the Sun",
-      "text": "Sunspots are about 7,000 °F, cooler than the surface around them, which is why they look dark.",
-      "source": 0
-    },
-    {
-      "headline": "An 11-year rhythm",
-      "text": "Sunspot numbers vary in a cycle that repeats roughly every 11 years.",
-      "source": 0
+      "headline": "A 22-year round trip",
+      "text": "After the Sun's poles flip, it takes about another 11 years for them to flip back, so the full magnetic cycle lasts about 22 years.",
+      "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Why are sunspots dark?",
-      "a": "Strong magnetic fields make them cooler and less dense than the surrounding surface, so they look darker.",
-      "source": 0
-    },
-    {
-      "q": "What is solar maximum?",
-      "a": "The peak of sunspot activity in the roughly 11-year solar cycle.",
-      "source": 0
-    }
-  ],
-  "commonMistake": "\"Sunspots are holes or cold spots on the Sun.\" They are still around 7,000 °F, just cooler than their surroundings.",
+  "faq": [],
+  "commonMistake": "\"Sunspots are cold.\" They are only cooler than the rest of the surface and still thousands of degrees hot.",
   "visual": {
     "controls": [
-      "Solar minimum",
-      "Solar maximum"
+      "Sunspot",
+      "Magnetic field loop",
+      "Hotter surface"
     ],
     "notes": [
-      "At solar minimum, few sunspots appear.",
-      "At solar maximum, sunspots are most common, and flares and CMEs are more likely."
+      "A sunspot looks dark because it is cooler than the surface around it.",
+      "Strong magnetic fields loop up through the surface and block some heat from below.",
+      "The surrounding surface is hotter and brighter, which makes the spot stand out."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Solar minimum",
-          "leftValue": "Few sunspots",
-          "leftPoints": [
-            "Activity lull",
-            "Fewer flares",
-            "Part of ~11-yr cycle"
-          ],
-          "rightTitle": "Solar maximum",
-          "rightValue": "Many sunspots",
-          "rightPoints": [
-            "Activity peak",
-            "Flares and CMEs likelier",
-            "Part of ~11-yr cycle"
-          ],
-          "highlight": "left"
+          "type": "rect",
+          "x": 0,
+          "y": 120,
+          "width": 430,
+          "height": 84,
+          "fill": "#F4B860"
         },
         {
-          "leftTitle": "Solar minimum",
-          "leftValue": "Few sunspots",
-          "leftPoints": [
-            "Activity lull",
-            "Fewer flares",
-            "Part of ~11-yr cycle"
-          ],
-          "rightTitle": "Solar maximum",
-          "rightValue": "Many sunspots",
-          "rightPoints": [
-            "Activity peak",
-            "Flares and CMEs likelier",
-            "Part of ~11-yr cycle"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M180 120 Q215 30 250 120",
+          "stroke": "#F27A54",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M170 120 Q215 10 260 120",
+          "stroke": "#F27A54",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 180,
+          "cy": 124,
+          "r": 10,
+          "fill": "#4A3A22"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 124,
+          "r": 10,
+          "fill": "#4A3A22"
+        },
+        {
+          "type": "circle",
+          "cx": 180,
+          "cy": 124,
+          "r": 5,
+          "fill": "#1A1208"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 124,
+          "r": 5,
+          "fill": "#1A1208"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 180,
+          "y": 124,
+          "labelX": 110,
+          "labelY": 80,
+          "label": "Sunspot",
+          "anchor": "middle"
+        },
+        {
+          "x": 215,
+          "y": 60,
+          "labelX": 280,
+          "labelY": 40,
+          "label": "Magnetic field loop",
+          "anchor": "start"
+        },
+        {
+          "x": 360,
+          "y": 140,
+          "labelX": 360,
+          "labelY": 100,
+          "label": "Hotter surface",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Comparison of the Sun at solar minimum and solar maximum.",
-    "brief": "Two ends of the solar cycle."
+    "altText": "Close-up of the Sun's glowing yellow surface with two dark sunspots joined by arching orange magnetic field loops rising above them.",
+    "brief": "Shows how magnetic loops create cooler, darker sunspots on the Sun."
   },
   "sources": [
     {
       "url": "https://www.spaceweather.gov/phenomena/sunspotssolar-cycle",
       "publisher": "NOAA Space Weather Prediction Center",
       "title": "Sunspots/Solar Cycle",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "dark areas at the photosphere",
         "intense magnetic flux from interior",
@@ -126,20 +155,33 @@
         "many times the size of Earth",
         "most likely sources of flares, CMEs"
       ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/solar-cycles/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Is the Solar Cycle?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "cycle of the Sun's magnetic field approximately every 11 years",
+        "field completely flips, north and south poles switch places",
+        "about another 11 years later they flip back",
+        "solar minimum fewest sunspots, solar maximum most"
+      ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
-      "how-hot-is-the-sun",
+      "what-is-a-solar-flare",
+      "what-is-a-coronal-mass-ejection",
       "what-causes-the-northern-lights",
-      "what-color-is-the-sun"
+      "how-hot-is-the-sun"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

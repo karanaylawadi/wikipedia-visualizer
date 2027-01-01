@@ -48,70 +48,81 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How hot is the surface of the Sun?",
-      "a": "About 5,500 °C (10,000 °F).",
-      "source": 0
-    },
-    {
-      "q": "What is the Sun made of?",
-      "a": "Mostly hydrogen and helium, held together by its own gravity.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Sun's surface is its hottest part.\" The core and the corona are both far hotter than the surface.",
   "visual": {
     "controls": [
-      "Surface vs corona",
-      "Corona vs core"
+      "Corona",
+      "Surface",
+      "Core"
     ],
     "notes": [
-      "The visible surface is about 5,500 °C, while the corona reaches up to about 2 million °C.",
-      "The core is hotter still, at about 15 million °C."
+      "The corona, the Sun's outer atmosphere, reaches up to about 2 million °C (3.5 million °F).",
+      "The visible surface, the photosphere, is about 5,500 °C (10,000 °F).",
+      "The core, where the Sun makes its energy, tops about 15 million °C (27 million °F)."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "subtitle": "Surface vs corona (°C)",
-          "data": [
-            {
-              "label": "Surface",
-              "value": 5500,
-              "display": "5,500",
-              "accent": "sage"
-            },
-            {
-              "label": "Corona",
-              "value": 2000000,
-              "display": "2 million",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "circle",
+          "cx": 40,
+          "cy": 102,
+          "r": 160,
+          "fill": "#4A2E2A"
         },
         {
-          "subtitle": "Corona vs core (°C)",
-          "data": [
-            {
-              "label": "Corona",
-              "value": 2000000,
-              "display": "2 million",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Core",
-              "value": 15000000,
-              "display": "15 million",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "circle",
+          "cx": 40,
+          "cy": 102,
+          "r": 110,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 102,
+          "r": 100,
+          "fill": "#E8893A"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 102,
+          "r": 40,
+          "fill": "#FFF3C4"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 188,
+          "y": 48,
+          "labelX": 230,
+          "labelY": 36,
+          "label": "Corona: up to 2 million °C",
+          "anchor": "start"
+        },
+        {
+          "x": 146,
+          "y": 80,
+          "labelX": 230,
+          "labelY": 82,
+          "label": "Surface: about 5,500 °C",
+          "anchor": "start"
+        },
+        {
+          "x": 60,
+          "y": 110,
+          "labelX": 230,
+          "labelY": 128,
+          "label": "Core: about 15 million °C",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar charts comparing the Sun's surface, corona and core temperatures.",
-    "brief": "Three temperatures of the Sun."
+    "altText": "Cut-away of part of the Sun showing a pale core, orange interior, yellow surface and a faint outer corona, each labelled with its temperature.",
+    "brief": "Shows that the Sun is hottest in its core, cooler at the surface, and hot again in the thin corona above it."
   },
   "sources": [
     {

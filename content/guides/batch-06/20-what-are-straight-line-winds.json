@@ -1,0 +1,163 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-straight-line-winds",
+  "topic": "Straight-line wind",
+  "wikipediaTitle": "Downburst",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What are straight-line winds?",
+  "seoTitle": "What Are Straight-Line Winds? Storm Damage Without a Tornado",
+  "metaDescription": "Straight-line winds are damaging thunderstorm gusts above 50 to 60 mph that are not tornadoes. They can top 100 mph and cause half of severe weather reports.",
+  "primaryQuery": "what are straight-line winds",
+  "relatedQueries": [
+    "how fast are straight line winds",
+    "straight line winds vs tornado",
+    "what causes damaging winds",
+    "are straight line winds dangerous"
+  ],
+  "answer": "Straight-line winds are damaging winds from thunderstorms that are not tornadoes. The name separates their damage from tornado damage. Most come from outflow, the air rushing out of a storm's downdraft.",
+  "body": [
+    "Winds are classed as damaging when they exceed 50 to 60 mph. They can reach up to 100 mph, and their damage paths can stretch for hundreds of miles.",
+    "Thunderstorm wind damage is more common than tornado damage. It makes up half of all severe weather reports in the lower 48 states.",
+    "People in mobile homes are especially at risk. Even anchored mobile homes can be seriously damaged when gusts top 80 mph."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Derechos",
+      "text": "When straight-line wind damage runs for more than 240 miles with gusts of at least 58 mph, forecasters call the storm a derecho.",
+      "source": 1
+    },
+    {
+      "headline": "June 2012",
+      "text": "A derecho on 29 June 2012 raced from the upper Midwest to the mid-Atlantic coast in hours, producing almost 1,200 damaging-wind reports.",
+      "source": 1
+    },
+    {
+      "headline": "Not a tornado",
+      "text": "The name 'straight-line' separates this wind damage from tornado damage.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Only tornadoes cause serious wind damage.\" Straight-line winds cause half of all severe weather reports and can top 100 mph.",
+  "visual": {
+    "controls": [
+      "Damaging",
+      "Extreme"
+    ],
+    "notes": [
+      "Winds count as damaging above 50 to 60 mph.",
+      "They can reach 100 mph; anchored mobile homes are at risk above 80 mph."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Wind speed (mph)",
+          "data": [
+            {
+              "label": "Damaging",
+              "value": 60,
+              "display": "50–60+",
+              "accent": "sage"
+            },
+            {
+              "label": "Mobile homes",
+              "value": 80,
+              "display": "80+",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Peak",
+              "value": 100,
+              "display": "up to 100",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Wind speed (mph)",
+          "data": [
+            {
+              "label": "Damaging",
+              "value": 60,
+              "display": "50–60+",
+              "accent": "sage"
+            },
+            {
+              "label": "Mobile homes",
+              "value": 80,
+              "display": "80+",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Peak",
+              "value": 100,
+              "display": "up to 100",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "unit": "mph"
+    },
+    "altText": "Bar chart of straight-line wind speed thresholds.",
+    "brief": "How strong straight-line winds get."
+  },
+  "sources": [
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/wind/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Damaging Winds",
+      "accessed": "2026-12-27",
+      "supports": [
+        "straight-line winds distinguish from tornado damage",
+        "most from outflow of thunderstorm downdraft",
+        "damaging winds exceed 50-60 mph",
+        "up to 100 mph; paths hundreds of miles",
+        "half of all severe reports in lower 48; more common than tornado damage",
+        "mobile homes; anchored homes damaged above 80 mph"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/lmk/derecho",
+      "publisher": "NOAA National Weather Service, Louisville",
+      "title": "Derechos",
+      "accessed": "2027-01-01",
+      "supports": [
+        "derecho: widespread, long-lived wind storm with fast-moving thunderstorms",
+        "damage swath more than 240 miles (about 400 km) with gusts of at least 58 mph",
+        "29 June 2012 derecho: upper Midwest to mid-Atlantic coast in hours; almost 1,200 damaging-wind reports",
+        "form from bow echoes; cold pool and gust front keep system going"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-thunderstorms-form",
+      "how-do-tornadoes-form",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

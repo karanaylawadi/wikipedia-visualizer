@@ -1,0 +1,259 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-much-oxygen-comes-from-the-ocean",
+  "topic": "Ocean oxygen",
+  "wikipediaTitle": "Phytoplankton",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "How much oxygen comes from the ocean?",
+  "seoTitle": "How Much Oxygen Comes From the Ocean? About Half",
+  "metaDescription": "Roughly half of Earth's oxygen comes from the ocean, made by drifting phytoplankton. One tiny bacterium, Prochlorococcus, makes up to 20% of the biosphere's.",
+  "primaryQuery": "how much oxygen comes from the ocean",
+  "relatedQueries": [
+    "what produces oxygen in the ocean",
+    "what is phytoplankton",
+    "what is prochlorococcus",
+    "does the ocean produce more oxygen than trees"
+  ],
+  "answer": "Scientists estimate that roughly half of the oxygen produced on Earth comes from the ocean. Most of it is made by phytoplankton, drifting algae, plants and bacteria that photosynthesise near the sunlit surface.",
+  "body": [
+    "The biggest single contributor is tiny. Prochlorococcus, the smallest photosynthetic organism on Earth, produces up to 20 percent of the oxygen in the whole biosphere.",
+    "Phytoplankton need sunlight, carbon dioxide and nutrients, and in large parts of the ocean a shortage of iron limits their growth. An individual rarely lives more than a few days, but a bloom can last weeks and cover hundreds of square kilometres.",
+    "That oxygen does not all reach the air. Marine life uses roughly as much as the ocean produces, through breathing and through the decay of dead plants and animals."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Visible from orbit",
+      "text": "Dense blooms change the colour of the sea surface, so satellites can estimate chlorophyll and track phytoplankton from space.",
+      "source": 1
+    },
+    {
+      "headline": "10 billion tonnes of carbon",
+      "text": "The ocean's biological pump carries about 10 gigatonnes of carbon from the atmosphere to the deep ocean every year.",
+      "source": 1
+    },
+    {
+      "headline": "As much as forests",
+      "text": "Phytoplankton take up carbon dioxide on a scale comparable to all the forests and other plants on land.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why don't phytoplankton grow everywhere in the ocean?",
+      "a": "About 70 percent of the ocean is permanently stratified into layers that do not mix, which keeps nutrients from reaching the sunlit surface.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Rainforests make most of the oxygen we breathe.\" Roughly half of Earth's oxygen production happens in the ocean.",
+  "visual": {
+    "controls": [
+      "Sunlight",
+      "Phytoplankton",
+      "Animals use oxygen",
+      "Carbon sinks"
+    ],
+    "notes": [
+      "Sunlight powers photosynthesis in the top layer of the ocean.",
+      "Phytoplankton turn carbon dioxide and water into food and release oxygen, about half of Earth's total.",
+      "Fish, zooplankton and microbes breathing and decaying use up roughly as much oxygen as is made.",
+      "Some carbon sinks to the deep ocean, about 10 gigatonnes a year."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 60,
+          "width": 430,
+          "height": 120,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 130,
+          "width": 430,
+          "height": 50,
+          "fill": "#1C3D6E"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 180,
+          "width": 430,
+          "height": 24,
+          "fill": "#D9C9A8"
+        },
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 20,
+          "r": 14,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "path",
+          "d": "M72 30 L110 62 M60 36 L70 70",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 80,
+          "r": 4,
+          "fill": "#7FD08A"
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 90,
+          "r": 4,
+          "fill": "#7FD08A"
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 78,
+          "r": 4,
+          "fill": "#7FD08A"
+        },
+        {
+          "type": "circle",
+          "cx": 210,
+          "cy": 92,
+          "r": 4,
+          "fill": "#7FD08A"
+        },
+        {
+          "type": "circle",
+          "cx": 230,
+          "cy": 82,
+          "r": 4,
+          "fill": "#7FD08A"
+        },
+        {
+          "type": "path",
+          "d": "M190 76 L190 50 M184 56 L190 48 L196 56",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 110 Q315 102 330 110 Q315 118 300 110 L292 104 L292 116 Z",
+          "fill": "#E0A64A"
+        },
+        {
+          "type": "path",
+          "d": "M200 136 L200 174 M194 168 L200 176 L206 168",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 20,
+          "labelX": 110,
+          "labelY": 20,
+          "label": "Sunlight",
+          "anchor": "start"
+        },
+        {
+          "x": 190,
+          "y": 78,
+          "labelX": 260,
+          "labelY": 40,
+          "label": "Phytoplankton",
+          "anchor": "start"
+        },
+        {
+          "x": 312,
+          "y": 110,
+          "labelX": 330,
+          "labelY": 200,
+          "label": "Animals use oxygen",
+          "anchor": "middle"
+        },
+        {
+          "x": 200,
+          "y": 160,
+          "labelX": 130,
+          "labelY": 200,
+          "label": "Carbon sinks",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Cross-section of the upper ocean with the Sun shining on green phytoplankton near the surface, an arrow showing oxygen rising, a fish using oxygen and an arrow of carbon sinking into the dark deep water.",
+    "brief": "Shows how phytoplankton make oxygen at the surface and how the ocean uses and stores it."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "How much oxygen comes from the ocean?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "roughly half of oxygen production comes from the ocean",
+        "phytoplankton: plants, algae, bacteria that photosynthesize",
+        "Prochlorococcus smallest photosynthetic organism; up to 20% of biosphere oxygen",
+        "marine life consumes roughly the same amount; respiration and decay"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton/",
+      "publisher": "NASA Earth Observatory",
+      "title": "What are Phytoplankton?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "need carbon dioxide, sunlight and nutrients; iron limits growth in large areas",
+        "individual rarely lives more than a few days; blooms last weeks, cover hundreds of square km",
+        "satellites estimate chlorophyll from surface colour",
+        "biological pump about 10 gigatonnes of carbon a year to the deep ocean",
+        "CO2 uptake on a scale equivalent to forests and land plants",
+        "about 70% of the ocean permanently stratified"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-plankton",
+      "what-is-a-kelp-forest",
+      "what-is-a-dead-zone",
+      "what-is-ocean-acidification"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Chart remainders",
+      "resolution": "'Land ~50%' and 'Everything else ~80%' are the remainders of NOAA's 'roughly half' and 'up to 20%' figures."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

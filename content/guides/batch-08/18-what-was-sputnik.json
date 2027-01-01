@@ -1,0 +1,144 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-was-sputnik",
+  "topic": "Sputnik 1",
+  "wikipediaTitle": "Sputnik 1",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "What was Sputnik?",
+  "seoTitle": "What Was Sputnik? The 1957 Satellite That Began the Space Age",
+  "metaDescription": "Sputnik, launched by the Soviet Union on 4 Oct 1957, began the Space Age. The 184-pound satellite orbited every 90 minutes, sending a beeping signal.",
+  "primaryQuery": "what was sputnik",
+  "relatedQueries": [
+    "when was sputnik launched",
+    "how big was sputnik",
+    "what did sputnik do",
+    "who was laika"
+  ],
+  "answer": "Sputnik was the world's first artificial satellite. The Soviet Union launched it on 4 October 1957, beginning the Space Age.",
+  "body": [
+    "Sputnik weighed 184 pounds and orbited Earth every 90 minutes. It carried no scientific instruments, but its 'beep-beep' radio signal could be tracked by observers around the world.",
+    "Its batteries ran out on 26 October, and it fell back into the atmosphere on 4 January 1958. On 3 November 1957, Sputnik 2 carried a dog named Laika, the first animal to orbit Earth.",
+    "The United States responded quickly. Explorer 1 launched on 31 January 1958, and NASA opened for business on 1 October 1958."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Beach-ball sized",
+      "text": "Sputnik was about the size of a beach ball, 58 centimetres across.",
+      "source": 1
+    },
+    {
+      "headline": "Vanguard blew up",
+      "text": "The first US attempt to answer, Vanguard TV-3, exploded on the launch pad on 6 December 1957.",
+      "source": 1
+    },
+    {
+      "headline": "Fear of missiles",
+      "text": "Americans worried that a rocket able to launch Sputnik could also carry nuclear weapons.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why was Sputnik launched in 1957?",
+      "a": "The Soviet Union launched it during the International Geophysical Year, a worldwide science program that ran from July 1957 to December 1958.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Sputnik was a scientific laboratory.\" It carried no scientific instruments; its beeping radio was its main feature.",
+  "visual": {
+    "controls": [
+      "Sputnik",
+      "Sputnik 2",
+      "NASA"
+    ],
+    "notes": [
+      "4 October 1957: Sputnik launches.",
+      "3 November 1957: Laika orbits Earth.",
+      "1 October 1958: NASA opens."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "4 Oct 1957",
+          "title": "Sputnik",
+          "detail": "Space Age begins",
+          "accent": "terracotta"
+        },
+        {
+          "date": "3 Nov 1957",
+          "title": "Sputnik 2",
+          "detail": "Laika orbits",
+          "accent": "sage"
+        },
+        {
+          "date": "1 Oct 1958",
+          "title": "NASA opens",
+          "detail": "US responds",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline from Sputnik to the founding of NASA.",
+    "brief": "The year the Space Age began."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+      "publisher": "NASA",
+      "title": "65 Years Ago: Sputnik Ushers in the Space Age",
+      "accessed": "2026-12-27",
+      "supports": [
+        "Oct. 4, 1957 Soviet Union launched Sputnik, inaugurated Space Age",
+        "184 pounds",
+        "orbited every 90 minutes",
+        "beep-beep signal; no scientific instruments",
+        "batteries ran out Oct. 26; reentered Jan. 4, 1958",
+        "Nov. 3, 1957 Laika first animal to orbit",
+        "Explorer 1 Jan. 31, 1958",
+        "NASA opened Oct. 1, 1958"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+      "publisher": "NASA History",
+      "title": "Dawn of the Space Age",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Sputnik about the size of a beach ball, 58 cm diameter, 83.6 kg",
+        "caught the American public off guard; fears of nuclear-armed missiles",
+        "International Geophysical Year July 1957 - December 1958",
+        "Vanguard TV-3 exploded on the pad 6 Dec 1957; Vanguard 1 reached orbit 17 March 1958"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-was-explorer-1",
+      "who-was-the-first-person-in-space",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

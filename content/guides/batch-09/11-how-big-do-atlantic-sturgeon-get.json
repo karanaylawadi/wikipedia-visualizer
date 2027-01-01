@@ -1,0 +1,286 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-do-atlantic-sturgeon-get",
+  "topic": "Atlantic sturgeon",
+  "wikipediaTitle": "Atlantic sturgeon",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big do Atlantic sturgeon get?",
+  "seoTitle": "How Big Do Atlantic Sturgeon Get? Up to 14 Feet",
+  "metaDescription": "Atlantic sturgeon can grow about 14 feet long, weigh up to 800 pounds and live 60 years. Instead of scales, they carry five rows of bony plates called scutes.",
+  "primaryQuery": "how big do atlantic sturgeon get",
+  "relatedQueries": [
+    "how long do sturgeon live",
+    "what are sturgeon scutes",
+    "where do atlantic sturgeon live",
+    "are atlantic sturgeon endangered"
+  ],
+  "answer": "Atlantic sturgeon can grow to about 14 feet long and weigh up to 800 pounds. They can live up to 60 years.",
+  "body": [
+    "Instead of ordinary scales, an Atlantic sturgeon carries five rows of bony plates called scutes. Four slender, soft barbels hang in front of its mouth, and as a bottom feeder it eats crustaceans, worms and mollusks.",
+    "Water temperature shapes its whole life. Sturgeon from the Saint Lawrence River mature at 22 to 34 years and live up to 60, while those in South Carolina mature at 5 to 19 and likely live only 25 to 30 years.",
+    "Like salmon, they are anadromous: they hatch in rivers, grow at sea and usually return to spawn in the river where they hatched. Prized for caviar, they were once abundant from Labrador to Florida, but overfishing and habitat loss cut their numbers sharply."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Five listed populations",
+      "text": "Four Atlantic sturgeon populations are listed as endangered, and the Gulf of Maine population as threatened.",
+      "source": 0
+    },
+    {
+      "headline": "A genetic head count",
+      "text": "NOAA estimates the Hudson River population's effective size at 138 to 176, and the Connecticut River's at just 2 to 3. These are genetic measures, not head counts.",
+      "source": 0
+    },
+    {
+      "headline": "120 million years of sturgeon",
+      "text": "Sturgeon have a fossil record going back 120 million years.",
+      "source": 1
+    },
+    {
+      "headline": "Up to 2 million eggs",
+      "text": "A female Atlantic sturgeon lays between 400,000 and 2 million eggs when she spawns.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do Atlantic sturgeon live?",
+      "a": "In rivers and coastal waters of the US East Coast, from Maine to Florida.",
+      "source": 0
+    },
+    {
+      "q": "What is the biggest Atlantic sturgeon ever recorded?",
+      "a": "An 811-pound fish caught in coastal waters off Canada.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"All fish are covered in scales.\" Atlantic sturgeon carry rows of bony plates called scutes.",
+  "visual": {
+    "controls": [
+      "Scutes",
+      "Barbels",
+      "Mouth"
+    ],
+    "notes": [
+      "Five rows of bony plates called scutes run along the body instead of ordinary scales.",
+      "Four slender, soft barbels hang in front of the mouth.",
+      "The mouth sits behind the barbels. Atlantic sturgeon are bottom feeders that eat crustaceans, worms and mollusks."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M20 112 Q110 72 300 92 L372 78 L404 56 L392 100 L406 140 L372 120 L300 126 Q110 150 20 112 Z",
+          "fill": "#7D8470"
+        },
+        {
+          "type": "circle",
+          "cx": 90,
+          "cy": 90,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 84,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 82,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 210,
+          "cy": 83,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 86,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 90,
+          "r": 4,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 100,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 180,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 220,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 3.5,
+          "fill": "#E2DFD7"
+        },
+        {
+          "type": "path",
+          "d": "M44 120 L44 138",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M50 121 L51 140",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M56 122 L58 140",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M62 123 L65 139",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 78,
+          "cy": 126,
+          "r": 4,
+          "fill": "#17212B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 170,
+          "y": 82,
+          "labelX": 170,
+          "labelY": 36,
+          "label": "Rows of bony scutes",
+          "anchor": "middle"
+        },
+        {
+          "x": 52,
+          "y": 138,
+          "labelX": 70,
+          "labelY": 198,
+          "label": "Four barbels",
+          "anchor": "start"
+        },
+        {
+          "x": 78,
+          "y": 126,
+          "labelX": 170,
+          "labelY": 184,
+          "label": "Mouth behind barbels",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Side view of an Atlantic sturgeon showing rows of bony scutes along its body, four barbels under the snout and the mouth behind them.",
+    "brief": "An anatomy sketch of the features NOAA uses to describe the species."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-sturgeon",
+      "publisher": "NOAA Fisheries",
+      "title": "Atlantic Sturgeon",
+      "accessed": "2026-12-30",
+      "supports": [
+        "about 14 feet, up to 800 pounds; up to 60 years",
+        "five rows of bony scutes; four slender barbels in front of mouth",
+        "bottom feeders: crustaceans, worms, mollusks",
+        "Saint Lawrence mature 22-34, live to 60; South Carolina mature 5-19, live 25-30",
+        "spawn in natal river; anadromous",
+        "prized for caviar; once abundant Labrador to Florida; overfishing and habitat loss",
+        "four populations endangered; Gulf of Maine threatened",
+        "effective population size Hudson 138-176; Connecticut 2-3; not abundance"
+      ]
+    },
+    {
+      "url": "https://www.fws.gov/species/atlantic-sturgeon-acipenser-oxyrinchus-oxyrinchus",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "title": "Atlantic Sturgeon",
+      "accessed": "2027-01-01",
+      "supports": [
+        "fossil record 120 million years; ancestors with dinosaurs about 245 million years ago",
+        "14 feet and more than 800 pounds; largest recorded 811 pounds off Canada",
+        "oldest recorded 60, St. Lawrence River",
+        "females lay 400,000 to 2 million eggs"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-largest-pacific-salmon",
+      "what-is-an-estuary",
+      "how-many-vaquitas-are-left"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

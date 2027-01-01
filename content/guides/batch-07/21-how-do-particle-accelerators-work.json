@@ -1,0 +1,228 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-particle-accelerators-work",
+  "topic": "Particle accelerator",
+  "wikipediaTitle": "Particle accelerator",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "How do particle accelerators work?",
+  "seoTitle": "How Do Particle Accelerators Work? Linear vs Circular Colliders",
+  "metaDescription": "Particle accelerators use magnets to steer particles to near light speed and smash them together. The LHC is a 27 km ring 100 metres underground.",
+  "primaryQuery": "how do particle accelerators work",
+  "relatedQueries": [
+    "linear vs circular accelerator",
+    "largest particle accelerator",
+    "what is the large hadron collider",
+    "why smash particles together"
+  ],
+  "answer": "Particle accelerators speed up the particles that make up matter and smash them into each other or into a target. Scientists study what comes out of the collisions to learn about those particles and the forces between them.",
+  "body": [
+    "Particles travel through a low-pressure pipe called a beamline, while electromagnets steer and focus the beam. In a linear accelerator they shoot straight at a fixed target; in a circular one they loop around a ring, gaining speed each lap.",
+    "The largest is CERN's Large Hadron Collider, a 27-kilometre ring of superconducting magnets in a tunnel 100 metres under the French-Swiss border near Geneva. It first started up on 10 September 2008."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Colder than outer space",
+      "text": "The LHC's magnets are chilled to -271.3 °C, colder than outer space.",
+      "source": 1
+    },
+    {
+      "headline": "Four giant detectors",
+      "text": "Collisions happen inside four main detectors, called ATLAS, CMS, ALICE and LHCb.",
+      "source": 1
+    },
+    {
+      "headline": "Nearly light speed",
+      "text": "Fermilab's Main Injector speeds protons up to 99.997 percent of the speed of light.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why build a ring instead of a straight line?",
+      "a": "Circular machines fit in less space, but they are more complex to build and run than linear ones.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All accelerators are rings.\" Linear accelerators fire particles in a straight line at a fixed target.",
+  "visual": {
+    "controls": [
+      "Beam pipe",
+      "Steering magnets",
+      "Collision point",
+      "Detector"
+    ],
+    "notes": [
+      "Two beams of particles travel in opposite directions through vacuum pipes.",
+      "Superconducting magnets bend the beams around the ring and keep them focused.",
+      "Where the beams cross, particles smash together.",
+      "Huge detectors record the spray of new particles from each collision."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M90 102 A125 80 0 1 1 340 102 A125 80 0 1 1 90 102",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 140,
+          "y": 34,
+          "width": 22,
+          "height": 14,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "rect",
+          "x": 268,
+          "y": 34,
+          "width": 22,
+          "height": 14,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "rect",
+          "x": 140,
+          "y": 156,
+          "width": 22,
+          "height": 14,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "rect",
+          "x": 268,
+          "y": 156,
+          "width": 22,
+          "height": 14,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "circle",
+          "cx": 340,
+          "cy": 102,
+          "r": 16,
+          "fill": "#F4B860",
+          "stroke": "#4A5562",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 90,
+          "cy": 102,
+          "r": 16,
+          "fill": "#F4B860",
+          "stroke": "#4A5562",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M334 96 L346 108 M346 96 L334 108",
+          "stroke": "#C0532F",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 22,
+          "labelX": 215,
+          "labelY": 14,
+          "label": "Beam pipe",
+          "anchor": "middle"
+        },
+        {
+          "x": 151,
+          "y": 48,
+          "labelX": 120,
+          "labelY": 80,
+          "label": "Steering magnets",
+          "anchor": "start"
+        },
+        {
+          "x": 340,
+          "y": 102,
+          "labelX": 375,
+          "labelY": 40,
+          "label": "Collision point",
+          "anchor": "middle"
+        },
+        {
+          "x": 90,
+          "y": 102,
+          "labelX": 50,
+          "labelY": 150,
+          "label": "Detector",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Top view of a circular collider ring with red steering magnets spaced around it and yellow detectors at two points where the beams collide.",
+    "brief": "Labels the main parts of a circular particle collider like the LHC."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsparticle-accelerators",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Particle Accelerators",
+      "accessed": "2027-01-01",
+      "supports": [
+        "speed up particles and collide them together or into a target",
+        "study particles and forces",
+        "low-pressure beamline; electromagnets steer and focus",
+        "linear: straight toward fixed target",
+        "circular: around a ring, gaining speed; less space but more complex",
+        "Fermilab main injector 99.997% speed of light"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/accelerators/large-hadron-collider",
+      "publisher": "CERN",
+      "title": "The Large Hadron Collider",
+      "accessed": "2027-01-01",
+      "supports": [
+        "27-kilometre ring of superconducting magnets",
+        "magnets chilled to -271.3 C, colder than outer space",
+        "tunnel 100 metres underground near Geneva",
+        "first started up 10 September 2008",
+        "four main detectors: ATLAS, CMS, ALICE, LHCb"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-higgs-boson",
+      "what-is-superconductivity",
+      "what-is-antimatter",
+      "what-are-quarks"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Linear trade-offs",
+      "resolution": "'Simpler to run' and 'Needs length' are the converse of DOE's statement that circular machines fit in less space but are more complex."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

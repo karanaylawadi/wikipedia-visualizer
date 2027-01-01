@@ -56,11 +56,6 @@
       "q": "What time of year do tornadoes happen?",
       "a": "Mostly in spring and summer, usually in the late afternoon and early evening.",
       "source": 2
-    },
-    {
-      "q": "What is wind shear?",
-      "a": "Winds at different altitudes blowing in different directions or at different speeds.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Every big thunderstorm makes a tornado.\" As few as 20 percent of supercells produce one.",
@@ -76,28 +71,101 @@
       "Fed by warm, moist air, the rotating storm can drop a tornado."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Wind shear",
-          "sublabel": "Air rolls",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 186,
+          "width": 430,
+          "height": 18,
+          "fill": "#8BA86A"
         },
         {
-          "label": "Updraft",
-          "sublabel": "Spin tilts up",
-          "accent": "sage"
+          "type": "path",
+          "d": "M120 60 Q200 20 280 30 L400 30 Q380 50 300 60 Q320 90 300 110 L160 110 Q120 100 120 60 Z",
+          "fill": "#8A96A3"
         },
         {
-          "label": "Tornado",
-          "sublabel": "Reaches ground",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M220 110 L240 110 L234 186 L228 186 Z",
+          "fill": "#6B7785"
+        },
+        {
+          "type": "circle",
+          "cx": 65,
+          "cy": 150,
+          "r": 10,
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M180 170 Q190 140 200 112",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M20 165 L110 165",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M102 169 L110 165 L102 161",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M110 135 L20 135",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M28 131 L20 135 L28 139",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 140,
+          "labelX": 70,
+          "labelY": 124,
+          "label": "Shear sets air rolling",
+          "anchor": "start"
+        },
+        {
+          "x": 190,
+          "y": 140,
+          "labelX": 250,
+          "labelY": 150,
+          "label": "Updraft tilts the spin",
+          "anchor": "start"
+        },
+        {
+          "x": 234,
+          "y": 170,
+          "labelX": 260,
+          "labelY": 182,
+          "label": "Tornado touches down",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of wind shear and an updraft producing a tornado.",
-    "brief": "How a spinning storm becomes a tornado."
+    "altText": "A thunderstorm cloud with a funnel below it. At left, arrows at two heights blow in opposite directions around a rolling tube of air, and a red updraft arrow lifts into the storm.",
+    "brief": "Shows how wind shear and a strong updraft combine to make a rotating storm that can spawn a tornado."
   },
   "sources": [
     {

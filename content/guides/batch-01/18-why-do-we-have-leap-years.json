@@ -42,11 +42,6 @@
   ],
   "faq": [
     {
-      "q": "Why is 1900 not a leap year?",
-      "a": "Century years must be divisible by 400 to be leap years. 1900 is not, so it was a common year.",
-      "source": 0
-    },
-    {
       "q": "When is the next leap day?",
       "a": "29 February 2028.",
       "source": 0

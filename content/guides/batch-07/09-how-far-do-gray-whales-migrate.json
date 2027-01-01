@@ -1,0 +1,139 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-far-do-gray-whales-migrate",
+  "topic": "Gray whale",
+  "wikipediaTitle": "Gray whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How far do gray whales migrate?",
+  "seoTitle": "How Far Do Gray Whales Migrate? 10,000 Miles or More",
+  "metaDescription": "Gray whales travel about 10,000 miles round trip, some up to 14,000, between Arctic feeding seas and calving lagoons in Baja California, Mexico.",
+  "primaryQuery": "how far do gray whales migrate",
+  "relatedQueries": [
+    "where do gray whales migrate",
+    "what do gray whales eat",
+    "how big are gray whales",
+    "are gray whales endangered"
+  ],
+  "answer": "Gray whales travel about 10,000 miles round trip each year, and some go upwards of 14,000 miles. It is one of the longest annual migrations of any mammal.",
+  "body": [
+    "Eastern North Pacific gray whales spend the summer feeding in the northern Bering and Chukchi seas. In the fall they head south along North America to winter in calving lagoons off Baja California, Mexico.",
+    "Gray whales are mainly bottom feeders. They suck up small invertebrates such as amphipods from the seafloor and filter them through 130 to 180 baleen plates.",
+    "The eastern population recovered enough to be removed from the endangered list in 1994. The western North Pacific population is still endangered, with fewer than 300 whales."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Up to 14,000 miles",
+      "text": "Some gray whales travel upwards of 14,000 miles on their yearly round trip.",
+      "source": 0
+    },
+    {
+      "headline": "About 10 mph",
+      "text": "Migrating whales cruise at around 10 miles per hour, covering thousands of miles over several months.",
+      "source": 1
+    },
+    {
+      "headline": "Two blowholes",
+      "text": "Like all baleen whales, gray whales have two blowholes, while toothed whales have one.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big are gray whales?",
+      "a": "About 49 feet long and approximately 90,000 pounds.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"All whales feed in open water.\" Gray whales are mainly bottom feeders.",
+  "visual": {
+    "controls": [
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "notes": [
+      "Summer: feeding in the Bering and Chukchi seas.",
+      "Fall: heading south along North America.",
+      "Winter: calving lagoons off Baja California, Mexico."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Summer",
+          "sublabel": "Arctic feeding",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Fall",
+          "sublabel": "Swim south",
+          "accent": "sage"
+        },
+        {
+          "label": "Winter",
+          "sublabel": "Baja lagoons",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of the gray whale's yearly migration.",
+    "brief": "A 10,000-mile round trip."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/gray-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Gray Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 10,000 miles round-trip, some upwards of 14,000",
+        "one of longest annual migrations of any mammal",
+        "summer northern Bering and Chukchi seas; fall south to Baja California lagoons",
+        "primarily bottom feeders; amphipods; 130-180 baleen plates",
+        "about 49 feet, 90,000 pounds",
+        "eastern stock delisted 1994; western endangered, fewer than 300"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/marine-mammals/whales",
+      "publisher": "Smithsonian Ocean",
+      "title": "Whales and Dolphins",
+      "accessed": "2027-01-01",
+      "supports": [
+        "migrating whales swim thousands of miles over several months at around ten miles per hour",
+        "gray whales feed close to the seafloor",
+        "Laguna San Ignacio calving lagoon",
+        "baleen whales: 14 living species; two blowholes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-humpback-whales-migrate",
+      "how-big-is-a-blue-whale",
+      "how-many-north-atlantic-right-whales-are-left"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

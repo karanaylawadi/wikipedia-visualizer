@@ -1,0 +1,209 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-the-horse-latitudes",
+  "topic": "Horse latitudes",
+  "wikipediaTitle": "Horse latitudes",
+  "category": "Geography",
+  "cluster": "F. Weather",
+  "title": "Why are they called the horse latitudes?",
+  "seoTitle": "Why Are They Called the Horse Latitudes?",
+  "metaDescription": "The horse latitudes are calm, dry belts about 30 degrees north and south of the equator. Learn why the air there is still and where the odd name may come from.",
+  "primaryQuery": "why are they called the horse latitudes",
+  "relatedQueries": [
+    "where are the horse latitudes",
+    "what are the calms of cancer",
+    "horse latitudes weather",
+    "trade winds and westerlies"
+  ],
+  "answer": "The horse latitudes are belts about 30 degrees north and south of the equator, known for calm winds and little rain. According to legend, the name comes from sailing ships that stalled there and threw horses overboard to save water.",
+  "body": [
+    "The calm comes from high pressure. Air warmed at the equator rises and flows toward the poles high in the atmosphere, in a loop named the Hadley cell after George Hadley, who described it in 1735.",
+    "Near 30 degrees the air piles up into bands of high pressure, bringing sunny skies and little rain. From there, surface winds spread out: toward the poles as the westerlies, or back toward the equator as the trade winds."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A belt of deserts",
+      "text": "Many of the world's deserts lie near 30 degrees, including those of the American Southwest, northern Africa and Australia.",
+      "source": 1
+    },
+    {
+      "headline": "Calms of Cancer",
+      "text": "The northern and southern belts are also called the calms of Cancer and the calms of Capricorn.",
+      "source": 0
+    },
+    {
+      "headline": "Stuck for weeks",
+      "text": "Sailing ships bound for the New World could sit becalmed in these latitudes for days or even weeks.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are the horse latitudes the same as the doldrums?",
+      "a": "No. The doldrums are a separate calm zone near the equator, where warm air rises; the horse latitudes sit about 30 degrees away.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The name is a proven piece of history.\" The story of horses thrown overboard is a legend; the origin of the name is not certain.",
+  "visual": {
+    "controls": [
+      "Warm air rises",
+      "Air sinks near 30°",
+      "Trade winds",
+      "Westerlies"
+    ],
+    "notes": [
+      "At the equator, sun-warmed air rises and heads toward the poles high up.",
+      "Near 30 degrees it builds high pressure, with calm winds and clear skies: the horse latitudes.",
+      "Surface winds flow back toward the equator as the trade winds.",
+      "Other winds flow toward the poles as the westerlies."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 180,
+          "width": 430,
+          "height": 24,
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "path",
+          "d": "M60 176 L60 40 Q180 20 300 40 L300 176",
+          "stroke": "#F27A54",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M295 170 L120 170",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M126 164 L116 170 L126 176",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M310 170 L410 170",
+          "stroke": "#4A5562",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M404 164 L414 170 L404 176",
+          "stroke": "#4A5562",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 60 L300 150 M294 142 L300 152 L306 142",
+          "stroke": "#F27A54",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 100,
+          "labelX": 70,
+          "labelY": 70,
+          "label": "Warm air rises",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 100,
+          "labelX": 290,
+          "labelY": 80,
+          "label": "Air sinks near 30°",
+          "anchor": "end"
+        },
+        {
+          "x": 200,
+          "y": 170,
+          "labelX": 200,
+          "labelY": 196,
+          "label": "Trade winds",
+          "anchor": "middle"
+        },
+        {
+          "x": 370,
+          "y": 170,
+          "labelX": 380,
+          "labelY": 150,
+          "label": "Westerlies",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Side view of the atmosphere from the equator on the left to 30 degrees on the right: warm air rises at the equator, travels high toward 30 degrees, sinks there, and returns along the ground as the trade winds while the westerlies head toward the pole.",
+    "brief": "Shows the air loop that creates the calm horse latitudes near 30 degrees."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What are the horse latitudes?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "about 30 degrees north and south",
+        "calm winds and little precipitation",
+        "high pressure, sunny skies",
+        "winds diverge: westerlies toward poles, trade winds toward equator",
+        "legend: ships to New World stalled; horses thrown overboard",
+        "calms of Cancer and calms of Capricorn",
+        "ships could stall for days or weeks"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/jetstream/global/global-atmospheric-circulations",
+      "publisher": "NOAA National Weather Service JetStream",
+      "title": "Global Atmospheric Circulations",
+      "accessed": "2027-01-01",
+      "supports": [
+        "air heated at the equator rises and moves poleward aloft (Hadley cell)",
+        "Hadley cell named for George Hadley, 1735",
+        "high-pressure bands near 30 degrees north and south",
+        "deserts along 30 degrees: American Southwest, northern Africa, Australia"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-the-doldrums",
+      "what-causes-wind",
+      "what-is-the-jet-stream",
+      "what-is-the-largest-desert-in-the-world"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-thunderstorms-form",
+  "topic": "Thunderstorm",
+  "wikipediaTitle": "Thunderstorm",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How do thunderstorms form?",
+  "seoTitle": "How Do Thunderstorms Form? Moisture, Unstable Air and Lift",
+  "metaDescription": "Thunderstorms need moisture, rising unstable air and something to lift it. They grow through three stages, and about 16 million form worldwide each year.",
+  "primaryQuery": "how do thunderstorms form",
+  "relatedQueries": [
+    "what are the three stages of a thunderstorm",
+    "what ingredients make a thunderstorm",
+    "how many thunderstorms happen each year",
+    "how many thunderstorms are happening right now"
+  ],
+  "answer": "Thunderstorms need three ingredients: moisture, unstable air that keeps rising once it starts, and something to lift that air in the first place. Hills, mountains and places where warm and cold air meet can all provide the lift.",
+  "body": [
+    "A storm begins as a cumulus cloud fed by a rising column of air called an updraft. In this developing stage there is little rain, though lightning can occasionally strike.",
+    "The storm becomes mature when the updraft keeps feeding it. Rain starts to fall, and a downdraft forms beside the updraft. The cloud often reaches 40,000 to 60,000 feet, and this is the most dangerous stage, when large hail, damaging winds and flash flooding can occur.",
+    "Eventually the downdraft overpowers the updraft and the storm enters its dissipating stage. Rain weakens, but lightning remains a danger, so a storm is not over just because the rain is easing."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Over in half an hour",
+      "text": "A single thunderstorm cell has a distinct life cycle that lasts about 30 minutes.",
+      "source": 1
+    },
+    {
+      "headline": "Two thousand storms right now",
+      "text": "At any given moment, roughly 2,000 thunderstorms are in progress around the world.",
+      "source": 0
+    },
+    {
+      "headline": "Sixteen million a year",
+      "text": "There are an estimated 16 million thunderstorms worldwide each year. The United States has about 100,000 of them.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Thunderstorms are rare events.\" About 2,000 are happening somewhere on Earth at any moment.",
+  "visual": {
+    "controls": [
+      "Developing",
+      "Mature",
+      "Dissipating"
+    ],
+    "notes": [
+      "An updraft feeds a growing cumulus cloud. Little rain falls yet.",
+      "Rain begins and a downdraft forms beside the updraft.",
+      "The downdraft overpowers the updraft. Rain weakens, but lightning is still a danger."
+    ],
+    "spec": {
+      "kind": "geography",
+      "states": [
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Growing cumulus cloud",
+              "color": "#EEF2F6",
+              "y": 48,
+              "height": 56,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Warm, moist air near the ground",
+              "color": "#8BA37A",
+              "y": 178,
+              "height": 26
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M215 172 L215 60",
+              "color": "#1C3D82"
+            }
+          ],
+          "markers": [
+            {
+              "x": 215,
+              "y": 140,
+              "label": "Updraft"
+            }
+          ]
+        },
+        {
+          "sky": "#C9D3DD",
+          "layers": [
+            {
+              "label": "Tall storm cloud",
+              "color": "#8E9BA8",
+              "y": 12,
+              "height": 112
+            },
+            {
+              "label": "Rain falling",
+              "color": "#5E7FA3",
+              "y": 124,
+              "height": 54
+            },
+            {
+              "label": "Warm, moist air near the ground",
+              "color": "#8BA37A",
+              "y": 178,
+              "height": 26
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M160 172 L160 24",
+              "color": "#1C3D82"
+            },
+            {
+              "d": "M290 28 L290 172",
+              "color": "#A8411B"
+            }
+          ],
+          "markers": [
+            {
+              "x": 160,
+              "y": 96,
+              "label": "Updraft"
+            },
+            {
+              "x": 290,
+              "y": 96,
+              "label": "Downdraft"
+            }
+          ]
+        },
+        {
+          "sky": "#D6DCE2",
+          "layers": [
+            {
+              "label": "Storm breaking up",
+              "color": "#B3BDC7",
+              "y": 30,
+              "height": 70,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Light rain",
+              "color": "#8FA8C2",
+              "y": 100,
+              "height": 78
+            },
+            {
+              "label": "Warm, moist air near the ground",
+              "color": "#8BA37A",
+              "y": 178,
+              "height": 26
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M180 40 L180 172",
+              "color": "#A8411B"
+            },
+            {
+              "d": "M260 40 L260 172",
+              "color": "#A8411B"
+            }
+          ],
+          "markers": [
+            {
+              "x": 220,
+              "y": 150,
+              "label": "Downdraft wins"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Three cross-sections of a thunderstorm: an updraft feeding a cumulus cloud, a mature storm with an updraft and a downdraft side by side, and a dissipating storm with only downdrafts.",
+    "brief": "The life cycle of a single storm shown through its air currents, based on NOAA's National Severe Storms Laboratory."
+  },
+  "sources": [
+    {
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/thunderstorms/",
+      "publisher": "NOAA National Severe Storms Laboratory",
+      "title": "Severe Weather 101: Thunderstorms",
+      "accessed": "2026-12-29",
+      "supports": [
+        "three ingredients: moisture, rising unstable air, lifting mechanism",
+        "developing, mature, dissipating stages",
+        "16 million worldwide each year",
+        "about 2,000 in progress at any moment",
+        "about 100,000 in the US each year"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/jetstream/thunderstorms/life-cycle-of-thunderstorm",
+      "publisher": "NOAA JetStream",
+      "title": "Life cycle of a thunderstorm",
+      "accessed": "2026-12-29",
+      "supports": [
+        "mature storm often reaches 40,000 to 60,000 feet",
+        "strong updrafts and downdrafts coexist",
+        "mature stage is the most dangerous: tornadoes, large hail, damaging winds, flash flooding",
+        "the downdraft cuts off the updraft",
+        "a thunderstorm cell's life cycle lasts about 30 minutes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-we-see-lightning-before-thunder",
+      "how-does-hail-form",
+      "what-are-straight-line-winds"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Stage details",
+      "resolution": "NSSL's page names the three stages; descriptions of each stage were removed on re-read."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-29",
+    "blockers": []
+  }
+}

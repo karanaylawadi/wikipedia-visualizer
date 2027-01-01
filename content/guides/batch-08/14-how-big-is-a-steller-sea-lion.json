@@ -1,0 +1,155 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-a-steller-sea-lion",
+  "topic": "Steller sea lion",
+  "wikipediaTitle": "Steller sea lion",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big is a Steller sea lion?",
+  "seoTitle": "How Big Is a Steller Sea Lion? The Largest Eared Seal",
+  "metaDescription": "Steller sea lions are the largest eared seals: males reach 11 feet and 2,500 pounds. They live around the North Pacific rim, from Japan to California.",
+  "primaryQuery": "how big is a steller sea lion",
+  "relatedQueries": [
+    "largest sea lion",
+    "where do steller sea lions live",
+    "what do steller sea lions eat",
+    "are steller sea lions endangered"
+  ],
+  "answer": "The Steller sea lion is the largest member of the eared seal family. Adult males grow up to 11 feet long and 2,500 pounds, while females reach 7.5 to 9.5 feet and up to 800 pounds.",
+  "body": [
+    "They are named after Georg Wilhelm Steller, a German naturalist on the Bering expedition who first described the species in 1742. They live around the North Pacific rim, from northern Japan through the Aleutian Islands and Alaska down to central California. Steller sea lions eat more than a hundred kinds of fish, plus squid and octopus, mostly hunting at night.",
+    "The eastern population recovered and was removed from the endangered list in 2013. The western population is still listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "2,500-pound males",
+      "text": "Adult male Steller sea lions can reach 11 feet and 2,500 pounds.",
+      "source": 0
+    },
+    {
+      "headline": "A crash in the west",
+      "text": "Western Alaska's Steller sea lions fell from about 140,000 in the late 1950s to about 30,500 by 1990.",
+      "source": 1
+    },
+    {
+      "headline": "Roars and bleats",
+      "text": "A sea lion haulout echoes with the low roars of adults and the lamb-like calls of pups.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big is a newborn Steller sea lion?",
+      "a": "Pups are born in June weighing about 51 pounds, and they may nurse for one to three years.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Male and female sea lions are about the same size.\" Male Stellers can weigh three times as much as females.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Weight"
+    ],
+    "notes": [
+      "Males reach 11 feet; females 7.5 to 9.5 feet.",
+      "Males reach 2,500 pounds; females up to 800."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Female",
+              "value": 9.5,
+              "display": "up to 9.5",
+              "accent": "sage"
+            },
+            {
+              "label": "Male",
+              "value": 11,
+              "display": "up to 11",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Weight (pounds)",
+          "data": [
+            {
+              "label": "Female",
+              "value": 800,
+              "display": "up to 800",
+              "accent": "sage"
+            },
+            {
+              "label": "Male",
+              "value": 2500,
+              "display": "up to 2,500",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing male and female Steller sea lions.",
+    "brief": "Males are giants."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/steller-sea-lion",
+      "publisher": "NOAA Fisheries",
+      "title": "Steller Sea Lion",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest member of Otariidae, eared seals",
+        "males up to 11 feet, 2,500 pounds; females 7.5-9.5 feet, up to 800",
+        "named for Georg Wilhelm Steller, described 1742",
+        "North Pacific rim: Hokkaido, Kurils, Aleutians, Bering Sea, Alaska, central California",
+        "over a hundred fish species, squid, octopus; forage at night",
+        "western DPS endangered; eastern delisted 2013"
+      ]
+    },
+    {
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=stellersealion.main",
+      "publisher": "Alaska Department of Fish and Game",
+      "title": "Steller Sea Lion Species Profile",
+      "accessed": "2027-01-01",
+      "supports": [
+        "western Alaska population fell from about 140,000 (1956-60) to 30,525 by 1990",
+        "declines of 15% per year in late 1980s",
+        "eastern stock increased over 3% per year since 1970s",
+        "over 300 haulouts and rookeries",
+        "single pups born each June, about 51 lb",
+        "males live up to 20 years, females up to 30",
+        "low-pitched roars of adults; lamb-like pup calls"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-many-hawaiian-monk-seals-are-left",
+      "are-orcas-dolphins",
+      "what-is-a-kelp-forest"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-did-the-hawksbill-turtle-get-its-name",
+  "topic": "Hawksbill sea turtle",
+  "wikipediaTitle": "Hawksbill sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How did the hawksbill turtle get its name?",
+  "seoTitle": "How Did the Hawksbill Turtle Get Its Name? A Hawk-Like Beak",
+  "metaDescription": "Hawksbill turtles are named for a narrow, hawk-like beak that picks sponges out of coral reef cracks. Their shells, sold as tortoiseshell, nearly wiped them out",
+  "primaryQuery": "how did the hawksbill turtle get its name",
+  "relatedQueries": [
+    "what do hawksbill turtles eat",
+    "why are hawksbill turtles endangered",
+    "what is tortoiseshell",
+    "where do hawksbill turtles live"
+  ],
+  "answer": "The hawksbill sea turtle is named for its narrow, pointed beak, which looks like a hawk's. The beak lets it pull food out of cracks and crevices in coral reefs.",
+  "body": [
+    "That beak suits an unusual diet. Hawksbills are the only sea turtles that can live mainly on sponges, and they also eat algae, corals and other reef animals.",
+    "Their shells are mottled amber, orange, red, yellow, black and brown, with overlapping scutes and serrated edges. For centuries those shells were sold as 'tortoiseshell' for jewellery, and hunting nearly drove the species to extinction.",
+    "International trade in sea turtle products is now banned, but illegal hunting continues. Hawksbills live in warm waters of the Atlantic, Pacific and Indian oceans and were first listed under the US Endangered Species Act in 1970."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Up to 160 eggs a nest",
+      "text": "Females lay three to five nests a season, each with an average of 130 to 160 eggs, and return to nest every one to five years.",
+      "source": 0
+    },
+    {
+      "headline": "Slow to grow up",
+      "text": "Hawksbills take 20 to 35 years to mature and are estimated to live 50 to 60 years.",
+      "source": 0
+    },
+    {
+      "headline": "Lost in the lights",
+      "text": "On US nesting beaches in Florida and the Caribbean, beachfront lighting can disorient hatchlings heading for the sea.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big are hawksbill turtles?",
+      "a": "Adults are about 2 to 3.5 feet long and weigh 100 to 150 pounds.",
+      "source": 0
+    },
+    {
+      "q": "What is the hawksbill's scientific name?",
+      "a": "Eretmochelys imbricata.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Tortoiseshell comes from tortoises.\" Traditional tortoiseshell came from hawksbill sea turtles.",
+  "visual": {
+    "controls": [
+      "Hawk-like beak",
+      "Sponge in a crevice",
+      "Overlapping scutes",
+      "Serrated edge"
+    ],
+    "notes": [
+      "The narrow, pointed beak gives the hawksbill its name.",
+      "The beak reaches sponges tucked into cracks in the reef, the hawksbill's main food.",
+      "The shell plates, or scutes, overlap like roof tiles. This shell was sold as tortoiseshell.",
+      "The back edge of the shell is serrated, like a saw."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 150,
+          "width": 430,
+          "height": 54,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M250 150 L262 118 L276 150 Z",
+          "fill": "#8E6F4E"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 140,
+          "r": 10,
+          "fill": "#E0A64A"
+        },
+        {
+          "type": "circle",
+          "cx": 312,
+          "cy": 134,
+          "r": 7,
+          "fill": "#E0A64A"
+        },
+        {
+          "type": "path",
+          "d": "M60 100 Q150 30 240 100 Q150 130 60 100 Z",
+          "fill": "#8A5A2B",
+          "stroke": "#5C3B1B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M100 90 Q120 70 140 90 M140 88 Q160 66 180 88 M180 90 Q200 72 220 94",
+          "stroke": "#E8B56A",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M60 100 L54 106 L64 106 L58 112 L68 110",
+          "stroke": "#5C3B1B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M240 96 Q262 90 272 100 L290 108 L266 110 Q250 110 240 104 Z",
+          "fill": "#A7895E",
+          "stroke": "#5C3B1B",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 286,
+          "y": 107,
+          "labelX": 330,
+          "labelY": 70,
+          "label": "Hawk-like beak",
+          "anchor": "start"
+        },
+        {
+          "x": 306,
+          "y": 138,
+          "labelX": 340,
+          "labelY": 192,
+          "label": "Sponge in a crevice",
+          "anchor": "middle"
+        },
+        {
+          "x": 160,
+          "y": 80,
+          "labelX": 160,
+          "labelY": 30,
+          "label": "Overlapping scutes",
+          "anchor": "middle"
+        },
+        {
+          "x": 60,
+          "y": 108,
+          "labelX": 40,
+          "labelY": 160,
+          "label": "Serrated edge",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Side view of a hawksbill turtle with a patterned brown shell and a narrow pointed beak reaching toward an orange sponge wedged beside a reef rock.",
+    "brief": "Shows the beak that gives the hawksbill its name and the shell that made it a target."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Hawksbill Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "named for beak-like mouth resembling a hawk",
+        "beak reaches food in crevices",
+        "only sea turtle surviving mainly on sponges; also algae, corals",
+        "mottled amber, orange, red, yellow, black, brown; serrated edges with overlapping scutes",
+        "tortoise shell jewelry; hunting nearly drove extinction",
+        "CITES bans trade; illegal hunting continues",
+        "Atlantic, Pacific and Indian oceans",
+        "first listed under ESA in 1970",
+        "three to five nests per season; 130-160 eggs; every 1 to 5 years",
+        "mature 20-35 years; live 50-60 years (estimated)",
+        "2 to 3.5 feet, 100 to 150 pounds"
+      ]
+    },
+    {
+      "url": "https://www.fws.gov/species/hawksbill-sea-turtle-eretmochelys-imbricata",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "title": "Hawksbill Sea Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Eretmochelys imbricata",
+        "named for distinctive hawk-like beak",
+        "feeds primarily on sponges",
+        "nests in Florida and the U.S. Caribbean; clutch about 140 eggs",
+        "threats include tortoiseshell trade, beachfront lighting disorienting hatchlings"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-coral-reefs-form",
+      "what-is-the-smallest-sea-turtle",
+      "why-are-green-sea-turtles-called-green",
+      "how-deep-do-leatherback-turtles-dive"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

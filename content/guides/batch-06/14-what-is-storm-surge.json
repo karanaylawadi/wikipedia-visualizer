@@ -1,0 +1,163 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-storm-surge",
+  "topic": "Storm surge",
+  "wikipediaTitle": "Storm surge",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is storm surge?",
+  "seoTitle": "What Is Storm Surge? Why Hurricane Water Is So Dangerous",
+  "metaDescription": "Storm surge is the rise in seawater caused by a storm, mostly from winds pushing water ashore. Add the normal tide and you get storm tide, a deadly threat.",
+  "primaryQuery": "what is storm surge",
+  "relatedQueries": [
+    "storm surge vs storm tide",
+    "what causes storm surge",
+    "why is storm surge dangerous",
+    "how high can storm surge get"
+  ],
+  "answer": "Storm surge is the rise in seawater level caused solely by a storm. It is caused mainly by the storm's winds pushing water onshore. In a hurricane, the greatest threat to life comes from this water, not the wind.",
+  "body": [
+    "Storm surge is not the same as storm tide. Storm tide is the total water level during a storm: the surge plus the normal astronomical tide.",
+    "How high the surge gets depends on the storm's intensity, size and speed, the angle at which it meets the coast, and the shape of the seafloor nearby. The highest storm tides often come when a storm arrives near a new or full moon, when tides are at their strongest."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Water is the killer",
+      "text": "In hurricanes, the greatest threat to life comes from water, in the form of storm surge.",
+      "source": 0
+    },
+    {
+      "headline": "Katrina's 28 feet",
+      "text": "Hurricane Katrina in 2005 pushed surge flooding 25 to 28 feet above normal tide levels.",
+      "source": 1
+    },
+    {
+      "headline": "Heavy water",
+      "text": "Seawater weighs about 1,700 pounds per cubic yard.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What makes storm surge higher?",
+      "a": "A stronger, larger or faster storm, the angle it hits the coast, and the local seafloor shape.",
+      "source": 0
+    },
+    {
+      "q": "Why is surge worse on some coasts?",
+      "a": "A shallow, gently sloping seafloor lets water pile up. The same Category 4 storm might bring a 20-foot surge to Louisiana but 8 or 9 feet to Miami Beach, where the shelf drops off quickly.",
+      "source": 1
+    },
+    {
+      "q": "How far inland can storm surge reach?",
+      "a": "Hurricane Audrey's surge in 1957, more than 12 feet high, reached as far as 25 miles inland in parts of southwestern Louisiana.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Wind is the deadliest part of a hurricane.\" The greatest threat to life comes from storm surge.",
+  "visual": {
+    "controls": [
+      "Storm surge",
+      "Storm tide"
+    ],
+    "notes": [
+      "Storm surge is the extra water pushed ashore by the storm alone.",
+      "Storm tide is the total: surge plus the normal tide."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Storm surge",
+          "leftValue": "Storm alone",
+          "leftPoints": [
+            "Winds push water",
+            "Rise above normal",
+            "Depends on storm"
+          ],
+          "rightTitle": "Storm tide",
+          "rightValue": "Surge + tide",
+          "rightPoints": [
+            "Total water level",
+            "Worse at full moon",
+            "Worse at new moon"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Storm surge",
+          "leftValue": "Storm alone",
+          "leftPoints": [
+            "Winds push water",
+            "Rise above normal",
+            "Depends on storm"
+          ],
+          "rightTitle": "Storm tide",
+          "rightValue": "Surge + tide",
+          "rightPoints": [
+            "Total water level",
+            "Worse at full moon",
+            "Worse at new moon"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of storm surge and storm tide.",
+    "brief": "Surge versus tide."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/stormsurge-stormtide.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is the Difference Between Storm Surge and Storm Tide?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "storm surge rise in seawater caused solely by a storm",
+        "storm tide total observed level, surge plus astronomical tide",
+        "caused primarily by winds pushing water onshore",
+        "depends on coastline orientation, intensity, size, speed, bathymetry",
+        "tides greatest at new and full moons; highest storm tides then",
+        "greatest threat to life comes from water, storm surge"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/phi/stormsurge",
+      "publisher": "NOAA National Weather Service, Mount Holly",
+      "title": "Storm Surge Overview",
+      "accessed": "2027-01-01",
+      "supports": [
+        "abnormal rise of water over and above predicted tides",
+        "Katrina: surge flooding 25 to 28 feet above normal tide; at least 1,500 deaths",
+        "water weighs about 1,700 pounds per cubic yard",
+        "Audrey 1957: surge over 12 feet reached 25 miles inland",
+        "Category 4: 20-foot surge in Louisiana vs 8-9 feet at Miami Beach due to shelf"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-hurricanes-form",
+      "what-is-a-king-tide",
+      "what-is-a-seiche",
+      "how-are-hurricanes-named"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

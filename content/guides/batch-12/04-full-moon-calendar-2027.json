@@ -1,0 +1,162 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "full-moon-calendar-2027",
+  "topic": "Full moon calendar 2027",
+  "wikipediaTitle": "Full moon",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "When are the full moons in 2027?",
+  "seoTitle": "Full Moon Calendar 2027: All 12 Dates, Times and Names",
+  "metaDescription": "All 12 full moons of 2027 with UTC times, from the Wolf Moon on 22 January to the Cold Moon on 13 December, plus the two eclipse moons and time-zone shifts.",
+  "primaryQuery": "full moon calendar 2027",
+  "relatedQueries": [
+    "full moon 2027 dates",
+    "full moon names 2027",
+    "harvest moon 2027",
+    "is there a blue moon in 2027"
+  ],
+  "answer": "2027 has 12 full moons, one in each month. The first is the Wolf Moon on 22 January at 12:17 UTC and the last is the Cold Moon on 13 December at 16:09 UTC. The February and August full moons bring penumbral lunar eclipses.",
+  "body": [
+    "NASA lists the 2027 full moons as 22 January, 20 February, 22 March, 20 April, 20 May, 19 June, 18 July, 17 August, 15 September, 15 October, 14 November and 13 December. The times are in Universal Time (UTC). In Dubai (UTC+4), the February, April and September full moons fall a day later, on the 21st, 21st and 16th.",
+    "The month names are folk traditions. The Old Farmer's Almanac says many come from Native American, Colonial American and other North American sources.",
+    "The new moons in between bring both solar eclipses of the year. An annular eclipse falls on 6 February and a total eclipse on 2 August."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Two eclipse moons",
+      "text": "The Snow Moon on 20 February and the Sturgeon Moon on 17 August both pass through Earth's faint outer shadow in penumbral lunar eclipses.",
+      "source": 2
+    },
+    {
+      "headline": "A wolf from England",
+      "text": "The Wolf Moon is not a traditional Native American name. The Almanac says it is thought to have English origins, brought to North America by European settlers.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When is the Harvest Moon in 2027?",
+      "a": "On 15 September. The Harvest Moon is the full moon closest to the September equinox, and the Old Farmer's Almanac places it in September in 2027. October's full moon is the Hunter's Moon.",
+      "source": 1
+    },
+    {
+      "q": "Is there a blue moon in 2027?",
+      "a": "Not a monthly one. A monthly blue moon needs two full moons in one calendar month, and in 2027 every month has exactly one.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The full moon falls on the same date everywhere.\" It is a single moment, so the date depends on your time zone: the 19 June full moon at 00:44 UTC is on the evening of 18 June in New York.",
+  "visual": {
+    "controls": [
+      "Jan",
+      "Feb",
+      "Aug",
+      "Sep"
+    ],
+    "notes": [
+      "Wolf Moon: 22 January, 12:17 UTC.",
+      "Snow Moon: 20 February, 23:23 UTC, with a penumbral lunar eclipse.",
+      "Sturgeon Moon: 17 August, 07:29 UTC, with a penumbral lunar eclipse.",
+      "Harvest Moon: 15 September, 23:04 UTC, the full moon closest to the September equinox."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "22 Jan",
+          "title": "Wolf Moon",
+          "accent": "cobalt"
+        },
+        {
+          "date": "20 Feb",
+          "title": "Snow Moon eclipse",
+          "accent": "terracotta"
+        },
+        {
+          "date": "17 Aug",
+          "title": "Sturgeon Moon eclipse",
+          "accent": "terracotta"
+        },
+        {
+          "date": "15 Sep",
+          "title": "Harvest Moon",
+          "accent": "sage"
+        }
+      ]
+    },
+    "altText": "Timeline of four notable 2027 full moons: Wolf Moon 22 January, Snow Moon eclipse 20 February, Sturgeon Moon eclipse 17 August and Harvest Moon 15 September.",
+    "brief": "Four notable full moons of 2027, including two eclipse moons."
+  },
+  "sources": [
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/phase/phases2001.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Phases of the Moon: 2001 to 2100",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 new moons (UT) include 7 Jan 20:24, 6 Feb 15:56 (annular solar eclipse), 2 Aug 10:05 (total solar eclipse)",
+        "2027 full moons (UT): 22 Jan 12:17, 20 Feb 23:23 (penumbral lunar eclipse), 22 Mar 10:44, 20 Apr 22:27, 20 May 10:59, 19 Jun 00:44, 18 Jul 15:45, 17 Aug 07:29 (penumbral lunar eclipse), 15 Sep 23:04, 15 Oct 13:47, 14 Nov 03:26, 13 Dec 16:09",
+        "times are given in Universal Time"
+      ]
+    },
+    {
+      "url": "https://www.almanac.com/full-moon-names",
+      "publisher": "The Old Farmer's Almanac",
+      "title": "Full Moon Names",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Jan Wolf, Feb Snow, Mar Worm, Apr Pink, May Flower, Jun Strawberry, Jul Buck, Aug Sturgeon, Sep Harvest (or Corn), Oct Hunter's, Nov Beaver, Dec Cold",
+        "many names come from Native American, Colonial American and other traditional North American sources",
+        "Wolf Moon is thought to have English origins, brought by European settlers",
+        "the Harvest Moon is the full moon closest to the September equinox; it falls in September in 2027"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s",
+        "20 Feb penumbral magnitude 0.9266, umbral magnitude -0.0569, penumbral eclipse 21:12 to 01:13 UT",
+        "18 Jul penumbral eclipse 15:57 to 16:09 UT",
+        "17 Aug penumbral magnitude 0.5456, 05:24 to 09:03 UT",
+        "path width 282 km on 6 Feb and 258 km on 2 Aug"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "what-is-a-blue-moon",
+      "supermoon-vs-full-moon",
+      "lunar-eclipse-2027",
+      "chinese-new-year-2027"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

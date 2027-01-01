@@ -1,0 +1,226 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "does-europa-have-an-ocean",
+  "topic": "Europa",
+  "wikipediaTitle": "Europa (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Does Europa have an ocean?",
+  "seoTitle": "Does Europa Have an Ocean? Jupiter's Icy Moon and Clipper",
+  "metaDescription": "Very likely. Jupiter's moon Europa probably hides a salty ocean 60–150 km deep under 15–25 km of ice, possibly twice the water in Earth's oceans.",
+  "primaryQuery": "does europa have an ocean",
+  "relatedQueries": [
+    "could there be life on europa",
+    "what is europa clipper",
+    "when did europa clipper launch"
+  ],
+  "answer": "Very likely. NASA says there is strong evidence that Jupiter's moon Europa hides a saltwater ocean beneath its icy shell, possibly holding about twice as much water as all of Earth's oceans.",
+  "body": [
+    "Estimates put the ice shell at 15 to 25 kilometres (10 to 15 miles) thick, floating on an ocean 60 to 150 kilometres (40 to 100 miles) deep. Europa itself is about 3,100 kilometres across, roughly 90 percent the width of Earth's Moon.",
+    "The surface looks young, only about 40 to 90 million years old, because it has so few craters. Long cracks 1 to 2 kilometres wide run for thousands of kilometres, and blocky 'chaos terrain' is covered in reddish material.",
+    "Most of what we know comes from NASA's Galileo mission, which made 12 close flybys. NASA's Europa Clipper launched on 14 October 2024, swung past Earth on 3 December 2026 and will make dozens of flybys once it reaches Jupiter."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Faint sunlight",
+      "text": "Sunlight at Europa is about 25 times fainter than at Earth.",
+      "source": 1
+    },
+    {
+      "headline": "Unconfirmed plumes",
+      "text": "Scientists have seen possible signs of water plumes rising about 160 kilometres above the surface, but none has been confirmed.",
+      "source": 1
+    },
+    {
+      "headline": "A 3.5-day orbit",
+      "text": "Europa circles Jupiter every 3.5 days, about 671,000 kilometres (417,000 miles) from the planet.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Could there be life on Europa?",
+      "a": "None has been found. NASA counts Europa among the most promising places to look for environments suitable for some form of life beyond Earth.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Scientists have found life on Europa.\" They have found evidence of an ocean, not of life.",
+  "visual": {
+    "controls": [
+      "Ice shell",
+      "Ocean",
+      "Rocky floor",
+      "Possible plume"
+    ],
+    "notes": [
+      "The icy shell is estimated at 15 to 25 kilometres thick.",
+      "Beneath it lies a salty ocean 60 to 150 kilometres deep, with perhaps twice the water of Earth's oceans.",
+      "Beneath the ocean lies Europa's rocky interior.",
+      "Scientists have seen possible water plumes about 160 kilometres high, but none is confirmed."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 360,
+          "r": 290,
+          "fill": "#E8E2D6"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 360,
+          "r": 275,
+          "fill": "#1F5E9E"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 360,
+          "r": 225,
+          "fill": "#7A5C44"
+        },
+        {
+          "type": "path",
+          "d": "M150 78 L190 72 L230 80",
+          "stroke": "#B5653A",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 74 L280 80",
+          "stroke": "#B5653A",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 80 L306 20",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 80 L296 24",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 304,
+          "cy": 30,
+          "r": 2,
+          "fill": "#CFE3F5"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 94,
+          "labelX": 60,
+          "labelY": 50,
+          "label": "Ice shell",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 110,
+          "labelX": 215,
+          "labelY": 180,
+          "label": "Ocean 60–150 km deep",
+          "anchor": "middle"
+        },
+        {
+          "x": 330,
+          "y": 172,
+          "labelX": 360,
+          "labelY": 198,
+          "label": "Rocky floor",
+          "anchor": "start"
+        },
+        {
+          "x": 305,
+          "y": 40,
+          "labelX": 330,
+          "labelY": 30,
+          "label": "Possible plume",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cutaway of Europa: a thin white ice shell with reddish cracks, a much thicker blue ocean beneath it, a rocky interior, and a faint possible plume rising from the surface.",
+    "brief": "Shows the likely layers of Europa, with an ice shell much thinner than the ocean below it."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/europa/",
+      "publisher": "NASA Science",
+      "title": "Europa",
+      "accessed": "2026-12-31",
+      "supports": [
+        "strong evidence of a saltwater ocean beneath the ice",
+        "most promising places to look for environments suitable for life",
+        "Europa Clipper launched Oct. 14, 2024; Earth gravity assist Dec. 3, 2026; dozens of flybys",
+        "six spacecraft have explored Europa; most knowledge from Galileo"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/europa/facts/",
+      "publisher": "NASA Science",
+      "title": "Europa: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "diameter 1,940 miles (3,100 km), about 90 percent of the Moon",
+        "ice shell 10 to 15 miles (15 to 25 km); ocean 40 to 100 miles (60 to 150 km) deep; about twice Earth's ocean water",
+        "orbit 3.5 days at 417,000 miles (671,000 km)",
+        "sunlight about 25 times fainter",
+        "surface 40 to 90 million years old",
+        "fractures 1 to 2 km wide, thousands of km long; chaos terrain with reddish material",
+        "possible plumes about 100 miles (160 km), unconfirmed",
+        "Galileo made 12 close flybys",
+        "tenuous oxygen atmosphere"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-jupiter",
+      "what-is-io",
+      "what-is-titan",
+      "what-is-enceladus"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Icy crust",
+      "resolution": "NASA's Europa page describes an ocean beneath the surface and calls Europa icy; no shell thickness is given, so none is stated."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

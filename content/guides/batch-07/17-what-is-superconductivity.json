@@ -1,0 +1,196 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-superconductivity",
+  "topic": "Superconductivity",
+  "wikipediaTitle": "Superconductivity",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is superconductivity?",
+  "seoTitle": "What Is Superconductivity? Electricity With No Energy Loss",
+  "metaDescription": "Superconductors carry direct current with no energy loss. Discovered in 1911 in mercury cooled near absolute zero, they now power MRI magnets.",
+  "primaryQuery": "what is superconductivity",
+  "relatedQueries": [
+    "who discovered superconductivity",
+    "what are superconductors used for",
+    "high temperature superconductors",
+    "why do superconductors need to be cold"
+  ],
+  "answer": "Superconductivity is the ability of certain materials to conduct direct-current electricity without any energy loss. Because superconducting wires have no electrical resistance, they can carry very high currents.",
+  "body": [
+    "Heike Kamerlingh Onnes discovered superconductivity in 1911. The first superconductor, mercury, had to be cooled to the temperature of liquid helium, about -452°F, just a few degrees above absolute zero.",
+    "In 1986 scientists found a new class of copper-oxide materials that superconduct at much warmer temperatures. Some work above the temperature of liquid nitrogen, -321°F.",
+    "Superconducting wire can be wound into coils to make powerful magnets. These magnets create the strong fields used in MRI scanners and steer particle beams in accelerators."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A 120-kilometre alternative",
+      "text": "Without superconducting magnets, CERN says the LHC would have to be 120 kilometres long to reach the same energy.",
+      "source": 2
+    },
+    {
+      "headline": "4.2 kelvin",
+      "text": "Mercury, the first superconductor, loses all electrical resistance below 4.2 kelvin, or -269 °C.",
+      "source": 1
+    },
+    {
+      "headline": "'High' means -193 °C",
+      "text": "So-called high-temperature superconductors still work only at around 80 kelvin (-193 °C) and above.",
+      "source": 1
+    },
+    {
+      "headline": "1,232 giant magnets",
+      "text": "The LHC has 1,232 main superconducting dipole magnets, each 15 metres long and weighing 35 tonnes, carrying 11,080 amperes.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are superconductors used for?",
+      "a": "Powerful magnets for MRI machines and particle accelerators, among other uses.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Superconductors only work at absolute zero.\" Some high-temperature superconductors work above -321°F, the temperature of liquid nitrogen.",
+  "visual": {
+    "controls": [
+      "1911: mercury",
+      "1986: copper oxides"
+    ],
+    "notes": [
+      "In 1911 Heike Kamerlingh Onnes found that mercury loses all resistance below 4.2 K (−269 °C), just a few degrees above absolute zero.",
+      "In 1986 scientists found copper-oxide materials that superconduct far warmer, at around 80 K (−193 °C) and above."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 200,
+          "y": 20,
+          "width": 30,
+          "height": 170,
+          "fill": "#2E3A55"
+        },
+        {
+          "type": "rect",
+          "x": 200,
+          "y": 120,
+          "width": 30,
+          "height": 70,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "path",
+          "d": "M196 183 L234 183",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M196 54 L234 54",
+          "fill": "none",
+          "stroke": "#E8893A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M236 20 L236 190",
+          "fill": "none",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
+        }
+      ],
+      "callouts": [
+        {
+          "x": 230,
+          "y": 183,
+          "labelX": 250,
+          "labelY": 186,
+          "label": "Mercury: below 4.2 K",
+          "anchor": "start"
+        },
+        {
+          "x": 230,
+          "y": 54,
+          "labelX": 250,
+          "labelY": 58,
+          "label": "Copper oxides: ~80 K",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A vertical temperature scale from absolute zero upward, marking where mercury becomes superconducting (4.2 K) and where copper-oxide superconductors work (about 80 K).",
+    "brief": "Shows how cold superconductors must be, and how the 1986 materials raised that temperature. Scale runs from 0 to about 100 kelvin."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainssuperconductivity",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Superconductivity",
+      "accessed": "2026-12-27",
+      "supports": [
+        "conduct DC electricity without energy loss",
+        "no resistance; very high currents",
+        "discovered 1911 by Kamerlingh Onnes",
+        "mercury cooled to liquid helium, about -452°F",
+        "1986 copper-oxide materials",
+        "some above liquid nitrogen (-321°F)",
+        "wound coils for powerful magnets; MRI; accelerators"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/engineering/superconductivity",
+      "publisher": "CERN",
+      "title": "Superconductivity",
+      "accessed": "2027-01-01",
+      "supports": [
+        "1911: Kamerlingh Onnes found mercury's resistance drops to zero",
+        "mercury superconducts below 4.2 K (-269 C)",
+        "superconductors offer no resistance to current",
+        "high-temperature superconductors around 80 K (-193 C) and above",
+        "type-II superconductors enabled accelerator magnets"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/engineering/pulling-together-superconducting-electromagnets",
+      "publisher": "CERN",
+      "title": "Pulling together: Superconducting electromagnets",
+      "accessed": "2027-01-01",
+      "supports": [
+        "electromagnets use a current of 11,080 amperes",
+        "superconducting coil lets high currents flow without losing energy to resistance",
+        "1232 main dipoles, each 15 m long and 35 tonnes",
+        "with normal magnets the accelerator would have to be 120 km long for the same energy"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-quantum-computing",
+      "how-do-particle-accelerators-work",
+      "how-do-batteries-work"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

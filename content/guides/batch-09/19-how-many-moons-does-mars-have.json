@@ -1,0 +1,226 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-moons-does-mars-have",
+  "topic": "Moons of Mars",
+  "wikipediaTitle": "Moons of Mars",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "How many moons does Mars have?",
+  "seoTitle": "How Many Moons Does Mars Have? Phobos and Deimos",
+  "metaDescription": "Mars has two small moons, Phobos and Deimos, found by Asaph Hall in 1877. Phobos orbits 3,700 miles up, circles Mars three times a day and is slowly falling.",
+  "primaryQuery": "how many moons does mars have",
+  "relatedQueries": [
+    "what are the moons of mars called",
+    "who discovered phobos and deimos",
+    "will phobos crash into mars",
+    "where did mars moons come from"
+  ],
+  "answer": "Mars has two small moons, Phobos and Deimos. The astronomer Asaph Hall discovered both in August 1877.",
+  "body": [
+    "Neither looks like Earth's round Moon. Both are thought to be captured asteroids or debris from early in the solar system, and Deimos is dark, reddish and lumpy, smooth apart from its newest craters.",
+    "Phobos, the larger moon, orbits only 3,700 miles (6,000 kilometres) above the Martian surface. It races around Mars three times a day, while the more distant Deimos takes 30 hours per orbit.",
+    "That closeness dooms Phobos. It is creeping toward Mars by about six feet (1.8 metres) per century. At that rate, it will crash into the planet or break up into a ring in about 50 million years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A crater half its width",
+      "text": "Phobos carries Stickney, a crater six miles (10 kilometres) wide, nearly half the width of the whole moon.",
+      "source": 1
+    },
+    {
+      "headline": "Mars fills the sky",
+      "text": "To someone standing on the Mars-facing side of Phobos, Mars would take up a large part of the sky.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do the names Phobos and Deimos mean?",
+      "a": "Phobos means fear and Deimos means dread.",
+      "source": 1
+    },
+    {
+      "q": "Can Phobos be seen from everywhere on Mars?",
+      "a": "No. It orbits so low that from some places on the surface it cannot always be seen.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mars's moons are like Earth's Moon.\" They are small, lumpy bodies thought to be captured asteroids or early debris.",
+  "visual": {
+    "controls": [
+      "Mars",
+      "Phobos",
+      "Deimos",
+      "Falling inward"
+    ],
+    "notes": [
+      "Mars, shown much larger than its moons. Distances are not to scale.",
+      "Phobos orbits just 3,700 miles above the surface and goes around three times a day.",
+      "Deimos orbits farther out and takes 30 hours to go around once.",
+      "Phobos is drifting about six feet closer every century. At that rate it will crash or break into a ring in about 50 million years."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M150 22 A220 88 0 0 1 150 198",
+          "stroke": "#6F86B8",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 110,
+          "r": 68,
+          "fill": "none",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 110,
+          "r": 44,
+          "fill": "#C1543A"
+        },
+        {
+          "type": "circle",
+          "cx": 136,
+          "cy": 96,
+          "r": 8,
+          "fill": "#A8432E"
+        },
+        {
+          "type": "circle",
+          "cx": 164,
+          "cy": 124,
+          "r": 6,
+          "fill": "#A8432E"
+        },
+        {
+          "type": "circle",
+          "cx": 218,
+          "cy": 110,
+          "r": 7,
+          "fill": "#B8A990"
+        },
+        {
+          "type": "circle",
+          "cx": 370,
+          "cy": 110,
+          "r": 5,
+          "fill": "#9C8E7A"
+        },
+        {
+          "type": "path",
+          "d": "M210 122 Q196 132 184 124",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M190 118 L183 124 L192 128",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 122,
+          "y": 96,
+          "labelX": 70,
+          "labelY": 60,
+          "label": "Mars",
+          "anchor": "end"
+        },
+        {
+          "x": 218,
+          "y": 110,
+          "labelX": 250,
+          "labelY": 104,
+          "label": "Phobos",
+          "anchor": "start"
+        },
+        {
+          "x": 370,
+          "y": 110,
+          "labelX": 360,
+          "labelY": 60,
+          "label": "Deimos",
+          "anchor": "end"
+        },
+        {
+          "x": 196,
+          "y": 130,
+          "labelX": 95,
+          "labelY": 196,
+          "label": "Falling inward",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Mars in the centre with a tight circular orbit for Phobos and a much wider orbit for Deimos, plus an arrow showing Phobos slowly spiralling inward. Not to scale.",
+    "brief": "Compares the two Martian moons' orbits and shows why Phobos is doomed."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mars/moons/",
+      "publisher": "NASA Science",
+      "title": "Mars Moons",
+      "accessed": "2026-12-31",
+      "supports": [
+        "discovered by Asaph Hall in August 1877",
+        "thought to be captured asteroids or early solar system debris",
+        "Phobos larger; three orbits a day; not always visible from some locations",
+        "Phobos drifting toward Mars about six feet (1.8 m) per century; crash or ring in 50 million years",
+        "Deimos orbits every 30 hours; small, lumpy, heavily cratered; dark, reddish; smooth except recent craters"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mars/moons/facts/",
+      "publisher": "NASA Science",
+      "title": "Mars Moons: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Phobos orbits 3,700 miles (6,000 km) above the surface",
+        "three times a day; Deimos 30 hours",
+        "Phobos means fear and Deimos means dread",
+        "Stickney crater six miles (10 km) wide, nearly half the moon's width",
+        "Mars would take up a large part of the sky from Phobos"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-mars",
+      "what-is-the-perseverance-rover",
+      "how-many-moons-does-saturn-have",
+      "asteroid-vs-comet"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

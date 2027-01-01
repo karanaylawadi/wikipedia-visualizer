@@ -1,0 +1,186 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-much-water-is-on-earth",
+  "topic": "Water distribution on Earth",
+  "wikipediaTitle": "Water distribution on Earth",
+  "category": "Earth",
+  "cluster": "E. Ocean and water",
+  "title": "How much water is on Earth?",
+  "seoTitle": "How Much Water Is on Earth? A Sphere 1,385 km Wide",
+  "metaDescription": "Earth holds about 332.5 million cubic miles of water, yet all of it would fit in a ball 1,385 km wide. Only 2.5% is fresh, and most of that is locked in ice.",
+  "primaryQuery": "how much water is on earth",
+  "relatedQueries": [
+    "how much of earth's water is in the ocean",
+    "how much fresh water is there",
+    "how much water is in rivers",
+    "volume of water on earth"
+  ],
+  "answer": "Earth holds about 332.5 million cubic miles of water. Gathered into one ball, it would be only about 1,385 kilometres (860 miles) across, much smaller than the planet itself.",
+  "body": [
+    "Almost all of it is salty: oceans, seas and bays hold about 96.5 percent. Only about 2.5 percent of Earth's water is fresh.",
+    "Most fresh water is out of easy reach. About 68.7 percent of it is frozen in ice caps, glaciers and permanent snow, and another 30 percent is underground.",
+    "That leaves a little over 1.2 percent of fresh water at the surface, in lakes, rivers, swamps and soil. Rivers hold only about 0.49 percent of that surface fresh water."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "More vapour than river water",
+      "text": "The atmosphere holds about 3,095 cubic miles of water as vapour, clouds and droplets, far more than all the world's rivers.",
+      "source": 1
+    },
+    {
+      "headline": "Lakes beat rivers",
+      "text": "Of the fresh water at the surface, lakes hold about 20.9 percent, more than 40 times the share held by all the world's rivers.",
+      "source": 1
+    },
+    {
+      "headline": "A 1993 snapshot",
+      "text": "These shares come from a single estimate made by the hydrologist Igor Shiklomanov in 1993, and the water cycle keeps shifting them.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Rivers and lakes hold a big share of Earth's water.\" They hold a tiny fraction; ice and groundwater hold far more fresh water.",
+  "visual": {
+    "controls": [
+      "All of Earth's water",
+      "Fresh water",
+      "Ice and snow",
+      "Groundwater"
+    ],
+    "notes": [
+      "All of Earth's water, gathered into one ball, would be about 1,385 kilometres across.",
+      "Fresh water, just 2.5 percent of the total, makes a far smaller ball.",
+      "About 68.7 percent of that fresh water is frozen in ice caps, glaciers and snow.",
+      "Another 30 percent is underground. Lakes and rivers share the last sliver."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 105,
+          "r": 75,
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 130,
+          "r": 28,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 30,
+          "fill": "#8FD0F0"
+        },
+        {
+          "type": "path",
+          "d": "M300 110 L300 80 A30 30 0 1 1 272 121 Z",
+          "fill": "#EEF4F8"
+        },
+        {
+          "type": "path",
+          "d": "M300 110 L272 121 A30 30 0 0 1 300 80 Z",
+          "fill": "#8E7A62"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 110,
+          "y": 130,
+          "labelX": 215,
+          "labelY": 196,
+          "label": "All of Earth's water",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 140,
+          "labelX": 330,
+          "labelY": 190,
+          "label": "Fresh water",
+          "anchor": "start"
+        },
+        {
+          "x": 318,
+          "y": 100,
+          "labelX": 330,
+          "labelY": 40,
+          "label": "Ice and snow",
+          "anchor": "start"
+        },
+        {
+          "x": 284,
+          "y": 100,
+          "labelX": 240,
+          "labelY": 50,
+          "label": "Groundwater",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Earth drawn as a green globe with a much smaller blue ball beside it showing all its water. A still smaller sphere on the right shows fresh water, divided into a large white ice segment and a brown groundwater segment.",
+    "brief": "Compares all of Earth's water with the much smaller share that is fresh, and where that fresh water is."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth",
+      "publisher": "U.S. Geological Survey",
+      "title": "How Much Water is There on Earth?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "about 332.5 million cubic miles",
+        "sphere about 860 miles (1,385 km) in diameter",
+        "more than 8,400,000 km3 freshwater, mostly within half a mile of surface"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water",
+      "publisher": "U.S. Geological Survey",
+      "title": "Where is Earth's Water?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "oceans, seas and bays about 96.54% of total water",
+        "only 2.5% is freshwater",
+        "68.7% of freshwater in ice caps, glaciers and permanent snow",
+        "30% of freshwater in the ground",
+        "a little more than 1.2% of freshwater is surface water; lakes 20.9% and rivers about 0.49% of surface freshwater",
+        "atmosphere about 3,095 cubic miles",
+        "single-point estimate from Shiklomanov (1993)"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-groundwater",
+      "what-is-the-water-cycle",
+      "what-is-a-watershed",
+      "how-do-glaciers-form"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "chinese-zodiac-2027-year-of-the-fire-goat",
+  "topic": "Year of the Fire Goat",
+  "wikipediaTitle": "Chinese zodiac",
+  "category": "Time",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "What is the Year of the Fire Goat in 2027?",
+  "seoTitle": "Chinese Zodiac 2027: Year of the Fire Goat, Dates and Meaning",
+  "metaDescription": "2027 is the Chinese Year of the Fire Goat, from 6 February 2027 to 25 January 2028. See how the 60-year cycle names it and why goat, sheep and ram all fit.",
+  "primaryQuery": "chinese zodiac 2027",
+  "relatedQueries": [
+    "fire goat 2027",
+    "year of the goat 2027 meaning",
+    "chinese zodiac 2027 animal",
+    "is 2027 year of the sheep or goat"
+  ],
+  "answer": "2027 is the Year of the Goat in the Chinese zodiac, paired with the fire element, so it is called a Fire Goat year. By the Hong Kong Observatory calendar it begins with Lunar New Year on 6 February 2027 and ends on 25 January 2028. The last Fire Goat year was 1967.",
+  "body": [
+    "The Chinese calendar names each year with two signs: one of 10 heavenly stems and one of 12 earthly branches. Pairing them makes a cycle that repeats every 60 years. The Hong Kong Observatory lists 2027 as Ding-wei, the year of the Goat.",
+    "Each earthly branch has an animal, and wei is the sheep or goat. The stems are matched to the five elements, two stems per element, which gives 2027 its fire label. Sixty years earlier, 1967 was also a Ding-wei year.",
+    "The Hong Kong Observatory dates Lunar New Year to the second new moon after the winter solstice, which in 2027 is 6 February. Lichun, the solar term called Spring Commences, falls two days earlier on 4 February, and some traditions start the animal year there instead. The Year of the Monkey starts on 26 January 2028."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      5
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Goat, sheep or ram",
+      "text": "The animal is written with a Chinese character that can mean ram, sheep or goat, so all three translations appear.",
+      "source": 6
+    },
+    {
+      "headline": "A Goat hour too",
+      "text": "The branch wei also names a two-hour slot of the day, from 13:00 to 15:00.",
+      "source": 4
+    },
+    {
+      "headline": "Symbol of blessing",
+      "text": "In Chinese art, the ram has stood for beauty, compassion and blessing for thousands of years.",
+      "source": 6
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"The Year of the Goat starts on 1 January.\" It starts with Lunar New Year, so anyone born between 1 January and 5 February 2027 belongs to the Horse year before.",
+  "visual": {
+    "controls": [
+      "1967",
+      "4 Feb 2027",
+      "6 Feb 2027",
+      "26 Jan 2028"
+    ],
+    "notes": [
+      "1967 was the previous Ding-wei, or Fire Goat, year, 60 years earlier.",
+      "Lichun, the solar term Spring Commences, falls on 4 February 2027.",
+      "Lunar New Year on 6 February 2027 opens the Fire Goat year.",
+      "The Year of the Monkey begins on 26 January 2028."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1967",
+          "title": "Last Fire Goat year",
+          "accent": "sage"
+        },
+        {
+          "date": "4 Feb 2027",
+          "title": "Lichun, start of spring",
+          "accent": "cobalt"
+        },
+        {
+          "date": "6 Feb 2027",
+          "title": "Lunar New Year: Fire Goat",
+          "accent": "terracotta"
+        },
+        {
+          "date": "26 Jan 2028",
+          "title": "Year of the Monkey",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline from the 1967 Fire Goat year to Lichun and Lunar New Year in February 2027, and the Year of the Monkey on 26 January 2028.",
+    "brief": "Where 2027 sits in the 60-year Chinese calendar cycle."
+  },
+  "sources": [
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt",
+      "publisher": "Hong Kong Observatory",
+      "title": "Gregorian-Lunar Calendar Conversion Table of 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 is Ding-wei, year of the Goat",
+        "1st lunar month begins 6 February 2027",
+        "Spring Commences (Lichun) on 4 February 2027"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "publisher": "Hong Kong Observatory",
+      "title": "What year is it today?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "each heavenly stem is paired with an earthly branch to form the Gan-Zhi sexagenary cycle, repeated every 60 years",
+        "Lunar New Year's Day is the day of the second new moon after the winter solstice",
+        "the Observatory uses the first day of the first month to mark the change of Gan-Zhi"
+      ]
+    },
+    {
+      "url": "https://pages.ucsd.edu/~dkjordan/chin/TianGan.html",
+      "publisher": "UC San Diego (D. K. Jordan)",
+      "title": "Heaven Stems and Earth Branches",
+      "accessed": "2026-12-31",
+      "supports": [
+        "pairs of heaven stems are aligned with the five elements, two stems per element",
+        "branch wei corresponds to the sheep",
+        "the count of 60 comes out even"
+      ]
+    },
+    {
+      "url": "https://www.si.edu/es/node/677077",
+      "publisher": "Smithsonian Institution",
+      "title": "Lunar New Year Celebration",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Year of the Fire Goat (or Ram) begins February 6, 2027"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm",
+      "publisher": "Hong Kong Observatory",
+      "title": "Heavenly Stems and Earthly Branches",
+      "accessed": "2026-12-31",
+      "supports": [
+        "10 heavenly stems: Jia, Yi, Bing, Ding, Wu, Ji, Geng, Xin, Ren, Gui",
+        "12 earthly branches including Wei",
+        "Wei hour runs from 13:00 to 15:00"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt",
+      "publisher": "Hong Kong Observatory",
+      "title": "Gregorian-Lunar Calendar Conversion Table of 2028",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2028 is Wu-shen, year of the Monkey",
+        "1st lunar month begins 26 January 2028"
+      ]
+    },
+    {
+      "url": "https://www.metmuseum.org/exhibitions/celebrating-the-year-of-the-ram",
+      "publisher": "The Metropolitan Museum of Art",
+      "title": "Celebrating the Year of the Ram",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the ram is denoted by a Chinese character that can also represent sheep and goats",
+        "the traditional East Asian lunar calendar marks time through a 12-year cycle",
+        "symbols of beauty, compassion and blessing for millennia"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "chinese-new-year-2027",
+      "2027-numerology-meaning",
+      "what-is-a-blue-moon",
+      "astronomical-events-2027"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

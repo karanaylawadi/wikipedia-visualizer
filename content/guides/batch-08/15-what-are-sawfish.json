@@ -1,0 +1,153 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-sawfish",
+  "topic": "Smalltooth sawfish",
+  "wikipediaTitle": "Smalltooth sawfish",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Are sawfish sharks or rays?",
+  "seoTitle": "Are Sawfish Sharks or Rays? The Smalltooth Sawfish Explained",
+  "metaDescription": "Sawfish look like sharks but are rays. The smalltooth sawfish swings a toothed snout to stun fish and in 2003 became the first US marine fish listed endangered.",
+  "primaryQuery": "are sawfish sharks",
+  "relatedQueries": [
+    "what does a sawfish use its saw for",
+    "where do sawfish live",
+    "how big do sawfish get",
+    "are sawfish endangered"
+  ],
+  "answer": "Sawfish look like sharks, but they are rays. Like other rays, the smalltooth sawfish has its gills and mouth on the underside of its body.",
+  "body": [
+    "Its long, flat snout, called a rostrum, is edged with 22 to 29 teeth on each side. A sawfish swings it from side to side to slash, impale and stun fish, and the rostrum can also sense weak electric fields given off by other animals.",
+    "Smalltooth sawfish can grow up to 16 feet long. In US waters they once ranged from North Carolina to Texas, but today they are generally found only off Florida, mostly the southwest coast. In 2003 the US population became the first marine fish to receive federal protection under the Endangered Species Act."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Saws in a sheath",
+      "text": "Sawfish pups are born with their saws fully formed but covered in a sheath, so they don't injure their mother.",
+      "source": 1
+    },
+    {
+      "headline": "Mangrove nurseries",
+      "text": "Young sawfish grow up in shallow estuaries along mangrove shorelines before moving to deeper water.",
+      "source": 1
+    },
+    {
+      "headline": "Once New York to Brazil",
+      "text": "Smalltooth sawfish once ranged from New York to Brazil, but they have vanished from most of that range.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do sawfish live?",
+      "a": "In US waters, mainly along Florida's coast, especially southwest Florida.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Sawfish are a type of shark.\" They are rays, with gills and mouth on their underside.",
+  "visual": {
+    "controls": [
+      "Looks like",
+      "Actually is"
+    ],
+    "notes": [
+      "With its long body and fins, a sawfish looks like a shark.",
+      "With gills and mouth on its underside, it is a ray."
+    ],
+    "spec": {
+      "kind": "comparison",
+      "states": [
+        {
+          "leftTitle": "Looks like",
+          "leftValue": "A shark",
+          "leftPoints": [
+            "Shark-like shape",
+            "Long body",
+            "Up to 16 feet"
+          ],
+          "rightTitle": "Actually is",
+          "rightValue": "A ray",
+          "rightPoints": [
+            "Gills underneath",
+            "Mouth underneath",
+            "Toothed rostrum"
+          ],
+          "highlight": "left"
+        },
+        {
+          "leftTitle": "Looks like",
+          "leftValue": "A shark",
+          "leftPoints": [
+            "Shark-like shape",
+            "Long body",
+            "Up to 16 feet"
+          ],
+          "rightTitle": "Actually is",
+          "rightValue": "A ray",
+          "rightPoints": [
+            "Gills underneath",
+            "Mouth underneath",
+            "Toothed rostrum"
+          ],
+          "highlight": "right"
+        }
+      ]
+    },
+    "altText": "Comparison of how a sawfish looks and what it is.",
+    "brief": "Shark-shaped ray."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/smalltooth-sawfish",
+      "publisher": "NOAA Fisheries",
+      "title": "Smalltooth Sawfish",
+      "accessed": "2026-12-27",
+      "supports": [
+        "look shark-like but are rays; gills and mouth on underside",
+        "rostrum with 22 to 29 teeth each side",
+        "swing to slash, impale, stun fish; electro-sensory",
+        "up to 16 feet",
+        "historically North Carolina to Texas; now generally Florida, mostly southwest",
+        "2003 first marine fish with ESA protection"
+      ]
+    },
+    {
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/smalltooth-sawfish/",
+      "publisher": "Florida Museum of Natural History",
+      "title": "Smalltooth Sawfish",
+      "accessed": "2027-01-01",
+      "supports": [
+        "maximum 18 ft including saw; historic reports up to 25 ft",
+        "saw 21-30% of body length",
+        "pups' saws sheathed at birth to protect the mother; 15-20 embryos",
+        "juveniles use shallow estuaries and mangrove shorelines",
+        "ranged New York to Brazil and Gibraltar to southwest Africa; extirpated from most of range",
+        "IUCN Critically Endangered 2006; Florida ban 1992"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-a-manta-ray",
+      "what-are-mangroves",
+      "how-big-do-great-white-sharks-get"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

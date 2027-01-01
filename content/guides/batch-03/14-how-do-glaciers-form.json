@@ -53,11 +53,6 @@
   ],
   "faq": [
     {
-      "q": "How do glaciers move?",
-      "a": "Under the pressure of their own weight, by internal deformation of the ice and by sliding over the rock and sediment beneath.",
-      "source": 0
-    },
-    {
       "q": "How much would sea level rise if all glaciers melted?",
       "a": "Melting all land ice would raise sea level by about 70 metres.",
       "source": 1
@@ -76,28 +71,51 @@
       "Buried firn turns to dense ice that flows under its own weight."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Snow",
-          "sublabel": "Piles up",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M0 50 Q200 110 430 180 L430 204 L0 204 Z",
+          "fill": "#8C7B6B"
         },
         {
-          "label": "Firn",
-          "sublabel": "Compressed",
-          "accent": "sage"
+          "type": "path",
+          "d": "M0 14 Q190 60 370 160 L390 176 Q200 118 0 62 Z",
+          "fill": "#E8F2FA",
+          "stroke": "#8FB3CF",
+          "strokeWidth": 1
+        }
+      ],
+      "callouts": [
+        {
+          "x": 30,
+          "y": 34,
+          "labelX": 50,
+          "labelY": 14,
+          "label": "Snow builds up each year",
+          "anchor": "start"
         },
         {
-          "label": "Ice",
-          "sublabel": "Flows downhill",
-          "accent": "terracotta"
+          "x": 160,
+          "y": 80,
+          "labelX": 180,
+          "labelY": 50,
+          "label": "Buried snow turns to firn",
+          "anchor": "start"
+        },
+        {
+          "x": 340,
+          "y": 152,
+          "labelX": 330,
+          "labelY": 120,
+          "label": "Ice flows downhill",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of snow turning into firn and then flowing glacier ice.",
-    "brief": "How snow becomes a glacier."
+    "altText": "A glacier lying in a mountain valley: snow gathers at its upper end, compacts on the way down, and the ice tongue flows toward the valley floor.",
+    "brief": "Shows the change from snow to firn to flowing glacier ice."
   },
   "sources": [
     {

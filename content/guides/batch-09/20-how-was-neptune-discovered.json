@@ -1,0 +1,139 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-was-neptune-discovered",
+  "topic": "Discovery of Neptune",
+  "wikipediaTitle": "Discovery of Neptune",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "How was Neptune discovered?",
+  "seoTitle": "How Was Neptune Discovered? Found by Maths in 1846",
+  "metaDescription": "Neptune was found in 1846 after Urbain Le Verrier used Uranus's orbit to predict where it was. Johann Galle spotted it on his first night of searching.",
+  "primaryQuery": "how was neptune discovered",
+  "relatedQueries": [
+    "who discovered neptune",
+    "when was neptune discovered",
+    "how windy is neptune"
+  ],
+  "answer": "Neptune was discovered in 1846 with the help of mathematics. Urbain Le Verrier used changes in Uranus's orbit to predict where an unseen planet should be, and Johann Galle found Neptune on his first night of searching.",
+  "body": [
+    "Neptune's largest moon, Triton, was found just 17 days later. Triton orbits in the opposite direction to Neptune's rotation, which suggests the planet may have captured it.",
+    "Neptune is about four times wider than Earth and orbits about 2.8 billion miles (4.5 billion kilometres) from the Sun. A single Neptune year lasts about 165 Earth years.",
+    "It is the windiest world in the solar system. Its winds blow at more than 1,200 miles per hour (2,000 kilometres per hour), about three times the strength of Jupiter's."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Found on night one",
+      "text": "Johann Galle found Neptune on his first night of searching, using Le Verrier's prediction.",
+      "source": 0
+    },
+    {
+      "headline": "One degree off",
+      "text": "Galle found Neptune on the night of 23–24 September 1846, only 1 degree from where Le Verrier had calculated it would be.",
+      "source": 1
+    },
+    {
+      "headline": "Galileo saw it first",
+      "text": "Galileo observed Neptune in 1612, more than two centuries before its discovery as a planet.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Did anyone else predict Neptune?",
+      "a": "Yes. John Couch Adams in Cambridge worked out the planet's position independently of Le Verrier in Paris by 1845.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Neptune was found by chance through a telescope.\" Its position was predicted by mathematics first.",
+  "visual": {
+    "controls": [
+      "Uranus drifts",
+      "Prediction",
+      "Discovery"
+    ],
+    "notes": [
+      "Astronomers see changes in Uranus's orbit.",
+      "Le Verrier calculates where an unseen planet must be.",
+      "Galle finds Neptune on his first night of searching."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Uranus drifts",
+          "sublabel": "Orbit changes",
+          "accent": "sage"
+        },
+        {
+          "label": "Prediction",
+          "sublabel": "Le Verrier",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Discovery",
+          "sublabel": "Galle, 1846",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how Neptune was discovered.",
+    "brief": "Found with maths."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "publisher": "NASA Science",
+      "title": "Neptune Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "discovered 1846",
+        "Le Verrier predicted position from changes in Uranus's orbit; Galle found it first night",
+        "Triton discovered 17 days later; retrograde orbit suggests capture",
+        "about four times wider than Earth",
+        "2.8 billion miles (4.5 billion km)",
+        "165 Earth years",
+        "windiest, more than 1,200 mph (2,000 km/h), three times Jupiter"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
+      "publisher": "NASA History",
+      "title": "175 Years Ago: Astronomers Discover Neptune, the Eighth Planet",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Le Verrier in Paris and John Couch Adams in Cambridge independently calculated the position by 1845",
+        "Galle used the Fraunhofer telescope at the Berlin Observatory on the night of 23-24 Sept 1846",
+        "found only 1 degree from the calculated position",
+        "observed earlier by others, starting with Galileo in 1612"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-neptune-blue",
+      "who-discovered-uranus",
+      "how-many-moons-does-saturn-have"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

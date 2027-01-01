@@ -1,0 +1,173 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-did-nicer-stop-observing",
+  "topic": "NICER X-ray telescope end of science",
+  "wikipediaTitle": "Neutron Star Interior Composition Explorer",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Why did NASA's NICER telescope stop observing?",
+  "seoTitle": "Why Did NASA's NICER X-Ray Telescope Stop Observing?",
+  "metaDescription": "NICER, an X-ray telescope on the space station, ended science on 17 November 2026 after a motor failure froze its swivel. It ran years past its 18-month plan.",
+  "primaryQuery": "why did nicer end science operations",
+  "relatedQueries": [
+    "what is nasa nicer",
+    "what did nicer discover about neutron stars",
+    "what was the nicer light leak",
+    "can pulsars be used for navigation"
+  ],
+  "answer": "A motor failure ended it. Since June 2025 the X-ray telescope on the International Space Station could no longer swivel side to side, so it could not point at most targets. NASA ended science operations on 17 November 2026, about six and a half years past its planned mission.",
+  "body": [
+    "NICER launched in 2017 with an 18-month prime mission. It studied neutron stars, the collapsed cores of dead stars that hold the densest matter scientists can measure. It also showed that X-ray pulses from pulsars can be used to navigate a spacecraft, an idea that could help on trips to Mars and beyond.",
+    "The telescope survived earlier damage. In May 2023 a light leak let sunlight reach its detectors through damaged thermal shields, spoiling daytime data. On 16 January 2025 astronaut Nick Hague installed nine patches during a spacewalk, and later fixes let NICER work through more than 70 percent of station daytime.",
+    "The final problem was mechanical. Observations paused on 17 June 2025 when the telescope stuck in one orientation, and engineers concluded an internal motor had failed. The team is now finishing the data archive and preparing to detach NICER from the station."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Patched by hand",
+      "text": "Nine patches, fitted by an astronaut on a spacewalk, covered the worst areas of NICER's damaged sunshades.",
+      "source": 0
+    },
+    {
+      "headline": "Navigation by pulsar",
+      "text": "NICER demonstrated that a spacecraft can work out its position using X-ray pulsars.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is NICER mounted?",
+      "a": "On the outside of the International Space Station, near the station's starboard solar array.",
+      "source": 0
+    },
+    {
+      "q": "Will NICER's data still be used?",
+      "a": "Yes. The team is finalising the archive so astronomers can keep using the observations.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"NICER stopped because of the light leak.\" The leak was largely worked around; a failed motor that froze its pointing ended science.",
+  "visual": {
+    "controls": [
+      "2023 leak",
+      "2025 patches",
+      "2025 motor",
+      "2026 end"
+    ],
+    "notes": [
+      "May 2023: sunlight leaks through damaged thermal shields and spoils daytime data.",
+      "January 2025: nine patches are fitted on a spacewalk; daytime observing recovers.",
+      "June 2025: the telescope can no longer swivel side to side.",
+      "November 2026: NASA ends science operations."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "May 2023",
+          "title": "Light leak",
+          "accent": "terracotta"
+        },
+        {
+          "date": "Jan 2025",
+          "title": "Nine patches",
+          "accent": "sage"
+        },
+        {
+          "date": "Jun 2025",
+          "title": "Motor fails",
+          "accent": "terracotta"
+        },
+        {
+          "date": "Nov 2026",
+          "title": "Science ends",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline of NICER's last years: a 2023 light leak, 2025 patches, a 2025 motor failure and the end of science in November 2026.",
+    "brief": "Two faults, one repair, one ending."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/universe/nicer-status-updates/",
+      "publisher": "NASA",
+      "title": "NICER status updates",
+      "published": "2023-06-08",
+      "accessed": "2026-12-30",
+      "supports": [
+        "X-ray telescope on ISS near starboard solar array",
+        "launched 2017; initial 18-month prime mission",
+        "17 Nov 2026: science operations ended",
+        "light leak from 22 May 2023 via damaged thermal shields, affecting daytime data",
+        "16 Jan 2025 Nick Hague installed nine patches; later >70% of station daytime",
+        "17 Jun 2025 paused; unable to swivel side to side; internal motor thought failed",
+        "finalising archive and detaching from station",
+        "neutron stars contain densest measurable matter; pulsar-based X-ray navigation demonstrated"
+      ],
+      "updated": "2026-11-17",
+      "note": "Rolling status page; cited entries dated 8 June 2023 to 17 November 2026."
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-international-space-station",
+      "what-is-a-black-hole"
+    ]
+  },
+  "development": {
+    "event": "NASA ended NICER science operations on 17 November 2026.",
+    "eventDate": "2026-11-17",
+    "primarySource": 0,
+    "whyNow": "NASA's final status entry, dated 17 November 2026, closed the mission's science phase.",
+    "timeline": [
+      {
+        "date": "2023-05-22",
+        "event": "Light leak appears",
+        "source": 0
+      },
+      {
+        "date": "2025-01-16",
+        "event": "Spacewalk patch repair",
+        "source": 0
+      },
+      {
+        "date": "2025-06-17",
+        "event": "Science paused after the telescope stops swivelling",
+        "source": 0
+      },
+      {
+        "date": "2026-11-17",
+        "event": "Science operations end",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-did-nicer-stop-observing",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

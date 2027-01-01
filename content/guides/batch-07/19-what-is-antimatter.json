@@ -1,0 +1,152 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-antimatter",
+  "topic": "Antimatter",
+  "wikipediaTitle": "Antimatter",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is antimatter?",
+  "seoTitle": "What Is Antimatter? Matter's Mirror Twin, Explained",
+  "metaDescription": "Antimatter is the twin of almost every subatomic particle. When matter and antimatter meet they annihilate, and a tiny excess of matter built our universe.",
+  "primaryQuery": "what is antimatter",
+  "relatedQueries": [
+    "what happens when matter meets antimatter",
+    "what is a positron",
+    "why is there more matter than antimatter",
+    "do bananas make antimatter"
+  ],
+  "answer": "Antimatter is the twin of almost all the subatomic particles that make up our universe. When matter and antimatter meet, they annihilate each other, releasing energy.",
+  "body": [
+    "The antimatter twin of the electron is the positron. A banana gives off about one positron every 75 minutes, from the natural radioactivity of its potassium.",
+    "Our universe is made mostly of matter, which is a puzzle. Physicists think there was one extra matter particle for every billion matter-antimatter pairs, more than the Standard Model of physics can explain.",
+    "Scientists can make and study antimatter in the lab. At Brookhaven's Relativistic Heavy Ion Collider, researchers discovered the antimatter version of a helium nucleus.",
+    "CERN studies antimatter at its Antiproton Decelerator, which slows antiprotons so they can be measured with very high precision. Experiments there have measured the properties of antihydrogen to 12 significant digits."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Predicted on paper",
+      "text": "Paul Dirac's 1928 equation predicted antimatter, and Carl Anderson found the positron in 1932.",
+      "source": 2
+    },
+    {
+      "headline": "100 hours in a trap",
+      "text": "CERN's ALPHA experiment can hold antihydrogen atoms in a magnetic trap for up to 100 hours.",
+      "source": 2
+    },
+    {
+      "headline": "Antimatter by lorry",
+      "text": "In November 2025 CERN drove trapped antiprotons around by lorry, inside 600 kg of superconducting magnets.",
+      "source": 2
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Antimatter is only science fiction.\" It is real; even bananas give off positrons.",
+  "visual": {
+    "controls": [
+      "Matter meets antimatter",
+      "Why we exist"
+    ],
+    "notes": [
+      "A particle and its antimatter twin annihilate, releasing energy.",
+      "One extra matter particle per billion pairs left the matter we are made of."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Particle",
+          "causeDetail": "Matter",
+          "bridge": "Meets its twin",
+          "effect": "Annihilation",
+          "effectDetail": "Energy released",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Early universe",
+          "causeDetail": "Billion pairs",
+          "bridge": "One extra matter",
+          "effect": "Matter remains",
+          "effectDetail": "Stars and us",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of annihilation and the matter left over.",
+    "brief": "When matter meets antimatter."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsantimatter",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Antimatter",
+      "accessed": "2026-12-27",
+      "supports": [
+        "twin of almost all subatomic particles",
+        "annihilate each other, releasing energy",
+        "positron antimatter equivalent of electron; banana one about every 75 minutes",
+        "one extra matter particle per billion pairs; more than Standard Model explains",
+        "RHIC discovered antimatter equivalent of helium"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/science/doe-explainsneutrinos",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Neutrinos",
+      "accessed": "2026-12-27",
+      "supports": [
+        "banana emits from its potassium"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/physics/antimatter",
+      "publisher": "CERN",
+      "title": "Antimatter",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Dirac's 1928 equation combined quantum theory and special relativity",
+        "Carl Anderson discovered the positron in 1932",
+        "Antiproton Decelerator slows antiprotons for high-precision study",
+        "ALPHA antihydrogen stored for up to 100 hours",
+        "BASE antiprotons stored for more than a year",
+        "November 2025 trapped antiprotons moved by lorry with 600 kg of superconducting magnets"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-higgs-boson",
+      "what-are-neutrinos",
+      "what-are-isotopes"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Potassium",
+      "resolution": "DOE's antimatter page uses the banana example; potassium as the source is from DOE's neutrino page (banana neutrinos from potassium)."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

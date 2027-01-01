@@ -1,0 +1,181 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-bepicolombo-put-two-spacecraft-around-mercury",
+  "topic": "BepiColombo arrival at Mercury",
+  "wikipediaTitle": "BepiColombo",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "How does BepiColombo put two spacecraft around Mercury?",
+  "seoTitle": "How BepiColombo Put Two Spacecraft in Orbit Around Mercury",
+  "metaDescription": "BepiColombo reached Mercury orbit on 21 November 2026 after eight years in space, then split into two orbiters. Here is each step and what is still stuck.",
+  "primaryQuery": "bepicolombo mercury orbit",
+  "relatedQueries": [
+    "when did bepicolombo arrive at mercury",
+    "what is weak stability capture",
+    "what are mpo and mio",
+    "when does bepicolombo start science"
+  ],
+  "answer": "BepiColombo travelled as a stack of modules. It dropped its transfer module, slipped into Mercury orbit at low speed on 21 November 2026, and then released Europe's MPO and Japan's Mio orbiters so they can study the planet together.",
+  "body": [
+    "The journey took eight years. On 3 September 2026 the stack dropped the transfer module that had carried it across the inner Solar System. It reached orbit on 21 November using weak stability capture, which means arriving more slowly than planetary missions usually do. ESA says no mission had entered orbit around a planet that way before.",
+    "Not every step went to plan. A thruster burn ended early because of a software glitch, so the first orbit lasted 75 hours instead of 58. The two orbiters separated on 9 December, but on 18 December engineers found that Mio's sunshield, called MOSIF, was still attached. ESA says the spacecraft is safe and expects an update by mid-January."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Two orbiters, one planet",
+      "text": "BepiColombo is the first mission to orbit Mercury with two spacecraft at the same time.",
+      "source": 0
+    },
+    {
+      "headline": "Final orbit in March",
+      "text": "MPO is due to reach its final science orbit, 480 to 1,500 kilometres above Mercury, in March 2027, ahead of science from April.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who runs BepiColombo?",
+      "a": "The European Space Agency leads it in close collaboration with the Japan Aerospace Exploration Agency (JAXA).",
+      "source": 0
+    },
+    {
+      "q": "Did the short burn need extra fuel?",
+      "a": "No. ESA adjusted the remaining manoeuvres and says no extra burns were needed.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"BepiColombo is one spacecraft.\" It is two orbiters, ESA's MPO and JAXA's Mio, which flew stacked together until December 2026.",
+  "visual": {
+    "controls": [
+      "Drop module",
+      "Captured",
+      "Split",
+      "Science"
+    ],
+    "notes": [
+      "3 September 2026: the transfer module separates from the stack.",
+      "21 November 2026: Mercury captures the stack at low speed, into a 75-hour orbit.",
+      "9 December 2026: MPO and Mio separate. Mio's sunshield was still attached on 18 December.",
+      "April 2027: routine science is planned to begin."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Drop module",
+          "sublabel": "3 Sep 2026",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Captured",
+          "sublabel": "21 Nov 2026",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Split",
+          "sublabel": "9 Dec 2026",
+          "accent": "sage"
+        },
+        {
+          "label": "Science",
+          "sublabel": "April 2027",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Four-step sequence of BepiColombo's arrival: transfer module dropped, captured by Mercury, orbiters split, science begins.",
+    "brief": "From a stack of modules to two Mercury orbiters."
+  },
+  "sources": [
+    {
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+      "publisher": "European Space Agency",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "published": "2026-12-23",
+      "accessed": "2026-12-30",
+      "supports": [
+        "MTM separation 3 Sep 2026",
+        "orbit insertion began 21 Nov 2026 18:24 UTC",
+        "first orbit entry by weak stability capture, arriving at lower speeds than typical",
+        "75-hour orbit instead of planned 58 h after a burn ended early due to a software glitch; no extra burns needed",
+        "MPO-Mio separation confirmed 9 Dec 09:10 GMT",
+        "18 Dec: MOSIF sunshield still attached; spacecraft safe; update by mid-January",
+        "science phase April 2027",
+        "led by ESA with JAXA; first mission to orbit Mercury with two spacecraft"
+      ],
+      "note": "Rolling live-updates page; cited state is the 23 December 2026 version."
+    },
+    {
+      "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury",
+      "publisher": "German Aerospace Center (DLR)",
+      "title": "BepiColombo – two spacecraft successfully separate at Mercury",
+      "published": "2026-12-10",
+      "accessed": "2026-12-30",
+      "supports": [
+        "MPO and Mio separated 9 Dec 2026 at 23:47 CET, about 11,640 km above Mercury",
+        "arrived at Mercury 21 Nov 2026",
+        "for the first time two spacecraft will study Mercury at the same time",
+        "MPO final orbit 480-1,500 km in March 2027; science phase from April 2027"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-mercury-day-so-long",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "development": {
+    "event": "BepiColombo entered Mercury orbit on 21 November 2026, separated on 9 December, and engineers reported Mio's sunshield still attached on 18 December.",
+    "eventDate": "2026-12-18",
+    "primarySource": 0,
+    "whyNow": "ESA's arrival log reported on 18 December 2026 that Mio's sunshield was still attached, and promises an update by mid-January.",
+    "timeline": [
+      {
+        "date": "2026-09-03",
+        "event": "Transfer module separates",
+        "source": 0
+      },
+      {
+        "date": "2026-11-21",
+        "event": "Mercury orbit insertion by weak stability capture",
+        "source": 0
+      },
+      {
+        "date": "2026-12-09",
+        "event": "MPO and Mio orbiters separate",
+        "source": 1
+      },
+      {
+        "date": "2026-12-18",
+        "event": "Engineers find Mio's sunshield still attached",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": "2026-12-30",
+  "updated": "2027-01-01",
+  "proposedCanonicalPath": "/explained/how-does-bepicolombo-put-two-spacecraft-around-mercury",
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

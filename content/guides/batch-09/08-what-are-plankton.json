@@ -1,0 +1,273 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-plankton",
+  "topic": "Plankton",
+  "wikipediaTitle": "Plankton",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What are plankton?",
+  "seoTitle": "What Are Plankton? The Ocean's Drifters",
+  "metaDescription": "Plankton are drifters carried by tides and currents. Phytoplankton make oxygen, and the nightly rise of zooplankton is considered Earth's largest migration.",
+  "primaryQuery": "what are plankton",
+  "relatedQueries": [
+    "phytoplankton vs zooplankton",
+    "what is the largest migration on earth",
+    "what does plankton mean",
+    "do whales eat plankton"
+  ],
+  "answer": "Plankton are marine drifters: organisms carried along by tides and currents because they cannot swim well enough to move against them. The word comes from the Greek for 'drifter' or 'wanderer'.",
+  "body": [
+    "There are two main groups. Phytoplankton are microscopic plants that use sunlight to make food and oxygen, so they stay near the surface; zooplankton are animals, from microscopic creatures and young fish to weak swimmers such as jellyfish.",
+    "Many zooplankton drift in deeper water by day and rise to feed at night. This daily trip is considered the largest migration on Earth. Krill, a type of zooplankton, are a major food for humpback, right and blue whales."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Copepods lead the way",
+      "text": "Copepods, a type of zooplankton, are a big part of the daily migration, rising to the surface at night and sinking deep by day.",
+      "source": 1
+    },
+    {
+      "headline": "Half our oxygen",
+      "text": "About half of the oxygen available to us was made by phytoplankton.",
+      "source": 2
+    },
+    {
+      "headline": "Plants in glass houses",
+      "text": "Diatoms, a common kind of phytoplankton, build glass-like shells out of silica.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between phytoplankton and zooplankton?",
+      "a": "Phytoplankton are plant-like and photosynthesise; zooplankton are animals.",
+      "source": 0
+    },
+    {
+      "q": "Are all plankton microscopic?",
+      "a": "Usually, but some, like certain crustaceans and jellyfish, are larger.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Plankton is one kind of creature.\" It is any organism that drifts with currents, plant or animal.",
+  "visual": {
+    "controls": [
+      "Phytoplankton",
+      "Zooplankton"
+    ],
+    "notes": [
+      "Phytoplankton use sunlight to make food and oxygen, so they stay near the surface.",
+      "Many zooplankton drift in deeper water by day and rise to feed at night."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 30,
+          "width": 430,
+          "height": 174,
+          "fill": "#DCEEF7"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 110,
+          "width": 430,
+          "height": 94,
+          "fill": "#B9D5E8"
+        },
+        {
+          "type": "circle",
+          "cx": 30,
+          "cy": 16,
+          "r": 10,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 48,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 80,
+          "cy": 42,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 120,
+          "cy": 52,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 44,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 50,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 240,
+          "cy": 42,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 280,
+          "cy": 48,
+          "r": 3,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 170,
+          "r": 3,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "circle",
+          "cx": 335,
+          "cy": 176,
+          "r": 3,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "circle",
+          "cx": 360,
+          "cy": 164,
+          "r": 3,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "circle",
+          "cx": 395,
+          "cy": 172,
+          "r": 3,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M320 64 L320 160",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M313 74 L320 62 L327 74",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M313 150 L320 162 L327 150",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 40,
+          "y": 48,
+          "labelX": 60,
+          "labelY": 86,
+          "label": "Phytoplankton near the surface",
+          "anchor": "start"
+        },
+        {
+          "x": 320,
+          "y": 112,
+          "labelX": 300,
+          "labelY": 140,
+          "label": "Zooplankton rise at night",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Water column with green phytoplankton in the sunlit surface layer and orange zooplankton in deeper water, with an arrow showing their daily trip up and down.",
+    "brief": "Shows where the two main groups of plankton live and the daily migration of zooplankton."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/plankton.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are Plankton?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "marine drifters carried by tides and currents",
+        "Greek drifter or wanderer",
+        "usually microscopic; some crustaceans and jellyfish larger",
+        "phytoplankton photosynthesize, produce oxygen, near surface",
+        "zooplankton include young fish, jellyfish",
+        "krill major part of humpback, right, blue whale diets",
+        "daily vertical migration largest on Earth"
+      ]
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex2107-gallery-media-vertical-migration-copepods/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "Vertical migration: copepods",
+      "accessed": "2027-01-01",
+      "supports": [
+        "copepods are a type of zooplankton and a big part of the diel vertical migration",
+        "copepods migrate to surface waters at night and deep water during the day"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/notes-from-the-field/2017/02/09/every-other-breath/",
+      "publisher": "NASA Earth Observatory",
+      "title": "Every Other Breath",
+      "accessed": "2027-01-01",
+      "supports": [
+        "half of the oxygen available to us has been produced by phytoplankton",
+        "diatoms are a kind of phytoplankton; microscopic plants that drift",
+        "diatoms build glass-like silica shells",
+        "sinking phytoplankton carry carbon into the deep ocean"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-marine-snow",
+      "how-much-oxygen-comes-from-the-ocean",
+      "how-big-is-a-blue-whale"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

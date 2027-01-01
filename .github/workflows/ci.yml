@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+      - feat/v27-200-guide-integration
+      - fix/ga4-privacy-consent-200-guides
+      - feat/v27-paid-readiness-and-ci
+  push:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: node --test tests/*.test.mjs
+      - run: NEXT_PUBLIC_GA4_ENABLED=false npm run cf:build
+      - run: node scripts/check-guides.mjs
+      - run: node scripts/check-guide-routing.mjs
+      - run: node scripts/check-analytics.mjs
+      - run: npm run audit:technical-seo
+      - run: npx wrangler deploy --dry-run --config wrangler.production.jsonc

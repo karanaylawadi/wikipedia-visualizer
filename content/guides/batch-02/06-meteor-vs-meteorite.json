@@ -14,7 +14,6 @@
   "relatedQueries": [
     "what is a shooting star",
     "meteoroid meteor meteorite difference",
-    "what causes meteor showers",
     "is a shooting star a star"
   ],
   "answer": "A meteoroid is a space rock. When it plunges into Earth's atmosphere and burns up as a streak of light, that streak is a meteor, or shooting star. Any piece that survives and lands is a meteorite.",
@@ -53,11 +52,6 @@
   ],
   "faq": [
     {
-      "q": "Is a shooting star really a star?",
-      "a": "No. A shooting star is a meteor: a small piece of rock burning up in the atmosphere.",
-      "source": 1
-    },
-    {
       "q": "How big are meteorites?",
       "a": "They typically range between the size of a pebble and a fist.",
       "source": 0
@@ -76,28 +70,83 @@
       "A piece that survives and lands is a meteorite."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "label": "Meteoroid",
-          "sublabel": "Rock in space",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 70,
+          "width": 430,
+          "height": 110,
+          "fill": "#2F5D8A"
         },
         {
-          "label": "Meteor",
-          "sublabel": "Burns in the air",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 180,
+          "width": 430,
+          "height": 24,
+          "fill": "#6E5540"
         },
         {
-          "label": "Meteorite",
-          "sublabel": "Lands on Earth",
-          "accent": "sage"
+          "type": "circle",
+          "cx": 60,
+          "cy": 30,
+          "r": 7,
+          "fill": "#A89F91"
+        },
+        {
+          "type": "path",
+          "d": "M80 45 L250 140",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 4
+        },
+        {
+          "type": "path",
+          "d": "M250 140 L300 178",
+          "fill": "none",
+          "stroke": "#A89F91",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 182,
+          "r": 5,
+          "fill": "#A89F91"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 30,
+          "labelX": 80,
+          "labelY": 26,
+          "label": "Meteoroid: rock in space",
+          "anchor": "start"
+        },
+        {
+          "x": 200,
+          "y": 112,
+          "labelX": 220,
+          "labelY": 104,
+          "label": "Meteor: burning streak",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 182,
+          "labelX": 320,
+          "labelY": 174,
+          "label": "Meteorite: lands",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of a meteoroid becoming a meteor and then a meteorite.",
-    "brief": "A space rock's three names, in order."
+    "altText": "A rock in space, a glowing streak as it crosses the atmosphere, and a small fragment on the ground, labelled meteoroid, meteor and meteorite.",
+    "brief": "Shows that one space rock gets three names depending on where it is."
   },
   "sources": [
     {
@@ -128,6 +177,7 @@
   "links": {
     "live": [],
     "batch": [
+      "what-causes-meteor-showers",
       "why-is-pluto-not-a-planet",
       "what-causes-the-northern-lights",
       "what-is-a-light-year"

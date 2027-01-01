@@ -1,0 +1,185 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-green-sea-turtles-called-green",
+  "topic": "Green sea turtle",
+  "wikipediaTitle": "Green sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are green sea turtles called green?",
+  "seoTitle": "Why Are Green Sea Turtles Called Green? It's Their Fat",
+  "metaDescription": "Green sea turtles are named for the greenish colour of their body fat, not their shells. Their plant diet tints the fat; serrated jaws tear seagrass.",
+  "primaryQuery": "why are green sea turtles called green",
+  "relatedQueries": [
+    "what do green sea turtles eat",
+    "how long do green sea turtles live",
+    "how is a sea turtle's sex determined",
+    "do sea turtles return to where they were born"
+  ],
+  "answer": "Green sea turtles are named for the greenish colour of their body fat, not their shells. That tint comes from their diet: adults are the only sea turtles that eat mainly plants, grazing on seagrass and algae.",
+  "body": [
+    "They are built for grazing. Green turtles are the only sea turtle species with serrated jaws, which help them tear up marine plants. Hatchlings start out differently, eating fish eggs, molluscs and crustaceans.",
+    "They are also the largest hard-shelled sea turtle, typically 3 to 4 feet long. Females usually return to nest in the general area where they hatched, sometimes after journeys of hundreds to thousands of miles."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Sand sets the sex",
+      "text": "Warmer eggs produce mostly females and cooler eggs tend to be male, so nest temperature shapes each generation.",
+      "source": 1
+    },
+    {
+      "headline": "Long lives, late starts",
+      "text": "Green turtles may live 70 years or more, and females do not mature until about 25 to 35 years old.",
+      "source": 0
+    },
+    {
+      "headline": "One in a thousand",
+      "text": "Only about 1 in 1,000 sea turtle hatchlings survives to adulthood; more than 90 percent are eaten by predators.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Green turtles have green shells.\" The name comes from the colour of their fat, not their shells.",
+  "visual": {
+    "controls": [
+      "Serrated jaw",
+      "Seagrass diet",
+      "Green fat"
+    ],
+    "notes": [
+      "Green turtles have serrated jaws for tearing seagrass and algae.",
+      "Adults graze almost entirely on plants, unlike other sea turtles.",
+      "Their plant diet gives their body fat a green tint, which gave the species its name."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#D9C9A8"
+        },
+        {
+          "type": "path",
+          "d": "M120 110 Q200 50 290 110 Q200 150 120 110 Z",
+          "fill": "#6B5A3A",
+          "stroke": "#4A3A22",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 310,
+          "cy": 104,
+          "r": 16,
+          "fill": "#8E7A50"
+        },
+        {
+          "type": "path",
+          "d": "M318 110 L326 112 L322 116 L330 118",
+          "stroke": "#2B2B2B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M170 120 Q200 118 240 120",
+          "stroke": "#7FD08A",
+          "strokeWidth": 6,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M350 170 Q352 140 348 120 M362 170 Q366 146 360 128 M374 170 Q376 150 372 134",
+          "stroke": "#3D8A5C",
+          "strokeWidth": 3,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 324,
+          "y": 114,
+          "labelX": 334,
+          "labelY": 76,
+          "label": "Serrated jaw",
+          "anchor": "start"
+        },
+        {
+          "x": 362,
+          "y": 140,
+          "labelX": 385,
+          "labelY": 110,
+          "label": "Seagrass diet",
+          "anchor": "middle"
+        },
+        {
+          "x": 205,
+          "y": 120,
+          "labelX": 160,
+          "labelY": 170,
+          "label": "Green fat",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Side view of a green sea turtle with a brown shell, a cutaway band of green fat under the shell, serrated jaw edges and seagrass growing in front of it.",
+    "brief": "Shows the jaw, plant diet and green fat behind the green turtle's name."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/green-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Green Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "largest hard-shelled sea turtle; 3 to 4 feet",
+        "named for color of fat, not shell",
+        "only herbivorous sea turtle; algae and seagrasses",
+        "females return to nest in general area where they hatched",
+        "migrate hundreds to thousands of miles",
+        "70 years or more; mature 25-35 years"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/reptiles/sea-turtles",
+      "publisher": "Smithsonian Ocean",
+      "title": "Sea Turtles",
+      "accessed": "2027-01-01",
+      "supports": [
+        "green turtle named for color of body fat, from plant diet",
+        "only species with serrated jaws for tearing marine plants",
+        "hatchlings eat fish eggs, mollusks, crustaceans",
+        "warmer eggs produce females, cooler eggs males",
+        "more than 90% of hatchlings eaten; about 1 in 1,000 survives to maturity"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-are-loggerhead-turtles-called-loggerheads",
+      "how-did-the-hawksbill-turtle-get-its-name",
+      "how-deep-do-leatherback-turtles-dive",
+      "how-do-coral-reefs-form"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

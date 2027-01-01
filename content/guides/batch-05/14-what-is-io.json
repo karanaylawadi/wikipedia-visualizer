@@ -1,0 +1,244 @@
+{
+  "number": 14,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-io",
+  "topic": "Io",
+  "wikipediaTitle": "Io (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Io?",
+  "seoTitle": "What Is Io? The Most Volcanic World in the Solar System",
+  "metaDescription": "Io, Jupiter's moon, is the most volcanic world in the solar system. Tides flex its surface by up to 100 m, and its gas feeds a radiation torus around Jupiter.",
+  "primaryQuery": "what is io",
+  "relatedQueries": [
+    "why does io have volcanoes",
+    "how many volcanoes are on io",
+    "how big is io",
+    "most volcanic place in the solar system"
+  ],
+  "answer": "Io is one of Jupiter's moons and the most volcanically active world in the solar system. It has hundreds of volcanoes, some shooting lava fountains dozens of kilometres high, and lakes of molten silicate lava.",
+  "body": [
+    "Gravity drives the eruptions. Io is pulled between Jupiter's enormous gravity and precisely timed tugs from its neighbours Europa and Ganymede, so tides raise and lower its solid surface by as much as 100 metres, far more than Earth's ocean tides of about 18 metres.",
+    "Io orbits about 422,000 kilometres (262,000 miles) from Jupiter and is a little larger than Earth's Moon. Sulfur dioxide is the main gas in its thin atmosphere, and much of the surface may be sulfur and its compounds, though silicate rock is also possible.",
+    "Jupiter's spinning magnetic field strips about a tonne of material from Io every second. The ionised gas forms a ring-shaped plasma torus of intense radiation that inflates Jupiter's magnetosphere to more than twice its expected size."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A lightning maker",
+      "text": "Io can build up 400,000 volts and a current of 3 million amperes, setting off lightning in Jupiter's upper atmosphere.",
+      "source": 1
+    },
+    {
+      "headline": "Found on its second night",
+      "text": "Galileo Galilei discovered Io on 8 January 1610, after seeing it the night before without being able to tell it apart from Europa.",
+      "source": 1
+    },
+    {
+      "headline": "Volcanoes spotted in 1979",
+      "text": "Voyager 1 captured the first signs of Io's volcanism in 1979.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why is it called Io?",
+      "a": "It is named after a mortal woman in Greek myth who was turned into a cow during a quarrel between Zeus and his wife. The moons' official names were adopted in the mid-1800s, replacing Galileo's numbers.",
+      "source": 1
+    },
+    {
+      "q": "Has a spacecraft visited Io recently?",
+      "a": "NASA's Juno photographed Io during a close flyby on 30 December 2023, although most of what we know comes from the earlier Galileo mission.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Earth is the most volcanic place in the solar system.\" That title belongs to Io.",
+  "visual": {
+    "controls": [
+      "Jupiter's pull",
+      "Moons' tugs",
+      "Tidal flexing",
+      "Plasma torus"
+    ],
+    "notes": [
+      "Jupiter's huge gravity pulls constantly on Io.",
+      "Europa and Ganymede give Io small, precisely timed tugs of their own.",
+      "The competing pulls flex Io's solid surface by up to 100 metres, heating its interior and powering its volcanoes.",
+      "Gas stripped from Io forms a ring of intense radiation around Jupiter called the plasma torus."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": -40,
+          "cy": 102,
+          "r": 120,
+          "fill": "#D9B88A"
+        },
+        {
+          "type": "path",
+          "d": "M0 60 Q40 62 76 66",
+          "stroke": "#B07A4E",
+          "strokeWidth": 6,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M0 140 Q40 138 76 134",
+          "stroke": "#B07A4E",
+          "strokeWidth": 6,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M-230 102 A190 40 0 0 0 150 102 A190 40 0 0 0 -230 102",
+          "stroke": "#B58CE0",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M138 102 A12 9 0 1 0 162 102 A12 9 0 1 0 138 102",
+          "fill": "#E3C34A"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 102,
+          "r": 8,
+          "fill": "#C9C2B5"
+        },
+        {
+          "type": "circle",
+          "cx": 370,
+          "cy": 102,
+          "r": 11,
+          "fill": "#A8A296"
+        },
+        {
+          "type": "path",
+          "d": "M136 102 L96 102",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M104 96 L95 102 L104 108",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M248 102 L170 102",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M178 97 L169 102 L178 107",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 115,
+          "y": 102,
+          "labelX": 115,
+          "labelY": 40,
+          "label": "Jupiter's pull",
+          "anchor": "middle"
+        },
+        {
+          "x": 260,
+          "y": 102,
+          "labelX": 290,
+          "labelY": 50,
+          "label": "Europa & Ganymede tug",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 108,
+          "labelX": 190,
+          "labelY": 152,
+          "label": "Surface flexes 100 m",
+          "anchor": "start"
+        },
+        {
+          "x": 110,
+          "y": 127,
+          "labelX": 125,
+          "labelY": 190,
+          "label": "Plasma torus",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Jupiter at the left edge with a purple ring of radiation, the plasma torus, around it. Io sits on the ring, squeezed into an oval, with arrows showing Jupiter's pull on one side and tugs from Europa and Ganymede on the other.",
+    "brief": "Shows the tug-of-war that heats Io and the radiation ring its gas creates."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/io/",
+      "publisher": "NASA Science",
+      "title": "Io",
+      "accessed": "2026-12-31",
+      "supports": [
+        "most volcanically active world; hundreds of volcanoes; lava fountains dozens of km high; lakes of molten silicate lava",
+        "pulled between Jupiter and timed pulls from Europa and Ganymede",
+        "slightly larger than Earth's Moon",
+        "Voyager 1 first signs of volcanism in 1979",
+        "Juno close approach Dec. 30, 2023; most knowledge from Galileo"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/jupiter/moons/io/facts",
+      "publisher": "NASA Science",
+      "title": "Io: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Galileo discovered Io Jan. 8, 1610, after seeing it the night before",
+        "orbits 262,000 miles (422,000 km) from Jupiter",
+        "tides raise the surface up to 330 ft (100 m) vs Earth's 60 ft (18 m) ocean tides",
+        "400,000 volts and 3 million amperes; lightning on Jupiter",
+        "sulfur dioxide atmosphere; surface may be molten sulfur or silicate",
+        "about 1 ton stripped per second; plasma torus inflates magnetosphere to more than twice expected size",
+        "named for a mortal woman turned into a cow; names adopted mid-1800s"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "does-europa-have-an-ocean",
+      "what-is-jupiters-great-red-spot",
+      "what-is-titan",
+      "how-big-is-jupiter"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

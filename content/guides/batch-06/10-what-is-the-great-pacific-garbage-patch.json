@@ -1,0 +1,226 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-great-pacific-garbage-patch",
+  "topic": "Great Pacific garbage patch",
+  "wikipediaTitle": "Great Pacific garbage patch",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is the Great Pacific Garbage Patch?",
+  "seoTitle": "What Is the Great Pacific Garbage Patch? Not an Island of Trash",
+  "metaDescription": "The Great Pacific Garbage Patch is not an island of trash. It is mostly tiny plastic, like pepper in soup, gathered by a gyre between Hawaii and California.",
+  "primaryQuery": "what is the great pacific garbage patch",
+  "relatedQueries": [
+    "is the garbage patch an island",
+    "how big is the great pacific garbage patch",
+    "can you see the garbage patch from space",
+    "where is the garbage patch"
+  ],
+  "answer": "The Great Pacific Garbage Patch is a popular name for concentrations of marine debris in the North Pacific Ocean, between Hawaii and California. Despite the name, it is not a solid island of trash; much of it is small plastic pieces that are hard to see.",
+  "body": [
+    "Garbage patches form where rotating ocean currents called gyres pull floating debris toward their centres. There are five major gyres: one in the Indian Ocean, two in the Atlantic and two in the Pacific.",
+    "NOAA compares the microplastics in the patch to pepper flakes swirling in a soup. Winds and currents keep changing the patches' borders and contents, so their exact size and location are hard to pin down."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Invisible from space",
+      "text": "The patch is not a literal island, so it does not show up in satellite or aerial photographs.",
+      "source": 0
+    },
+    {
+      "headline": "Not one place",
+      "text": "Debris gathers in several regions of the North Pacific rather than in a single area.",
+      "source": 0
+    },
+    {
+      "headline": "Hard to clean",
+      "text": "It may not be possible to remove garbage patches entirely, because the microplastics are tiny, constantly mixed and spread from surface to seafloor.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What can be taken out of the patch?",
+      "a": "Large items such as lost fishing nets can be removed, but skimming out the tiny plastic pieces is very difficult.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"You could walk on the garbage patch.\" It is a thin spread of mostly small plastic, not a floating island.",
+  "visual": {
+    "controls": [
+      "Currents circle",
+      "Debris drifts in",
+      "Plastic gathers"
+    ],
+    "notes": [
+      "A huge ring of currents, called a gyre, circles the North Pacific.",
+      "Floating litter and fishing gear are carried along by the currents.",
+      "The gyre pulls debris toward its centre, much of it tiny plastic pieces."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M120 102 A95 70 0 1 1 310 102 A95 70 0 1 1 120 102",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 60 L312 70 L298 74",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 96,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 212,
+          "cy": 104,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 222,
+          "cy": 94,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 230,
+          "cy": 108,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 206,
+          "cy": 112,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 218,
+          "cy": 118,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 240,
+          "cy": 98,
+          "r": 2,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 40,
+          "r": 4,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M64 44 L110 70",
+          "stroke": "#E8E2C8",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 310,
+          "y": 102,
+          "labelX": 360,
+          "labelY": 180,
+          "label": "Currents circle",
+          "anchor": "middle"
+        },
+        {
+          "x": 80,
+          "y": 55,
+          "labelX": 40,
+          "labelY": 110,
+          "label": "Debris drifts in",
+          "anchor": "middle"
+        },
+        {
+          "x": 220,
+          "y": 104,
+          "labelX": 220,
+          "labelY": 190,
+          "label": "Plastic gathers",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Map-style view of the North Pacific with a ring of blue current arrows circling clockwise, a piece of debris drifting in from the edge and a scatter of tiny white plastic flecks in the centre.",
+    "brief": "Shows how a rotating gyre gathers floating plastic into a garbage patch."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/garbagepatch.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is the Great Pacific Garbage Patch?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "popular name for concentrations of marine debris in North Pacific",
+        "not a literal island visible from satellites",
+        "much is small floating plastic not evident to naked eye",
+        "several regions, not one area",
+        "currents and winds change borders and content",
+        "exact size, content and location difficult to predict"
+      ]
+    },
+    {
+      "url": "https://marinedebris.noaa.gov/discover-marine-debris/garbage-patches",
+      "publisher": "NOAA Marine Debris Program",
+      "title": "Garbage Patches",
+      "accessed": "2027-01-01",
+      "supports": [
+        "gyres pull debris toward their centers",
+        "five gyres: one Indian, two Atlantic, two Pacific",
+        "Great Pacific Garbage Patch in North Pacific Gyre between Hawaii and California",
+        "microplastics like pepper flakes swirling in a soup",
+        "may not be possible to entirely get rid of garbage patches; large items like nets can be removed"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-microplastics",
+      "what-is-an-ocean-gyre",
+      "how-much-of-the-ocean-has-been-explored",
+      "what-is-a-dead-zone"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-red-tide",
+  "topic": "Red tide",
+  "wikipediaTitle": "Red tide",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is red tide?",
+  "seoTitle": "What Is Red Tide? Harmful Algal Blooms Explained",
+  "metaDescription": "Red tide is a harmful algal bloom that can kill fish and irritate lungs. Learn what feeds the blooms, why not all of them are red and how NOAA forecasts them.",
+  "primaryQuery": "what is red tide",
+  "relatedQueries": [
+    "what causes red tide",
+    "is red tide dangerous to humans",
+    "where does red tide happen",
+    "what is a harmful algal bloom"
+  ],
+  "answer": "Red tide is a common name for a harmful algal bloom, when microscopic algae grow out of control and produce toxins. Scientists do not fully understand what starts a bloom, but extra nutrients, warm water, slow currents and extreme weather all play a part.",
+  "body": [
+    "Nitrogen and phosphorus washing off lawns and farms can overfeed coastal waters. Sluggish circulation and high water temperatures help a bloom take hold, and hurricanes, floods and droughts can set one off.",
+    "The toxins can kill fish, shellfish, marine mammals and birds. Along west Florida and Texas, the usual culprit is Karenia brevis, whose toxin becomes airborne when waves break and can irritate people's lungs on the beach."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Not always red",
+      "text": "Despite the name, many harmful algal blooms are not red at all, and some have no colour.",
+      "source": 1
+    },
+    {
+      "headline": "Forecast like hurricanes",
+      "text": "NOAA forecasts harmful algal blooms much as it forecasts hurricanes; in Florida and Texas, bulletins go out twice a week in bloom season.",
+      "source": 1
+    },
+    {
+      "headline": "A costly bloom",
+      "text": "A 2011 red tide cut Texas oyster landings by an estimated 10.3 million dollars.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Has a bloom ever cut off drinking water?",
+      "a": "Yes. In 2014 a harmful algal bloom in Lake Erie near a treatment plant left about 500,000 Ohioans without clean drinking water.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Red tide is caused by the tide.\" It has nothing to do with tides; it is a bloom of algae.",
+  "visual": {
+    "controls": [
+      "Nutrients wash in",
+      "Algae bloom",
+      "Toxin in sea spray",
+      "Fish harmed"
+    ],
+    "notes": [
+      "Nitrogen and phosphorus from lawns and farms run off into coastal water.",
+      "With warm, slow-moving water, the algae multiply into a bloom.",
+      "Breaking waves carry the Karenia brevis toxin into the air over the beach.",
+      "The toxins can kill fish, shellfish, birds and marine mammals."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 110,
+          "width": 120,
+          "height": 94,
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "rect",
+          "x": 120,
+          "y": 110,
+          "width": 310,
+          "height": 94,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "path",
+          "d": "M40 110 L40 90 L60 90 L60 110 Z",
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M70 120 Q100 130 130 125",
+          "stroke": "#8E7A62",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M160 112 Q220 100 300 112 L300 140 Q220 150 160 140 Z",
+          "fill": "#C0532F",
+          "opacity": 0.8
+        },
+        {
+          "type": "path",
+          "d": "M330 104 Q345 90 360 104 M338 86 L342 76 M352 86 L356 74",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 170 Q262 162 274 170 Q262 178 250 170 L242 164 L242 176 Z",
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "rect",
+          "x": 120,
+          "y": 184,
+          "width": 310,
+          "height": 20,
+          "fill": "#D9C9A8"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 100,
+          "y": 128,
+          "labelX": 60,
+          "labelY": 60,
+          "label": "Nutrients wash in",
+          "anchor": "middle"
+        },
+        {
+          "x": 230,
+          "y": 120,
+          "labelX": 200,
+          "labelY": 80,
+          "label": "Algae bloom",
+          "anchor": "middle"
+        },
+        {
+          "x": 350,
+          "y": 84,
+          "labelX": 380,
+          "labelY": 50,
+          "label": "Toxin in sea spray",
+          "anchor": "middle"
+        },
+        {
+          "x": 262,
+          "y": 170,
+          "labelX": 330,
+          "labelY": 200,
+          "label": "Fish harmed",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A farm on the shore drains brown runoff into the sea, where a red patch of algae spreads at the surface; breaking waves toss spray into the air and a pale dead fish lies below the bloom.",
+    "brief": "Shows how nutrients, warm water and algae create a harmful bloom and its toxic spray."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/redtide.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a red tide?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "red tide common term for harmful algal bloom",
+        "algae grow out of control producing toxic or harmful effects",
+        "toxins can kill fish, shellfish, mammals, birds",
+        "human illnesses rare but debilitating or fatal",
+        "bloom often turns water red"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/what-is-harmful-algal-bloom",
+      "publisher": "NOAA",
+      "title": "What is a harmful algal bloom?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "cause not well understood; nutrients from lawns and agriculture, sluggish circulation, high temperatures, hurricanes, floods, drought",
+        "some HABs have no color",
+        "Karenia brevis most frequent in Gulf off west Florida and Texas; toxin airborne when waves break; respiratory irritation",
+        "forecast like hurricanes; Florida and Texas bulletins twice a week",
+        "2011 Texas oyster landings down $10.3 million",
+        "2014 Lake Erie: 500,000 Ohioans without clean drinking water"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-upwelling",
+      "what-is-bioluminescence",
+      "what-is-a-dead-zone",
+      "what-are-plankton"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -36,31 +36,26 @@
   ],
   "facts": [
     {
-      "headline": "Two thirds from power plants",
-      "text": "Electric power generators produce two thirds of the sulfur dioxide in the atmosphere.",
-      "source": 0
+      "headline": "Eggs that won't hatch",
+      "text": "At pH 5 most fish eggs cannot hatch, and some acidic lakes have no fish left at all.",
+      "source": 1
     },
     {
-      "headline": "Rain is already acidic",
-      "text": "Normal rain has a pH of about 5.6; acid rain is usually between 4.2 and 4.4.",
-      "source": 0
+      "headline": "Frogs outlast their food",
+      "text": "Frogs can cope with water down to about pH 4, but the mayflies they eat may not survive below pH 5.5.",
+      "source": 1
     },
     {
-      "headline": "Acid without rain",
-      "text": "Acidic particles and gases can settle even without moisture, a process called dry deposition.",
-      "source": 0
+      "headline": "Haze over national parks",
+      "text": "Sulfate and nitrate particles make the air hazy, dimming the views in parks such as Shenandoah and the Great Smoky Mountains.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What is the pH of acid rain?",
-      "a": "Usually between 4.2 and 4.4, compared with about 5.6 for normal rain.",
-      "source": 0
-    },
-    {
-      "q": "Can acid rain travel?",
-      "a": "Yes. Winds can blow sulfur dioxide and nitrogen oxides over long distances and across borders.",
-      "source": 0
+      "q": "Is it dangerous to walk in acid rain?",
+      "a": "No more than walking in ordinary rain. The risk to people comes from the fine sulfate and nitrate particles in the air, which are linked to heart and breathing problems.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Acid rain only falls as rain.\" The acids can fall with snow, fog or hail, or settle as dry particles.",
@@ -115,11 +110,25 @@
         "normal rain pH about 5.6; acid rain 4.2-4.4",
         "harms soil, forests, streams, lakes"
       ]
+    },
+    {
+      "url": "https://www.epa.gov/acidrain/effects-acid-rain",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "Effects of Acid Rain",
+      "accessed": "2027-01-01",
+      "supports": [
+        "at pH 5 most fish eggs cannot hatch; some acidic lakes have no fish",
+        "frogs critical pH around 4; mayflies may not survive below pH 5.5",
+        "particles make air hazy: Shenandoah and Great Smoky Mountains",
+        "walking in acid rain no more dangerous than normal rain; fine particles linked to heart and breathing problems",
+        "stone and metal statues lose detail"
+      ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
+      "what-is-aqi",
       "what-is-the-water-cycle",
       "what-is-the-ozone-layer",
       "why-is-the-ocean-salty"
@@ -128,7 +137,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

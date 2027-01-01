@@ -1,0 +1,212 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-was-the-first-american-in-space",
+  "topic": "Alan Shepard",
+  "wikipediaTitle": "Alan Shepard",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "Who was the first American in space?",
+  "seoTitle": "Who Was the First American in Space? Alan Shepard, 1961",
+  "metaDescription": "Alan Shepard became the first American in space on 5 May 1961, riding Freedom 7 to 116 miles on a 15-minute suborbital flight watched by 45 million people.",
+  "primaryQuery": "who was the first american in space",
+  "relatedQueries": [
+    "what was freedom 7",
+    "how long was alan shepard's flight",
+    "how high did freedom 7 go",
+    "where did freedom 7 land"
+  ],
+  "answer": "Alan Shepard was the first American in space. On 5 May 1961 he rode the Mercury capsule Freedom 7 on a Redstone rocket to a height of 116 miles, on a suborbital flight lasting 15 minutes and 22 seconds.",
+  "body": [
+    "Liftoff came at 9:34 a.m. Eastern time from Cape Canaveral, after more than two hours of delays. About half a million people watched from nearby beaches, and an estimated 45 million Americans followed it on live television.",
+    "The engine shut down 2 minutes and 22 seconds into the flight, and Shepard was weightless for about five minutes. On the way down he felt up to 11 times Earth's gravity for a few seconds before the parachutes opened.",
+    "Freedom 7 splashed down about 300 miles southeast of the Cape, four miles from the aircraft carrier USS Lake Champlain. Shepard was on board the ship within 20 minutes of splashdown."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Beaten by 23 days",
+      "text": "The Soviet cosmonaut Yuri Gagarin had made a full orbit of Earth on 12 April 1961, so Shepard's flight was second and suborbital.",
+      "source": 1
+    },
+    {
+      "headline": "One of the Mercury 7",
+      "text": "NASA picked Shepard as one of its first seven astronauts on 9 April 1959, alongside John Glenn and Gus Grissom.",
+      "source": 0
+    },
+    {
+      "headline": "Twenty days to the Moon goal",
+      "text": "On 25 May 1961, 20 days after the flight, President Kennedy asked Congress to commit to landing a man on the Moon within the decade.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How was Shepard honoured after the flight?",
+      "a": "President Kennedy, who watched the launch from the White House, presented him with NASA's Distinguished Service Medal on 8 May 1961.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Shepard was the first person in space.\" Yuri Gagarin flew first, on 12 April 1961, and completed a full orbit.",
+  "visual": {
+    "controls": [
+      "Engine cutoff",
+      "Peak: 116 miles",
+      "11 g on re-entry",
+      "Splashdown"
+    ],
+    "notes": [
+      "The Redstone engine shut down 2 minutes 22 seconds after liftoff, and Shepard became weightless.",
+      "Freedom 7 reached 116 miles at 5 minutes 11 seconds, then began to fall.",
+      "Slowing in the atmosphere pressed Shepard with up to 11 times Earth's gravity for a few seconds.",
+      "The capsule landed about 300 miles from Cape Canaveral after 15 minutes 22 seconds."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 160,
+          "width": 60,
+          "height": 14,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M40 160 Q215 -40 390 170",
+          "stroke": "#17212B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 70,
+          "r": 5,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 50,
+          "r": 6,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 320,
+          "cy": 90,
+          "r": 5,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 390,
+          "cy": 170,
+          "r": 6,
+          "fill": "#C0532F"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 110,
+          "y": 70,
+          "labelX": 60,
+          "labelY": 30,
+          "label": "Engine cutoff",
+          "anchor": "middle"
+        },
+        {
+          "x": 215,
+          "y": 50,
+          "labelX": 215,
+          "labelY": 22,
+          "label": "Peak: 116 miles",
+          "anchor": "middle"
+        },
+        {
+          "x": 320,
+          "y": 90,
+          "labelX": 300,
+          "labelY": 130,
+          "label": "11 g on re-entry",
+          "anchor": "end"
+        },
+        {
+          "x": 390,
+          "y": 170,
+          "labelX": 370,
+          "labelY": 198,
+          "label": "Splashdown",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "An arc from the Florida coast up to a peak of 116 miles and down into the Atlantic, with dots marking engine cutoff, the peak, the high-g fall and splashdown.",
+    "brief": "Traces Freedom 7's 15-minute arc from Cape Canaveral into the Atlantic."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/may-5-1961-alan-shepard-becomes-the-first-american-in-space/",
+      "publisher": "NASA",
+      "title": "May 5, 1961: Alan Shepard Becomes the First American in Space",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Freedom 7 on Redstone; liftoff 9:34 a.m. Eastern after more than two hours of delays",
+        "half a million on beaches; estimated 45 million watched on TV",
+        "engine cutoff 2 min 22 s; weightless about five minutes",
+        "peak 116 miles at 5 min 11 s; up to 11 g for a few seconds",
+        "flight 15 minutes 22 seconds",
+        "splashdown about 300 miles southeast of the Cape, four miles from USS Lake Champlain; aboard within 20 minutes",
+        "Mercury 7 selected April 9, 1959",
+        "Kennedy Moon speech May 25, 1961",
+        "Kennedy watched from the White House; presented Distinguished Service Medal May 8, 1961"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/",
+      "publisher": "NASA",
+      "title": "Remembering Yuri Gagarin",
+      "accessed": "2027-01-01",
+      "supports": [
+        "April 12, 1961, single orbit, first human in space"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "who-was-the-first-person-in-space",
+      "first-moon-landing",
+      "how-do-rockets-work",
+      "what-was-explorer-1"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

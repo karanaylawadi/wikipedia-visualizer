@@ -1,0 +1,208 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-an-estuary",
+  "topic": "Estuary",
+  "wikipediaTitle": "Estuary",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is an estuary?",
+  "seoTitle": "What Is an Estuary? Where Rivers Meet the Sea",
+  "metaDescription": "An estuary is where a river meets the sea and fresh water mixes with salt water. Estuaries are nursery grounds for many kinds of fish, birds and other animals.",
+  "primaryQuery": "what is an estuary",
+  "relatedQueries": [
+    "what is brackish water",
+    "why are estuaries important",
+    "examples of estuaries",
+    "can a lake have an estuary"
+  ],
+  "answer": "An estuary is a body of water usually found where a river meets the sea. Its water is brackish, a mix of fresh water draining from the land and salty seawater.",
+  "body": [
+    "Fresh water is less salty and less dense than seawater, so it often floats on top. In a salt-wedge estuary, such as the mouth of the Mississippi River, fresh water rides over a wedge of seawater along the bottom.",
+    "Tides push that boundary back and forth. Once or twice a day, high tides drive seawater up into the estuary, and in New York's Hudson River tidal currents carry salt water more than 200 kilometres upstream. Salinity is highest at the mouth and falls as you move upstream.",
+    "This mixing zone is among the most productive places on the coast. The Hudson River Estuary supports more than 200 fish species and is a nursery for sturgeon, striped bass and American shad."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Big cities grow on estuaries",
+      "text": "Of the world's 32 largest cities, 22 are located on estuaries.",
+      "source": 2
+    },
+    {
+      "headline": "Some estuaries are fresh",
+      "text": "Along the Great Lakes, freshwater estuaries form where river water mixes with lake water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do some estuaries mix completely?",
+      "a": "When river flow is low, salt and fresh water can blend from top to bottom, creating what scientists call a well-mixed estuary.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"An estuary is just the end of a river.\" It is a mixing zone where fresh and salt water meet, rich in young sea life.",
+  "visual": {
+    "controls": [
+      "Salt wedge",
+      "High tide",
+      "Well mixed"
+    ],
+    "notes": [
+      "Lighter fresh water flows out over a wedge of heavier seawater.",
+      "Rising tides push seawater upstream. In the Hudson it reaches more than 200 km inland.",
+      "When river flow is low, fresh and salt water blend from top to bottom."
+    ],
+    "spec": {
+      "kind": "geography",
+      "states": [
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Fresh river water on top",
+              "color": "#9CC8E4",
+              "y": 60,
+              "height": 56,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Salty seawater wedge below",
+              "color": "#1C3D82",
+              "y": 116,
+              "height": 88
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M40 88 L390 88",
+              "color": "#17212B"
+            },
+            {
+              "d": "M390 170 L120 170",
+              "color": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Thin fresh layer",
+              "color": "#9CC8E4",
+              "y": 60,
+              "height": 30,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Seawater pushed upstream",
+              "color": "#1C3D82",
+              "y": 90,
+              "height": 114
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M400 150 L40 150",
+              "color": "#FFFFFF"
+            }
+          ],
+          "markers": [
+            {
+              "x": 300,
+              "y": 165,
+              "label": "Hudson: over 200 km"
+            }
+          ]
+        },
+        {
+          "sky": "#DBEAFA",
+          "layers": [
+            {
+              "label": "Brackish water, mixed top to bottom",
+              "color": "#4F86B8",
+              "y": 60,
+              "height": 144
+            }
+          ],
+          "markers": [
+            {
+              "x": 300,
+              "y": 140,
+              "label": "Low river flow"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Cross-sections of an estuary: fresh river water over a wedge of seawater, seawater pushed upstream by the tide, and fully mixed brackish water when river flow is low.",
+    "brief": "How fresh and salt water layer and mix where a river meets the sea, based on NOAA's estuaries tutorial."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/estuary.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is an Estuary?",
+      "accessed": "2026-12-29",
+      "supports": [
+        "bodies of water usually found where rivers meet the sea",
+        "brackish: fresh water from land and salty seawater",
+        "nursery grounds for many species of birds, fish, other animals",
+        "Chesapeake Bay, San Francisco Bay",
+        "freshwater estuaries along the Great Lakes"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est05_circulation.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Estuaries Tutorial: Water Circulation",
+      "accessed": "2026-12-29",
+      "supports": [
+        "fresh water floats on top of heavier seawater",
+        "salt-wedge estuaries: fresh water on top, wedge of saltwater on the bottom; Mississippi River example",
+        "high tides move seawater up into the estuary once or twice a day",
+        "Hudson River tidal currents carry saltwater over 200 km upstream",
+        "salinity greatest at the mouth, decreasing upstream",
+        "well-mixed estuary occurs when river flow is low"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/welcome.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Estuaries Tutorial",
+      "accessed": "2026-12-29",
+      "supports": [
+        "22 of the world's 32 largest cities are located on estuaries",
+        "Hudson River Estuary has over 200 fish species; nursery for sturgeon, striped bass and American shad",
+        "estuaries among the most productive ecosystems"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-watershed",
+      "what-is-a-dead-zone",
+      "why-is-the-ocean-salty"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-29",
+    "blockers": []
+  }
+}

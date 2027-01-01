@@ -1,0 +1,191 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-deep-do-sperm-whales-dive",
+  "topic": "Sperm whale",
+  "wikipediaTitle": "Sperm whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How deep do sperm whales dive?",
+  "seoTitle": "How Deep Do Sperm Whales Dive? 2,000 Feet for 45 Minutes",
+  "metaDescription": "Sperm whales routinely dive to 2,000 feet for 45 minutes, hunting squid in the deep sea. They are the largest toothed whales, up to 52 feet long.",
+  "primaryQuery": "how deep do sperm whales dive",
+  "relatedQueries": [
+    "largest toothed whale",
+    "what do sperm whales eat",
+    "what is spermaceti",
+    "how long do sperm whales live"
+  ],
+  "answer": "Sperm whales make deep dives that routinely reach 2,000 feet and can last 45 minutes. They hunt squid, sharks, skates and fish that live in the deep ocean.",
+  "body": [
+    "Sperm whales are the largest toothed whales. Males grow to about 52 feet and 45 tons, while females reach about 40 feet and 15 tons.",
+    "They are named after spermaceti, a waxy substance in their heads. It fills an oil sac that helps the whales focus sound.",
+    "Sperm whales can live up to 60 years. They are listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "45-minute dives",
+      "text": "Sperm whale dives routinely reach 2,000 feet and can last 45 minutes.",
+      "source": 0
+    },
+    {
+      "headline": "Biggest with teeth",
+      "text": "Sperm whales are the largest of the toothed whales, with males up to 52 feet long.",
+      "source": 0
+    },
+    {
+      "headline": "A sound lens",
+      "text": "The spermaceti oil sac in a sperm whale's head helps it focus sound.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"The blue whale is the biggest whale with teeth.\" Blue whales are filter feeders; the sperm whale is the largest toothed whale.",
+  "visual": {
+    "controls": [
+      "Long dives",
+      "Routine depth",
+      "Deep-sea prey"
+    ],
+    "notes": [
+      "A single sperm whale dive can last 45 minutes.",
+      "Deep dives routinely reach about 2,000 feet.",
+      "At depth sperm whales hunt squid, sharks, skates and fish."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 22,
+          "fill": "#BFD9EE"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 22,
+          "width": 430,
+          "height": 60,
+          "fill": "#1F4E79"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 82,
+          "width": 430,
+          "height": 122,
+          "fill": "#13304D"
+        },
+        {
+          "type": "path",
+          "d": "M40 24 Q60 180 215 176 Q370 180 390 24",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M192 176 Q215 163 240 172 L252 165 L252 183 L240 179 Q215 189 192 176 Z",
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "circle",
+          "cx": 282,
+          "cy": 186,
+          "r": 4,
+          "fill": "#D35A2A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 62,
+          "y": 110,
+          "labelX": 80,
+          "labelY": 70,
+          "label": "Dives can last 45 minutes",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 170,
+          "labelX": 240,
+          "labelY": 150,
+          "label": "About 2,000 feet down",
+          "anchor": "start"
+        },
+        {
+          "x": 282,
+          "y": 186,
+          "labelX": 300,
+          "labelY": 198,
+          "label": "Squid, sharks, fish",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Side view of the ocean: a yellow dive path runs from the surface down to a sperm whale about 2,000 feet deep, near its squid prey, and back up.",
+    "brief": "Shows the shape of a typical deep sperm whale dive and what the whale hunts at the bottom."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Sperm Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest of the toothed whales",
+        "15 tons females to 45 tons males; 40 to 52 feet",
+        "dives routinely 2,000 feet, up to 45 minutes",
+        "squid, sharks, skates, fish of deep waters",
+        "spermaceti in heads; oil sac helps focus sound",
+        "up to 60 years",
+        "endangered"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Blue Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "primary diet krill"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-big-is-a-blue-whale",
+      "how-deep-do-leatherback-turtles-dive",
+      "how-deep-is-the-ocean"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Filter feeding",
+      "resolution": "Blue whales eating krill is from NOAA's blue whale page; 'filter feeders' is the standard term for that krill diet."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

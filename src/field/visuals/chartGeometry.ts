@@ -41,7 +41,7 @@ export function computeChartGeometry(
   if (!s || s.data.length === 0) return null;
 
   const data = s.data.slice(0, 6);
-  const topY = 42;
+  const topY = 48;
   const baselineY = 166;
   const plotH = baselineY - topY;
   const plotLeft = 36;

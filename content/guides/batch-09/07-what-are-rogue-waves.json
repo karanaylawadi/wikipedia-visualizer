@@ -1,0 +1,145 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-rogue-waves",
+  "topic": "Rogue wave",
+  "wikipediaTitle": "Rogue wave",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What are rogue waves?",
+  "seoTitle": "What Are Rogue Waves? Walls of Water at Sea",
+  "metaDescription": "Rogue waves are more than twice the size of surrounding waves and very unpredictable. Once dismissed as sailors' folklore, they are now accepted by scientists.",
+  "primaryQuery": "what are rogue waves",
+  "relatedQueries": [
+    "how do rogue waves form",
+    "how big are rogue waves",
+    "are rogue waves real",
+    "where do rogue waves happen"
+  ],
+  "answer": "Rogue waves are waves more than twice the size of surrounding waves. They are very unpredictable and often come from directions other than the prevailing wind and waves.",
+  "body": [
+    "Sailors describe them as walls of water, usually steep-sided with unusually deep troughs. For centuries they were part of marine folklore, and scientists only accepted them as real in the past few decades.",
+    "One cause is constructive interference, when swells moving at different speeds and directions line up into a towering wave. Another is wave energy being focused when storm waves run against a strong current such as the Gulf Stream.",
+    "A rogue wave estimated at 18.3 metres (60 feet) was photographed in the Gulf Stream off Charleston, South Carolina. Surface winds at the time were light."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Twice as tall",
+      "text": "Rogue waves are more than twice the size of the waves around them.",
+      "source": 0
+    },
+    {
+      "headline": "The Draupner wave",
+      "text": "In 1995 instruments on the Draupner E oil platform in the North Sea recorded a rogue wave 25.6 metres (84 feet) high.",
+      "source": 1
+    },
+    {
+      "headline": "Not the main ship-killer",
+      "text": "Research suggests most ships lost at sea are destroyed by very extreme storms, not rogue waves, which usually appear in moderate seas.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are rogue waves real?",
+      "a": "Yes. Scientists now accept them, though measurements are rare.",
+      "source": 0
+    },
+    {
+      "q": "How do scientists measure rogue waves?",
+      "a": "With difficulty. Ship recorders are reliable only up to about 9 metres, so researchers combine readings from oil platforms and satellite altimeters.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Rogue waves are a myth.\" Scientists now accept that they are real.",
+  "visual": {
+    "controls": [
+      "Interference",
+      "Focusing"
+    ],
+    "notes": [
+      "Swells line up their crests into one tall wave.",
+      "Storm waves running against a current pile up."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Swells align",
+          "causeDetail": "Different speeds",
+          "bridge": "Crests add up",
+          "effect": "Rogue wave",
+          "effectDetail": "Quickly disappears",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Waves meet current",
+          "causeDetail": "Gulf Stream, Agulhas",
+          "bridge": "Energy focuses",
+          "effect": "Rogue wave",
+          "effectDetail": "Lasts longer",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of two ways rogue waves form.",
+    "brief": "How rogue waves form."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/roguewaves.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are Rogue Waves?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "greater than twice the size of surrounding waves",
+        "very unpredictable, often from other directions",
+        "walls of water, steep sides, deep troughs",
+        "folklore for centuries; accepted by scientists in past few decades",
+        "constructive interference",
+        "focusing against currents such as Gulf Stream, Agulhas",
+        "18.3 m (60 ft) off Charleston, light winds 15 knots"
+      ]
+    },
+    {
+      "url": "https://www.earthdata.nasa.gov/news/feature-articles/heavy-weather-high-seas",
+      "publisher": "NASA Earthdata",
+      "title": "Heavy Weather, High Seas",
+      "accessed": "2027-01-01",
+      "supports": [
+        "rogue wave roughly twice as high as surrounding waves",
+        "Draupner E platform 1995 measured 25.6 m (84 ft)",
+        "MS Munchen, 200 m ship, lost in December 1978; cause unknown",
+        "ship-mounted recorders reliable only to 9 m",
+        "GlobWave combined altimeter data from seven satellites",
+        "very extreme sea states, not rogue waves, destroy most ships; most rogue waves occur in low sea states"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-ocean-waves",
+      "how-fast-is-the-gulf-stream",
+      "what-causes-a-tsunami"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

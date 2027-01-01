@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "visualizer-prod",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "!/_next/static/*",
+      "!/favicon.ico",
+      "!/icon.png",
+      "!/apple-icon.png",
+      "!/manifest.json",
+      "/*"
+    ],
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "vars": {
+    "ENABLE_AI_ENRICHMENT": "0"
+  },
+  "limits": {
+    "cpu_ms": 500
+  },
+  "observability": {
+    "enabled": true
+  }
+}

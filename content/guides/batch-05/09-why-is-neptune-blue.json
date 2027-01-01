@@ -1,0 +1,200 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-is-neptune-blue",
+  "topic": "Neptune",
+  "wikipediaTitle": "Neptune",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "Why is Neptune blue?",
+  "seoTitle": "Why Is Neptune Blue? Methane, Winds and a Planet Found by Maths",
+  "metaDescription": "Neptune looks blue because methane in its atmosphere absorbs other colours and reflects blue. It also has the fastest winds in the solar system at 2,000 km/h.",
+  "primaryQuery": "why is neptune blue",
+  "relatedQueries": [
+    "how fast are winds on neptune",
+    "how long is a year on neptune",
+    "what is triton"
+  ],
+  "answer": "Neptune looks blue because methane in its atmosphere absorbs other colours of sunlight but reflects blue. Famous Voyager 2 images from 1989 were processed to look a deeper blue than the planet may actually appear.",
+  "body": [
+    "Neptune is a windy world. Its winds can top 2,000 kilometres per hour, about three times stronger than Jupiter's and nine times stronger than Earth's.",
+    "It was the first planet found by mathematical prediction rather than by scanning the sky. Urbain Le Verrier worked out where it should be, and Johann Galle found it in 1846 on his first night of searching.",
+    "Neptune orbits about 4.5 billion kilometres from the Sun, so one Neptunian year lasts about 165 Earth years. Its largest moon, Triton, orbits backwards, opposite to the planet's rotation."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Only one visitor",
+      "text": "Voyager 2, in 1989, is the first and only spacecraft to have studied Neptune up close.",
+      "source": 1
+    },
+    {
+      "headline": "Triton came fast",
+      "text": "Triton was spotted by William Lassell on 10 October 1846, just weeks after Neptune itself was found.",
+      "source": 1
+    },
+    {
+      "headline": "30 times farther out",
+      "text": "Neptune lies more than 30 times farther from the Sun than Earth does.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Neptune is blue because it is covered in water.\" Its colour comes from methane gas in the atmosphere.",
+  "visual": {
+    "controls": [
+      "Sunlight",
+      "Methane",
+      "Blue light"
+    ],
+    "notes": [
+      "Sunlight shines into Neptune's atmosphere.",
+      "Methane in the atmosphere absorbs the other colours of sunlight.",
+      "Blue light is reflected back into space, so Neptune looks blue. Voyager 2's 1989 images were processed to look a deeper blue."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 480,
+          "cy": 102,
+          "r": 180,
+          "fill": "#3F6FB5"
+        },
+        {
+          "type": "circle",
+          "cx": 480,
+          "cy": 102,
+          "r": 160,
+          "fill": "#2E5C9E"
+        },
+        {
+          "type": "path",
+          "d": "M20 62 L292 92",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 96,
+          "r": 5,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M292 92 L326 96",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M292 100 L40 150",
+          "fill": "none",
+          "stroke": "#7FB2F0",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M50 141 L40 150 L53 152",
+          "fill": "none",
+          "stroke": "#7FB2F0",
+          "strokeWidth": 2.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 73,
+          "labelX": 140,
+          "labelY": 60,
+          "label": "Sunlight goes in",
+          "anchor": "start"
+        },
+        {
+          "x": 330,
+          "y": 96,
+          "labelX": 310,
+          "labelY": 40,
+          "label": "Methane absorbs other colours",
+          "anchor": "end"
+        },
+        {
+          "x": 120,
+          "y": 134,
+          "labelX": 140,
+          "labelY": 168,
+          "label": "Blue reflected back",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Sunlight enters Neptune's atmosphere at right; the other colours are absorbed by methane and a blue ray bounces back out to space.",
+    "brief": "Shows how methane in Neptune's atmosphere leaves mostly blue light to reflect."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/neptune/facts/",
+      "publisher": "NASA Science",
+      "title": "Neptune: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "methane absorbs other colors, reflects blue",
+        "Voyager images processed deeper blue",
+        "winds more than 2,000 km/h; three times Jupiter, nine times Earth",
+        "first planet found by mathematical prediction; Le Verrier, Galle 1846, first night",
+        "4.5 billion km; year about 165 Earth years",
+        "Triton retrograde orbit"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/neptune/",
+      "publisher": "NASA Science",
+      "title": "Neptune",
+      "accessed": "2027-01-01",
+      "supports": [
+        "more than 30 times as far from the Sun as Earth",
+        "supersonic winds",
+        "16 known moons; Triton discovered by William Lassell Oct. 10, 1846",
+        "Voyager 2 first and only spacecraft to study Neptune up close, 1989"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-is-the-sky-blue"
+    ],
+    "batch": [
+      "how-was-neptune-discovered",
+      "why-does-uranus-spin-on-its-side",
+      "what-is-the-kuiper-belt"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Jupiter bar",
+      "resolution": "NASA gives Neptune's winds as about 3× Jupiter's and 9× Earth's; Jupiter's bar is therefore 9 ÷ 3 = 3× Earth, derived from those two ratios."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

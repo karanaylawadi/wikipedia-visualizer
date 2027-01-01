@@ -52,18 +52,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "How old is the oldest tree?",
-      "a": "A Great Basin bristlecone pine was dated at 5,065 years old in 2012.",
-      "source": 0
-    },
-    {
-      "q": "What was the Prometheus tree?",
-      "a": "A bristlecone pine cut down for research in the 1960s. It had 4,862 rings and was estimated at about 4,900 years old.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The biggest trees are the oldest.\" Bristlecones live longest partly because harsh conditions keep them growing slowly.",
   "visual": {
     "controls": [

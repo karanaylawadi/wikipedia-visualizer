@@ -1,0 +1,239 @@
+{
+  "number": 17,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-ocean-waves",
+  "topic": "Ocean wave",
+  "wikipediaTitle": "Wind wave",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes ocean waves?",
+  "seoTitle": "What Causes Ocean Waves? Wind, Storms, Quakes and the Moon",
+  "metaDescription": "Most ocean waves are made by wind. Their size depends on wind speed, duration and fetch; they travel thousands of miles as swell and break near shore.",
+  "primaryQuery": "what causes ocean waves",
+  "relatedQueries": [
+    "how does wind make waves",
+    "do waves move water",
+    "what makes a tsunami",
+    "are tides waves"
+  ],
+  "answer": "Most ocean waves are made by wind. Friction between moving air and the sea surface passes energy into the water, and the waves carry that energy onward while the water itself mostly moves in circles.",
+  "body": [
+    "How big wind waves grow depends on three things: wind speed, how long the wind blows, and the fetch, the open distance it blows across in one direction. Large waves form only when all three combine, and the wind must move faster than the wave crests to keep adding energy.",
+    "Once waves leave the wind that made them, they become swell. These longer, lower-frequency waves can travel thousands of miles without changing in height or period.",
+    "Near shore, friction with the sea floor makes the waves steeper. They can grow to 1.5 times their deep-water height before becoming unstable and breaking as surf."
+  ],
+  "bodySources": [
+    [
+      1,
+      2
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One storm, many heights",
+      "text": "After a steady 30-knot wind blew for 24 hours across 340 miles, the average wave was 11 feet high, but the highest tenth of waves averaged 22 feet.",
+      "source": 1
+    },
+    {
+      "headline": "Not every wave is wind",
+      "text": "Storm surge from hurricanes, tsunamis from undersea earthquakes and landslides, and the tides pulled by the Moon and Sun are waves too.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are tsunamis caused by tides?",
+      "a": "No. Tsunamis are unrelated to tides and can arrive at any tide. Earthquakes, landslides or eruptions that suddenly displace water cause them.",
+      "source": 0
+    },
+    {
+      "q": "What does significant wave height mean in a forecast?",
+      "a": "It is the average height of the highest one third of the waves at a place.",
+      "source": 3
+    },
+    {
+      "q": "How fast do tsunamis travel?",
+      "a": "Over deep water they can move as fast as a jet plane, then slow down in shallow water.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Waves carry water across the ocean.\" Waves carry energy; the water mostly moves in circles.",
+  "visual": {
+    "controls": [
+      "Wind speed",
+      "Fetch",
+      "Swell",
+      "Breaking"
+    ],
+    "notes": [
+      "Wind must blow faster than the wave crests to keep feeding them energy. Stronger, longer-lasting wind makes bigger waves.",
+      "Fetch is the open distance the wind blows over in one direction. Longer fetch means bigger waves.",
+      "Waves that leave the wind become swell, which can cross thousands of miles without losing height.",
+      "In shallow water the waves steepen, grow up to 1.5 times taller and break as surf."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M0 132 Q10 130 20 132 Q30 133 40 132 Q50 129 60 132 Q70 133 80 132 Q90 128 100 132 Q110 134 120 132 Q130 126 140 132 Q150 134 160 132 Q170 124 180 132 Q190 135 200 132 Q210 122 220 132 Q230 136 240 132 Q250 122 260 132 Q270 136 280 132 Q290 123 300 132 Q310 136 320 132 Q330 123 340 132 Q350 136 360 132 L340 132 L340 204 L0 204 Z",
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "path",
+          "d": "M340 132 L430 104 L430 204 L340 204 Z",
+          "fill": "#D9C08C"
+        },
+        {
+          "type": "path",
+          "d": "M318 132 Q330 104 350 112 Q338 114 336 126",
+          "fill": "#FFFFFF",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M20 46 L120 46",
+          "stroke": "#17212B",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M112 40 L121 46 L112 52",
+          "stroke": "#17212B",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M10 92 L200 92",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M10 86 L10 98",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M200 86 L200 98",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 46,
+          "labelX": 70,
+          "labelY": 28,
+          "label": "Wind speed",
+          "anchor": "middle"
+        },
+        {
+          "x": 105,
+          "y": 92,
+          "labelX": 105,
+          "labelY": 82,
+          "label": "Fetch",
+          "anchor": "middle"
+        },
+        {
+          "x": 250,
+          "y": 124,
+          "labelX": 250,
+          "labelY": 76,
+          "label": "Swell",
+          "anchor": "middle"
+        },
+        {
+          "x": 336,
+          "y": 112,
+          "labelX": 350,
+          "labelY": 60,
+          "label": "Breaking",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Side view of the sea: wind arrows over a stretch marked fetch, waves growing larger left to right into smooth swell, and a wave breaking on a sloping beach at the right.",
+    "brief": "Shows the life of a wind wave, from wind and fetch to swell and breaking surf."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What causes ocean waves?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "waves are energy; water moves in a circular motion",
+        "wind is the most common cause, through friction with the surface",
+        "storm surge, tsunamis and tides are also waves",
+        "tsunamis unrelated to tides; can be as fast as jet planes over deep water"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/jetstream/ocean/waves",
+      "publisher": "NOAA JetStream",
+      "title": "Ocean Waves",
+      "accessed": "2026-12-31",
+      "supports": [
+        "wind must move faster than wave crests; duration; fetch",
+        "swell can travel thousands of miles unchanged in height and period",
+        "waves increase up to 1.5 times deep-water height before breaking as surf",
+        "30-knot wind for 24 hours over 340 miles: average 11 ft; highest 10% average 22 ft"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal1.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Currents Tutorial: Wind-Driven Surface Currents",
+      "accessed": "2026-12-31",
+      "supports": [
+        "wave height affected by wind speed, duration and fetch; large waves only when all three combine",
+        "friction with the sea floor; waves too steep become breakers"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/marine/wavedetail",
+      "publisher": "National Weather Service",
+      "title": "Wave Detail",
+      "accessed": "2026-12-31",
+      "supports": [
+        "significant wave height is the average height of the highest one third of waves"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "spring-tides-vs-neap-tides"
+    ],
+    "batch": [
+      "what-causes-a-tsunami",
+      "what-is-a-rip-current",
+      "what-is-a-king-tide",
+      "what-are-rogue-waves"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

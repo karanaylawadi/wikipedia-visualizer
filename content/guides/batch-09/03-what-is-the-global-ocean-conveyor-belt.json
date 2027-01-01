@@ -1,0 +1,244 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-global-ocean-conveyor-belt",
+  "topic": "Thermohaline circulation",
+  "wikipediaTitle": "Thermohaline circulation",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is the global ocean conveyor belt?",
+  "seoTitle": "What Is the Global Ocean Conveyor Belt?",
+  "metaDescription": "The ocean conveyor belt is a slow, deep loop of currents driven by temperature and salinity. One cubic metre of water takes about 1,000 years to go round.",
+  "primaryQuery": "what is the ocean conveyor belt",
+  "relatedQueries": [
+    "what is thermohaline circulation",
+    "where does the ocean conveyor belt start",
+    "what drives deep ocean currents",
+    "how does deep water return to the surface"
+  ],
+  "answer": "The global ocean conveyor belt is a slow, worldwide loop of deep-ocean circulation driven by differences in temperature and salinity. These thermohaline currents link with wind-driven surface currents to carry water around the planet.",
+  "body": [
+    "The loop begins in the far North Atlantic. Warm water carried north by the Gulf Stream loses heat to the cold air of the Norwegian Sea, becoming cold, salty and dense enough to sink.",
+    "That deep water heads south along the western Atlantic, past the equator to Antarctica, where it is 'recharged' with more cold, salty water. It eventually returns to the surface through mixing and wind-driven upwelling.",
+    "The flow is slow, only a few centimetres per second, yet it moves more than 100 times the flow of the Amazon River. Surface water that has run low on nutrients and carbon dioxide is enriched again as it cycles through the loop."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A 1,000-year journey",
+      "text": "Any given cubic metre of water is estimated to take about 1,000 years to complete the whole circuit.",
+      "source": 1
+    },
+    {
+      "headline": "Thermo plus haline",
+      "text": "'Thermohaline' joins thermo, for temperature, and haline, for salinity: the two properties that drive this circulation.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does sea ice help drive the conveyor?",
+      "a": "When seawater freezes, the salt does not freeze with it. It is left in the surrounding water, which becomes saltier, denser and more likely to sink.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"All ocean currents are driven by wind.\" Deep currents are driven by differences in temperature and salinity.",
+  "visual": {
+    "controls": [
+      "Sinking in the north",
+      "Deep cold flow",
+      "Antarctic recharge",
+      "Upwelling"
+    ],
+    "notes": [
+      "In the far North Atlantic, Gulf Stream water cools, grows denser and sinks.",
+      "The cold, dense water flows south along the bottom of the western Atlantic at a few centimetres per second.",
+      "Off Antarctica the deep current picks up more cold, salty water.",
+      "Mixing and wind-driven upwelling eventually bring the deep water back to the surface."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#CFE6F2"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 182,
+          "width": 430,
+          "height": 22,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "d": "M300 168 C300 100 270 40 200 28",
+          "stroke": "#D9534F",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M210 22 L198 28 L208 36",
+          "stroke": "#D9534F",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M190 32 C150 70 146 140 172 172",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M162 166 L172 176 L178 162",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M176 174 L330 174",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M322 168 L332 174 L322 180",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M360 170 L360 96",
+          "stroke": "#5FA3D9",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M354 104 L360 94 L366 104",
+          "stroke": "#5FA3D9",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M360 92 Q340 60 300 62",
+          "stroke": "#D9534F",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 192,
+          "y": 32,
+          "labelX": 120,
+          "labelY": 30,
+          "label": "Sinks in the north",
+          "anchor": "end"
+        },
+        {
+          "x": 150,
+          "y": 110,
+          "labelX": 130,
+          "labelY": 150,
+          "label": "Deep cold flow",
+          "anchor": "end"
+        },
+        {
+          "x": 250,
+          "y": 174,
+          "labelX": 250,
+          "labelY": 200,
+          "label": "Antarctic recharge",
+          "anchor": "middle"
+        },
+        {
+          "x": 360,
+          "y": 120,
+          "labelX": 365,
+          "labelY": 60,
+          "label": "Upwelling",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Schematic loop of the conveyor belt: a red warm surface current flowing north, sinking near the top, a blue deep cold current flowing south to Antarctica at the bottom, running along it, then rising again as upwelling.",
+    "brief": "Traces the conveyor belt's loop: sinking in the North Atlantic, flowing deep to Antarctica, and rising back to the surface."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/conveyor.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What is the global ocean conveyor belt?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "deep-ocean circulation driven by temperature and salinity; thermohaline",
+        "Norwegian Sea: Gulf Stream water cools, becomes denser and sinks",
+        "bottom water flows south past the equator to Antarctica",
+        "returns to surface through mixing and wind-driven upwelling"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Currents Tutorial: The Global Conveyor Belt",
+      "accessed": "2026-12-31",
+      "supports": [
+        "a few centimeters per second",
+        "about 1,000 years for a cubic meter to complete the journey",
+        "more than 100 times the flow of the Amazon River",
+        "dense water sinks in the north and heads south along the western Atlantic",
+        "recharged along the coast of Antarctica",
+        "surface waters depleted of nutrients and CO2 are enriched again",
+        "salt left behind when sea ice forms makes water denser"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-fast-is-the-gulf-stream",
+      "what-is-upwelling",
+      "what-is-the-sargasso-sea",
+      "what-is-an-ocean-gyre"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Thermohaline' etymology",
+      "resolution": "thermo = temperature, haline = salinity, matching NOAA's 'driven by temperature and salinity'."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

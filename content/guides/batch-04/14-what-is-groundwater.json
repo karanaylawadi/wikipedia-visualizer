@@ -37,26 +37,21 @@
       "source": 0
     },
     {
-      "headline": "Seeping from rock",
-      "text": "Groundwater can sometimes be seen seeping out through exposed rock layers.",
-      "source": 0
+      "headline": "Fast in rock, slow in clay",
+      "text": "In permeable rock groundwater can move several metres a day, but through clay or shale it may travel only a few centimetres in a century.",
+      "source": 1
     },
     {
-      "headline": "Wells reach it",
-      "text": "People in dry places rely on wells to get at underground water.",
-      "source": 0
+      "headline": "Wells that flow on their own",
+      "text": "Water trapped under pressure between layers of clay or shale forms a confined aquifer, where a well can flow without a pump.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What is an aquifer?",
-      "a": "An underground layer of rock or sediment that holds usable amounts of groundwater.",
-      "source": 0
-    },
-    {
-      "q": "What is the water table?",
-      "a": "The top of the saturated zone, below which water fills the pores in soil and rock.",
-      "source": 0
+      "q": "How deep can groundwater be?",
+      "a": "Fresh water has been found more than 6,000 feet below the surface, and oil wells have brought up salty water from as deep as 30,000 feet.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Groundwater flows in underground rivers.\" Most of it fills tiny pores in soil and rock and moves slowly.",
@@ -112,6 +107,18 @@
         "about a hundred times more fresh water in ground than rivers and lakes",
         "wells; water seeping from exposed rock"
       ]
+    },
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/aquifers-and-groundwater",
+      "publisher": "U.S. Geological Survey",
+      "title": "Aquifers and Groundwater",
+      "accessed": "2027-01-01",
+      "supports": [
+        "aquifer: saturated water-bearing rock that passes water to wells and springs",
+        "confined aquifer between clay or shale under pressure; well can flow without pump",
+        "groundwater may move several meters a day or a few centimeters a century",
+        "freshwater found deeper than 6,000 feet; salty water from oil wells to 30,000 feet"
+      ]
     }
   ],
   "links": {
@@ -125,7 +132,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

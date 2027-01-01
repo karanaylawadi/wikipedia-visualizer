@@ -1,0 +1,155 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-was-the-first-person-in-space",
+  "topic": "Yuri Gagarin",
+  "wikipediaTitle": "Yuri Gagarin",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "Who was the first person in space?",
+  "seoTitle": "Who Was the First Person in Space? Yuri Gagarin, 1961",
+  "metaDescription": "Soviet cosmonaut Yuri Gagarin became the first human in space on 12 April 1961, making a single orbit of Earth after shouting 'Poyekhali!', or 'Let's go!'",
+  "primaryQuery": "who was the first person in space",
+  "relatedQueries": [
+    "when did yuri gagarin go to space",
+    "what did gagarin say",
+    "where did gagarin launch from",
+    "how did yuri gagarin die"
+  ],
+  "answer": "Soviet cosmonaut Yuri Gagarin was the first person in space. On 12 April 1961 he launched from the Baikonur Cosmodrome in Kazakhstan aboard Vostok 1 and made a single orbit of Earth in 108 minutes.",
+  "body": [
+    "Gagarin did not land inside his capsule. Near the end of the flight he ejected from Vostok 1 and came down by parachute.",
+    "Less than a month later, on 5 May 1961, Alan Shepard became the first American in space. His Freedom 7 flight was suborbital and lasted 15 minutes and 22 seconds, so it never circled Earth.",
+    "Gagarin later became deputy training director at the cosmonaut training centre. He died on 27 March 1968, at age 34, when his MiG-15UTI jet crashed on a training flight."
+  ],
+  "bodySources": [
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "27,400 kilometres an hour",
+      "text": "Vostok 1 circled Earth at about 27,400 kilometres per hour.",
+      "source": 2
+    },
+    {
+      "headline": "One word at launch",
+      "text": "As he launched, Gagarin called out 'Poyekhali!', meaning 'Let's go!'.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"An American was the first person in space.\" Yuri Gagarin of the Soviet Union flew first, on 12 April 1961.",
+  "visual": {
+    "controls": [
+      "Flight time",
+      "Orbits"
+    ],
+    "notes": [
+      "Gagarin's flight lasted 108 minutes. Shepard's lasted 15 minutes and 22 seconds.",
+      "Gagarin made one full orbit. Shepard's suborbital flight went up and came straight back down."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Flight time (minutes)",
+          "data": [
+            {
+              "label": "Gagarin, Vostok 1",
+              "value": 108,
+              "display": "108 min",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Shepard, Freedom 7",
+              "value": 15.4,
+              "display": "15 min 22 s",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Orbits of Earth",
+          "data": [
+            {
+              "label": "Gagarin, Vostok 1",
+              "value": 1,
+              "display": "1 orbit",
+              "accent": "terracotta"
+            },
+            {
+              "label": "Shepard, Freedom 7",
+              "value": 0,
+              "display": "Suborbital",
+              "accent": "cobalt"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing Yuri Gagarin's Vostok 1 flight with Alan Shepard's Freedom 7 flight by duration and number of orbits.",
+    "brief": "Why Gagarin's flight counts as the first: it lasted seven times longer than Shepard's and went all the way around Earth."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/remembering-yuri-gagarin-50-years-later/",
+      "publisher": "NASA",
+      "title": "Remembering Yuri Gagarin 50 Years Later",
+      "accessed": "2026-12-27",
+      "supports": [
+        "April 12, 1961, Baikonur Cosmodrome, Kazakhstan",
+        "Poyekhali!! Let's go!",
+        "single orbit of Earth",
+        "first human to travel in space",
+        "deputy training director",
+        "March 27, 1968 MiG-15UTI crash; age 34"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/may-5-1961-alan-shepard-becomes-the-first-american-in-space/",
+      "publisher": "NASA",
+      "title": "May 5, 1961: Alan Shepard Becomes the First American in Space",
+      "accessed": "2026-12-27",
+      "supports": [
+        "May 5, 1961",
+        "suborbital flight"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/",
+      "publisher": "NASA",
+      "title": "April 12, 1961: First Human Entered Space",
+      "accessed": "2026-12-29",
+      "supports": [
+        "Vostok 1 circled Earth at 27,400 kilometers per hour",
+        "the flight lasting 108 minutes",
+        "he ejected from the spacecraft and landed by parachute"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "who-was-the-first-american-in-space",
+      "what-was-sputnik",
+      "first-moon-landing"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-29",
+    "blockers": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-titan",
+  "topic": "Titan",
+  "wikipediaTitle": "Titan (moon)",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Titan?",
+  "seoTitle": "What Is Titan? Saturn's Moon With Rain, Rivers and Seas",
+  "metaDescription": "Titan is Saturn's largest moon, bigger than Mercury, with a thick nitrogen sky, methane seas and a hidden water ocean. Dragonfly is due to launch in 2028.",
+  "primaryQuery": "what is titan",
+  "relatedQueries": [
+    "does titan have lakes",
+    "what is titan's atmosphere like",
+    "what is the dragonfly mission",
+    "biggest moon of saturn"
+  ],
+  "answer": "Titan is Saturn's largest moon and the second-largest moon in the solar system, bigger than the planet Mercury. It is the only moon with a thick atmosphere and the only place besides Earth known to have liquid on its surface.",
+  "body": [
+    "That liquid is not water. At about −179°C (−290°F), Titan's rivers, lakes and seas hold liquid methane and ethane, and its air is about 95 percent nitrogen and 5 percent methane.",
+    "The atmosphere is dense, with surface pressure about 60 percent higher than Earth's. Beneath the icy crust, gravity measurements by the Cassini spacecraft suggest an ocean of liquid water, probably mixed with salts and ammonia.",
+    "Radio signals measured by the European Huygens probe during its 2005 descent suggested that ocean lies 55 to 80 kilometres below the surface. NASA's Dragonfly rotorcraft is due to launch in 2028 and spend three years making multiple landings."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Discovered in 1655",
+      "text": "Christiaan Huygens discovered Titan on 25 March 1655.",
+      "source": 1
+    },
+    {
+      "headline": "Ganymede wins by 2%",
+      "text": "Only Jupiter's moon Ganymede is bigger than Titan, by about 2 percent.",
+      "source": 1
+    },
+    {
+      "headline": "First visit in 1979",
+      "text": "Pioneer 11 was the first spacecraft to explore Titan, passing through the Saturn system on 1 September 1979.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does Titan take to orbit Saturn?",
+      "a": "15 days and 22 hours, at about 1.2 million kilometres (759,000 miles) from the planet.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Titan's lakes are water.\" They hold liquid methane and ethane.",
+  "visual": {
+    "controls": [
+      "Thick haze",
+      "Methane seas",
+      "Ice crust",
+      "Hidden ocean"
+    ],
+    "notes": [
+      "A thick, hazy atmosphere of nitrogen and methane presses down with about 60 percent more pressure than Earth's air.",
+      "Lakes and seas of liquid methane and ethane sit on the frozen surface at about −179°C.",
+      "Titan's crust is made of ice.",
+      "Measurements suggest a salty water ocean 55 to 80 kilometres below the surface."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 270,
+          "fill": "#C98A3E"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 250,
+          "fill": "#CFC6B4"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 225,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 195,
+          "fill": "#6B5A48"
+        },
+        {
+          "type": "path",
+          "d": "M132 92 A18 4 0 1 0 168 92 A18 4 0 1 0 132 92",
+          "fill": "#1F2F45"
+        },
+        {
+          "type": "path",
+          "d": "M250 84 A12 3 0 1 0 274 84 A12 3 0 1 0 250 84",
+          "fill": "#1F2F45"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 300,
+          "y": 85,
+          "labelX": 340,
+          "labelY": 40,
+          "label": "Thick haze",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 92,
+          "labelX": 90,
+          "labelY": 40,
+          "label": "Methane seas",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 92,
+          "labelX": 215,
+          "labelY": 40,
+          "label": "Ice crust",
+          "anchor": "middle"
+        },
+        {
+          "x": 290,
+          "y": 134,
+          "labelX": 300,
+          "labelY": 192,
+          "label": "Water ocean",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cutaway of Titan: an orange band of thick atmosphere, a pale icy crust with dark methane lakes, a blue layer of water ocean beneath it and a rocky interior.",
+    "brief": "Shows Titan's layers, from methane seas on the surface to the ocean hidden under its crust."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/moons/titan/",
+      "publisher": "NASA Science",
+      "title": "Titan",
+      "accessed": "2026-12-31",
+      "supports": [
+        "only moon with a thick atmosphere",
+        "Dragonfly to launch in 2028 and spend three years making multiple landings",
+        "Pioneer 11 first to explore Titan, Sept. 1, 1979"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "publisher": "NASA Science",
+      "title": "Titan: Facts",
+      "accessed": "2026-12-31",
+      "supports": [
+        "second largest moon, bigger than Mercury; Ganymede larger by about 2 percent",
+        "about 95 percent nitrogen, 5 percent methane; pressure 60 percent higher than Earth's",
+        "about -290°F (-179°C)",
+        "liquid methane and ethane rivers, lakes and seas; only place besides Earth with surface liquids",
+        "Cassini gravity suggests water ocean with salts and ammonia",
+        "Huygens 2005 radio signals: ocean 55 to 80 km down",
+        "discovered by Christiaan Huygens March 25, 1655",
+        "orbit 15 days 22 hours; 1.2 million km (759,000 miles) from Saturn"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-does-saturn-have-rings",
+      "does-europa-have-an-ocean",
+      "what-is-io",
+      "what-is-enceladus"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

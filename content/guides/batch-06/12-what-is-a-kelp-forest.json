@@ -1,0 +1,240 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-kelp-forest",
+  "topic": "Kelp forest",
+  "wikipediaTitle": "Kelp forest",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a kelp forest?",
+  "seoTitle": "What Is a Kelp Forest? Underwater Towers Growing 18 Inches a Day",
+  "metaDescription": "A kelp forest is a dense stand of large brown algae in cool coastal water, anchored by holdfasts and buoyed by gas bladders. Kelp can grow 18 inches a day.",
+  "primaryQuery": "what is a kelp forest",
+  "relatedQueries": [
+    "how fast does kelp grow",
+    "is kelp a plant",
+    "where do kelp forests grow",
+    "what animals live in kelp forests"
+  ],
+  "answer": "A kelp forest is a dense underwater stand of kelp, large brown algae that grow in cool, relatively shallow water near the coast. Kelp are algae, not plants, and in ideal conditions they can grow up to 45 centimetres (18 inches) a day.",
+  "body": [
+    "Each kelp is anchored to the rocky seafloor by a root-like holdfast. A flexible stem, the stipe, carries leaf-like blades, and in many species gas-filled bladders called pneumatocysts hold the blades up near the sunlit surface.",
+    "Kelp forests need cold, nutrient-rich water and are rarely found deeper than 15 to 40 metres. They give food and shelter to thousands of species of fish, invertebrates and marine mammals.",
+    "Their balance depends on predators. Sea otters and sea stars keep sea urchins in check, and where those predators decline, urchins can strip a forest bare and leave an 'urchin barren'."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Giant kelp's record pace",
+      "text": "NOAA's marine sanctuaries say giant kelp can grow up to 2 feet (about 60 centimetres) in a single day.",
+      "source": 1
+    },
+    {
+      "headline": "About 30 kinds",
+      "text": "There are about 30 different species of kelp around the world.",
+      "source": 1
+    },
+    {
+      "headline": "Otters use it as an anchor",
+      "text": "Sea otters often wrap themselves in kelp so they can rest without drifting away.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which animals visit kelp forests?",
+      "a": "Seals, sea lions, whales, sea otters, gulls and cormorants all feed in or visit them.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Kelp is a seaweed plant.\" Kelp are large brown algae, not plants: they have holdfasts instead of roots.",
+  "visual": {
+    "controls": [
+      "Gas bladder",
+      "Blades",
+      "Stipe",
+      "Holdfast"
+    ],
+    "notes": [
+      "Gas-filled bladders, called pneumatocysts, float the kelp up toward the light.",
+      "Leaf-like blades catch sunlight near the surface.",
+      "The stipe is a flexible stem that sways with the water.",
+      "A root-like holdfast grips the rocky seafloor and anchors the whole kelp."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 20,
+          "width": 430,
+          "height": 184,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 180,
+          "width": 430,
+          "height": 24,
+          "fill": "#8E7A62"
+        },
+        {
+          "type": "path",
+          "d": "M120 180 Q100 120 130 60 Q150 35 140 20",
+          "stroke": "#8A6A2A",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 180 Q320 120 290 60 Q275 35 290 20",
+          "stroke": "#8A6A2A",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M130 60 Q165 50 175 70 Q150 72 130 60 Z",
+          "fill": "#B99A3B"
+        },
+        {
+          "type": "path",
+          "d": "M116 110 Q80 96 74 118 Q100 122 116 110 Z",
+          "fill": "#B99A3B"
+        },
+        {
+          "type": "path",
+          "d": "M290 60 Q255 50 245 70 Q270 72 290 60 Z",
+          "fill": "#B99A3B"
+        },
+        {
+          "type": "path",
+          "d": "M312 110 Q350 96 356 118 Q330 122 312 110 Z",
+          "fill": "#B99A3B"
+        },
+        {
+          "type": "circle",
+          "cx": 131,
+          "cy": 58,
+          "r": 5,
+          "fill": "#D8C56A"
+        },
+        {
+          "type": "circle",
+          "cx": 289,
+          "cy": 58,
+          "r": 5,
+          "fill": "#D8C56A"
+        },
+        {
+          "type": "path",
+          "d": "M110 180 Q120 170 130 180 M290 180 Q300 170 310 180",
+          "stroke": "#5C4A2A",
+          "strokeWidth": 4,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 131,
+          "y": 58,
+          "labelX": 100,
+          "labelY": 40,
+          "label": "Gas bladder",
+          "anchor": "end"
+        },
+        {
+          "x": 345,
+          "y": 112,
+          "labelX": 380,
+          "labelY": 80,
+          "label": "Blades",
+          "anchor": "start"
+        },
+        {
+          "x": 110,
+          "y": 140,
+          "labelX": 60,
+          "labelY": 150,
+          "label": "Stipe",
+          "anchor": "end"
+        },
+        {
+          "x": 300,
+          "y": 176,
+          "labelX": 360,
+          "labelY": 160,
+          "label": "Holdfast",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Two stalks of kelp rising from a rocky seafloor through blue water, with golden blades, small round gas bladders near the top and knotted holdfasts at the base.",
+    "brief": "Labels the parts of a kelp: holdfast, stipe, blades and gas bladders."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/kelp.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a kelp forest?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "large brown algae in cool, relatively shallow waters close to shore",
+        "up to 18 inches (45 cm) per day in ideal conditions",
+        "cold, nutrient-rich waters",
+        "rarely deeper than 15-40 m",
+        "food and shelter for thousands of fish, invertebrates, marine mammals",
+        "seals, sea lions, whales, sea otters, gulls, cormorants"
+      ]
+    },
+    {
+      "url": "https://sanctuaries.noaa.gov/visit/ecosystems/kelpdesc.html",
+      "publisher": "NOAA Office of National Marine Sanctuaries",
+      "title": "Kelp Forests",
+      "accessed": "2027-01-01",
+      "supports": [
+        "large brown algae, not plants",
+        "root-like holdfasts, stipes, leaf-like blades; pneumatocysts keep blades near surface",
+        "about 30 kelp species",
+        "giant kelp up to 2 feet in a single day",
+        "sea otters wrap themselves in kelp",
+        "sea otters and sea stars keep urchins in balance; urchin barrens"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-upwelling",
+      "how-much-oxygen-comes-from-the-ocean",
+      "how-do-coral-reefs-form",
+      "what-is-ocean-acidification"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Not a land plant'",
+      "resolution": "NOAA calls kelp 'large brown algae'; the FAQ restates that classification."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

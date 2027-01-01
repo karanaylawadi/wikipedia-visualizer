@@ -1,0 +1,264 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-sea-foam",
+  "topic": "Sea foam",
+  "wikipediaTitle": "Sea foam",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What causes sea foam?",
+  "seoTitle": "What Causes Sea Foam? Churned-Up Organic Matter",
+  "metaDescription": "Sea foam forms when wind and waves churn seawater rich in dissolved organic matter. Most is harmless, but foam from harmful algal blooms can carry toxins.",
+  "primaryQuery": "what causes sea foam",
+  "relatedQueries": [
+    "is sea foam harmful",
+    "why is there foam on the beach",
+    "sea foam and algae",
+    "is sea foam pollution"
+  ],
+  "answer": "Sea foam forms when wind and waves churn up seawater rich in dissolved organic matter, trapping air in bubbles. It works like shaking a glass of seawater, only on a far larger scale, and most of it is harmless.",
+  "body": [
+    "Seawater carries dissolved salts, proteins, fats, dead algae, detergents and other pollutants, and the mix varies from coast to coast. Thick foam often comes from large algal blooms that decay offshore, when the surf whips the decaying algae into froth.",
+    "Foam from harmful blooms is different. Along the Gulf coast, bursting bubbles from Karenia brevis blooms release algal toxins into the air, which can irritate beachgoers' eyes and is a risk for people with asthma or other breathing conditions."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Foam that grounded seabirds",
+      "text": "Seabird die-offs off California in 2007 and the Pacific Northwest in 2009 were linked to soap-like foam from a decaying Akashiwo sanguinea bloom. It stripped the waterproofing from feathers, and many birds died of hypothermia.",
+      "source": 0
+    },
+    {
+      "headline": "Red tide is not always red",
+      "text": "'Red tide' is a common name for harmful algal blooms, but many blooms never turn the water red.",
+      "source": 1
+    },
+    {
+      "headline": "A sign of rich water",
+      "text": "Ordinary sea foam often indicates a productive ocean ecosystem.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What causes harmful algal blooms?",
+      "a": "The exact trigger is not well understood. Nutrient pollution, warm water, sluggish circulation and extreme weather are among the contributing factors.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Sea foam is always pollution.\" Most sea foam is natural and harmless.",
+  "visual": {
+    "controls": [
+      "Organic matter",
+      "Churning surf",
+      "Spray toxins",
+      "Beach foam"
+    ],
+    "notes": [
+      "Dissolved organic matter, including material from decaying algal blooms, is the raw ingredient of foam.",
+      "Breaking waves whip air into that water, like shaking a glass of seawater.",
+      "When the bloom is a harmful one, bursting bubbles can release algal toxins into the air.",
+      "Foam piles up on the beach. Most of it is harmless."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M0 112 Q40 104 80 112 T160 112 T240 112 L300 118 L300 204 L0 204 Z",
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "path",
+          "d": "M260 120 L430 96 L430 204 L260 204 Z",
+          "fill": "#D9C08C"
+        },
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 150,
+          "r": 3,
+          "fill": "#5E9B4E"
+        },
+        {
+          "type": "circle",
+          "cx": 72,
+          "cy": 160,
+          "r": 2.5,
+          "fill": "#5E9B4E"
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 148,
+          "r": 3,
+          "fill": "#5E9B4E"
+        },
+        {
+          "type": "circle",
+          "cx": 50,
+          "cy": 166,
+          "r": 2.5,
+          "fill": "#5E9B4E"
+        },
+        {
+          "type": "circle",
+          "cx": 80,
+          "cy": 172,
+          "r": 3,
+          "fill": "#5E9B4E"
+        },
+        {
+          "type": "path",
+          "d": "M210 116 Q222 90 244 98 Q232 100 230 112",
+          "fill": "#FFFFFF",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 318,
+          "cy": 118,
+          "r": 8,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 332,
+          "cy": 114,
+          "r": 10,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 348,
+          "cy": 112,
+          "r": 8,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 340,
+          "cy": 122,
+          "r": 7,
+          "fill": "#F4F1E8"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 90,
+          "r": 1.8,
+          "fill": "#7A8A55"
+        },
+        {
+          "type": "circle",
+          "cx": 310,
+          "cy": 80,
+          "r": 1.8,
+          "fill": "#7A8A55"
+        },
+        {
+          "type": "circle",
+          "cx": 296,
+          "cy": 72,
+          "r": 1.8,
+          "fill": "#7A8A55"
+        },
+        {
+          "type": "circle",
+          "cx": 316,
+          "cy": 66,
+          "r": 1.8,
+          "fill": "#7A8A55"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 158,
+          "labelX": 70,
+          "labelY": 100,
+          "label": "Organic matter",
+          "anchor": "middle"
+        },
+        {
+          "x": 228,
+          "y": 100,
+          "labelX": 200,
+          "labelY": 60,
+          "label": "Churning surf",
+          "anchor": "middle"
+        },
+        {
+          "x": 306,
+          "y": 74,
+          "labelX": 330,
+          "labelY": 40,
+          "label": "Spray toxins",
+          "anchor": "start"
+        },
+        {
+          "x": 336,
+          "y": 120,
+          "labelX": 365,
+          "labelY": 175,
+          "label": "Beach foam",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A coast scene: green specks of algae in the water offshore, a breaking wave, white foam piled on the sand and tiny particles rising from the foam into the air.",
+    "brief": "Follows sea foam from organic matter in the water to foam on the beach, including when it can carry toxins."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/seafoam.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What is sea foam?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "dissolved organic matter churned by wind and waves; like shaking a glass of seawater",
+        "seawater contains salts, proteins, fats, dead algae, detergents, pollutants",
+        "decaying offshore algal blooms are a common source of thick foam",
+        "most sea foam is harmless and indicates a productive ecosystem",
+        "Karenia brevis foam releases toxins into the air; eye irritation; asthma risk",
+        "seabird die-offs 2007 California and 2009 Pacific Northwest from Akashiwo sanguinea foam; hypothermia"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/what-is-harmful-algal-bloom",
+      "publisher": "NOAA",
+      "title": "What is a harmful algal bloom?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "mechanism not well understood; nutrient pollution, high temperatures, sluggish circulation, extreme weather",
+        "'red tide' common name but many blooms don't turn water red",
+        "Karenia brevis toxin airborne when waves break"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-red-tide",
+      "what-causes-ocean-waves",
+      "what-is-a-dead-zone"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

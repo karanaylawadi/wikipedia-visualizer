@@ -1,0 +1,136 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "when-will-halleys-comet-return",
+  "topic": "Halley's Comet",
+  "wikipediaTitle": "Halley's Comet",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "When will Halley's Comet return?",
+  "seoTitle": "When Will Halley's Comet Return? 2061, on Its 76-Year Orbit",
+  "metaDescription": "Halley's Comet was last seen in 1986 and will return in 2061, on its 76-year orbit. Its debris makes two meteor showers: the Eta Aquarids and the Orionids.",
+  "primaryQuery": "when will halley's comet return",
+  "relatedQueries": [
+    "when was halley's comet last seen",
+    "how often does halley's comet come",
+    "who discovered halley's comet",
+    "which meteor showers come from halley's comet"
+  ],
+  "answer": "Halley's Comet will return in 2061. It was last seen in 1986, and it comes back about every 76 years on its regular journey around the Sun.",
+  "body": [
+    "In 1705 the English astronomer Edmond Halley used Isaac Newton's theories of gravity to show that several bright comets seen in the past were one comet. He correctly predicted it would return in 1758.",
+    "Halley's nucleus is about 15 by 8 kilometres. In 1986 the European spacecraft Giotto became one of the first spacecraft to encounter and photograph a comet's nucleus.",
+    "Debris shed by the comet creates two weak meteor showers each year. The Eta Aquarids peak in May and the Orionids in October."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Hit by a speck",
+      "text": "A one-gram dust grain knocked Giotto spinning seconds before closest approach; its camera never worked again.",
+      "source": 1
+    },
+    {
+      "headline": "A darker heart",
+      "text": "Giotto found the nucleus surprisingly dark, with bright jets of gas and dust bursting from it.",
+      "source": 1
+    },
+    {
+      "headline": "Just 596 kilometres",
+      "text": "The closest pass came on 14 March 1986, only 596 kilometres from the comet's nucleus.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Edmond Halley discovered the comet.\" He showed that sightings over the years were one periodic comet and predicted its return.",
+  "visual": {
+    "controls": [
+      "Prediction",
+      "Last seen",
+      "Next return"
+    ],
+    "notes": [
+      "In 1705 Halley predicted the comet's return in 1758.",
+      "The comet was last seen in 1986.",
+      "It will return in 2061."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1705",
+          "title": "Halley predicts",
+          "detail": "Return in 1758",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1986",
+          "title": "Last seen",
+          "detail": "Giotto visits",
+          "accent": "sage"
+        },
+        {
+          "date": "2061",
+          "title": "Next return",
+          "detail": "76-year orbit",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of Halley's Comet from Halley's prediction to its 2061 return.",
+    "brief": "Halley's Comet in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+      "publisher": "NASA Science",
+      "title": "1P/Halley",
+      "accessed": "2026-12-27",
+      "supports": [
+        "orbit period on average 76 Earth years",
+        "last seen 1986; return 2061",
+        "Edmond Halley 1705 using Newton; predicted return in 1758",
+        "Eta Aquarids May, Orionids October",
+        "about 15 by 8 km",
+        "Giotto 1986 encountered and photographed nucleus"
+      ]
+    },
+    {
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Giotto_overview",
+      "publisher": "European Space Agency",
+      "title": "Giotto overview",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched 2 July 1985 on Ariane 1",
+        "encountered Halley 14 March 1986; within 596 km of nucleus",
+        "surface very dark; bright jets of gas and dust",
+        "one-gram dust particle sent it spinning 7.6 s before closest approach; contact restored over 32 minutes; camera disabled"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-meteor-showers",
+      "asteroid-vs-comet",
+      "what-is-the-oort-cloud"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

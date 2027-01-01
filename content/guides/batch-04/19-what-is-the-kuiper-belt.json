@@ -47,69 +47,170 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where is the Kuiper Belt?",
-      "a": "Beyond the orbit of Neptune.",
-      "source": 0
-    },
-    {
-      "q": "Is Pluto in the Kuiper Belt?",
-      "a": "Yes. The Kuiper Belt is home to Pluto and most of the known dwarf planets.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Kuiper Belt is the same as the asteroid belt.\" The asteroid belt is rocky and lies between Mars and Jupiter; the Kuiper Belt is icy and lies beyond Neptune.",
   "visual": {
     "controls": [
-      "Asteroid belt",
-      "Kuiper Belt"
+      "Neptune",
+      "Kuiper Belt",
+      "Pluto"
     ],
     "notes": [
-      "The main asteroid belt lies between Mars and Jupiter and is mostly rocky.",
-      "The Kuiper Belt lies beyond Neptune and is made of icy bodies."
+      "The Kuiper Belt begins beyond the orbit of Neptune, the outermost planet.",
+      "It is a doughnut-shaped region that may hold millions of icy worlds left over from the solar system's formation.",
+      "Pluto is its best-known member. NASA's New Horizons flew past it in July 2015."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Asteroid belt",
-          "leftValue": "Mars–Jupiter",
-          "leftPoints": [
-            "Rocky objects",
-            "Inner solar system",
-            "Source of meteoroids"
-          ],
-          "rightTitle": "Kuiper Belt",
-          "rightValue": "Beyond Neptune",
-          "rightPoints": [
-            "Icy bodies",
-            "Pluto and Arrokoth",
-            "Some comets"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 20,
+          "cy": 102,
+          "r": 10,
+          "fill": "#F2C14E"
         },
         {
-          "leftTitle": "Asteroid belt",
-          "leftValue": "Mars–Jupiter",
-          "leftPoints": [
-            "Rocky objects",
-            "Inner solar system",
-            "Source of meteoroids"
-          ],
-          "rightTitle": "Kuiper Belt",
-          "rightValue": "Beyond Neptune",
-          "rightPoints": [
-            "Icy bodies",
-            "Pluto and Arrokoth",
-            "Some comets"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M200 0 Q250 102 200 204",
+          "fill": "none",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 225,
+          "cy": 102,
+          "r": 6,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "path",
+          "d": "M270 0 Q330 102 270 204 L370 204 Q420 102 370 0 Z",
+          "fill": "#2E3A55"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 20,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 44,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 352,
+          "cy": 96,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 318,
+          "cy": 120,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 362,
+          "cy": 150,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 180,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 340,
+          "cy": 190,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 388,
+          "cy": 60,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 296,
+          "cy": 80,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 380,
+          "cy": 118,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 322,
+          "cy": 160,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 346,
+          "cy": 20,
+          "r": 2,
+          "fill": "#CFE3F6"
+        },
+        {
+          "type": "circle",
+          "cx": 345,
+          "cy": 70,
+          "r": 4,
+          "fill": "#C9B48A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 225,
+          "y": 102,
+          "labelX": 200,
+          "labelY": 132,
+          "label": "Neptune's orbit",
+          "anchor": "end"
+        },
+        {
+          "x": 330,
+          "y": 140,
+          "labelX": 300,
+          "labelY": 176,
+          "label": "Icy Kuiper Belt",
+          "anchor": "end"
+        },
+        {
+          "x": 345,
+          "y": 70,
+          "labelX": 330,
+          "labelY": 40,
+          "label": "Pluto, a dwarf planet",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Comparison of the asteroid belt and the Kuiper Belt.",
-    "brief": "Two belts of leftovers."
+    "altText": "Top-down sketch of the outer solar system: the Sun at left, Neptune on its orbit, and a wide band of icy bodies beyond it that includes Pluto.",
+    "brief": "Shows where the Kuiper Belt sits: a broad band of icy bodies outside Neptune's orbit."
   },
   "sources": [
     {

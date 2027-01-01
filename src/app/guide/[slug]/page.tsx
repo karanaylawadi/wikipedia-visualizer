@@ -1,8 +1,9 @@
 import { notFound } from "next/navigation";
 import { guides, origin } from "@/field/guides";
-import Diagram from "@/field/Diagram";
+import { relatedExplainersForGuide } from "@/field/explainers";
+import { formatGuideDate, guideUpdated } from "@/field/guideDates";
 import { Cards } from "@/field/Cards";
-import type { GuideFactItem } from "@/field/visuals/types";
+import { ArticleSections } from "@/field/ArticleSections";
 import Link from "next/link";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -33,13 +34,12 @@ export async function generateMetadata(props: Props) {
 
 export default async function Page(props: Props) {
   const g = await get(props);
-  const facts: GuideFactItem[] =
-    g.factItems?.slice(0, 5) ?? g.facts.slice(0, 5).map((text) => ({ text }));
-  const paragraphs = g.paragraphs?.length ? g.paragraphs : [g.body];
+  const guideIndex = guides.indexOf(g);
+  const relatedExplainers = guideIndex >= 0 ? relatedExplainersForGuide(guideIndex) : [];
   const sources = g.sources?.length
     ? g.sources
     : [{ url: g.source, publisher: g.publisher }];
-  const wikiTopic = g.wikipediaTitle ?? g.topic;
+  const updated = guideUpdated(g.slug);
 
   return (
     <main className="reader">
@@ -50,13 +50,27 @@ export default async function Page(props: Props) {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
-              headline: g.seoTitle ?? g.title,
-              description: g.metaDescription ?? g.answer,
+              "@id": origin + "/guide/" + g.slug + "#article",
+              headline: g.title,
+              description: g.answer,
+              url: origin + "/guide/" + g.slug,
+              inLanguage: "en",
+              isAccessibleForFree: true,
               mainEntityOfPage: origin + "/guide/" + g.slug,
+              ...(updated ? { dateModified: updated } : {}),
               author: {
                 "@type": "Organization",
-                name: "Visualizer.wiki",
+                name: "Team Visualizer.wiki",
                 url: origin + "/about",
+              },
+              publisher: {
+                "@type": "Organization",
+                name: "Team Visualizer.wiki",
+                url: origin + "/about",
+              },
+              about: {
+                "@type": "Thing",
+                name: g.topic,
               },
               citation: sources.map((s) => s.url),
             }).replaceAll("<", "\\u003c"),
@@ -68,72 +82,22 @@ export default async function Page(props: Props) {
           <span className="pill-badge">{g.category}</span>
         </nav>
         <h1>{g.title}</h1>
-        <p className="lead">{g.answer}</p>
-        <Diagram key={g.slug} guide={g} />
-        {paragraphs.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-        {g.commonMistake && (
-          <p className="common-mistake">
-            <strong>Common misconception:</strong> {g.commonMistake}
-          </p>
-        )}
-        {facts.length > 0 && (
-          <section className="facts-panel" aria-labelledby="dyk-heading">
-            <h2 id="dyk-heading">Did you know?</h2>
-            <ul>
-              {facts.map((f) => (
-                <li key={f.text}>
-                  {f.headline ? (
-                    <>
-                      <strong>{f.headline}:</strong> {f.text}
-                    </>
-                  ) : (
-                    f.text
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-        {g.faq && g.faq.length > 0 && (
-          <section className="faq-section" aria-labelledby="faq-heading">
-            <h2 id="faq-heading">Frequently asked questions</h2>
-            <dl className="faq-list">
-              {g.faq.map((item) => (
-                <div key={item.q} className="faq-item">
-                  <dt>{item.q}</dt>
-                  <dd>{item.a}</dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        )}
-        <aside>
-          Sources &amp; further reading
-          {sources.map((s) => (
-            <span key={s.url}>
-              {" · "}
-              <a href={s.url}>
-                {s.title ? `${s.publisher}: ${s.title}` : s.publisher}
-              </a>
-            </span>
-          ))}
-          {" · "}
-          <a
-            href={
-              "https://en.wikipedia.org/wiki/" +
-              encodeURIComponent(wikiTopic.replaceAll(" ", "_"))
-            }
-          >
-            Wikipedia
-          </a>
-        </aside>
+        <p className="guide-byline">
+          By <Link href="/about">Team Visualizer.wiki</Link>
+          {updated && (
+            <>
+              {" "}
+              <span aria-hidden="true">·</span> Updated{" "}
+              <time dateTime={updated}>{formatGuideDate(updated)}</time>
+            </>
+          )}
+        </p>
+        <ArticleSections guide={g} />
       </article>
-      {g.links.length > 0 && (
+      {(g.links.length > 0 || relatedExplainers.length > 0) && (
         <section aria-labelledby="keep-exploring-heading">
           <h2 id="keep-exploring-heading">Keep exploring</h2>
-          <Cards ids={g.links} />
+          <Cards ids={g.links} explainers={relatedExplainers} />
         </section>
       )}
     </main>

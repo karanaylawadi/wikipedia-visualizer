@@ -1,0 +1,156 @@
+{
+  "number": 21,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "who-discovered-uranus",
+  "topic": "William Herschel",
+  "wikipediaTitle": "William Herschel",
+  "category": "Space",
+  "cluster": "B. Sun and solar system",
+  "title": "Who discovered Uranus?",
+  "seoTitle": "Who Discovered Uranus? William Herschel, 1781",
+  "metaDescription": "William Herschel discovered Uranus in 1781, the first planet found with a telescope. He first took it for a comet and wanted to name it after King George III.",
+  "primaryQuery": "who discovered uranus",
+  "relatedQueries": [
+    "when was uranus discovered",
+    "how did uranus get its name",
+    "what are uranus moons named after",
+    "how cold is uranus"
+  ],
+  "answer": "The astronomer William Herschel discovered Uranus in 1781, making it the first planet found with a telescope. At first he thought it was a comet or a star.",
+  "body": [
+    "Herschel tried to name the planet Georgium Sidus, after King George III. It was instead named Uranus, after the Greek god of the sky, as Johann Bode suggested.",
+    "Uranus has 28 known moons, named after characters from the works of William Shakespeare and Alexander Pope. The planet is about four times wider than Earth and takes about 84 Earth years to orbit the Sun. Its atmosphere can get extremely cold, with a minimum temperature of 49 kelvin (minus 224.2°C).",
+    "Later finds came slowly. Umbriel and Ariel were discovered in 1851 and Miranda in 1948. Uranus's faint rings were not found until 10 March 1977, six months before the Voyager spacecraft left Earth."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Found in Gemini",
+      "text": "Herschel spotted Uranus as a faint object in the constellation Gemini on 13 March 1781.",
+      "source": 2
+    },
+    {
+      "headline": "Moons six years later",
+      "text": "Herschel went on to find Uranus's two largest moons, Titania and Oberon, in 1787.",
+      "source": 2
+    },
+    {
+      "headline": "50,700 miles up",
+      "text": "On 24 January 1986, Voyager 2 flew within 50,700 miles of Uranus's cloud tops.",
+      "source": 2
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"All the planets were known to ancient astronomers.\" Uranus was found by telescope in 1781.",
+  "visual": {
+    "controls": [
+      "1781",
+      "1787",
+      "1977",
+      "1986"
+    ],
+    "notes": [
+      "13 March 1781: William Herschel spots a faint object in Gemini. He first thinks it is a comet.",
+      "1787: Herschel finds Uranus's two largest moons, Titania and Oberon.",
+      "10 March 1977: Uranus's rings are discovered, six months before the Voyager spacecraft leave Earth.",
+      "24 January 1986: Voyager 2 passes within 50,700 miles of the cloud tops."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1781",
+          "title": "Uranus found",
+          "detail": "Herschel, in Gemini",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1787",
+          "title": "Two moons",
+          "detail": "Titania, Oberon",
+          "accent": "sage"
+        },
+        {
+          "date": "1977",
+          "title": "Rings found",
+          "detail": "10 March",
+          "accent": "terracotta"
+        },
+        {
+          "date": "1986",
+          "title": "Voyager 2",
+          "detail": "Flies past",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline of Uranus discoveries: the planet in 1781, its two largest moons in 1787, its rings in 1977 and the Voyager 2 flyby in 1986.",
+    "brief": "Two centuries of discoveries about Uranus, starting with Herschel."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/uranus/facts/",
+      "publisher": "NASA Science",
+      "title": "Uranus Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "first planet found with a telescope",
+        "discovered 1781 by William Herschel; thought comet or star",
+        "Georgium Sidus after King George III; named Uranus, Greek god of sky, per Johann Bode",
+        "28 known moons named for Shakespeare and Pope characters",
+        "about four times wider than Earth",
+        "84 Earth years",
+        "minimum 49 K (-224.2 C)"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/neptune/neptune-facts/",
+      "publisher": "NASA Science",
+      "title": "Neptune Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "discovered 1846; Le Verrier prediction; Galle"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/240-years-ago-astronomer-william-herschel-identifies-uranus-as-the-seventh-planet/",
+      "publisher": "NASA History",
+      "title": "240 Years Ago: Astronomer William Herschel Identifies Uranus as the Seventh Planet",
+      "accessed": "2027-01-01",
+      "supports": [
+        "13 March 1781 Herschel observed a faint object in Gemini",
+        "first thought it a comet",
+        "Herschel discovered Titania and Oberon in 1787",
+        "rings found 10 March 1977, six months before Voyager left Earth",
+        "Voyager 2 passed within 50,700 miles of the cloud tops on 24 Jan 1986",
+        "Umbriel and Ariel 1851; Miranda 1948"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-was-neptune-discovered",
+      "why-does-uranus-spin-on-its-side",
+      "how-big-is-jupiter"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-james-webb-space-telescope",
+  "topic": "James Webb Space Telescope",
+  "wikipediaTitle": "James Webb Space Telescope",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is the James Webb Space Telescope?",
+  "seoTitle": "What Is the James Webb Space Telescope? Launch, Orbit and Aims",
+  "metaDescription": "Webb is the largest, most powerful observatory ever sent to space. Launched on 25 Dec 2021, it views the infrared universe from 1.5 million km away.",
+  "primaryQuery": "what is the james webb space telescope",
+  "relatedQueries": [
+    "when did james webb launch",
+    "where is the james webb telescope",
+    "what does james webb study",
+    "why does webb use infrared"
+  ],
+  "answer": "The James Webb Space Telescope is the largest and most powerful observatory ever sent to space. It is an infrared telescope run by NASA with the European and Canadian space agencies, and it launched on 25 December 2021.",
+  "body": [
+    "Webb does not orbit Earth. It orbits the Sun about 1.5 million kilometres from Earth, at a spot called the second Lagrange point, or L2.",
+    "Because it sees infrared light, it must be shielded from heat. A five-layer sunshield protects it from the infrared glow of the Sun, Earth and Moon.",
+    "Webb studies every phase of cosmic history, from the first glows after the big bang to the formation of planets like those in our own solar system. Thousands of astronomers around the world use it."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Launched on Christmas",
+      "text": "The James Webb Space Telescope launched on 25 December 2021.",
+      "source": 0
+    },
+    {
+      "headline": "A 6.5-metre golden eye",
+      "text": "Webb's main mirror is 6.5 metres across, made of 18 hexagonal beryllium segments that each weigh about 20 kilograms.",
+      "source": 1
+    },
+    {
+      "headline": "Gold thinner than a bubble",
+      "text": "The mirrors are coated with a layer of gold just 100 nanometres thick, vaporised onto the surface in a vacuum.",
+      "source": 1
+    },
+    {
+      "headline": "Folded for launch",
+      "text": "The mirror folds like a drop-leaf table, with two wings of three segments tucked away to fit inside the rocket.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Webb orbits Earth like Hubble.\" Webb orbits the Sun, about 1.5 million kilometres from Earth.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "At L2"
+    ],
+    "notes": [
+      "Webb launched on 25 December 2021.",
+      "It now orbits the Sun 1.5 million km from Earth, shaded by a five-layer sunshield."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Launch",
+          "causeDetail": "25 Dec 2021",
+          "bridge": "Travels out",
+          "effect": "At L2",
+          "effectDetail": "1.5 million km",
+          "tone": "cobalt"
+        },
+        {
+          "cause": "Sunshield",
+          "causeDetail": "Five layers",
+          "bridge": "Blocks heat",
+          "effect": "Stays cold",
+          "effectDetail": "Sees infrared",
+          "tone": "terracotta"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of Webb's launch, location and sunshield.",
+    "brief": "Webb's journey and shield."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/webb/",
+      "publisher": "NASA Science",
+      "title": "James Webb Space Telescope",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest and most powerful observatory ever sent to space, thousands of astronomers",
+        "launch Dec 25, 2021",
+        "infrared space telescope",
+        "orbits the Sun 1.5 million km from Earth at L2",
+        "5-layer sunshield protects from infrared of Sun, Earth, Moon",
+        "NASA/ESA/CSA",
+        "studies every phase of history from first glows after big bang to our solar system"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+      "publisher": "NASA Science",
+      "title": "Webb's Mirrors",
+      "accessed": "2027-01-01",
+      "supports": [
+        "primary mirror 6.5 m (21 ft 4 in)",
+        "18 hexagonal beryllium segments, 1.32 m each, about 20 kg each",
+        "gold coating 100 nanometres thick by vacuum vapour deposition",
+        "folds like a drop-leaf table; two wings of three segments stowed for launch"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-old-is-the-universe",
+      "what-is-a-galaxy",
+      "what-is-the-international-space-station",
+      "what-is-the-hubble-space-telescope"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Must stay very cold'",
+      "resolution": "NASA's page says the sunshield protects the telescope from the infrared radiation of the Sun, Earth and Moon; 'shielded from heat' restates that."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

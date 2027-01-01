@@ -50,54 +50,73 @@
   "commonMistake": "\"Mars has a blue sky like Earth.\" The blue appears mainly near the Sun at sunset. During the day the sky looks orange or reddish.",
   "visual": {
     "controls": [
-      "Earth sunset",
-      "Mars sunset"
+      "Day sky",
+      "Sunset glow"
     ],
     "notes": [
-      "On Earth, air molecules scatter blue across the sky. The sunset glow is red.",
-      "On Mars, fine dust lets blue through more easily. The glow near the Sun is blue."
+      "In daylight, fine dust hanging in the air gives the Martian sky its rusty colour.",
+      "Near sunset, light crosses more dust. Blue gets through slightly more easily and forms a glow around the Sun."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Earth",
-          "leftValue": "Red sunset",
-          "leftPoints": [
-            "Air molecules scatter blue",
-            "Day sky is blue",
-            "Sunset glow is red"
-          ],
-          "rightTitle": "Mars",
-          "rightValue": "Blue sunset",
-          "rightPoints": [
-            "Fine dust lets blue through",
-            "Day sky is rusty",
-            "Glow near the Sun is blue"
-          ],
-          "highlight": "left"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 170,
+          "fill": "#D9B48F"
         },
         {
-          "leftTitle": "Earth",
-          "leftValue": "Red sunset",
-          "leftPoints": [
-            "Air molecules scatter blue",
-            "Day sky is blue",
-            "Sunset glow is red"
-          ],
-          "rightTitle": "Mars",
-          "rightValue": "Blue sunset",
-          "rightPoints": [
-            "Fine dust lets blue through",
-            "Day sky is rusty",
-            "Glow near the Sun is blue"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 300,
+          "cy": 150,
+          "r": 46,
+          "fill": "#A9C3D9"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 150,
+          "r": 26,
+          "fill": "#C9DCEA"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 150,
+          "r": 8,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "d": "M0 170 Q215 160 430 172 L430 204 L0 204 Z",
+          "fill": "#8C4A2A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 60,
+          "labelX": 100,
+          "labelY": 40,
+          "label": "Dust turns the sky rusty",
+          "anchor": "start"
+        },
+        {
+          "x": 268,
+          "y": 122,
+          "labelX": 250,
+          "labelY": 100,
+          "label": "Blue glow near the Sun",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Side-by-side sunsets on Earth and Mars, red glow on Earth and blue glow on Mars.",
-    "brief": "Split horizon scene. Left: Earth, blue sky above, orange-red glow at the setting Sun. Right: Mars, tan sky with a blue halo around the setting Sun. Small particle icons at the top show air molecules on Earth and dust grains on Mars."
+    "altText": "A Martian sunset: a rusty, tan sky over dark red ground, with a small white Sun near the horizon ringed by a pale blue glow.",
+    "brief": "Shows the blue glow that forms around the Sun at sunset on Mars."
   },
   "sources": [
     {

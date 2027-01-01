@@ -9,7 +9,7 @@
   "cluster": "A. Sky and stars",
   "title": "What causes meteor showers?",
   "seoTitle": "What Causes Meteor Showers? Comet Dust and the Perseids",
-  "metaDescription": "Meteor showers happen when Earth passes through the trail of debris left by a comet or asteroid. The Perseids, from Comet Swift-Tuttle, peak every August.",
+  "metaDescription": "A meteor shower happens when Earth ploughs through dust left by a comet. The Perseids come from Comet Swift-Tuttle and hit the air at 59 kilometres per second.",
   "primaryQuery": "what causes meteor showers",
   "relatedQueries": [
     "when is the perseid meteor shower",
@@ -17,98 +17,177 @@
     "how many meteors per hour",
     "where do perseids come from"
   ],
-  "answer": "A meteor shower happens when Earth passes through the trail of dusty debris left by a comet or asteroid. The bits burn up in the atmosphere as meteors. Because Earth crosses the same trails each year, showers repeat on a regular schedule.",
+  "answer": "A meteor shower happens when Earth passes through the trail of dusty debris left by a comet or asteroid. The bits burn up in the atmosphere as meteors, and because Earth crosses the same trails each year, showers return on a regular schedule.",
   "body": [
-    "On any given night, you can usually see several meteors per hour. During a shower, that number rises sharply.",
-    "Showers are usually named after a star or constellation near where the meteors appear. The Perseids, perhaps the most famous, peak in August every year. Every Perseid meteor is a tiny piece of Comet Swift-Tuttle, which swings by the Sun every 133 years."
+    "Showers are usually named after the star or constellation where their meteors seem to start. The Perseids appear to stream from Perseus, though the constellation has nothing to do with them.",
+    "Every Perseid is a tiny piece of Comet 109P/Swift-Tuttle, found in 1862 by Lewis Swift and Horace Tuttle. The grains strike the atmosphere at 59 kilometres (37 miles) per second, and under dark skies observers can see 50 to 100 an hour at the peak."
   ],
   "bodySources": [
     [
-      0
+      0,
+      1
     ],
     [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Pieces of Swift-Tuttle",
-      "text": "Every Perseid meteor is a tiny piece of Comet Swift-Tuttle, which passes the Sun every 133 years.",
-      "source": 0
+      "headline": "A comet twice the dinosaur killer",
+      "text": "Swift-Tuttle's nucleus is about 26 kilometres across, nearly twice the size of the object thought to have wiped out the dinosaurs.",
+      "source": 1
     },
     {
-      "headline": "Tons a day",
-      "text": "NASA estimates about 48.5 tons of meteoritic material hits Earth every day, nearly all of it vaporised in the atmosphere.",
-      "source": 0
+      "headline": "Famous for fireballs",
+      "text": "The Perseids produce many fireballs, larger and longer-lasting flashes brighter than magnitude -3.",
+      "source": 1
     },
     {
-      "headline": "Named for the sky",
-      "text": "Meteor showers are usually named after a star or constellation near where their meteors appear.",
+      "headline": "Tonnes a day",
+      "text": "NASA estimates about 48.5 tons of meteoritic material hits Earth every day, nearly all of it vaporised in the air.",
       "source": 0
     }
   ],
   "faq": [
     {
-      "q": "When is the Perseid meteor shower?",
-      "a": "It peaks in August every year.",
-      "source": 0
-    },
-    {
-      "q": "How many meteors can you see on a normal night?",
-      "a": "Usually several per hour; during a shower the number increases dramatically.",
-      "source": 0
+      "q": "When is the best time to watch the Perseids?",
+      "a": "In the pre-dawn hours around the mid-August peak, from the Northern Hemisphere. Lie on your back and give your eyes about 30 minutes to adjust.",
+      "source": 1
     }
   ],
-  "commonMistake": "\"Meteor showers are stars falling.\" They are bits of comet or asteroid debris burning up in our atmosphere.",
+  "commonMistake": "\"Shooting stars are stars.\" They are bits of comet or asteroid debris burning up in Earth's atmosphere.",
   "visual": {
     "controls": [
+      "Comet",
       "Debris trail",
       "Earth crosses",
-      "Shower"
+      "Meteors"
     ],
     "notes": [
-      "A comet or asteroid leaves a trail of dusty debris along its orbit.",
-      "Each year Earth passes through the same trail.",
-      "The debris burns up as meteors, a meteor shower."
+      "A comet sheds dust and grit as it orbits the Sun.",
+      "The debris spreads along the comet's orbit into a long trail.",
+      "Each year Earth's orbit carries it through the same trail.",
+      "The grains burn up in the atmosphere as a shower of meteors."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 10,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "path",
+          "d": "M40 102 A175 80 0 1 0 390 102 A175 80 0 1 0 40 102",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M80 40 Q215 0 360 60",
+          "stroke": "#C9B48A",
+          "strokeWidth": 10,
+          "opacity": 0.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 350,
+          "cy": 56,
+          "r": 6,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M356 52 L380 40",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 36,
+          "r": 9,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "path",
+          "d": "M110 27 L104 14 M116 28 L122 16",
+          "stroke": "#F27A54",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 356,
+          "y": 56,
+          "labelX": 400,
+          "labelY": 80,
+          "label": "Comet",
+          "anchor": "middle"
+        },
+        {
+          "x": 215,
+          "y": 22,
+          "labelX": 215,
+          "labelY": 60,
           "label": "Debris trail",
-          "sublabel": "Comet dust",
-          "accent": "cobalt"
+          "anchor": "middle"
         },
         {
+          "x": 110,
+          "y": 45,
+          "labelX": 80,
+          "labelY": 80,
           "label": "Earth crosses",
-          "sublabel": "Same time yearly",
-          "accent": "sage"
+          "anchor": "middle"
         },
         {
-          "label": "Shower",
-          "sublabel": "Meteors burn",
-          "accent": "terracotta"
+          "x": 118,
+          "y": 22,
+          "labelX": 160,
+          "labelY": 20,
+          "label": "Meteors",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of how a meteor shower happens.",
-    "brief": "From comet dust to a meteor shower."
+    "altText": "Top-down view of the Sun with Earth's orbit around it and a comet's dusty trail crossing the orbit; Earth enters the trail and streaks of meteors appear.",
+    "brief": "Shows how Earth's orbit crosses a comet's debris trail to make a meteor shower."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/solar-system/meteors-meteorites/",
       "publisher": "NASA Science",
-      "title": "Meteors and Meteorites",
-      "accessed": "2026-12-27",
+      "title": "Meteors & Meteorites",
+      "accessed": "2027-01-01",
       "supports": [
         "Earth passes through debris trail of a comet or asteroid",
         "occur annually or at regular intervals",
         "named after a star or constellation",
-        "Perseids peak in August",
-        "every Perseid a piece of comet Swift-Tuttle, every 133 years",
-        "several meteors per hour any night; increases dramatically in showers",
         "about 48.5 tons daily, nearly all vaporised"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/perseids/",
+      "publisher": "NASA Science",
+      "title": "Perseids",
+      "accessed": "2027-01-01",
+      "supports": [
+        "appear to come from Perseus, which is not the source",
+        "debris of Comet 109P/Swift-Tuttle, discovered 1862 by Swift and Tuttle",
+        "59 km (37 miles) per second",
+        "50 to 100 meteors per hour in dark skies",
+        "nucleus 26 km, nearly twice the object thought to have killed the dinosaurs",
+        "known for fireballs brighter than magnitude -3",
+        "pre-dawn viewing; 30 minutes for eyes to adjust"
       ]
     }
   ],
@@ -117,13 +196,14 @@
     "batch": [
       "meteor-vs-meteorite",
       "asteroid-vs-comet",
-      "what-is-the-kuiper-belt"
+      "astronomical-events-2027",
+      "when-will-halleys-comet-return"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

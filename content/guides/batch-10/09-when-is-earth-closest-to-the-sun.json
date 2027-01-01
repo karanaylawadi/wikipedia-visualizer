@@ -1,0 +1,198 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "when-is-earth-closest-to-the-sun",
+  "topic": "Perihelion",
+  "wikipediaTitle": "Apsis",
+  "category": "Space",
+  "cluster": "D. Earth's tilt, seasons and daylight",
+  "title": "When is Earth closest to the Sun?",
+  "seoTitle": "When Is Earth Closest to the Sun? Perihelion in January",
+  "metaDescription": "Earth is closest to the Sun in early January and farthest in early July. See the distances, and why the Northern Hemisphere has winter at its nearest point.",
+  "primaryQuery": "what is perihelion",
+  "relatedQueries": [
+    "when is earth closest to the sun",
+    "what is aphelion",
+    "is earth closer to the sun in summer",
+    "perihelion date"
+  ],
+  "answer": "Earth is closest to the Sun in early January, at a point called perihelion, about 147 million km away. It is farthest in early July, at aphelion, about 152 million km away.",
+  "body": [
+    "Earth's orbit is an ellipse that is only slightly stretched, so its distance from the Sun changes a little over the year. In 2025, for example, perihelion fell on 4 January and aphelion on 3 July.",
+    "That means the Northern Hemisphere has winter while Earth is nearest the Sun. Distance does not cause the seasons; the 23.4-degree tilt of Earth's axis does, bringing summer to whichever hemisphere leans toward the Sun. The December solstice falls within about two weeks of perihelion only by coincidence.",
+    "The shape of the orbit changes too. Over a cycle of about 100,000 years its stretch grows and shrinks, and at present the orbit is very slowly becoming more circular."
+  ],
+  "bodySources": [
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A 3.4 per cent swing",
+      "text": "The gap between perihelion and aphelion is about 5.1 million km, a variation of about 3.4 per cent.",
+      "source": 2
+    },
+    {
+      "headline": "6.8 per cent more sunlight",
+      "text": "Each January, about 6.8 per cent more solar radiation reaches Earth than each July.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why isn't January the warmest month in the north?",
+      "a": "Earth's tilt matters far more than distance: in January the Northern Hemisphere leans away from the Sun, so it gets lower sunlight and shorter days.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Summer happens when Earth is closest to the Sun.\" The Northern Hemisphere has winter when Earth is nearest the Sun.",
+  "visual": {
+    "controls": [
+      "Perihelion",
+      "Aphelion",
+      "The Sun"
+    ],
+    "notes": [
+      "Early January: about 147 million km from the Sun.",
+      "Early July: about 152 million km from the Sun.",
+      "The Sun sits slightly off the centre of Earth's orbit."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M45 102 A170 76 0 1 0 385 102 A170 76 0 1 0 45 102",
+          "stroke": "#5D6A96",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 175,
+          "cy": 102,
+          "r": 20,
+          "fill": "#F6B73C"
+        },
+        {
+          "type": "circle",
+          "cx": 45,
+          "cy": 102,
+          "r": 7,
+          "fill": "#4F9BD9"
+        },
+        {
+          "type": "circle",
+          "cx": 385,
+          "cy": 102,
+          "r": 7,
+          "fill": "#4F9BD9"
+        },
+        {
+          "type": "path",
+          "d": "M55 102 L152 102",
+          "stroke": "#F6E7A8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M198 102 L375 102",
+          "stroke": "#8C96B8",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 45,
+          "y": 102,
+          "labelX": 75,
+          "labelY": 196,
+          "label": "Perihelion, early Jan",
+          "anchor": "middle"
+        },
+        {
+          "x": 385,
+          "y": 102,
+          "labelX": 360,
+          "labelY": 196,
+          "label": "Aphelion, early July",
+          "anchor": "middle"
+        },
+        {
+          "x": 175,
+          "y": 102,
+          "labelX": 215,
+          "labelY": 20,
+          "label": "The Sun, off-centre",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Diagram of Earth's orbit with the Sun off-centre, marking perihelion in early January and aphelion in early July; the oval is exaggerated.",
+    "brief": "Nearest and farthest (oval exaggerated)."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2025-january-4-welcome-to-perihelion/",
+      "publisher": "NASA Astronomy Picture of the Day",
+      "title": "Welcome to Perihelion",
+      "accessed": "2026-12-30",
+      "supports": [
+        "perihelion 4 January 2025 at about 147 million km",
+        "aphelion 3 July at about 152 million km",
+        "distance from the Sun doesn't determine the seasons",
+        "December solstice within 14 days of perihelion by coincidence"
+      ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/seasons/en",
+      "publisher": "NASA Space Place",
+      "title": "What Causes the Seasons?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Northern Hemisphere has winter when Earth is closest to the Sun",
+        "distance is not the cause of the seasons",
+        "tilt: when the North Pole tilts toward the Sun it is northern summer"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+      "publisher": "NASA Science",
+      "title": "Milankovitch (Orbital) Cycles and Their Role in Earth's Climate",
+      "accessed": "2026-12-30",
+      "supports": [
+        "perihelion-aphelion difference about 5.1 million km, a variation of 3.4 percent",
+        "each January about 6.8 percent more incoming solar radiation reaches Earth than each July",
+        "eccentricity varies over about 100,000 years and is currently slowly decreasing",
+        "axis tilted 23.4 degrees"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "what-causes-the-seasons"
+    ],
+    "batch": [
+      "solstice-vs-equinox",
+      "how-long-does-sunlight-take-to-reach-earth",
+      "how-long-does-it-take-to-get-to-mars"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

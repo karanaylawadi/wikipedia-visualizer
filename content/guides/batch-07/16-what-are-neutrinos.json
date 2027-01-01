@@ -1,0 +1,143 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-neutrinos",
+  "topic": "Neutrino",
+  "wikipediaTitle": "Neutrino",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What are neutrinos?",
+  "seoTitle": "What Are Neutrinos? The Ghost Particles Passing Through You",
+  "metaDescription": "Neutrinos are tiny, neutral particles so light their mass has never been measured. Tens of trillions from the Sun pass through your body every second.",
+  "primaryQuery": "what are neutrinos",
+  "relatedQueries": [
+    "how many neutrinos pass through you",
+    "where do neutrinos come from",
+    "types of neutrinos",
+    "why are neutrinos called ghost particles"
+  ],
+  "answer": "Neutrinos are tiny, electrically neutral particles that weigh so little no one has yet measured their mass. They are the most abundant particles with mass in the universe.",
+  "body": [
+    "Tens of trillions of neutrinos from the Sun stream through your body every second, but you cannot feel them. Once made, these 'ghostly' particles almost never interact with other matter.",
+    "There are three known types: the electron, muon and tau neutrino. Neutrinos switch between these types as they travel, a process called neutrino oscillation.",
+    "They come from nuclear fusion in the Sun, nuclear reactors, particle accelerators and natural radioactivity. Even a banana gives off neutrinos, from its potassium."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A detector made of ice",
+      "text": "IceCube, at the South Pole, uses a cubic kilometre of Antarctic ice as a neutrino detector, watched by about 5,500 light sensors.",
+      "source": 1
+    },
+    {
+      "headline": "Banana neutrinos",
+      "text": "Bananas give off neutrinos from the potassium they contain.",
+      "source": 0
+    },
+    {
+      "headline": "26-year hunt",
+      "text": "Neutrinos were predicted in 1930, and it took experimenters 26 years to find one.",
+      "source": 0
+    },
+    {
+      "headline": "2.5 kilometres down",
+      "text": "IceCube's sensors hang on 86 strings frozen into the ice between 1,450 and 2,450 metres deep; the last went in on 18 December 2010.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Particles from space would be stopped by our bodies.\" Neutrinos pass straight through you by the trillions every second.",
+  "visual": {
+    "controls": [
+      "1930",
+      "1956",
+      "2010"
+    ],
+    "notes": [
+      "Theorists predicted the neutrino in 1930.",
+      "Experimenters detected one 26 years later, in 1956.",
+      "On 18 December 2010 the last of IceCube's 86 sensor strings was frozen into the South Pole ice."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1930",
+          "title": "Predicted",
+          "detail": "On paper",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1956",
+          "title": "Detected",
+          "detail": "26 years later",
+          "accent": "sage"
+        },
+        {
+          "date": "2010",
+          "title": "IceCube done",
+          "detail": "86th string in ice",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline: neutrino predicted in 1930, detected in 1956, and IceCube's detector completed in 2010.",
+    "brief": "From prediction to detection to a detector made of ice."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsneutrinos",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Neutrinos",
+      "accessed": "2026-12-27",
+      "supports": [
+        "tiny, neutral, mass not measured",
+        "most abundant particles with mass",
+        "tens of trillions from the sun through your body every second",
+        "almost never interact with matter",
+        "electron, muon, tau; oscillation",
+        "sources: fusion in sun, reactors, accelerators, radioactivity; banana potassium",
+        "predicted 1930; 26 years to find"
+      ]
+    },
+    {
+      "url": "https://icecube.wisc.edu/science/icecube/",
+      "publisher": "IceCube Neutrino Observatory (University of Wisconsin–Madison, NSF)",
+      "title": "IceCube",
+      "accessed": "2027-01-01",
+      "supports": [
+        "cubic-kilometre particle detector made of Antarctic ice near Amundsen-Scott South Pole Station",
+        "extends to about 2,500 m; strings 1,450-2,450 m",
+        "5,160 in-ice digital optical modules; about 5,500 sensors in total",
+        "86 strings; last installed 18 December 2010",
+        "construction cost $279 million"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-nuclear-fusion",
+      "what-is-dark-matter",
+      "what-is-antimatter"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "number": 16,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-largest-pacific-salmon",
+  "topic": "Chinook salmon",
+  "wikipediaTitle": "Chinook salmon",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What is the largest Pacific salmon?",
+  "seoTitle": "What Is the Largest Pacific Salmon? The Chinook, or King",
+  "metaDescription": "Chinook are the largest Pacific salmon, so they are called king salmon. They can reach 4.9 feet and 129 pounds and return to their home rivers to spawn.",
+  "primaryQuery": "what is the largest pacific salmon",
+  "relatedQueries": [
+    "why are chinook called king salmon",
+    "how big do chinook salmon get",
+    "do salmon return to where they were born",
+    "do salmon die after spawning"
+  ],
+  "answer": "Chinook salmon are the largest of the Pacific salmon, which is why they are also called king salmon. They can grow to about 4.9 feet long and 129 pounds.",
+  "body": [
+    "Most mature Chinook are much smaller than the record, about 3 feet long and 30 pounds. Even so, they are the biggest of the Pacific salmon species.",
+    "Young Chinook grow in freshwater streams, estuaries and wetlands, eating insects and small crustaceans. They then spend a few years feeding on other fish in the ocean before returning to the stream where they were born. They usually spawn at age 3 or 4, in summer or early fall, and all of them die afterwards.",
+    "Chinook also feed other predators. Salmon are the main prey of the endangered Southern Resident killer whales, and a scarce supply of Chinook is one of the threats to that population."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Listed on the West Coast",
+      "text": "On the US West Coast, two Chinook populations are listed as endangered and seven as threatened. None in Alaska are listed.",
+      "source": 0
+    },
+    {
+      "headline": "A long coastline",
+      "text": "In North America, Chinook range from the Monterey Bay area of California to the Chukchi Sea off Alaska.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Salmon spawn many times.\" Every Chinook dies after spawning.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Weight"
+    ],
+    "notes": [
+      "A typical mature Chinook is about 3 feet long; the largest reach about 4.9 feet.",
+      "A typical mature Chinook weighs about 30 pounds; the largest reach about 129 pounds."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "Typical adult",
+              "value": 3,
+              "display": "3 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "Largest",
+              "value": 4.9,
+              "display": "4.9 ft",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Weight (pounds)",
+          "data": [
+            {
+              "label": "Typical adult",
+              "value": 30,
+              "display": "30 lb",
+              "accent": "sage"
+            },
+            {
+              "label": "Largest",
+              "value": 129,
+              "display": "129 lb",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing a typical mature Chinook salmon with the largest recorded, by length and by weight.",
+    "brief": "Why 'king' salmon: the largest Chinook weigh more than four times a typical adult."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/chinook-salmon",
+      "publisher": "NOAA Fisheries",
+      "title": "Chinook Salmon",
+      "accessed": "2026-12-30",
+      "supports": [
+        "largest Pacific salmon, king salmon; up to 4.9 feet and 129 pounds; typical 3 feet, 30 pounds",
+        "juveniles in streams, estuaries, wetlands; insects, amphipods, crustaceans",
+        "a few years in the ocean eating fish; return to natal streams",
+        "spawn at 3 or 4, summer or early fall; all die after spawning",
+        "Southern Resident killer whales' primary prey; Chinook availability a threat",
+        "West Coast two endangered, seven threatened; none in Alaska",
+        "Monterey Bay to Chukchi Sea"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Killer Whale",
+      "accessed": "2026-12-30",
+      "supports": [
+        "scarce supply of salmon threatens Southern Resident killer whales"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "what-is-an-estuary",
+      "how-big-do-atlantic-sturgeon-get",
+      "what-is-a-watershed"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

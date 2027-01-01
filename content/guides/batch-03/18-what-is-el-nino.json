@@ -54,11 +54,6 @@
   ],
   "faq": [
     {
-      "q": "What is the difference between El Niño and La Niña?",
-      "a": "El Niño is the warm phase, when trade winds weaken. La Niña is the opposite, cool phase.",
-      "source": 0
-    },
-    {
       "q": "How does El Niño affect U.S. winters?",
       "a": "It typically brings warmer, drier conditions to the northern United States and wetter, cooler conditions to the southern states.",
       "source": 1
@@ -67,36 +62,76 @@
   "commonMistake": "\"El Niño is a storm.\" It is a months-long pattern of ocean and atmosphere across the Pacific.",
   "visual": {
     "controls": [
-      "Normal",
-      "El Niño"
+      "Trade winds",
+      "Warm water"
     ],
     "notes": [
-      "Normally, strong trade winds pile warm water in the west Pacific near Asia.",
-      "During El Niño the trade winds weaken and warm water spreads east toward the Americas."
+      "Normally strong trade winds blow west and pile warm water up near Asia. During El Niño they weaken.",
+      "The warm water spreads back east toward the Americas, and the upwelling of cold water there weakens."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "cause": "Strong trade winds",
-          "causeDetail": "Blow east to west",
-          "bridge": "Warm water west",
-          "effect": "Rain near Asia",
-          "effectDetail": "Cold upwelling east",
-          "tone": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 80,
+          "width": 430,
+          "height": 124,
+          "fill": "#A9C8DD"
         },
         {
-          "cause": "Weak trade winds",
-          "causeDetail": "El Niño year",
-          "bridge": "Warm water east",
-          "effect": "Rain near Peru",
-          "effectDetail": "Drought in Australia",
-          "tone": "terracotta"
+          "type": "path",
+          "d": "M0 60 L40 60 L50 204 L0 204 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M390 50 L430 50 L430 204 L380 204 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M50 80 L380 80 L380 110 Q220 125 50 120 Z",
+          "fill": "#F0B27A"
+        },
+        {
+          "type": "path",
+          "d": "M300 60 L240 60",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M248 56 L240 60 L248 64",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 270,
+          "y": 60,
+          "labelX": 230,
+          "labelY": 48,
+          "label": "Trade winds weaken",
+          "anchor": "end"
+        },
+        {
+          "x": 330,
+          "y": 95,
+          "labelX": 300,
+          "labelY": 150,
+          "label": "Warm water spreads east",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of normal Pacific conditions and El Niño.",
-    "brief": "What changes in the Pacific during El Niño."
+    "altText": "Cross-section of the tropical Pacific from Asia at left to the Americas at right, with a weak westward wind arrow and a layer of warm water stretching across to the east.",
+    "brief": "Shows the two changes that define El Niño: weaker trade winds and warm water spreading east."
   },
   "sources": [
     {

@@ -1,0 +1,260 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-enceladus",
+  "topic": "Enceladus",
+  "wikipediaTitle": "Enceladus",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "What is Enceladus?",
+  "seoTitle": "What Is Enceladus? Saturn's Icy Moon With Ocean Geysers",
+  "metaDescription": "Enceladus is a 500 km icy moon of Saturn whose south-pole jets are fed by a global ocean. Cassini found salts, organics and phosphates in its spray.",
+  "primaryQuery": "what is enceladus",
+  "relatedQueries": [
+    "does enceladus have an ocean",
+    "enceladus geysers",
+    "could there be life on enceladus",
+    "how big is enceladus"
+  ],
+  "answer": "Enceladus is a small, icy moon of Saturn, about 500 kilometres (310 miles) across. Jets of water vapour and ice erupt from cracks near its south pole, fed by a global ocean beneath its icy shell.",
+  "body": [
+    "NASA's Cassini spacecraft discovered the jets in 2005, erupting at about 800 miles per hour. They rise from warm fractures nicknamed 'tiger stripes', where the ice may be only 1 to 5 kilometres thick, compared with an estimated 20 to 25 kilometres on average.",
+    "Much of the spray ends up in Saturn's E ring, inside which Enceladus orbits every 32.9 hours. Tiny silica grains in the ring point to hydrothermal activity in the ocean at temperatures above about 90°C.",
+    "Cassini found water vapour, carbon dioxide, methane, salts and organic material in the plume. In 2023, scientists reanalysing its dust data reported phosphates, and lab work suggests the ocean holds phosphorus at least 100 times as concentrated as Earth's oceans."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Brightest in the solar system",
+      "text": "Enceladus is the most reflective body in the solar system, and its surface sits at about −201°C (−330°F).",
+      "source": 0
+    },
+    {
+      "headline": "Spotted in 1789",
+      "text": "William Herschel discovered Enceladus on 28 August 1789.",
+      "source": 0
+    },
+    {
+      "headline": "Two laps per Dione orbit",
+      "text": "Enceladus is tidally locked to Saturn and completes two orbits for every one made by the moon Dione.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Could there be life on Enceladus?",
+      "a": "No life has been found. Its ocean has many of life's ingredients, including phosphorus, but scientists say whether life could have started there remains an open question.",
+      "source": 1
+    },
+    {
+      "q": "How far is Enceladus from Saturn?",
+      "a": "About 238,000 kilometres (148,000 miles), between the orbits of the moons Mimas and Tethys.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Small moons are frozen solid and inactive.\" Enceladus is tiny yet has a global ocean and active jets.",
+  "visual": {
+    "controls": [
+      "Ice shell",
+      "Global ocean",
+      "Jets",
+      "Seafloor heat"
+    ],
+    "notes": [
+      "The icy shell is thought to average 20 to 25 kilometres thick but may thin to 1 to 5 kilometres at the south pole, shown at the top here.",
+      "A global ocean of liquid salt water lies under the ice.",
+      "Jets of vapour and ice burst through the 'tiger stripe' cracks at about 800 miles per hour.",
+      "Silica grains in the spray point to hydrothermal activity in the ocean at temperatures above about 90°C."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 260,
+          "fill": "#DDE8F2"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 228,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 330,
+          "r": 195,
+          "fill": "#6B5A48"
+        },
+        {
+          "type": "path",
+          "d": "M200 86 L208 72 L214 86",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M222 86 L230 70 L236 86",
+          "stroke": "#2F6FA8",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M206 70 L190 12",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M215 70 L215 6",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M228 70 L246 12",
+          "stroke": "#CFE3F5",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 196,
+          "cy": 30,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "circle",
+          "cx": 234,
+          "cy": 24,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "circle",
+          "cx": 212,
+          "cy": 18,
+          "r": 2,
+          "fill": "#CFE3F5"
+        },
+        {
+          "type": "path",
+          "d": "M190 138 q6 -8 12 0 q6 -8 12 0 q6 -8 12 0",
+          "stroke": "#F4B860",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 104,
+          "labelX": 60,
+          "labelY": 60,
+          "label": "Ice shell",
+          "anchor": "end"
+        },
+        {
+          "x": 290,
+          "y": 132,
+          "labelX": 300,
+          "labelY": 195,
+          "label": "Global ocean",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 40,
+          "labelX": 300,
+          "labelY": 30,
+          "label": "Jets: ~800 mph",
+          "anchor": "start"
+        },
+        {
+          "x": 208,
+          "y": 136,
+          "labelX": 120,
+          "labelY": 190,
+          "label": "Seafloor heat",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Cutaway of Enceladus's south pole: a white ice shell that thins at the top, a blue global ocean beneath it, a rocky core, and jets of vapour spraying out through cracks.",
+    "brief": "Shows the layers that feed Enceladus's jets, from rocky core to ocean to cracked ice shell."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "publisher": "NASA Science",
+      "title": "Enceladus",
+      "accessed": "2026-12-31",
+      "supports": [
+        "about 310 miles (500 km) across",
+        "jets at about 800 mph discovered by Cassini in 2005; global ocean",
+        "tiger stripes; ice 1 to 5 km thick at south pole; 20 to 25 km average",
+        "orbits in the E ring every 32.9 hours; two orbits per Dione orbit",
+        "silica nanograins imply hydrothermal activity above about 90°C",
+        "plume: water vapor, CO2, methane, salts, silica, organics",
+        "most reflective body; about -330°F (-201°C)",
+        "discovered by William Herschel, Aug. 28, 1789",
+        "148,000 miles (238,000 km) from Saturn between Mimas and Tethys"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "title": "NASA's Cassini Data Reveals Building Block for Life in Enceladus' Ocean",
+      "accessed": "2026-12-31",
+      "supports": [
+        "phosphates in E-ring ice grains from Cosmic Dust Analyzer data",
+        "phosphorus at least 100 times Earth's oceans",
+        "published June 14, 2023",
+        "whether life could have originated remains an open question"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-titan",
+      "why-does-saturn-have-rings",
+      "does-europa-have-an-ocean",
+      "how-many-moons-does-saturn-have"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Re-read",
+      "resolution": "South-pole location of the jets and E-ring feeding were removed because NASA's Enceladus page does not state them."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-do-great-white-sharks-get",
+  "topic": "Great white shark",
+  "wikipediaTitle": "Great white shark",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big do great white sharks get?",
+  "seoTitle": "How Big Do Great White Sharks Get? Size, Age and Diet",
+  "metaDescription": "Great white sharks grow up to about 21 feet and 4,500 pounds. They mature late, at 26 to 33 years, may live more than 70 years and are partly warm-blooded.",
+  "primaryQuery": "how big do great white sharks get",
+  "relatedQueries": [
+    "how long do great white sharks live",
+    "are great white sharks warm blooded",
+    "what do great white sharks eat",
+    "where do great white sharks live"
+  ],
+  "answer": "Adult great white sharks can grow up to about 21 feet long and weigh up to 4,500 pounds. Pups are already about 4 feet long at birth.",
+  "body": [
+    "White sharks grow up slowly. Males mature at about 26 years and females at about 33, and estimates of their maximum lifespan exceed 70 years.",
+    "Young white sharks mainly eat fish, rays and smaller sharks. Larger sharks often gather near seal and sea lion colonies, and they sometimes scavenge dead whales. Their jaws are lined with broad, triangular teeth with serrated edges.",
+    "White sharks are partially warm-blooded, keeping their bodies warmer than the water around them. They live in temperate and subtropical seas worldwide, migrating to stay in water of about 50 to 80°F, and in the US Pacific they range from Alaska to California and Hawaii."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Making a comeback",
+      "text": "White shark numbers have been increasing in the northwest Atlantic since protections were introduced in the 1990s.",
+      "source": 0
+    },
+    {
+      "headline": "Not at risk in the Pacific",
+      "text": "The northeast Pacific white shark population appears to be increasing and is not at risk of becoming endangered in US waters.",
+      "source": 0
+    },
+    {
+      "headline": "Females are bigger",
+      "text": "Female white sharks average 15 to 16 feet long, while males usually reach 11 to 13 feet.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big is an average great white shark?",
+      "a": "Most are well short of the record. An average female is 15 to 16 feet long, roughly an adult person tripled in size.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Sharks are cold-blooded like other fish.\" White sharks are partially warm-blooded.",
+  "visual": {
+    "controls": [
+      "Size",
+      "Life"
+    ],
+    "notes": [
+      "White sharks grow up to 21 feet and 4,500 pounds.",
+      "They mature at 26 to 33 years and may live more than 70."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "states": [
+        {
+          "subtitle": "Length (feet)",
+          "data": [
+            {
+              "label": "At birth",
+              "value": 4,
+              "display": "~4 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "Adult max",
+              "value": 21,
+              "display": "21 ft",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Age (years)",
+          "data": [
+            {
+              "label": "Males mature",
+              "value": 26,
+              "display": "26",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Females mature",
+              "value": 33,
+              "display": "33",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Lifespan",
+              "value": 70,
+              "display": "70+",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ],
+      "scaleMode": "per-state"
+    },
+    "altText": "Bar charts of great white shark size and age.",
+    "brief": "A slow-growing giant."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/white-shark",
+      "publisher": "NOAA Fisheries",
+      "title": "White Shark",
+      "accessed": "2026-12-30",
+      "supports": [
+        "up to 21 feet and 4,500 pounds; about 4 feet at birth",
+        "males mature ~26, females ~33; lifespan exceeds 70",
+        "juvenile and adult diet; seal colonies; scavenge whales",
+        "broad triangular serrated teeth",
+        "partially warm-blooded; 50-80°F; Alaska to California and Hawaii",
+        "northwest Atlantic increasing since 1990s regulations",
+        "northeast Pacific increasing, not at risk"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+      "publisher": "Smithsonian Ocean",
+      "title": "How Big are Great White Sharks?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "biggest can reach up to 20 feet, but most are smaller",
+        "average female 15-16 feet",
+        "males reach 11-13 feet",
+        "an adult person tripled in size approximates a great white"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "how-big-is-a-blue-whale",
+      "what-is-a-kelp-forest"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

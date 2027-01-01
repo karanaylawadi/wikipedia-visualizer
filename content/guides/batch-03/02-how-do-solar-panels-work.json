@@ -21,7 +21,8 @@
   "body": [
     "Sunlight is made of photons. Some photons are reflected or pass through a cell, but the ones that are absorbed knock electrons loose. Those electrons build up a voltage, like the terminals of a battery, and current flows when the cell is connected to a circuit.",
     "One cell makes only about 1 or 2 watts. Cells are wired together into weather-tight panels, and panels can be grouped into arrays of a few to hundreds.",
-    "Panels keep getting better. Commercial panels averaged under 10 percent efficiency in the mid-1980s, about 15 percent by 2015, and state-of-the-art modules are now approaching 25 percent."
+    "Panels keep getting better. Commercial panels averaged under 10 percent efficiency in the mid-1980s, about 15 percent by 2015, and state-of-the-art modules are now approaching 25 percent.",
+    "Most solar systems installed in the United States since 2004 are connected to the power grid. Small-scale systems on homes and businesses have less than 1,000 kilowatts of capacity, while utility-scale power plants have at least 1 megawatt."
   ],
   "bodySources": [
     [
@@ -30,6 +31,9 @@
     ],
     [
       0,
+      1
+    ],
+    [
       1
     ],
     [
@@ -63,6 +67,11 @@
       "q": "How long do solar panels last?",
       "a": "Silicon modules are expected to last 25 years or more while still producing more than 80 percent of their original power.",
       "source": 2
+    },
+    {
+      "q": "Do solar panels work at night?",
+      "a": "No. Panels make electricity only when light reaches them, and they produce the most when they face the Sun directly. Some systems charge a battery to supply power when the Sun is not shining.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Solar panels need heat to work.\" They run on light: absorbed photons knock electrons loose.",
@@ -78,28 +87,118 @@
       "Electrons flow as direct current; an inverter turns it into AC for the home."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Sunlight",
-          "sublabel": "Photons arrive",
-          "accent": "terracotta"
+          "type": "circle",
+          "cx": 40,
+          "cy": 24,
+          "r": 14,
+          "fill": "#F2C14E"
         },
         {
-          "label": "Electrons",
-          "sublabel": "Knocked loose",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M50 36 L110 90",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
         },
         {
-          "label": "Current",
-          "sublabel": "DC, then AC",
-          "accent": "sage"
+          "type": "path",
+          "d": "M56 30 L180 90",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 60,
+          "y": 90,
+          "width": 240,
+          "height": 40,
+          "fill": "#2F4F7F"
+        },
+        {
+          "type": "path",
+          "d": "M120 90 L120 130 M180 90 L180 130 M240 90 L240 130",
+          "fill": "none",
+          "stroke": "#8FA9C9",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 110,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 104,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 116,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "path",
+          "d": "M300 110 L340 110 L340 60 L370 60",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 370,
+          "y": 45,
+          "width": 44,
+          "height": 30,
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "path",
+          "d": "M180 130 L180 170 L392 170 L392 75",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 40,
+          "labelX": 90,
+          "labelY": 34,
+          "label": "Photons hit the silicon cell",
+          "anchor": "start"
+        },
+        {
+          "x": 200,
+          "y": 108,
+          "labelX": 210,
+          "labelY": 158,
+          "label": "Electrons knocked loose",
+          "anchor": "start"
+        },
+        {
+          "x": 392,
+          "y": 60,
+          "labelX": 380,
+          "labelY": 40,
+          "label": "Inverter: DC to AC",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of a solar cell turning sunlight into electric current.",
-    "brief": "From photon to plug socket in three steps."
+    "altText": "A solar cell in cross-section with sunlight arriving from the Sun, loose electrons inside the cell, and wires carrying current to an inverter box.",
+    "brief": "Shows the path from sunlight to electrons to household current."
   },
   "sources": [
     {
@@ -128,7 +227,11 @@
         "panels and arrays of two to hundreds",
         "inverters convert DC to AC",
         "efficiency under 10% mid-1980s, ~15% by 2015, approaching 25%",
-        "first practical PV cell 1954, Bell Telephone researchers"
+        "first practical PV cell 1954, Bell Telephone researchers",
+        "most US PV systems grid-connected since 2004",
+        "small-scale under 1,000 kW; utility-scale at least 1 MW",
+        "most electricity when directly facing the sun",
+        "batteries provide electricity when sun not shining"
       ]
     },
     {
@@ -148,6 +251,7 @@
   "links": {
     "live": [],
     "batch": [
+      "how-do-batteries-work",
       "how-do-wind-turbines-work",
       "how-do-led-lights-work",
       "what-color-is-the-sun"

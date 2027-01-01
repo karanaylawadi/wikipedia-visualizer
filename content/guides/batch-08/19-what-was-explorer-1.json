@@ -1,0 +1,226 @@
+{
+  "number": 19,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-was-explorer-1",
+  "topic": "Explorer 1",
+  "wikipediaTitle": "Explorer 1",
+  "category": "History",
+  "cluster": "M. History of exploration (new)",
+  "title": "What was America's first satellite?",
+  "seoTitle": "What Was America's First Satellite? Explorer 1, 1958",
+  "metaDescription": "Explorer 1, launched 31 January 1958, was America's first satellite. Built by JPL, it found the Van Allen radiation belts and circled Earth over 58,000 times.",
+  "primaryQuery": "what was america's first satellite",
+  "relatedQueries": [
+    "when was explorer 1 launched",
+    "what did explorer 1 discover",
+    "what are the van allen belts",
+    "explorer 1 vs sputnik"
+  ],
+  "answer": "America's first satellite was Explorer 1, launched from Cape Canaveral on 31 January 1958. NASA's Jet Propulsion Laboratory designed, built and operated the 14-kilogram satellite.",
+  "body": [
+    "It went up almost four months after the Soviet Sputnik of 4 October 1957, which carried no scientific instruments. Explorer 1 carried a cosmic-ray detector and a micrometeorite detector from the start.",
+    "The cosmic-ray counts came back far lower than expected in parts of the orbit. James Van Allen, who led the experiment, traced this to a belt of charged particles trapped by Earth's magnetic field, now called the Van Allen belts.",
+    "The satellite made its last radio transmission on 23 May 1958, after about four months. It stayed in orbit for 12 years and re-entered the atmosphere on 31 March 1970, after more than 58,000 trips around Earth."
+  ],
+  "bodySources": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Sputnik was heavier",
+      "text": "Sputnik weighed 184 pounds (83 kilograms), about six times as much as Explorer 1.",
+      "source": 1
+    },
+    {
+      "headline": "After a launch-pad explosion",
+      "text": "Two months before Explorer 1, on 6 December 1957, America's Vanguard TV-3 rocket exploded on the launch pad.",
+      "source": 0
+    },
+    {
+      "headline": "Older than NASA",
+      "text": "Explorer 1 flew before NASA existed: the agency opened for business on 1 October 1958. Wernher von Braun's Army Redstone Arsenal team worked on the project.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was on board Explorer 1?",
+      "a": "A cosmic-ray detector to measure radiation in orbit and a detector for tiny micrometeorites.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"America's first satellite was just a copy of Sputnik.\" Explorer 1 carried science instruments and discovered the Van Allen belts.",
+  "visual": {
+    "controls": [
+      "Explorer 1",
+      "Inner belt",
+      "Outer belt",
+      "Earth's magnetic field"
+    ],
+    "notes": [
+      "Explorer 1's looping orbit carried it in and out of the radiation zone.",
+      "The inner belt of trapped particles is the one Explorer 1's detector found.",
+      "A second, outer belt lies farther out. Both are named after James Van Allen.",
+      "Earth's magnetic field traps the charged particles, which is why the belts form."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M215 80 C60 0 60 204 215 124",
+          "stroke": "#7E8FB8",
+          "strokeWidth": 1.2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M215 80 C370 0 370 204 215 124",
+          "stroke": "#7E8FB8",
+          "strokeWidth": 1.2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M160 102 Q215 40 270 102 Q215 164 160 102 Z",
+          "stroke": "#F27A54",
+          "strokeWidth": 9,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M120 102 Q215 10 310 102 Q215 194 120 102 Z",
+          "stroke": "#F4B860",
+          "strokeWidth": 9,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 24,
+          "fill": "#3D7DCA"
+        },
+        {
+          "type": "path",
+          "d": "M90 40 L360 170",
+          "stroke": "#B9C4D9",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 350,
+          "cy": 165,
+          "r": 6,
+          "fill": "#E3E3E3"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 350,
+          "y": 165,
+          "labelX": 340,
+          "labelY": 198,
+          "label": "Explorer 1",
+          "anchor": "end"
+        },
+        {
+          "x": 168,
+          "y": 102,
+          "labelX": 80,
+          "labelY": 150,
+          "label": "Inner belt",
+          "anchor": "end"
+        },
+        {
+          "x": 305,
+          "y": 102,
+          "labelX": 360,
+          "labelY": 60,
+          "label": "Outer belt",
+          "anchor": "start"
+        },
+        {
+          "x": 98,
+          "y": 102,
+          "labelX": 70,
+          "labelY": 40,
+          "label": "Earth's magnetic field",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Earth in the centre surrounded by an inner red and an outer yellow radiation belt, with Explorer 1 on a tilted orbit passing through them.",
+    "brief": "Shows the Van Allen radiation belts that Explorer 1 discovered."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+      "publisher": "NASA",
+      "title": "Dawn of the Space Age",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Explorer 1 January 31, 1958, America's first satellite",
+        "14 kg",
+        "launched on Jupiter-C",
+        "Vanguard TV-3 exploded on launch pad Dec. 6, 1957",
+        "NASA opened for business Oct. 1, 1958",
+        "von Braun's Army Redstone Arsenal team worked on Explorer",
+        "small scientific payload showed magnetic radiation belts",
+        "named after principal investigator James Van Allen"
+      ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/",
+      "publisher": "NASA",
+      "title": "65 Years Ago: Sputnik Ushers in the Space Age",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Sputnik Oct. 4, 1957, 184 pounds, no scientific instruments",
+        "Explorer 1 launched from Cape Canaveral Jan. 31, 1958"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/missions/explorer-1",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "title": "Explorer 1",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched Jan. 31, 1958; JPL designed, built and operated it",
+        "cosmic-ray detector and micrometeorite detector",
+        "Van Allen's experiment showed lower counts than expected, attributed to a belt of trapped charged particles",
+        "final transmission May 23, 1958",
+        "re-entered and destroyed March 31, 1970 after more than 58,000 orbits"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-was-sputnik",
+      "what-is-the-south-atlantic-anomaly",
+      "what-causes-the-northern-lights",
+      "how-do-satellites-stay-in-orbit"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

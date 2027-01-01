@@ -1,0 +1,196 @@
+{
+  "number": 9,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "what-does-a-month-above-2c-mean",
+  "topic": "November 2026 global temperature record",
+  "wikipediaTitle": "Instrumental temperature record",
+  "category": "Earth",
+  "cluster": "C. Weather and climate",
+  "title": "What does a month 2°C above pre-industrial mean?",
+  "seoTitle": "November 2026 Hit 2°C Above Pre-Industrial. What Does It Mean?",
+  "metaDescription": "Copernicus says November 2026 was 2.05°C above pre-industrial, the first month past 2°C. It does not mean the Paris limit has been crossed. Here is why.",
+  "primaryQuery": "november 2026 2 degrees above pre-industrial",
+  "relatedQueries": [
+    "has the world passed 2 degrees of warming",
+    "what is the paris agreement temperature limit",
+    "warmest november on record",
+    "is el nino making 2026 hotter"
+  ],
+  "answer": "It was a single record month, not a new climate. Copernicus measured November 2026 at 2.05°C above the 1850–1900 average, the first month ever past 2°C. The Paris limits refer to warming averaged over decades, so one month does not cross them.",
+  "body": [
+    "The global average surface air temperature in November was 14.53°C. That beat the previous warmest November, in 2023, by 0.30°C and was the largest monthly anomaly in the Copernicus record. Fifteen days reached 2°C or more, including 12 in a row from 19 to 30 November.",
+    "Two things stacked up. Long-term warming from greenhouse gases sets the baseline, and a strong El Niño, which Copernicus expected to peak in December or January, added heat from the Pacific. Sea surface temperatures outside the polar regions hit a record 20.92°C for the month.",
+    "The Copernicus director stressed that the month does not mean the Paris Agreement's long-term threshold has been crossed. The 1.5°C and 2°C goals describe long-term averages. In its December bulletin, Copernicus said 2026 was virtually certain to finish above 1.5°C for the year."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Hottest single day",
+      "text": "The highest daily anomaly of the month was 2.30°C, on 28 November.",
+      "source": 0
+    },
+    {
+      "headline": "Ice below average",
+      "text": "Arctic sea ice extent was 10 percent below average in November and Antarctic extent 7 percent below.",
+      "source": 0
+    },
+    {
+      "headline": "NOAA agrees",
+      "text": "NOAA's own analysis also ranked November 2026 as a record, 1.63°C above the 20th-century average and 0.23°C above the previous monthly record.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What baseline does 'pre-industrial' mean here?",
+      "a": "Copernicus compares against the 1850–1900 average, the reference period used for the Paris goals.",
+      "source": 0
+    },
+    {
+      "q": "How warm was November against recent decades?",
+      "a": "It was 1.16°C above the 1991–2020 average.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The world has now passed 2°C of warming.\" One month above 2°C is weather on top of climate; the Paris thresholds are long-term averages.",
+  "visual": {
+    "controls": [
+      "Month",
+      "Daily"
+    ],
+    "notes": [
+      "November 2026 was 2.05°C above 1850–1900, compared with 1.16°C above 1991–2020.",
+      "The daily peak was 2.30°C on 28 November, during a 12-day run at or above 2°C."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "unit": "°C",
+      "scaleMode": "shared",
+      "states": [
+        {
+          "subtitle": "November 2026 anomaly by baseline (°C)",
+          "data": [
+            {
+              "label": "vs 1850–1900",
+              "value": 2.05,
+              "display": "+2.05",
+              "accent": "terracotta"
+            },
+            {
+              "label": "vs 1991–2020",
+              "value": 1.16,
+              "display": "+1.16",
+              "accent": "cobalt"
+            }
+          ]
+        },
+        {
+          "subtitle": "Daily anomaly vs 1850–1900 (°C)",
+          "data": [
+            {
+              "label": "Monthly mean",
+              "value": 2.05,
+              "display": "+2.05",
+              "accent": "cobalt"
+            },
+            {
+              "label": "28 Nov peak",
+              "value": 2.3,
+              "display": "+2.30",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts of November 2026 temperature anomalies: 2.05°C above 1850–1900 and 1.16°C above 1991–2020, with a daily peak of 2.30°C.",
+    "brief": "The baseline you choose changes the number, not the record."
+  },
+  "sources": [
+    {
+      "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+      "publisher": "Copernicus Climate Change Service (ECMWF)",
+      "title": "Copernicus: November 2026 first month on record to exceed 2°C above pre-industrial levels",
+      "published": "2026-12-09",
+      "accessed": "2026-12-30",
+      "supports": [
+        "Nov 2026 2.05C above 1850-1900, 1.16C above 1991-2020, 14.53C",
+        "warmest November, 0.30C above 2023; largest monthly anomaly on record",
+        "15 days >=2C incl. 12 consecutive 19-30 Nov; peak 2.30C on 28 Nov",
+        "does not mean Paris long-term threshold crossed",
+        "extra-polar SST record 20.92C",
+        "El Nino peak expected Dec-Jan",
+        "2026 virtually certain to exceed 1.5C",
+        "Arctic sea ice 10% below average, Antarctic 7% below"
+      ]
+    },
+    {
+      "url": "https://www.ncei.noaa.gov/news/global-climate-202611",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "title": "Monitoring Global Temperature and Precipitation in November 2026",
+      "published": "2026-12-08",
+      "updated": "2026-12-09",
+      "accessed": "2026-12-30",
+      "supports": [
+        "November 2026 1.63C (2.93F) above 20th-century average, an all-time monthly record",
+        "beat the previous record by 0.23C",
+        "El Niño conditions persisted, driving record temperatures",
+        "Jan-Nov second highest on record, 0.03C behind 2024"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-el-nino",
+      "is-sea-level-rising"
+    ]
+  },
+  "development": {
+    "event": "Copernicus reported on 9 December 2026 that November was the first month on record more than 2°C above pre-industrial.",
+    "eventDate": "2026-11-30",
+    "primarySource": 0,
+    "whyNow": "The monthly bulletin appeared on 9 December 2026.",
+    "timeline": [
+      {
+        "date": "2026-11-19",
+        "event": "Run of 12 days at or above 2°C begins",
+        "source": 0
+      },
+      {
+        "date": "2026-11-28",
+        "event": "Daily anomaly peaks at 2.30°C",
+        "source": 0
+      },
+      {
+        "date": "2026-11-30",
+        "event": "November closes at 2.05°C above pre-industrial",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": "2026-12-30",
+  "updated": "2027-01-01",
+  "proposedCanonicalPath": "/explained/what-does-a-month-above-2c-mean",
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-loggerhead-turtles-called-loggerheads",
+  "topic": "Loggerhead sea turtle",
+  "wikipediaTitle": "Loggerhead sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are loggerhead turtles called loggerheads?",
+  "seoTitle": "Why Are Loggerhead Turtles Called Loggerheads?",
+  "metaDescription": "Loggerhead turtles are named for their large heads, which anchor jaw muscles strong enough to crush whelks and conch. They are the most common US sea turtle.",
+  "primaryQuery": "why are loggerhead turtles called loggerheads",
+  "relatedQueries": [
+    "what do loggerhead turtles eat",
+    "how far do loggerhead turtles migrate",
+    "how many eggs do loggerheads lay",
+    "are loggerhead turtles endangered"
+  ],
+  "answer": "Loggerhead sea turtles are named for their large heads, which support powerful jaw muscles. Those jaws let them crush hard-shelled prey such as whelks and conch.",
+  "body": [
+    "Loggerheads are carnivores that only occasionally eat plants. Coastal juveniles and adults mostly eat bottom-dwelling animals such as molluscs, crustaceans and horseshoe crabs.",
+    "They are the most common sea turtle in the United States and the only species that nests outside the tropics. Females mature at about 35 years and lay three to five nests a season, each holding about 100 eggs."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An 8,000-mile commute",
+      "text": "Loggerhead hatchlings from Japan and Australia have been tracked travelling nearly 8,000 miles to feed off the Americas.",
+      "source": 0
+    },
+    {
+      "headline": "Heavyweights",
+      "text": "Adult loggerheads weigh about 200 to 350 pounds and migrate hundreds to thousands of miles between feeding and nesting areas.",
+      "source": 0
+    },
+    {
+      "headline": "Nine populations",
+      "text": "Of nine recognised loggerhead populations, five are listed as endangered and four as threatened.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do loggerheads differ from green turtles?",
+      "a": "Loggerheads are carnivores with heavy crushing jaws, while adult green turtles graze on seagrass and algae with serrated jaws.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Loggerhead means the turtle is slow or stubborn.\" The name refers to its large head and jaw muscles.",
+  "visual": {
+    "controls": [
+      "Big head",
+      "Jaw muscles",
+      "Crushed shell"
+    ],
+    "notes": [
+      "A loggerhead's head is wide and heavy compared with other sea turtles.",
+      "Inside it, large muscles power a crushing bite.",
+      "That bite cracks whelks, conch and crabs on the seafloor."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#D9C9A8"
+        },
+        {
+          "type": "path",
+          "d": "M80 110 Q160 50 250 110 Q160 150 80 110 Z",
+          "fill": "#8A5A2A",
+          "stroke": "#5A3A1A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 285,
+          "cy": 104,
+          "r": 30,
+          "fill": "#A8763A"
+        },
+        {
+          "type": "path",
+          "d": "M268 100 Q285 88 302 100",
+          "stroke": "#C0532F",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 116 L316 114",
+          "stroke": "#2B2B2B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M340 170 L360 146 L378 170 Z",
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M352 158 L364 164",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 285,
+          "y": 78,
+          "labelX": 285,
+          "labelY": 36,
+          "label": "Big head",
+          "anchor": "middle"
+        },
+        {
+          "x": 285,
+          "y": 96,
+          "labelX": 220,
+          "labelY": 60,
+          "label": "Jaw muscles",
+          "anchor": "end"
+        },
+        {
+          "x": 360,
+          "y": 160,
+          "labelX": 380,
+          "labelY": 130,
+          "label": "Crushed shell",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Side view of a loggerhead turtle with a reddish-brown shell and an oversized head, a band showing its jaw muscles, and a cracked conch shell on the sandy seafloor in front of it.",
+    "brief": "Shows the large head and jaw muscles behind the loggerhead's name."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Loggerhead Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "named for large head supporting powerful jaw muscles",
+        "hard-shelled prey like whelks and conch",
+        "carnivores, occasionally plants; mollusks, crustaceans, horseshoe crabs",
+        "200 to 350 pounds",
+        "migrate hundreds to thousands of miles",
+        "Pacific hatchlings from Japan and Australia nearly 8,000 miles",
+        "mature at about 35; 3-5 nests per season; about 100 eggs",
+        "nine DPSs: five endangered, four threatened"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/reptiles/sea-turtles",
+      "publisher": "Smithsonian Ocean",
+      "title": "Sea Turtles",
+      "accessed": "2027-01-01",
+      "supports": [
+        "loggerheads most common sea turtle in the United States",
+        "only sea turtle species to nest outside the tropics",
+        "large heads, strong jaws for crushing shellfish",
+        "green turtles herbivorous with serrated jaws"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-are-green-sea-turtles-called-green",
+      "how-did-the-hawksbill-turtle-get-its-name",
+      "what-is-the-smallest-sea-turtle",
+      "what-is-the-sargasso-sea"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

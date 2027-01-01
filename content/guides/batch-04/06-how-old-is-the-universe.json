@@ -32,33 +32,22 @@
   ],
   "facts": [
     {
-      "headline": "The oldest light",
-      "text": "The cosmic microwave background is the oldest light we can observe in the universe.",
-      "source": 0
+      "headline": "Pinned to half a percent",
+      "text": "NASA's WMAP probe put the universe's age at 13.77 billion years, accurate to within half a percent.",
+      "source": 1
     },
     {
-      "headline": "Faster and faster",
-      "text": "In 1998 astronomers found that distant supernovae were fainter than expected, revealing that cosmic expansion is speeding up.",
-      "source": 0
+      "headline": "Only 5 percent atoms",
+      "text": "WMAP found that ordinary atoms make up only about 5 percent of the universe; dark matter is about 25 percent and dark energy about 70 percent.",
+      "source": 1
     },
     {
-      "headline": "380,000 years in",
-      "text": "About 380,000 years after the big bang, atoms formed and light began to travel freely.",
-      "source": 0
+      "headline": "A million miles out",
+      "text": "WMAP launched on 30 June 2001 and observed from a point about a million miles beyond Earth until 2010.",
+      "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "What is the cosmic microwave background?",
-      "a": "A glow left from about 380,000 years after the big bang, when the universe cooled enough for atoms to form. It is the oldest light we can observe.",
-      "source": 0
-    },
-    {
-      "q": "Is the universe still expanding?",
-      "a": "Yes, and the expansion is speeding up; scientists suspect dark energy is responsible.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The big bang was an explosion in empty space.\" NASA describes the early universe expanding and cooling everywhere at once, not a blast from one point.",
   "visual": {
     "controls": [
@@ -113,6 +102,18 @@
         "expansion speeding up; 1998 supernovae fainter than expected",
         "dark energy suspected"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+      "publisher": "NASA Science",
+      "title": "WMAP Overview",
+      "accessed": "2027-01-01",
+      "supports": [
+        "13.77 billion years old to within a half percent",
+        "launched June 30, 2001; orbited Sun-Earth L2 about a million miles beyond Earth",
+        "science data collection ended August 19, 2010",
+        "atoms about 5%, dark matter about 25%, dark energy about 70%"
+      ]
     }
   ],
   "links": {
@@ -132,7 +133,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

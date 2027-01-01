@@ -1,0 +1,148 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-causes-sinkholes",
+  "topic": "Sinkhole",
+  "wikipediaTitle": "Sinkhole",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "What causes sinkholes?",
+  "seoTitle": "What Causes Sinkholes? Karst, Limestone and Sudden Collapse",
+  "metaDescription": "Sinkholes form where groundwater dissolves rock such as limestone, salt or gypsum. Hidden spaces grow underground until the ground above can collapse.",
+  "primaryQuery": "what causes sinkholes",
+  "relatedQueries": [
+    "how do sinkholes form",
+    "where are sinkholes most common",
+    "can people cause sinkholes"
+  ],
+  "answer": "Sinkholes form in places where rock below the ground can dissolve, such as limestone, salt or gypsum. Rainwater soaking through the soil slowly dissolves the rock and opens up hidden spaces. When those spaces grow too large to support the ground above, the surface can suddenly collapse.",
+  "body": [
+    "Geologists call this kind of landscape karst terrain. A sinkhole is a dip in the ground with no natural surface drainage, so rain that falls into it drains underground.",
+    "Florida is largely underlain by limestone and is highly prone to sinkholes. Missouri also has many, where limestone and dolomite reach the surface.",
+    "People can speed sinkholes up. Leaking underground pipes, old construction pits and pumping groundwater can all trigger collapses, and they form faster along highways where runoff collects in ditches."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "110 sinkholes in a freeze",
+      "text": "In January 2010, more than 110 sinkholes opened near Dover, Florida, after farmers pumped groundwater to protect crops from a freeze.",
+      "source": 0
+    },
+    {
+      "headline": "A house swallowed",
+      "text": "A 1981 sinkhole in Winter Park, Florida, swallowed a house and a swimming pool.",
+      "source": 0
+    },
+    {
+      "headline": "The Golly Hole",
+      "text": "Alabama's 'Golly Hole', which collapsed in 1972, is about 325 feet long, 300 feet wide and 120 feet deep.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which rocks cause sinkholes?",
+      "a": "Rocks that groundwater can dissolve: limestone and other carbonate rock, gypsum, and salt beds and domes.",
+      "source": 0
+    },
+    {
+      "q": "How fast can a sinkhole form?",
+      "a": "Cover-collapse sinkholes can open within hours where clay-rich soil covers the rock. Under sandy soil, cover-subsidence sinkholes sink gradually instead.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Sinkholes appear out of nowhere.\" The hollow usually grows underground for a long time before the surface finally gives way.",
+  "visual": {
+    "controls": [
+      "Rain soaks in",
+      "Rock dissolves",
+      "Ground collapses"
+    ],
+    "notes": [
+      "Rainwater soaks down through the soil.",
+      "It dissolves limestone, gypsum or salt, opening spaces underground.",
+      "When a space grows too large, the ground above can collapse."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Rain soaks in",
+          "sublabel": "Through soil",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Rock dissolves",
+          "sublabel": "Spaces open",
+          "accent": "sage"
+        },
+        {
+          "label": "Collapse",
+          "sublabel": "Ground gives way",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step diagram of how a sinkhole forms.",
+    "brief": "How a sinkhole forms."
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/faqs/what-a-sinkhole",
+      "publisher": "USGS",
+      "title": "What Is a Sinkhole?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "depression with no natural external surface drainage",
+        "karst terrain; groundwater dissolves soluble rock",
+        "salt beds and domes, gypsum, limestone, carbonate rock",
+        "spaces grow until collapse",
+        "Florida largely underlain by limestone",
+        "Missouri limestone and dolomite",
+        "leaky pipes, construction pits, settled buried material",
+        "faster along highways where runoff concentrates",
+        "Golly Hole 1972, 325 x 300 x 120 ft",
+        "Winter Park 1981 house and pool",
+        "Dover, Florida, Jan 2010, more than 110 sinkholes, groundwater pumped for freeze protection"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
+      "publisher": "U.S. Geological Survey",
+      "title": "Sinkholes",
+      "accessed": "2027-01-01",
+      "supports": [
+        "most damage in Florida, Texas, Alabama, Missouri, Kentucky, Tennessee, Pennsylvania",
+        "dissolution, cover-subsidence and cover-collapse types",
+        "cover-collapse can develop over hours where cover has clay",
+        "evaporite rocks underlie about 35-40% of the US"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-are-caves-formed",
+      "what-is-groundwater",
+      "how-was-the-grand-canyon-formed"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

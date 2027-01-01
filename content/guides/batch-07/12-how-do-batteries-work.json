@@ -1,0 +1,257 @@
+{
+  "number": 12,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-do-batteries-work",
+  "topic": "Battery",
+  "wikipediaTitle": "Electric battery",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "How do batteries work?",
+  "seoTitle": "How Do Batteries Work? Anodes, Cathodes and Electrolytes",
+  "metaDescription": "A battery stores chemical energy and releases it as electricity: electrons flow through the circuit while ions cross the electrolyte. Plus Volta's 1800 pile.",
+  "primaryQuery": "how do batteries work",
+  "relatedQueries": [
+    "what is an anode and cathode",
+    "how do rechargeable batteries work",
+    "who invented lithium ion batteries",
+    "when were batteries invented"
+  ],
+  "answer": "A battery stores chemical potential energy and releases it as electricity. Inside, an anode and a cathode are separated by an electrolyte, and when a device is connected, electrons flow through the external circuit while ions move through the electrolyte.",
+  "body": [
+    "The first battery was Alessandro Volta's pile of 1800, the first device to give a steady supply of electricity. He stacked discs of zinc and copper separated by pasteboard or cloth soaked in brine, and each three-disc unit worked as one electric cell.",
+    "Recharging runs the chemistry backwards. Charging moves electrons from the cathode to the anode, raising the stored chemical energy, and discharging lets them flow back through the device."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Built out of an argument",
+      "text": "Volta's long-running disagreement with the scientist Luigi Galvani was the push that led him to build the pile.",
+      "source": 1
+    },
+    {
+      "headline": "26,000 candidate molecules",
+      "text": "A US Department of Energy research hub has built a database of more than 26,000 molecules for calculating the properties of possible battery electrolytes.",
+      "source": 0
+    },
+    {
+      "headline": "A Nobel for lithium-ion",
+      "text": "John Goodenough, Stanley Whittingham and Akira Yoshino shared the 2019 Nobel Prize in Chemistry for developing lithium-ion batteries.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do rechargeable batteries wear out?",
+      "a": "The charge and discharge reactions never reverse perfectly. Small leftover changes build up over many cycles and can reduce performance and safety.",
+      "source": 0
+    },
+    {
+      "q": "What metals were in the first battery?",
+      "a": "Zinc and copper, although Volta experimented with many other metals too.",
+      "source": 1
+    },
+    {
+      "q": "Do batteries store electricity?",
+      "a": "Not directly. They store chemical potential energy, much as wood or gasoline stores energy in chemical bonds, and convert it to electricity when a circuit is connected.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Batteries store electricity like a tank stores water.\" They store chemical energy, released as electrons and ions move.",
+  "visual": {
+    "controls": [
+      "Anode",
+      "Electrolyte",
+      "Cathode",
+      "Electron flow"
+    ],
+    "notes": [
+      "The anode is the negative terminal. While the battery discharges, electrons leave it through the wire.",
+      "Inside the battery, ions travel through the electrolyte between the two terminals.",
+      "The cathode is the positive terminal, where electrons arrive after passing through the device.",
+      "Electrons cannot cross the electrolyte, so they take the outside path through the bulb, and that current powers it."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 150,
+          "y": 80,
+          "width": 140,
+          "height": 100,
+          "fill": "#CFE3EE",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 115,
+          "y": 80,
+          "width": 35,
+          "height": 100,
+          "fill": "#8C8F94"
+        },
+        {
+          "type": "rect",
+          "x": 290,
+          "y": 80,
+          "width": 35,
+          "height": 100,
+          "fill": "#C9773D"
+        },
+        {
+          "type": "path",
+          "d": "M132 80 L132 30 L308 30 L308 80",
+          "stroke": "#17212B",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 220,
+          "cy": 30,
+          "r": 13,
+          "fill": "#FFE08A",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M174 24 L186 30 L174 36",
+          "stroke": "#17212B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M254 24 L266 30 L254 36",
+          "stroke": "#17212B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 185,
+          "cy": 115,
+          "r": 4,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 140,
+          "r": 4,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 110,
+          "r": 4,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 150,
+          "r": 4,
+          "fill": "#1C3D82"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 132,
+          "y": 150,
+          "labelX": 100,
+          "labelY": 160,
+          "label": "Anode (−)",
+          "anchor": "end"
+        },
+        {
+          "x": 220,
+          "y": 128,
+          "labelX": 220,
+          "labelY": 70,
+          "label": "Electrolyte: ions move",
+          "anchor": "middle"
+        },
+        {
+          "x": 308,
+          "y": 150,
+          "labelX": 340,
+          "labelY": 160,
+          "label": "Cathode (+)",
+          "anchor": "start"
+        },
+        {
+          "x": 132,
+          "y": 55,
+          "labelX": 115,
+          "labelY": 60,
+          "label": "Electrons flow",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Cross-section of a simple battery: a grey anode on the left and copper-coloured cathode on the right, separated by a blue electrolyte with ions in it. A wire with a lit bulb joins the terminals, and arrows show electrons flowing from anode to cathode.",
+    "brief": "Shows the two paths inside every battery: electrons through the outside circuit, ions through the electrolyte."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsbatteries",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Batteries",
+      "accessed": "2026-12-31",
+      "supports": [
+        "energy stored as chemical potential, like logs or gasoline",
+        "cathode and anode separated by electrolyte; electrons through circuit, ions through electrolyte",
+        "charging moves electrons from cathode to anode; discharging reverses",
+        "reactions don't fully reverse, reducing performance and safety over time",
+        "Electrolyte Genome: database of more than 26,000 molecules (JCESR)",
+        "2019 Nobel Prize in Chemistry: Goodenough, Whittingham, Yoshino"
+      ]
+    },
+    {
+      "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/voltaic-pile-1800/",
+      "publisher": "National High Magnetic Field Laboratory",
+      "title": "Voltaic Pile - 1800",
+      "accessed": "2026-12-31",
+      "supports": [
+        "invented by Volta in 1800; first device to provide a steady supply of electricity",
+        "zinc and copper discs alternated with pasteboard or cloth dampened with brine; experimented with many metals",
+        "each three-disc unit formed an electric cell",
+        "disagreement with Luigi Galvani was the impetus"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-solar-panels-work",
+      "what-is-superconductivity",
+      "how-do-led-lights-work",
+      "what-are-isotopes"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "'Chemical energy' rests on DOE's description of batteries' chemical processes and electrolyte; no further figures added."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

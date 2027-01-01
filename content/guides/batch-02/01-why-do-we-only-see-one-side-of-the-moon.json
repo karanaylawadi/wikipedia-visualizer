@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Does the Moon rotate?",
-      "a": "Yes. It spins once about every 27 days, the same time it takes to orbit Earth.",
-      "source": 0
-    },
-    {
-      "q": "Can we ever see the far side of the Moon from Earth?",
-      "a": "No. The same hemisphere faces Earth all the time.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Moon doesn't spin.\" It does, once per orbit. That is exactly why one face always points at us.",
   "visual": {
     "controls": [
@@ -79,33 +68,119 @@
       "Three quarters round. After about 27 days the Moon is back where it started, having turned once."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "cycle",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "label": "Day 0",
-          "sublabel": "Near side to Earth",
-          "accent": "cobalt"
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 75,
+          "fill": "none",
+          "stroke": "#5A6B80",
+          "strokeWidth": 1.5
         },
         {
-          "label": "Day 7",
-          "sublabel": "Quarter turn, same face",
-          "accent": "sage"
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 22,
+          "fill": "#4F7FD0"
         },
         {
-          "label": "Day 14",
-          "sublabel": "Half turn, same face",
-          "accent": "cobalt"
+          "type": "circle",
+          "cx": 290,
+          "cy": 102,
+          "r": 10,
+          "fill": "#C8CCD2"
         },
         {
-          "label": "Day 20",
-          "sublabel": "Full turn by day 27",
-          "accent": "sage"
+          "type": "circle",
+          "cx": 215,
+          "cy": 27,
+          "r": 10,
+          "fill": "#C8CCD2"
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 102,
+          "r": 10,
+          "fill": "#C8CCD2"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 177,
+          "r": 10,
+          "fill": "#C8CCD2"
+        },
+        {
+          "type": "circle",
+          "cx": 281,
+          "cy": 102,
+          "r": 3,
+          "fill": "#E8B83A"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 36,
+          "r": 3,
+          "fill": "#E8B83A"
+        },
+        {
+          "type": "circle",
+          "cx": 149,
+          "cy": 102,
+          "r": 3,
+          "fill": "#E8B83A"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 168,
+          "r": 3,
+          "fill": "#E8B83A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 290,
+          "y": 102,
+          "labelX": 305,
+          "labelY": 106,
+          "label": "Near side faces us",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 27,
+          "labelX": 240,
+          "labelY": 20,
+          "label": "A week: quarter turn",
+          "anchor": "start"
+        },
+        {
+          "x": 140,
+          "y": 102,
+          "labelX": 120,
+          "labelY": 80,
+          "label": "Halfway round",
+          "anchor": "end"
+        },
+        {
+          "x": 215,
+          "y": 177,
+          "labelX": 195,
+          "labelY": 196,
+          "label": "Still the same face",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cycle diagram of the Moon turning once on its axis during one 27-day orbit, keeping the same side toward Earth.",
-    "brief": "Four stops round one orbit, each a quarter turn of spin, showing the same face toward Earth."
+    "altText": "Top-down view of the Moon at four points on its orbit around Earth. A yellow marker on the Moon's near side points at Earth in every position.",
+    "brief": "Shows that the Moon turns once for each orbit, so the same side always faces Earth."
   },
   "sources": [
     {

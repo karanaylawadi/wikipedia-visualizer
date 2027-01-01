@@ -1,0 +1,224 @@
+{
+  "number": 6,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-constellation",
+  "topic": "Constellation",
+  "wikipediaTitle": "Constellation",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is a constellation?",
+  "seoTitle": "What Is a Constellation? 88 Star Patterns Explained",
+  "metaDescription": "A constellation is a named star pattern; the IAU recognises 88. Its stars are not neighbours, and which ones you see depends on the season and where you live.",
+  "primaryQuery": "what is a constellation",
+  "relatedQueries": [
+    "how many constellations are there",
+    "why do constellations change with the seasons",
+    "are stars in a constellation close together",
+    "is the big dipper a constellation"
+  ],
+  "answer": "A constellation is a group of stars that forms a recognisable pattern and has been given a name. The International Astronomical Union (IAU), the body that names objects in space, recognises 88 of them.",
+  "body": [
+    "The stars in a pattern only line up from our point of view. They are not connected, and one star can be many times farther from Earth than its neighbour in the same shape.",
+    "The sky you see changes through the year because Earth circles the Sun once a year, so the night side faces different directions in space. Your place on Earth matters too: people in Australia see different constellations from people in the United States.",
+    "Long before satellite navigation, sailors used star patterns to find their position at sea. NASA astronauts still learn this celestial navigation as a backup, and robotic spacecraft steer by comparing the stars they see with star maps on board."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The Big Dipper isn't one",
+      "text": "The Big Dipper is a familiar star pattern shaped like a ladle, but it is not one of the 88 official constellations.",
+      "source": 0
+    },
+    {
+      "headline": "Latin names and genitives",
+      "text": "Each official constellation has a Latin name, a three-letter abbreviation and a genitive form used in star names, such as Andromeda, And and Andromedae.",
+      "source": 1
+    },
+    {
+      "headline": "Meteor showers borrow names",
+      "text": "Meteor showers are named after the constellation their meteors seem to come from, like the Orionids, which peak in October.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you use constellations to predict the future?",
+      "a": "No. Astrology claims star and planet positions describe people or predict events, but NASA notes these claims are not based on scientific evidence.",
+      "source": 0
+    },
+    {
+      "q": "Do all cultures see the same constellations?",
+      "a": "No. Different cultures named different patterns, and counted different numbers of them, long before the 88 modern ones were set.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"The Big Dipper is a constellation.\" It is a star pattern, or asterism, not one of the 88 official constellations.",
+  "visual": {
+    "controls": [
+      "Pattern from Earth",
+      "Near star",
+      "Far star",
+      "Line of sight"
+    ],
+    "notes": [
+      "From Earth, the stars seem to sit side by side on a flat sky and form a shape.",
+      "One star in the pattern may be relatively close to us.",
+      "Another star in the same shape can be many times farther away.",
+      "The pattern exists only along our line of sight. Seen from elsewhere in space, it would fall apart."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 30,
+          "cy": 102,
+          "r": 10,
+          "fill": "#3D7DCA"
+        },
+        {
+          "type": "path",
+          "d": "M40 102 L300 40",
+          "stroke": "#4B5E8A",
+          "strokeWidth": 1,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M40 102 L390 96",
+          "stroke": "#4B5E8A",
+          "strokeWidth": 1,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M40 102 L210 160",
+          "stroke": "#4B5E8A",
+          "strokeWidth": 1,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 40 L390 96 L210 160 Z",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 40,
+          "r": 5,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 390,
+          "cy": 96,
+          "r": 4,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 210,
+          "cy": 160,
+          "r": 6,
+          "fill": "#FFFFFF"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 300,
+          "y": 40,
+          "labelX": 250,
+          "labelY": 26,
+          "label": "Pattern from Earth",
+          "anchor": "end"
+        },
+        {
+          "x": 210,
+          "y": 160,
+          "labelX": 200,
+          "labelY": 198,
+          "label": "Near star",
+          "anchor": "end"
+        },
+        {
+          "x": 390,
+          "y": 96,
+          "labelX": 390,
+          "labelY": 140,
+          "label": "Far star",
+          "anchor": "middle"
+        },
+        {
+          "x": 120,
+          "y": 129,
+          "labelX": 80,
+          "labelY": 175,
+          "label": "Line of sight",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Earth on the left with faint sight lines to three stars at very different distances. From Earth the stars form a triangle-shaped pattern, but one star is much nearer than the others.",
+    "brief": "Shows why the stars in a constellation only look close together."
+  },
+  "sources": [
+    {
+      "url": "https://spaceplace.nasa.gov/constellations/en/",
+      "publisher": "NASA Space Place",
+      "title": "What Are Constellations?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "group of stars that forms a shape and has been given a name",
+        "88 officially recognized",
+        "stars not connected; can be very different distances",
+        "night sky changes as Earth orbits the Sun; location matters (Australia vs United States)",
+        "sailors used celestial navigation; astronauts train in it; spacecraft compare star patterns to onboard maps",
+        "Big Dipper is a star group shaped like a ladle",
+        "meteor showers named for constellation they appear to come from; Orionids peak in October",
+        "astrology claims not based on scientific evidence",
+        "different cultures had different names and numbers of constellations"
+      ]
+    },
+    {
+      "url": "https://www.iau.org/public/themes/constellations/",
+      "publisher": "International Astronomical Union",
+      "title": "The Constellations",
+      "accessed": "2027-01-01",
+      "supports": [
+        "list of the 88 IAU constellations",
+        "each has abbreviation, English name and genitive, e.g. Andromeda, And, Andromedae",
+        "charts and boundary files for each"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-north-star",
+      "zodiac-signs-dates-and-meanings",
+      "what-causes-meteor-showers",
+      "what-is-a-galaxy"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

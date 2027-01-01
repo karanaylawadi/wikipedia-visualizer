@@ -21,7 +21,8 @@
   "body": [
     "A hurricane needs four ingredients: a weather disturbance to start it, warm water, thunderstorms and low wind shear. Many begin as a tropical wave.",
     "Warm water is the fuel. It evaporates into warm, moist air, and thunderstorms turn that ocean heat into energy for the storm. NOAA puts the threshold at water of at least 26.5 °C through a depth of 50 metres.",
-    "A big change in wind speed or direction near the storm can weaken it. Without that shear, the storm's winds begin to blow in a circular pattern around a centre. Once they reach 74 mph, it is a hurricane."
+    "A big change in wind speed or direction near the storm can weaken it. Without that shear, the storm's winds begin to blow in a circular pattern around a centre. Once they reach 74 mph, it is a hurricane.",
+    "Once a hurricane moves over land, it runs out of warm, moist air and its winds begin to weaken. Until then, NOAA's GOES-R weather satellites scan the hemisphere every 10 minutes, helping forecasters track the storm and predict its strength."
   ],
   "bodySources": [
     [
@@ -33,6 +34,9 @@
     ],
     [
       0,
+      1
+    ],
+    [
       1
     ]
   ],
@@ -55,13 +59,8 @@
   ],
   "faq": [
     {
-      "q": "How warm does the ocean need to be for a hurricane?",
-      "a": "At least 26.5 °C (about 80 °F), through a depth of about 50 metres.",
-      "source": 0
-    },
-    {
       "q": "What wind speed makes a storm a hurricane?",
-      "a": "74 mph.",
+      "a": "74 miles per hour (about 119 km/h). Below that, a spinning tropical system is not yet classed as a hurricane.",
       "source": 0
     }
   ],
@@ -133,16 +132,20 @@
         "warm water near the equator",
         "ocean at least 80 °F",
         "evaporation makes warm moist air, the storm's fuel",
-        "winds blow in a circular pattern around a centre"
+        "winds blow in a circular pattern around a centre",
+        "hurricane over land runs out of warm moist air; winds weaken",
+        "GOES-R scans hemisphere every 10 minutes",
+        "satellites help predict intensity and track storms"
       ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
-      "what-causes-wind",
-      "what-is-the-jet-stream",
-      "what-causes-a-tsunami"
+      "how-do-thunderstorms-form",
+      "what-is-storm-surge",
+      "how-are-hurricanes-named",
+      "what-causes-wind"
     ]
   },
   "provenance": [

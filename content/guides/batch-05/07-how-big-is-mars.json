@@ -1,0 +1,154 @@
+{
+  "number": 7,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-mars",
+  "topic": "Mars",
+  "wikipediaTitle": "Mars",
+  "category": "Space",
+  "cluster": "B. Solar system",
+  "title": "How big is Mars?",
+  "seoTitle": "How Big Is Mars? Size, Day, Year and Record-Setting Features",
+  "metaDescription": "Mars is about half the size of Earth, yet it has the solar system's largest volcano, Olympus Mons, and its largest canyon, Valles Marineris.",
+  "primaryQuery": "how big is mars",
+  "relatedQueries": [
+    "how long is a day on mars",
+    "how long is a year on mars",
+    "what is olympus mons",
+    "what are mars' moons called"
+  ],
+  "answer": "Mars is about half the size of Earth, with a radius of about 3,390 kilometres. Despite its small size it holds two solar-system records: the largest volcano, Olympus Mons, and the largest canyon, Valles Marineris.",
+  "body": [
+    "A day on Mars, called a sol, lasts 24.6 hours, close to Earth's. A year is much longer, lasting 687 Earth days.",
+    "Olympus Mons stands more than 25 miles tall from base to summit. Valles Marineris stretches about 3,870 kilometres long.",
+    "Mars has two small moons, Phobos and Deimos. They are named after the horses that pulled the chariot of Ares, the Greek god of war."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "25 miles high",
+      "text": "Olympus Mons on Mars is the largest volcano in the solar system, standing more than 25 miles tall.",
+      "source": 0
+    },
+    {
+      "headline": "Named for war horses",
+      "text": "Mars' moons, Phobos and Deimos, are named after the horses that pulled the Greek war god Ares' chariot.",
+      "source": 0
+    },
+    {
+      "headline": "A 687-day year",
+      "text": "One year on Mars lasts 687 Earth days.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How far is Mars from the Sun?",
+      "a": "An average of about 228 million kilometres (142 million miles), or 1.5 astronomical units.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Mars is about the same size as Earth.\" It is about half Earth's size.",
+  "visual": {
+    "controls": [
+      "Earth",
+      "Mars"
+    ],
+    "notes": [
+      "Earth's day is 23.9 hours and its year 365.25 days.",
+      "Mars is about half Earth's size, with a radius of about 3,390 km, a 24.6-hour day and a 687-day year."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 120,
+          "cy": 102,
+          "r": 80,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 130,
+          "r": 43,
+          "fill": "#C1502E"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 176,
+          "y": 45,
+          "labelX": 190,
+          "labelY": 20,
+          "label": "Earth",
+          "anchor": "start"
+        },
+        {
+          "x": 350,
+          "y": 92,
+          "labelX": 340,
+          "labelY": 54,
+          "label": "Mars: about half as wide",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Earth and Mars drawn to scale side by side: Mars is a red disc about half as wide as the blue Earth.",
+    "brief": "Shows the real size difference between Earth and Mars."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mars/facts/",
+      "publisher": "NASA Science",
+      "title": "Mars: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about half the size of Earth; radius 3,390 km",
+        "average 228 million km (142 million miles), 1.5 AU",
+        "sols; 24.6 hours",
+        "687 Earth days",
+        "Phobos and Deimos named after horses of Ares' chariot",
+        "Olympus Mons largest volcano, more than 25 miles",
+        "Valles Marineris largest canyon, about 3,870 km"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/facts/",
+      "publisher": "NASA Science",
+      "title": "Earth: Facts",
+      "accessed": "2026-12-27",
+      "supports": [
+        "rotation 23.9 hours",
+        "365.25 days"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-is-mars-red",
+      "how-big-is-the-earth",
+      "why-is-mercury-day-so-long",
+      "how-long-does-it-take-to-get-to-mars"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

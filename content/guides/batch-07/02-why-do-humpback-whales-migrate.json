@@ -1,0 +1,217 @@
+{
+  "number": 2,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-do-humpback-whales-migrate",
+  "topic": "Humpback whale",
+  "wikipediaTitle": "Humpback whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why do humpback whales migrate?",
+  "seoTitle": "Why Do Humpback Whales Migrate? Feeding vs Breeding Grounds",
+  "metaDescription": "Humpbacks feed and build blubber in cold, productive waters, then migrate to warm, shallow tropical waters to mate and give birth. Some swim 5,000 miles.",
+  "primaryQuery": "why do humpback whales migrate",
+  "relatedQueries": [
+    "how far do humpback whales migrate",
+    "where do humpback whales give birth",
+    "how long does it take humpbacks to reach hawaii",
+    "what is bubble net feeding"
+  ],
+  "answer": "Humpback whales migrate to split their year between eating and breeding. They feed in cold, productive waters during the warmer months, then travel to shallow, warm tropical waters in winter to mate and give birth.",
+  "body": [
+    "On the feeding grounds, humpbacks spend most of their time eating and building up blubber, the fat stores that carry them through winter. These grounds lie in cold, productive waters, from the Gulf of Maine to Norway in the North Atlantic and around Antarctica in the south.",
+    "For calving they prefer shallow, warm water, often near offshore reefs or shores. North Atlantic humpbacks head south to the West Indies and Cape Verde, while North Pacific whales gather off Mexico, Central America, Hawaii and Okinawa.",
+    "The journeys are among the longest of any mammal. Some populations swim 5,000 miles each way, and humpbacks travelling from Alaska to Hawaii can cover about 3,000 miles in as few as 28 days."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Big-winged whale",
+      "text": "The humpback's scientific name, Megaptera, means 'big-winged', after its very long flippers.",
+      "source": 0
+    },
+    {
+      "headline": "Bubble nets",
+      "text": "Humpbacks blow curtains of bubbles to herd prey into a tight group, then lunge up through them to feed.",
+      "source": 0
+    },
+    {
+      "headline": "Songs in eight parts",
+      "text": "A humpback's song can have up to eight themes, each made of repeated phrases, and a whale may sing for hours at a time.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big are humpback whales?",
+      "a": "Up to about 60 feet long and about 40 tons.",
+      "source": 0
+    },
+    {
+      "q": "How long do humpback whales live?",
+      "a": "About 80 to 90 years.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Whales stay in one ocean region all year.\" Humpbacks travel thousands of miles between feeding and breeding grounds.",
+  "visual": {
+    "controls": [
+      "Feeding grounds",
+      "The journey",
+      "Breeding grounds"
+    ],
+    "notes": [
+      "In summer, humpbacks feed in cold, productive waters such as those off Alaska and build up blubber.",
+      "Alaska to Hawaii is about 3,000 miles, which some whales cover in as few as 28 days.",
+      "In winter they mate and give birth in shallow, warm water such as around Hawaii."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M10 8 L180 8 L188 34 L160 54 L128 46 L96 66 L46 58 L10 40 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "circle",
+          "cx": 288,
+          "cy": 166,
+          "r": 4,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "circle",
+          "cx": 302,
+          "cy": 172,
+          "r": 6,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "circle",
+          "cx": 318,
+          "cy": 178,
+          "r": 5,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "circle",
+          "cx": 336,
+          "cy": 186,
+          "r": 8,
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M150 62 C 220 84, 280 116, 300 156",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M286 152 L301 162 L304 144",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M326 160 C 310 110, 250 74, 172 54",
+          "stroke": "#7FB6DA",
+          "strokeWidth": 3,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 96,
+          "y": 40,
+          "labelX": 110,
+          "labelY": 100,
+          "label": "Feeding: Alaska",
+          "anchor": "start"
+        },
+        {
+          "x": 232,
+          "y": 104,
+          "labelX": 310,
+          "labelY": 80,
+          "label": "About 3,000 miles",
+          "anchor": "start"
+        },
+        {
+          "x": 318,
+          "y": 178,
+          "labelX": 270,
+          "labelY": 198,
+          "label": "Breeding: Hawaii",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Simplified map of one humpback migration: feeding grounds off Alaska at top left, an arrow of about 3,000 miles, and breeding grounds around the Hawaiian Islands at bottom right.",
+    "brief": "One real route, Alaska to Hawaii, shows why humpbacks migrate: food in the cold north, calving in warm, shallow water."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Humpback Whale",
+      "accessed": "2026-12-30",
+      "supports": [
+        "one of the longest migrations of any mammal; some populations 5,000 miles",
+        "warmer months feeding and building blubber for winter",
+        "cold, productive feeding grounds: Gulf of Maine to Norway; Antarctic and sub-Antarctic",
+        "calving in shallow, warm waters near offshore reefs or shores",
+        "West Indies and Cape Verde; Mexico, Central America, Hawaii, Okinawa",
+        "Alaska to Hawaii 3,000 miles in as few as 28 days",
+        "Megaptera big-winged; bubble-net feeding",
+        "up to about 60 feet, 40 tons; 80 to 90 years"
+      ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/marine-mammals/whales",
+      "publisher": "Smithsonian Ocean",
+      "title": "Whales and Dolphins",
+      "accessed": "2027-01-01",
+      "supports": [
+        "humpback songs divided into up to eight themes, split into phrases",
+        "humpbacks sometimes sing for hours at a time",
+        "migrating whales swim thousands of miles at around ten miles per hour",
+        "baleen whales have two blowholes"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-far-do-gray-whales-migrate",
+      "how-big-is-a-blue-whale",
+      "why-do-birds-migrate"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Seasons in comparison",
+      "resolution": "NOAA's page describes feeding and breeding grounds; 'summer' and 'winter' labels were removed on re-read because the fetched text does not give seasons."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

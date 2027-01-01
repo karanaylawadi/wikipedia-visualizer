@@ -57,11 +57,6 @@
       "q": "Why doesn't a compass point to true north?",
       "a": "Compasses point toward magnetic north, which differs from true north by the local declination.",
       "source": 0
-    },
-    {
-      "q": "Does magnetic north move?",
-      "a": "Yes. The direction of magnetic north varies over time and from place to place.",
-      "source": 1
     }
   ],
   "commonMistake": "\"A compass always points to the North Pole.\" It points to magnetic north, which can be well east or west of true north.",
@@ -168,6 +163,7 @@
   "links": {
     "live": [],
     "batch": [
+      "what-is-the-south-atlantic-anomaly",
       "what-is-the-international-date-line",
       "what-causes-the-northern-lights",
       "why-do-we-have-time-zones"

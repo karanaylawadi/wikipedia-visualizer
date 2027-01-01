@@ -1,0 +1,234 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-30",
+  "slug": "how-do-clouds-form",
+  "topic": "How clouds form",
+  "wikipediaTitle": "Cloud",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How do clouds form?",
+  "seoTitle": "How Do Clouds Form? Rising Air, Cooling and Condensation",
+  "metaDescription": "Clouds form when rising air cools to its dew point and water vapour condenses on tiny particles. Follow a parcel of air from the ground up to a cloud.",
+  "primaryQuery": "how do clouds form",
+  "relatedQueries": [
+    "what are clouds made of",
+    "why does rising air cool",
+    "what is a condensation nucleus",
+    "at what height do clouds form"
+  ],
+  "answer": "Clouds form when rising air cools until it is saturated and its water vapour condenses onto tiny particles called condensation nuclei. Huge numbers of these droplets or ice crystals together make a visible cloud.",
+  "body": [
+    "Air rising from the ground expands because air pressure is lower higher up, and expanding air cools. For every 1,000 feet that a parcel of dry air rises, its temperature drops by about 5.5°F, or 9.8°C per kilometre. Once it cools to its dew point, it reaches 100 per cent relative humidity.",
+    "At that point, water vapour starts to condense onto tiny floating particles. Vast numbers of the resulting droplets, or of ice crystals, make the cloud visible.",
+    "How high the cloud base forms depends on how moist the air is. On a day when the ground air is 85°F (30°C) and the dew point is 65°F (18°C), rising air saturates at about 4,000 feet, so the base of the cloud sits near that height."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Seeds smaller than droplets",
+      "text": "A condensation nucleus is about one hundredth the size of the cloud droplet that grows on it.",
+      "source": 0
+    },
+    {
+      "headline": "Dry air slows clouds",
+      "text": "When drier air mixes into a rising parcel, a process called entrainment, cloud formation slows down.",
+      "source": 0
+    },
+    {
+      "headline": "Vapour can skip liquid",
+      "text": "Water vapour can also turn straight into ice crystals, a process called deposition, which builds clouds too.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "What makes air rise in the first place?",
+      "a": "Mountains forcing it upward, sunshine heating the ground, winds converging, and weather fronts where one air mass is pushed over another.",
+      "source": 2
+    },
+    {
+      "q": "What is a condensation nucleus?",
+      "a": "A particle with a radius of at least one micrometre that attracts water molecules, giving vapour a surface to collect on.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Clouds are water vapour.\" Water vapour is an invisible gas; clouds are the liquid droplets or ice crystals that form from it.",
+  "visual": {
+    "controls": [
+      "Warm ground air",
+      "Rising and cooling",
+      "Cloud base"
+    ],
+    "notes": [
+      "Ground air at 85°F with a 65°F dew point starts to rise.",
+      "The parcel expands and cools by about 5.5°F per 1,000 feet.",
+      "Near 4,000 feet it reaches its dew point and a cloud forms."
+    ],
+    "spec": {
+      "kind": "geography",
+      "states": [
+        {
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Ground air 85°F, dew point 65°F",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 150,
+              "label": "Air parcel"
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M320 140 L320 100",
+              "label": "Rises",
+              "color": "#1C3D82"
+            }
+          ]
+        },
+        {
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Cools about 5.5°F per 1,000 ft",
+              "color": "#D6E8F5",
+              "y": 40,
+              "height": 130,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Ground",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 110,
+              "label": "Cooling parcel"
+            }
+          ],
+          "arrows": [
+            {
+              "d": "M320 160 L320 125",
+              "label": "Rises",
+              "color": "#1C3D82"
+            },
+            {
+              "d": "M320 95 L320 55",
+              "label": "Rises",
+              "color": "#1C3D82"
+            }
+          ]
+        },
+        {
+          "sky": "#BFDDF2",
+          "layers": [
+            {
+              "label": "Cloud: droplets on tiny particles",
+              "color": "#FFFFFF",
+              "y": 16,
+              "height": 60,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Air below its dew point",
+              "color": "#D6E8F5",
+              "y": 76,
+              "height": 94,
+              "textColor": "#17212B"
+            },
+            {
+              "label": "Ground",
+              "color": "#5D8A4E",
+              "y": 170,
+              "height": 34
+            }
+          ],
+          "markers": [
+            {
+              "x": 320,
+              "y": 104,
+              "label": "Base near 4,000 ft"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Cross-section of a parcel of air rising from warm ground, cooling and forming a cloud near 4,000 feet.",
+    "brief": "From warm ground air to a cloud base."
+  },
+  "sources": [
+    {
+      "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+      "publisher": "NOAA JetStream",
+      "title": "How Clouds Form",
+      "accessed": "2026-12-30",
+      "supports": [
+        "rising parcel expands under lower pressure and cools",
+        "5.5°F per 1,000 ft (9.8°C per km) dry cooling",
+        "saturation at 100% relative humidity / dew point",
+        "condensation nuclei at least 1 micrometre, hygroscopic, ~1/100 cloud droplet size",
+        "example: 85°F surface, 65°F dew point, saturation near 4,000 ft",
+        "entrainment of drier air"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/kids/earth/how-do-clouds-form/",
+      "publisher": "NASA Science",
+      "title": "How Do Clouds Form?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "clouds form when water vapour turns into liquid droplets",
+        "condensation and deposition form clouds",
+        "a cloud is a large accumulation of droplets or ice crystals"
+      ]
+    },
+    {
+      "url": "https://laulima.hawaii.edu/access/content/group/dbd544e4-dcdd-4631-b8ad-3304985e1be2/book/chapter_6/lifting.htm",
+      "publisher": "University of Hawaiʻi, Geography 101",
+      "title": "Lifting Mechanisms",
+      "accessed": "2026-12-30",
+      "supports": [
+        "air is lifted in four ways: orographic lifting over mountains, convection from surface heating, convergence, and frontal lifting"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-are-clouds-white"
+    ],
+    "batch": [
+      "how-does-dew-form",
+      "what-is-the-water-cycle",
+      "how-do-thunderstorms-form",
+      "what-is-humidity"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

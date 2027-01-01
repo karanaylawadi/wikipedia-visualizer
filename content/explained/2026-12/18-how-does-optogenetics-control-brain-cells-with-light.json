@@ -1,0 +1,156 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "how-does-optogenetics-control-brain-cells-with-light",
+  "topic": "Optogenetics and the 2026 Nobel Prize in Physiology or Medicine",
+  "wikipediaTitle": "Optogenetics",
+  "category": "Life",
+  "cluster": "D. Life and health",
+  "title": "How does optogenetics switch brain cells on with light?",
+  "seoTitle": "How Optogenetics Uses Light to Control Brain Cells: 2026 Nobel",
+  "metaDescription": "Optogenetics puts light-sensitive alga proteins into neurons so a flash can switch them on or off. It won the 2026 Nobel Prize in Physiology or Medicine.",
+  "primaryQuery": "how does optogenetics work",
+  "relatedQueries": [
+    "who won the 2026 nobel prize in medicine",
+    "what is channelrhodopsin",
+    "what is optogenetics used for",
+    "can optogenetics treat disease"
+  ],
+  "answer": "It borrows a light-sensing protein from algae. Scientists add the gene for that protein to chosen nerve cells, and when blue light reaches the cells, the protein opens a channel that makes them fire. The 2026 Nobel Prize in Physiology or Medicine recognised the discovery and its use.",
+  "body": [
+    "The protein, channelrhodopsin, comes from a single-celled green alga, which uses it to swim toward light. Peter Hegemann and Georg Nagel showed that it works as an ion channel switched by light. Karl Deisseroth's team put it into mammalian neurons and reported in Nature Neuroscience in 2005 that a flash could make them fire.",
+    "Light can be delivered deep into the brain of a living animal through thin optical fibres. Other proteins respond to yellow light by silencing cells instead. With these tools researchers can test which circuits drive a behaviour, as studies of depression-like states and Parkinson's disease in mice have done."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Three laureates, two countries",
+      "text": "The 2026 prize went to Peter Hegemann of Humboldt University Berlin, Georg Nagel of the University of Würzburg and Karl Deisseroth of Stanford.",
+      "source": 0
+    },
+    {
+      "headline": "Memory, emotion, behaviour",
+      "text": "Researchers use optogenetics to work out how specific nerve cells contribute to memory, emotion and behaviour.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is optogenetics a treatment?",
+      "a": "The Nobel Assembly presents it as a research tool for finding out what specific nerve cells do, not as a therapy.",
+      "source": 1
+    },
+    {
+      "q": "Who turned the alga protein into a tool?",
+      "a": "Karl Deisseroth, who made channelrhodopsin into a light-controlled switch for nerve cells in the brain.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Optogenetics shines light to heat or burn brain tissue.\" The light only works because cells have been given a protein that responds to it.",
+  "visual": {
+    "controls": [
+      "Add gene",
+      "Blue light",
+      "Cell fires"
+    ],
+    "notes": [
+      "A gene for the alga protein channelrhodopsin is added to chosen neurons.",
+      "Blue light, delivered through an optical fibre, opens the channel.",
+      "Ions flow in and the neuron fires."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "Add gene",
+          "sublabel": "Alga protein",
+          "accent": "sage"
+        },
+        {
+          "label": "Blue light",
+          "sublabel": "Opens channel",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Cell fires",
+          "sublabel": "Ions flow in",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Three-step sequence: a light-sensitive alga protein is added to a neuron, blue light opens it, and the neuron fires.",
+    "brief": "Gene, light, signal."
+  },
+  "sources": [
+    {
+      "url": "https://med.stanford.edu/news/all-news/2026/10/deisseroth-nobel-prize.html",
+      "publisher": "Stanford Medicine",
+      "title": "Karl Deisseroth shares Nobel Prize in Physiology or Medicine",
+      "published": "2026-10-05",
+      "accessed": "2026-12-30",
+      "supports": [
+        "2026 Nobel Prize in Physiology or Medicine to Hegemann (Humboldt), Nagel (Würzburg), Deisseroth (Stanford)",
+        "channelrhodopsin from single-celled alga; light-gated ion channel",
+        "Nature Neuroscience 2005 neurons fire with light",
+        "optical fibres; yellow-light inhibitory opsin",
+        "mouse circuit studies of depression and Parkinson's"
+      ]
+    },
+    {
+      "url": "https://ki.se/en/node/230.md",
+      "publisher": "Karolinska Institutet (Nobel Assembly)",
+      "title": "The Nobel Prize in Physiology or Medicine",
+      "published": null,
+      "accessed": "2026-12-30",
+      "supports": [
+        "2026 prize to Hegemann, Nagel and Deisseroth for discoveries behind optogenetics",
+        "channelrhodopsin found in a single-celled alga; Deisseroth made it a light-controlled switch for nerve cells",
+        "research tool for how specific nerve cells contribute to memory, emotion and behaviour"
+      ],
+      "updated": "2026-12-09"
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-dna",
+      "how-do-led-lights-work"
+    ]
+  },
+  "development": {
+    "event": "The 2026 Nobel Prize in Physiology or Medicine, announced on 5 October 2026, was awarded for optogenetics.",
+    "eventDate": "2026-10-05",
+    "primarySource": 0,
+    "whyNow": "The prize ceremony took place in December and the work is newly in public view.",
+    "timeline": [
+      {
+        "date": "2026-10-05",
+        "event": "Nobel Prize in Physiology or Medicine announced",
+        "source": 0
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": null,
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/how-does-optogenetics-control-brain-cells-with-light",
+  "provenance": [],
+  "readiness": {
+    "status": "checked",
+    "checked": "2026-12-30",
+    "blockers": [
+      "Awaiting independent editorial review and lead acceptance"
+    ]
+  }
+}

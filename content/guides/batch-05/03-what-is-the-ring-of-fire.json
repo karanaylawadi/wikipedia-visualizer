@@ -1,0 +1,202 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-ring-of-fire",
+  "topic": "Ring of Fire",
+  "wikipediaTitle": "Ring of Fire",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "What is the Ring of Fire?",
+  "seoTitle": "What Is the Ring of Fire? The Pacific's Volcano Belt",
+  "metaDescription": "The Ring of Fire is a 40,000-km horseshoe of more than 450 volcanoes and frequent earthquakes around the Pacific Ocean, driven mostly by subduction zones.",
+  "primaryQuery": "what is the ring of fire",
+  "relatedQueries": [
+    "where is the ring of fire",
+    "how many volcanoes are in the ring of fire",
+    "why does the ring of fire have so many earthquakes",
+    "what is a subduction zone"
+  ],
+  "answer": "The Ring of Fire is a string of volcanoes and earthquake sites around the edges of the Pacific Ocean. It stretches for nearly 40,250 kilometres (25,000 miles) and includes more than 450 volcanoes.",
+  "body": [
+    "Despite the name, it is shaped more like a horseshoe than a ring. It runs from the southern tip of South America up the west coast of North America, across the Bering Strait, down through Japan and on to New Zealand.",
+    "The cause is plate tectonics. At subduction zones, a heavier plate slides beneath another, and melting there produces magma that rises and erupts as volcanoes.",
+    "The same collisions create Earth's deepest ocean trenches, which form where the sinking plate bends downward. Earthquakes come from the plates scraping against each other and from that bending, so deep earthquakes cluster here too."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An eruption caught on camera",
+      "text": "In 2006, scientists watched an underwater eruption at the Brimstone vent on the NW Rota-1 volcano. NOAA describes it as the first ever witnessed in action.",
+      "source": 0
+    },
+    {
+      "headline": "Most volcanoes are underwater",
+      "text": "Most of the active volcanoes on Earth are located underwater, along the Ring of Fire in the Pacific Ocean.",
+      "source": 0
+    },
+    {
+      "headline": "Two thirds of eruptions",
+      "text": "Since 1960, 68 percent of the world's recorded volcanic eruptions have happened around the Pacific Ring of Fire.",
+      "source": 1
+    },
+    {
+      "headline": "Not a scientific term",
+      "text": "The Smithsonian notes that the Ring of Fire is a popular description, not a formal scientific name.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"The Ring of Fire is a full circle.\" It is a horseshoe around the Pacific's edges.",
+  "visual": {
+    "controls": [
+      "Trench",
+      "Sinking plate",
+      "Magma",
+      "Volcano"
+    ],
+    "notes": [
+      "A deep trench forms where the ocean plate bends down under its neighbour.",
+      "The heavier plate slides beneath the other. Scraping and bending here cause earthquakes.",
+      "Melting at depth produces magma, which rises through the overlying plate.",
+      "The magma erupts as a volcano, on land or under the sea."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 40,
+          "width": 250,
+          "height": 30,
+          "fill": "#7FB6DA"
+        },
+        {
+          "type": "path",
+          "d": "M0 70 L232 70 L250 80 L338 176 L318 186 L234 94 L0 94 Z",
+          "fill": "#5B6B7A"
+        },
+        {
+          "type": "path",
+          "d": "M248 40 L430 36 L430 126 L350 126 L256 72 Z",
+          "fill": "#B79A6B"
+        },
+        {
+          "type": "path",
+          "d": "M224 70 L244 90 L252 72 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 338,
+          "cy": 134,
+          "r": 9,
+          "fill": "#E0703A"
+        },
+        {
+          "type": "path",
+          "d": "M338 126 L350 38",
+          "stroke": "#E0703A",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M330 37 L350 8 L370 37 Z",
+          "fill": "#A8411B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 242,
+          "y": 84,
+          "labelX": 200,
+          "labelY": 24,
+          "label": "Trench",
+          "anchor": "end"
+        },
+        {
+          "x": 284,
+          "y": 128,
+          "labelX": 230,
+          "labelY": 178,
+          "label": "Sinking plate",
+          "anchor": "end"
+        },
+        {
+          "x": 338,
+          "y": 134,
+          "labelX": 362,
+          "labelY": 168,
+          "label": "Magma",
+          "anchor": "start"
+        },
+        {
+          "x": 350,
+          "y": 12,
+          "labelX": 380,
+          "labelY": 20,
+          "label": "Volcano",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cross-section of a subduction zone: an ocean plate bends into a trench and slides beneath a continental plate, where melting feeds magma up to a volcano.",
+    "brief": "Shows the single process behind the Ring of Fire's trenches, earthquakes and volcanoes."
+  },
+  "sources": [
+    {
+      "url": "https://oceanexplorer.noaa.gov/facts/rof.html",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "What Is the Ring of Fire?",
+      "accessed": "2026-12-29",
+      "supports": [
+        "string of underwater volcanoes and earthquake sites around edges of the Pacific",
+        "nearly 40,250 km (25,000 miles)",
+        "more than 450 volcanoes",
+        "horseshoe from South America, North America, Bering Strait, Japan, New Zealand",
+        "subduction zones, convergent plate boundaries",
+        "deepest trenches and deep earthquakes at subduction zones"
+      ]
+    },
+    {
+      "url": "https://volcano.si.edu/faq/Pacific_Ring_of_Fire.cfm",
+      "publisher": "Smithsonian Global Volcanism Program",
+      "title": "Pacific Ring of Fire",
+      "accessed": "2027-01-01",
+      "supports": [
+        "not a scientific term; popular description",
+        "682 Holocene volcanoes, 57% of 1,206 worldwide",
+        "1,562 eruptions since 1960, 68% of global total",
+        "33 of 44 subduction zones worldwide (75%)",
+        "Central America Volcanic Arc: 56 volcanoes, 443 eruptions since 1800"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-earthquakes",
+      "what-causes-a-tsunami",
+      "how-is-earthquake-magnitude-measured"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "where-is-voyager-1",
+  "topic": "Voyager program",
+  "wikipediaTitle": "Voyager 1",
+  "category": "Technology",
+  "cluster": "M. History of exploration (new)",
+  "title": "Where is Voyager 1 now?",
+  "seoTitle": "Where Is Voyager 1 Now? The First Probe in Interstellar Space",
+  "metaDescription": "Voyager 1, launched in 1977, reached interstellar space in 2012 and is more than 16 billion miles away, the first human-made object a light-day from Earth.",
+  "primaryQuery": "where is voyager 1",
+  "relatedQueries": [
+    "is voyager 1 still working",
+    "when did voyager 1 reach interstellar space",
+    "what is the golden record",
+    "how far away is voyager 1"
+  ],
+  "answer": "Voyager 1 is in interstellar space, more than 16 billion miles from Earth. It crossed into interstellar space in 2012, and on 18 November 2026 it became the first human-made object to travel one light-day from Earth.",
+  "body": [
+    "NASA launched the twin Voyager spacecraft in 1977 for the first in-depth exploration of the outer planets. Voyager 2 reached interstellar space in 2018, travelling more slowly and in a different direction.",
+    "The mission continues as an extended mission. Voyager 1 is still returning science data to controllers on Earth.",
+    "Each Voyager carries a Golden Record. A committee led by Carl Sagan of Cornell University chose its contents."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Jupiter, Saturn, then out",
+      "text": "Voyager 1 flew past Jupiter on 5 March 1979 and Saturn on 12 November 1980 before heading out of the solar system.",
+      "source": 1
+    },
+    {
+      "headline": "Interstellar since 2012",
+      "text": "Voyager 1 crossed into interstellar space in 2012; Voyager 2 followed in 2018.",
+      "source": 0
+    },
+    {
+      "headline": "Greetings in 55 languages",
+      "text": "Voyager 1's gold-plated copper record carries greetings in 55 languages, 35 sounds from Earth, 90 minutes of music and 115 images.",
+      "source": 1
+    },
+    {
+      "headline": "Four of 11 still working",
+      "text": "Of Voyager 1's 11 original instruments, four still work, including its magnetometer and cosmic ray telescope.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Voyager 1 has left the solar system's reach entirely.\" It has crossed into interstellar space, but it is still in contact with Earth.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Interstellar",
+      "Today"
+    ],
+    "notes": [
+      "The twin Voyagers launch in 1977.",
+      "Voyager 1 reaches interstellar space in 2012.",
+      "Voyager 1 is the first object one light-day from Earth."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1977",
+          "title": "Launch",
+          "detail": "Twin spacecraft",
+          "accent": "cobalt"
+        },
+        {
+          "date": "2012",
+          "title": "Interstellar",
+          "detail": "Voyager 1 crosses",
+          "accent": "sage"
+        },
+        {
+          "date": "Today",
+          "title": "One light-day",
+          "detail": "16+ bn miles",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of Voyager 1 from launch to one light-day from Earth.",
+    "brief": "Voyager 1's long journey."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/voyager/",
+      "publisher": "NASA Science",
+      "title": "Voyager",
+      "accessed": "2026-12-27",
+      "supports": [
+        "launch 1977",
+        "Voyager 1 interstellar 2012; Voyager 2 2018, slower, different direction",
+        "first in-depth reconnaissance of outer planets",
+        "Golden Record, committee led by Carl Sagan of Cornell",
+        "Nov. 18: first human-made object one light-day from Earth; more than 16 billion miles",
+        "Extended Mission; Voyager 1 returning science data"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "publisher": "NASA Science",
+      "title": "Voyager 1",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched Sept. 5, 1977",
+        "Jupiter closest approach March 5, 1979; Saturn Nov. 12, 1980",
+        "exited heliosphere Aug. 25, 2012",
+        "reached one light-day from Earth on Nov. 18, 2026",
+        "Golden Record: 55 languages, 35 sounds, 90 minutes of music, 115 images",
+        "11 original instruments; four still function"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-light-year",
+      "what-is-the-oort-cloud",
+      "why-is-neptune-blue"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

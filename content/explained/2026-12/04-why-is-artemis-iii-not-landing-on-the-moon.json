@@ -1,0 +1,170 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "contentType": "timely-explainer",
+  "reviewed": "2026-12-30",
+  "slug": "why-is-artemis-iii-not-landing-on-the-moon",
+  "topic": "Artemis III",
+  "wikipediaTitle": "Artemis III",
+  "category": "Space",
+  "cluster": "B. Space and astronomy",
+  "title": "Why isn't Artemis III landing on the Moon?",
+  "seoTitle": "Why Isn't Artemis III Landing on the Moon?",
+  "metaDescription": "NASA turned Artemis III into a crewed test in Earth orbit, docking Orion with two lunar landers. Its rocket reached the launch pad for a fuel test in Dec 2026.",
+  "primaryQuery": "why is artemis 3 not landing on the moon",
+  "relatedQueries": [
+    "what will artemis iii do",
+    "which artemis mission will land on the moon",
+    "what is the sls short stack",
+    "artemis iii landers spacex blue origin"
+  ],
+  "answer": "NASA changed Artemis III into a crewed test flight in Earth orbit. Four astronauts will practise rendezvous and docking between Orion and test versions of two commercial lunar landers. NASA plans to attempt the landing on Artemis IV.",
+  "body": [
+    "In May 2026 NASA said an Earth-orbit test allows more launch opportunities than a lunar mission. The crew will test docking hardware for the first time, live aboard Orion for longer and return on an upgraded heat shield. The landers are a SpaceX Starship pathfinder and a Blue Origin Blue Moon Mark 2 pathfinder.",
+    "The rocket's upper stage is replaced by a non-propulsive spacer of the same size. On 28 December 2026 the core stage and boosters, 212 feet tall, rolled to Launch Pad 39B. A fuelling test there will check redesigned fittings on the liquid hydrogen line, where leaks occurred during Artemis I and II."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Four-mile crawl",
+      "text": "The crawler-transporter took about 10 hours to carry the rocket 4 miles to the pad, at no more than 0.82 mph.",
+      "source": 1
+    },
+    {
+      "headline": "A spacer, not a stage",
+      "text": "A non-propulsive spacer matching the upper stage's size and connections takes its place on Artemis III.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which Artemis mission will land astronauts on the Moon?",
+      "a": "NASA plans the next American Moon landing for Artemis IV.",
+      "source": 0
+    },
+    {
+      "q": "What is the SLS short stack?",
+      "a": "The core stage and solid rocket boosters without the upper stage.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Artemis III is the Moon landing.\" Under NASA's 2026 plan it is an Earth-orbit docking test, and Artemis IV is the landing attempt.",
+  "visual": {
+    "controls": [
+      "Launch",
+      "Earth orbit",
+      "Docking test",
+      "Return"
+    ],
+    "notes": [
+      "SLS launches Orion and four astronauts from Kennedy Space Center, with a spacer in place of the upper stage.",
+      "Orion stays in Earth orbit, which gives more launch opportunities than a lunar trip.",
+      "The crew tests rendezvous and docking with SpaceX and Blue Origin lander pathfinders.",
+      "Orion returns through the atmosphere on an upgraded heat shield."
+    ],
+    "spec": {
+      "kind": "process",
+      "layout": "linear",
+      "steps": [
+        {
+          "label": "SLS launch",
+          "sublabel": "Kennedy",
+          "accent": "terracotta"
+        },
+        {
+          "label": "Earth orbit",
+          "sublabel": "Not the Moon",
+          "accent": "cobalt"
+        },
+        {
+          "label": "Docking",
+          "sublabel": "Two landers",
+          "accent": "sage"
+        },
+        {
+          "label": "Return",
+          "sublabel": "New shield",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Four-step diagram of Artemis III: launch, Earth orbit, docking tests with two lander pathfinders, and return.",
+    "brief": "A Moon-landing rehearsal that stays near Earth."
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/missions/artemis/nasa-outlines-preliminary-artemis-iii-mission-plans/",
+      "publisher": "NASA",
+      "title": "NASA Outlines Preliminary Artemis III Mission Plans",
+      "published": "2026-05-13",
+      "accessed": "2026-12-30",
+      "supports": [
+        "crewed test flight in Earth orbit for rendezvous and docking between Orion and commercial landers",
+        "Earth orbit allows more launch opportunities",
+        "SLS launches Orion with four crew from Kennedy",
+        "upper stage replaced by non-propulsive spacer matching dimensions and connections",
+        "SpaceX Starship HLS pathfinder and Blue Origin Blue Moon Mark 2 pathfinder",
+        "docking performance tested for first time, longer crew time in Orion, upgraded heat shield",
+        "Artemis IV planned to land the next Americans on the Moon"
+      ],
+      "updated": "2026-05-19"
+    },
+    {
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "publisher": "NASA Missions Blog",
+      "title": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+      "published": "2026-12-28",
+      "accessed": "2026-12-30",
+      "supports": [
+        "short stack = core stage and solid rocket boosters without upper stage, 212 ft",
+        "arrived at Launch Pad 39B Dec 28 after ~10 hours, 4 miles, crawler-transporter 2, max 0.82 mph",
+        "tanking test verifies redesigned quick-disconnects on liquid hydrogen umbilical; leaks during Artemis I and II tanking"
+      ],
+      "updated": "2026-12-29"
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-rockets-work",
+      "first-moon-landing",
+      "how-far-away-is-the-moon"
+    ]
+  },
+  "development": {
+    "event": "Artemis III SLS short stack rolled to Launch Pad 39B for a tanking test on 28 December 2026.",
+    "eventDate": "2026-12-28",
+    "primarySource": 1,
+    "whyNow": "The rollout on 28 December 2026 is the latest Artemis III milestone; the mission plan dates from May 2026.",
+    "timeline": [
+      {
+        "date": "2026-05-13",
+        "event": "NASA outlines Artemis III as an Earth-orbit docking test",
+        "source": 0
+      },
+      {
+        "date": "2026-12-28",
+        "event": "SLS short stack rolls to Launch Pad 39B for a fuelling test",
+        "source": 1
+      }
+    ]
+  },
+  "byline": "Team Visualizer.wiki",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "proposedCanonicalPath": "/explained/why-is-artemis-iii-not-landing-on-the-moon",
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

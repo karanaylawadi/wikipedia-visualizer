@@ -1,0 +1,210 @@
+{
+  "number": 8,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-long-do-bottlenose-dolphins-live",
+  "topic": "Bottlenose dolphin",
+  "wikipediaTitle": "Common bottlenose dolphin",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How long do bottlenose dolphins live?",
+  "seoTitle": "How Long Do Bottlenose Dolphins Live? 40 to 60+ Years",
+  "metaDescription": "Bottlenose dolphins can live at least 40 years, and some females live past 60. They grow 6 to 13 feet long and hunt using high-frequency echolocation.",
+  "primaryQuery": "how long do bottlenose dolphins live",
+  "relatedQueries": [
+    "how big are bottlenose dolphins",
+    "how do dolphins find food",
+    "what do dolphins eat",
+    "where do bottlenose dolphins live"
+  ],
+  "answer": "Bottlenose dolphins can live at least 40 years, and some females outlive males to reach 60 years or more.",
+  "body": [
+    "Bottlenose dolphins live in temperate and tropical waters around the world. They may travel alone or in groups that often break apart and form again.",
+    "They find prey by listening and by echolocation. A dolphin sends out short bursts of sound that we hear as clicks, focused into a beam by the melon, its rounded forehead. Echoes bouncing back from fish are picked up through an 'acoustic window' in the lower jaw, and their prey includes fish, squid, crabs and shrimp."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Taking turns",
+      "text": "Bottlenose dolphins sometimes herd fish together and take turns feeding.",
+      "source": 0
+    },
+    {
+      "headline": "Up to 1,400 pounds",
+      "text": "Bottlenose dolphins grow 6 to 13 feet long and weigh 300 to 1,400 pounds.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a killer whale a dolphin?",
+      "a": "Yes. The orca, or killer whale, is the largest member of the dolphin family.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Dolphins live only a few years.\" Bottlenose dolphins live at least 40 years, some females past 60.",
+  "visual": {
+    "controls": [
+      "Melon",
+      "Clicks",
+      "Echo",
+      "Lower jaw"
+    ],
+    "notes": [
+      "The melon, the rounded forehead, focuses the dolphin's clicks into a beam.",
+      "Short bursts of sound travel out through the water as clicks.",
+      "Clicks bounce off a fish and return as echoes.",
+      "The echoes are received through an 'acoustic window' in the lower jaw."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M40 110 Q90 72 200 84 Q238 90 252 104 Q240 118 200 120 Q100 130 60 124 L20 146 L30 114 L10 94 Z",
+          "fill": "#7A8C99"
+        },
+        {
+          "type": "circle",
+          "cx": 232,
+          "cy": 95,
+          "r": 9,
+          "fill": "#A9B8C3"
+        },
+        {
+          "type": "path",
+          "d": "M262 90 Q270 100 262 110",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M276 84 Q287 100 276 116",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M290 78 Q304 100 290 122",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M350 100 Q370 88 390 100 Q370 112 350 100 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M390 100 L402 91 L402 109 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M346 112 Q300 138 240 118",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 232,
+          "y": 95,
+          "labelX": 200,
+          "labelY": 40,
+          "label": "Melon",
+          "anchor": "end"
+        },
+        {
+          "x": 290,
+          "y": 78,
+          "labelX": 300,
+          "labelY": 40,
+          "label": "Clicks out",
+          "anchor": "start"
+        },
+        {
+          "x": 370,
+          "y": 100,
+          "labelX": 366,
+          "labelY": 160,
+          "label": "Echo off a fish",
+          "anchor": "end"
+        },
+        {
+          "x": 240,
+          "y": 118,
+          "labelX": 190,
+          "labelY": 176,
+          "label": "Lower jaw hears",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "A bottlenose dolphin sending clicks from its melon toward a fish, with the echo returning to its lower jaw.",
+    "brief": "How echolocation works, based on Woods Hole Oceanographic Institution's explanation."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+      "publisher": "NOAA Fisheries",
+      "title": "Common Bottlenose Dolphin",
+      "accessed": "2026-12-30",
+      "supports": [
+        "live at least 40 years; some females 60 or more",
+        "6 to 13 feet; 300 to 1,400 pounds",
+        "temperate and tropical waters worldwide",
+        "alone or in groups that break apart and reform",
+        "passive listening and high-frequency echolocation",
+        "fish, squid, crustaceans; herd fish and take turns"
+      ]
+    },
+    {
+      "url": "https://www.whoi.edu/science/b/people/kamaral/echolocation.html",
+      "publisher": "Woods Hole Oceanographic Institution",
+      "title": "How does a dolphin echolocate?",
+      "accessed": "2026-12-30",
+      "supports": [
+        "short broad-spectrum burst-pulses that sound like clicks",
+        "clicks focused in a directional beam by the melon",
+        "echoes received at the acoustic window in the lower jaw"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Killer Whale",
+      "accessed": "2026-12-30",
+      "supports": [
+        "largest member of the dolphin family"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "why-are-beluga-whales-white",
+      "what-is-bioluminescence"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-30",
+    "blockers": []
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "number": 15,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-quantum-computing",
+  "topic": "Quantum computing",
+  "wikipediaTitle": "Quantum computing",
+  "category": "Technology",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is quantum computing?",
+  "seoTitle": "What Is Quantum Computing? Qubits Explained Simply",
+  "metaDescription": "Quantum computers use qubits that can be 0, 1 or both at once. See how qubits are built, why they are so fragile, and what they may one day do.",
+  "primaryQuery": "what is quantum computing",
+  "relatedQueries": [
+    "what is a qubit",
+    "quantum computer vs normal computer",
+    "what will quantum computers be used for",
+    "are quantum computers real"
+  ],
+  "answer": "Quantum computing uses quantum bits, or qubits, in place of ordinary bits. A qubit can be 0, 1 or a mix of both at once, and linked qubits can encode exponentially more information than bits, which could make some hard problems far faster to solve.",
+  "body": [
+    "Each added qubit doubles what a machine can represent: two qubits cover four combinations of 0s and 1s, three cover eight and four cover 16. Entangled qubits share a single quantum state, so measuring one affects the others.",
+    "Qubits can be built in several ways. Trapped ions are charged atoms held in a vacuum, which keep their state for a long time but compute slowly, while superconducting circuits on chips are fast but fragile and must be cooled to near absolute zero.",
+    "That fragility is the main obstacle. A stray magnetic field, a temperature change or a cosmic ray can destroy a qubit's state, and today's best machines make roughly one error per thousand operations, against about one per quintillion for an ordinary computer."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Millions of qubits needed",
+      "text": "Running Peter Shor's 1994 code-breaking algorithm against real encryption may take millions of qubits working without errors, which is probably still far off.",
+      "source": 1
+    },
+    {
+      "headline": "New locks for old codes",
+      "text": "NIST released its first three finalised post-quantum encryption standards in August 2024 to protect data from future quantum computers.",
+      "source": 1
+    },
+    {
+      "headline": "Two federal testbeds",
+      "text": "The US Department of Energy supports two quantum computing testbeds, at Lawrence Berkeley and Sandia national laboratories.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What will quantum computers be used for?",
+      "a": "Researchers hope to simulate molecules for new drugs, materials and catalysts, and to optimise complex processes. So far no demonstration has proved truly useful.",
+      "source": 1
+    },
+    {
+      "q": "Can entanglement send messages faster than light?",
+      "a": "No. Measuring one entangled qubit affects its partners, but this cannot be used to communicate faster than light.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Quantum computers will be faster at everything.\" They are expected to excel at certain problems, not all computing.",
+  "visual": {
+    "controls": [
+      "Ordinary bit",
+      "Qubit",
+      "Entangled pair",
+      "Near absolute zero"
+    ],
+    "notes": [
+      "An ordinary bit is always either 0 or 1.",
+      "A qubit can be 0, 1 or a mix of both until it is measured.",
+      "Entangled qubits share one quantum state, so measuring one affects the other.",
+      "Superconducting qubits must be cooled to near absolute zero to protect their fragile quantum states."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 60,
+          "width": 40,
+          "height": 26,
+          "fill": "#17212B"
+        },
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 90,
+          "width": 40,
+          "height": 26,
+          "fill": "#FFFFFF",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 90,
+          "r": 32,
+          "fill": "#E6EEF7",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M138 90 Q170 104 202 90",
+          "stroke": "#1C3D82",
+          "strokeWidth": 1.2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M170 90 L192 66",
+          "stroke": "#A8411B",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 192,
+          "cy": 66,
+          "r": 4,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "circle",
+          "cx": 272,
+          "cy": 90,
+          "r": 16,
+          "fill": "#E6EEF7",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 328,
+          "cy": 90,
+          "r": 16,
+          "fill": "#E6EEF7",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M288 90 q5 -8 10 0 q5 8 10 0 q5 -8 10 0",
+          "stroke": "#A8411B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 386,
+          "y": 30,
+          "width": 40,
+          "height": 10,
+          "fill": "#D4A64A"
+        },
+        {
+          "type": "rect",
+          "x": 390,
+          "y": 58,
+          "width": 32,
+          "height": 10,
+          "fill": "#D4A64A"
+        },
+        {
+          "type": "rect",
+          "x": 394,
+          "y": 86,
+          "width": 24,
+          "height": 10,
+          "fill": "#D4A64A"
+        },
+        {
+          "type": "rect",
+          "x": 398,
+          "y": 114,
+          "width": 16,
+          "height": 10,
+          "fill": "#D4A64A"
+        },
+        {
+          "type": "path",
+          "d": "M406 40 L406 58 M406 68 L406 86 M406 96 L406 114 M406 124 L406 140",
+          "stroke": "#8C6A26",
+          "strokeWidth": 2,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 100,
+          "labelX": 60,
+          "labelY": 160,
+          "label": "Ordinary bit",
+          "anchor": "middle"
+        },
+        {
+          "x": 170,
+          "y": 96,
+          "labelX": 170,
+          "labelY": 160,
+          "label": "Qubit: 0, 1 or both",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 90,
+          "labelX": 300,
+          "labelY": 160,
+          "label": "Entangled pair",
+          "anchor": "middle"
+        },
+        {
+          "x": 406,
+          "y": 140,
+          "labelX": 400,
+          "labelY": 190,
+          "label": "Near absolute zero",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Four panels: an ordinary bit shown as two boxes with one filled, a qubit drawn as a sphere with an arrow pointing between its poles, two qubits joined by a wavy entanglement line, and a gold, tiered refrigerator that cools qubits to near absolute zero.",
+    "brief": "Compares an ordinary bit with a qubit and shows the entanglement and extreme cold that quantum computers depend on."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsquantum-computing",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Quantum Computing",
+      "accessed": "2026-12-31",
+      "supports": [
+        "qubits play a role similar to bits; encode exponentially more information",
+        "today's quantum computers are small, noisy prototypes",
+        "two testbeds: Advanced Quantum Testbed (Berkeley Lab) and QSCOUT (Sandia)"
+      ]
+    },
+    {
+      "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained",
+      "publisher": "NIST",
+      "title": "Quantum Computing Explained",
+      "accessed": "2026-12-31",
+      "supports": [
+        "superposition: 0, 1 or a mix",
+        "entangled qubits share one state; no faster-than-light communication",
+        "2, 3, 4 qubits hold 4, 8, 16 combinations",
+        "trapped ions: long-lived but slow; superconducting circuits: fast, fragile, near absolute zero",
+        "stray fields, temperature changes or cosmic rays destroy superpositions",
+        "best machines about one error per thousand operations vs one per quintillion for classical",
+        "Shor 1994; millions of error-free qubits probably far off",
+        "first three post-quantum standards August 2024",
+        "uses: molecules, catalysts, optimisation; none truly useful yet"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-superconductivity",
+      "how-do-batteries-work",
+      "what-is-the-higgs-boson",
+      "what-are-quarks"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

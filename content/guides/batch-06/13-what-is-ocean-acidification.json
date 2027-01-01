@@ -1,0 +1,227 @@
+{
+  "number": 13,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-ocean-acidification",
+  "topic": "Ocean acidification",
+  "wikipediaTitle": "Ocean acidification",
+  "category": "Ocean",
+  "cluster": "H. Air and climate",
+  "title": "What is ocean acidification?",
+  "seoTitle": "What Is Ocean Acidification? CO2 and the Ocean's Falling pH",
+  "metaDescription": "Ocean acidification is the slow fall in seawater pH as the sea absorbs CO2. Surface pH has dropped 0.1 units, 30% more acidic, since industrialisation.",
+  "primaryQuery": "what is ocean acidification",
+  "relatedQueries": [
+    "what causes ocean acidification",
+    "how does ocean acidification affect shells",
+    "how much co2 does the ocean absorb",
+    "ocean acidification and coral"
+  ],
+  "answer": "Ocean acidification is a long-term drop in the pH of seawater, caused mainly by the ocean absorbing carbon dioxide from the air. Since the industrial revolution, surface ocean pH has fallen by about 0.1 units, to around 8.1, which means about 30 percent more acidity.",
+  "body": [
+    "The ocean soaks up about 30 percent of the carbon dioxide people release. In seawater, carbon dioxide combines with water to form carbonic acid, a weak acid that breaks apart into hydrogen ions and bicarbonate.",
+    "The same chemistry lowers the amount of carbonate ions in seawater, the building blocks that oysters, clams, sea urchins and corals use for shells and skeletons. With fewer carbonate ions, building and keeping those structures gets harder."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Shells that dissolve",
+      "text": "In NOAA experiments, pteropod shells placed in seawater with the chemistry expected in 2100 slowly dissolved within 45 days.",
+      "source": 1
+    },
+    {
+      "headline": "Crabs feel it too",
+      "text": "A NOAA-funded study found that Dungeness crab larvae along the Pacific Northwest coast are already affected by acidification.",
+      "source": 1
+    },
+    {
+      "headline": "Seaweed as a buffer",
+      "text": "A California oyster hatchery has tested farming native seaweed nearby to improve the water its oysters grow in.",
+      "source": 1
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Acidification means the ocean is turning into acid.\" Seawater is still alkaline, at around pH 8.1; it is becoming less alkaline over time.",
+  "visual": {
+    "controls": [
+      "CO2 from the air",
+      "Carbonic acid forms",
+      "Carbonate ions used up",
+      "Shells harder to build"
+    ],
+    "notes": [
+      "The ocean absorbs about 30 percent of the carbon dioxide people release.",
+      "In seawater, carbon dioxide and water form carbonic acid, which releases hydrogen ions.",
+      "The same chemistry leaves fewer carbonate ions free in the water.",
+      "Shell builders such as oysters and pteropods need carbonate ions, so their shells become harder to build."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 70,
+          "width": 430,
+          "height": 110,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 180,
+          "width": 430,
+          "height": 24,
+          "fill": "#D9C9A8"
+        },
+        {
+          "type": "path",
+          "d": "M80 20 L80 66 M74 58 L80 68 L86 58",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 110,
+          "r": 12,
+          "fill": "#8FD0F0"
+        },
+        {
+          "type": "circle",
+          "cx": 230,
+          "cy": 110,
+          "r": 6,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 124,
+          "r": 6,
+          "fill": "#F27A54"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 110,
+          "r": 8,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "circle",
+          "cx": 322,
+          "cy": 120,
+          "r": 8,
+          "fill": "#E8E2C8",
+          "stroke": "#F27A54",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M320 178 Q345 150 370 178 Z",
+          "fill": "#D9C9A8",
+          "stroke": "#8A7A5A",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 40,
+          "labelX": 120,
+          "labelY": 30,
+          "label": "CO2 from the air",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 110,
+          "labelX": 150,
+          "labelY": 56,
+          "label": "Carbonic acid forms",
+          "anchor": "middle"
+        },
+        {
+          "x": 311,
+          "y": 115,
+          "labelX": 300,
+          "labelY": 60,
+          "label": "Carbonate ions used up",
+          "anchor": "middle"
+        },
+        {
+          "x": 345,
+          "y": 168,
+          "labelX": 330,
+          "labelY": 200,
+          "label": "Shells harder to build",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Carbon dioxide arrows entering the sea surface, a bubble becoming carbonic acid, red hydrogen ions binding pale carbonate ions and a thin shell on the seafloor.",
+    "brief": "Shows the chain from carbon dioxide in the air to weaker shells on the seabed."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is Ocean Acidification?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "reduction in pH over an extended period",
+        "caused primarily by uptake of CO2 from atmosphere",
+        "absorbs about 30 percent of CO2 released",
+        "decreases in carbonate ions make shells and calcium carbonate structures difficult",
+        "oysters, clams, sea urchins, shallow and deep-sea corals"
+      ]
+    },
+    {
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "publisher": "NOAA",
+      "title": "Ocean acidification (education resource collection)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "surface pH fallen by 0.1 units since industrial revolution; now around 8.1",
+        "0.1 drop about a 30 percent increase in acidity",
+        "ocean absorbs about 30% of CO2 released",
+        "carbonic acid dissociates into hydrogen and bicarbonate ions",
+        "pteropod shells in projected 2100 seawater slowly dissolved after 45 days",
+        "Dungeness crab larvae affected in Pacific Northwest",
+        "California oyster hatchery farmed native seaweed to improve water quality"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-coral-bleaching",
+      "how-much-oxygen-comes-from-the-ocean",
+      "is-sea-level-rising",
+      "what-causes-acid-rain"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "NOAA defines acidification as a reduction in pH over time; the misconception line restates that definition. 'Like vinegar' is illustrative and makes no numeric claim."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

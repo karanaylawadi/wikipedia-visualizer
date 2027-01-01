@@ -1,0 +1,210 @@
+{
+  "number": 3,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "lunar-eclipse-2027",
+  "topic": "Lunar eclipse 2027",
+  "wikipediaTitle": "Penumbral lunar eclipse",
+  "category": "Space",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "Are there any lunar eclipses in 2027?",
+  "seoTitle": "Lunar Eclipse 2027: Dates of the Three Penumbral Eclipses",
+  "metaDescription": "2027 has three lunar eclipses, on 20 February, 18 July and 17 August, all penumbral. See where each is visible, how faint it is and when the next total comes.",
+  "primaryQuery": "lunar eclipse 2027",
+  "relatedQueries": [
+    "penumbral lunar eclipse 2027",
+    "lunar eclipse february 2027",
+    "next total lunar eclipse",
+    "eclipses in 2027"
+  ],
+  "answer": "2027 has three lunar eclipses, on 20 February, 18 July and 17 August, and all three are penumbral. The Moon passes only through the faint outer part of Earth's shadow, so it dims slightly. The next total lunar eclipse is on 31 December 2028.",
+  "body": [
+    "Earth's shadow has a dark inner part, the umbra, and a faint outer part, the penumbra. In a penumbral eclipse the Moon misses the umbra. NASA warns that the Moon dims so slightly you might miss it.",
+    "The 20 February eclipse is the deepest of the year, with a penumbral magnitude of 0.93. It runs from 21:12 to 01:13 UTC and can be seen from the Americas, Europe, Africa and Asia.",
+    "The 17 August eclipse reaches a penumbral magnitude of 0.55 and is visible from the Pacific and the Americas. The 18 July eclipse barely happens: its magnitude is only 0.0014."
+  ],
+  "bodySources": [
+    [
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A 12-minute eclipse",
+      "text": "The 18 July eclipse runs from 15:57 to 16:09 UTC, just 12 minutes from start to finish.",
+      "source": 0
+    },
+    {
+      "headline": "Total eclipse on New Year's Eve",
+      "text": "The next total lunar eclipse falls on 31 December 2028, with 1 hour 11 minutes of totality visible from Europe, Africa, Asia and Australia.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I see the February 2027 lunar eclipse from Dubai?",
+      "a": "Yes, weather permitting. NASA lists Asia among the viewing regions, and in Dubai (UTC+4) it runs from about 01:12 to 05:13 on 21 February.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"A lunar eclipse can happen at any phase.\" Lunar eclipses occur only at full moon: all three 2027 eclipses fall on full-moon dates in NASA's phase table.",
+  "visual": {
+    "controls": [
+      "20 Feb",
+      "18 Jul",
+      "17 Aug"
+    ],
+    "notes": [
+      "20 February: the Moon passes close to the dark umbra, deep inside the faint penumbra.",
+      "18 July: the Moon only grazes the outer edge of the penumbra.",
+      "17 August: the Moon dips about halfway into the penumbra."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 65.5,
+          "fill": "#2A4A85"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 102,
+          "r": 38.0,
+          "fill": "#050F29"
+        },
+        {
+          "type": "circle",
+          "cx": 168.6,
+          "cy": 75.2,
+          "r": 14,
+          "fill": "#BCBAC1"
+        },
+        {
+          "type": "circle",
+          "cx": 285.2,
+          "cy": 64.7,
+          "r": 14,
+          "fill": "#BCBAC1"
+        },
+        {
+          "type": "circle",
+          "cx": 267.6,
+          "cy": 138.9,
+          "r": 14,
+          "fill": "#BCBAC1"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 158.6,
+          "y": 65.2,
+          "labelX": 140,
+          "labelY": 34,
+          "label": "20 Feb: deepest",
+          "anchor": "end"
+        },
+        {
+          "x": 295.2,
+          "y": 54.7,
+          "labelX": 318,
+          "labelY": 30,
+          "label": "18 Jul: grazing",
+          "anchor": "start"
+        },
+        {
+          "x": 277.6,
+          "y": 146.9,
+          "labelX": 300,
+          "labelY": 186,
+          "label": "17 Aug: halfway",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Schematic of Earth's dark umbra and fainter penumbra, with the Moon's position at the middle of each 2027 penumbral lunar eclipse.",
+    "brief": "How far the Moon enters Earth's shadow in each 2027 eclipse."
+  },
+  "sources": [
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s",
+        "20 Feb penumbral magnitude 0.9266, umbral magnitude -0.0569, penumbral eclipse 21:12 to 01:13 UT",
+        "18 Jul penumbral eclipse 15:57 to 16:09 UT",
+        "17 Aug penumbral magnitude 0.5456, 05:24 to 09:03 UT",
+        "path width 282 km on 6 Feb and 258 km on 2 Aug"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Decade Tables of Lunar Eclipses: 2021 to 2030",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 Feb 20 penumbral, visible from the Americas, Europe, Africa and Asia",
+        "2027 Jul 18 penumbral, visible from east Africa, Asia, Australia and the Pacific",
+        "2027 Aug 17 penumbral, visible from the Pacific and the Americas",
+        "2028 Jan 12 partial (Americas, Europe, Africa); 2028 Jul 06 partial",
+        "2028 Dec 31 total, 1h11m of totality, visible from Europe, Africa, Asia, Australia and the Pacific"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/moon/eclipses/",
+      "publisher": "NASA Science",
+      "title": "Lunar Eclipses",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the umbra is the inner part of Earth's shadow; the penumbra is the faint outer part",
+        "lunar eclipses occur at the full Moon phase",
+        "in a penumbral eclipse the Moon dims so slightly that it can be difficult to notice; if you don't know it is happening you might miss it"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/phase/phases2001.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Phases of the Moon: 2001 to 2100",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 new moons (UT) include 7 Jan 20:24, 6 Feb 15:56 (annular solar eclipse), 2 Aug 10:05 (total solar eclipse)",
+        "2027 full moons (UT): 22 Jan 12:17, 20 Feb 23:23 (penumbral lunar eclipse), 22 Mar 10:44, 20 Apr 22:27, 20 May 10:59, 19 Jun 00:44, 18 Jul 15:45, 17 Aug 07:29 (penumbral lunar eclipse), 15 Sep 23:04, 15 Oct 13:47, 14 Nov 03:26, 13 Dec 16:09",
+        "times are given in Universal Time"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "solar-vs-lunar-eclipses"
+    ],
+    "batch": [
+      "umbra-vs-penumbra",
+      "full-moon-calendar-2027",
+      "solar-eclipse-2027",
+      "astronomical-events-2027"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

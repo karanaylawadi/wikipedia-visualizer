@@ -42,11 +42,6 @@
   ],
   "faq": [
     {
-      "q": "Where do most earthquakes happen?",
-      "a": "Around the rim of the Pacific Ocean, where about 81 percent of the world's largest earthquakes occur.",
-      "source": 1
-    },
-    {
       "q": "What are aftershocks?",
       "a": "Smaller earthquakes in the same general area during the days to years after a larger one.",
       "source": 0
@@ -65,28 +60,109 @@
       "The fault slips suddenly and the stored energy spreads out as waves."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Plates move",
-          "sublabel": "Slowly, all the time",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M0 60 L210 60 L240 204 L0 204 Z",
+          "fill": "#C9B48A"
         },
         {
-          "label": "Edges stick",
-          "sublabel": "Friction locks fault",
-          "accent": "terracotta"
+          "type": "path",
+          "d": "M210 60 L430 60 L430 204 L240 204 Z",
+          "fill": "#B59A6E"
         },
         {
-          "label": "Sudden slip",
-          "sublabel": "Energy leaves as waves",
-          "accent": "sage"
+          "type": "path",
+          "d": "M210 60 L240 204",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 228,
+          "cy": 150,
+          "r": 20,
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 228,
+          "cy": 150,
+          "r": 36,
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 228,
+          "cy": 150,
+          "r": 6,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M190 170 L176 100",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M182 107 L176 100 L173 109",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M262 90 L276 160",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M270 153 L276 160 L279 151",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 184,
+          "y": 140,
+          "labelX": 160,
+          "labelY": 40,
+          "label": "Plates move slowly",
+          "anchor": "end"
+        },
+        {
+          "x": 220,
+          "y": 100,
+          "labelX": 250,
+          "labelY": 40,
+          "label": "Friction locks the fault",
+          "anchor": "start"
+        },
+        {
+          "x": 228,
+          "y": 150,
+          "labelX": 280,
+          "labelY": 190,
+          "label": "Slip sends out waves",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Diagram of a fault locking, bending and then slipping to cause an earthquake.",
-    "brief": "Block diagram of two crustal blocks along a vertical strike-slip fault with a fence drawn across the boundary. As the slider advances, the blocks' far edges move while the fault stays locked and the fence bends; at release the fence snaps offset and wave rings spread from the slip point."
+    "altText": "Cross-section of the ground split by a fault. Arrows show the two blocks moving in opposite directions, and rings spread from the point where the fault slips.",
+    "brief": "Shows how stress builds across a locked fault until the rock slips and sends out seismic waves."
   },
   "sources": [
     {

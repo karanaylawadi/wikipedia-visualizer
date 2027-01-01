@@ -1,0 +1,174 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-an-exoplanet",
+  "topic": "Exoplanet",
+  "wikipediaTitle": "Exoplanet",
+  "category": "Space",
+  "cluster": "A. Sky and stars",
+  "title": "What is an exoplanet?",
+  "seoTitle": "What Is an Exoplanet? Worlds Orbiting Other Stars",
+  "metaDescription": "An exoplanet is a planet outside our solar system. NASA has confirmed over 6,000, many found by the dip in starlight as a planet passes its star.",
+  "primaryQuery": "what is an exoplanet",
+  "relatedQueries": [
+    "how many exoplanets are there",
+    "types of exoplanets",
+    "what is a rogue planet",
+    "how many planets are in the milky way"
+  ],
+  "answer": "An exoplanet is a planet outside our solar system. Most orbit other stars, and they range from gas giants larger than Jupiter to small, rocky planets about the size of Earth or Mars.",
+  "body": [
+    "NASA has confirmed more than 6,000 exoplanets, out of the billions thought to exist. The first found orbiting a Sun-like star, 51 Pegasi b, was announced in October 1995.",
+    "Many are found indirectly. Telescopes such as TESS watch for a tiny dip in a star's light when a planet passes in front of it, an event called a transit."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Boiling metal or deep freeze",
+      "text": "Some exoplanets are hot enough to boil metal, while others are locked in a permanent deep freeze.",
+      "source": 0
+    },
+    {
+      "headline": "Planets without suns",
+      "text": "Some exoplanets have no star at all and wander through the galaxy in permanent darkness.",
+      "source": 0
+    },
+    {
+      "headline": "A dozen near-Earths",
+      "text": "Of about 1,030 planets confirmed by the Kepler telescope, a dozen are less than twice Earth's size and orbit in their star's habitable zone.",
+      "source": 1
+    },
+    {
+      "headline": "Trillions in the Milky Way",
+      "text": "With about 400 billion stars in our galaxy, NASA says its planet count is likely heading into the trillions.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"Astronomers see exoplanets through telescopes like Jupiter.\" Most are spotted indirectly, through their effect on their star's light.",
+  "visual": {
+    "controls": [
+      "Star",
+      "Planet crosses",
+      "Light dips"
+    ],
+    "notes": [
+      "A telescope measures the steady brightness of a distant star.",
+      "When a planet passes in front of the star, it blocks a little of the light.",
+      "The star's brightness dips briefly, revealing the planet: a transit."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 70,
+          "r": 44,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "circle",
+          "cx": 128,
+          "cy": 76,
+          "r": 8,
+          "fill": "#2B2B2B"
+        },
+        {
+          "type": "path",
+          "d": "M220 60 L270 60 L285 90 L315 90 L330 60 L410 60",
+          "stroke": "#8FD0F0",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M220 110 L410 110",
+          "stroke": "#4A5562",
+          "strokeWidth": 1,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 60,
+          "labelX": 40,
+          "labelY": 20,
+          "label": "Star",
+          "anchor": "middle"
+        },
+        {
+          "x": 128,
+          "y": 76,
+          "labelX": 180,
+          "labelY": 140,
+          "label": "Planet crosses",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 90,
+          "labelX": 320,
+          "labelY": 150,
+          "label": "Light dips",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "A yellow star with a small dark planet crossing its face, next to a light curve that drops while the planet passes and then recovers.",
+    "brief": "Shows the transit method, the most common way exoplanets are found."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/exoplanets/what-is-an-exoplanet/",
+      "publisher": "NASA Science",
+      "title": "What Is an Exoplanet?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "worlds orbiting other stars",
+        "gas giants larger than Jupiter to rocky planets about as big as Earth or Mars",
+        "hot enough to boil metal or locked in deep freeze",
+        "sunless rogues wandering in permanent darkness",
+        "Milky Way about 400 billion stars",
+        "planets heading into the trillions"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/exoplanets/",
+      "publisher": "NASA Science",
+      "title": "Exoplanets",
+      "accessed": "2027-01-01",
+      "supports": [
+        "more than 6,000 confirmed, out of billions",
+        "TESS watches for dips in starlight: transit",
+        "51 Pegasi b, first planet around a Sun-like star, October 1995",
+        "of 1,030 Kepler planets, a dozen under twice Earth's size in habitable zone"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-james-webb-space-telescope",
+      "what-is-a-galaxy",
+      "what-is-a-light-year",
+      "what-is-the-hubble-space-telescope"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

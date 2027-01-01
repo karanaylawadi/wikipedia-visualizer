@@ -52,18 +52,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Is the ozone hole healing?",
-      "a": "If progress continues, the Antarctic ozone hole could be back to 1980 levels by 2070.",
-      "source": 1
-    },
-    {
-      "q": "What does the ozone layer do?",
-      "a": "It protects Earth against most of the UVB radiation coming from the Sun.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The ozone hole is a literal hole in the sky.\" It is a large area of the stratosphere with extremely low amounts of ozone.",
   "visual": {
     "controls": [

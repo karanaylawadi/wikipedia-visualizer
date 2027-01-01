@@ -54,11 +54,6 @@
   ],
   "faq": [
     {
-      "q": "How does a wind turbine generate electricity?",
-      "a": "Lift from the wind turns the blades, which are connected to a drive shaft that turns an electric generator.",
-      "source": 1
-    },
-    {
       "q": "Do all wind turbines face into the wind?",
       "a": "No. Vertical-axis designs, such as the eggbeater-style Darrieus turbine, work whichever way the wind blows.",
       "source": 0
@@ -77,28 +72,106 @@
       "The spinning shaft turns a generator, which makes electricity."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Blades",
-          "sublabel": "Lift spins rotor",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 186,
+          "width": 430,
+          "height": 18,
+          "fill": "#8BA86A"
         },
         {
-          "label": "Gearbox",
-          "sublabel": "Speeds it up",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M205 186 L211 78 L219 78 L225 186 Z",
+          "fill": "#E8ECEF",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
         },
         {
-          "label": "Generator",
-          "sublabel": "Makes power",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 200,
+          "y": 60,
+          "width": 50,
+          "height": 18,
+          "fill": "#F4F6F8"
+        },
+        {
+          "type": "rect",
+          "x": 212,
+          "y": 63,
+          "width": 14,
+          "height": 12,
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "rect",
+          "x": 230,
+          "y": 63,
+          "width": 16,
+          "height": 12,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M198 66 L196 10 L204 12 L203 66 Z",
+          "fill": "#FFFFFF",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M196 72 L150 110 L154 116 L200 75 Z",
+          "fill": "#FFFFFF",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M203 73 L236 116 L242 112 L206 70 Z",
+          "fill": "#FFFFFF",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 69,
+          "r": 6,
+          "fill": "#C8CCD2"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 172,
+          "y": 92,
+          "labelX": 160,
+          "labelY": 60,
+          "label": "Lift spins the blades",
+          "anchor": "end"
+        },
+        {
+          "x": 219,
+          "y": 69,
+          "labelX": 260,
+          "labelY": 40,
+          "label": "Gearbox speeds up shaft",
+          "anchor": "start"
+        },
+        {
+          "x": 238,
+          "y": 69,
+          "labelX": 270,
+          "labelY": 100,
+          "label": "Generator makes power",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Three-step diagram of a wind turbine: blades, gearbox and generator.",
-    "brief": "Inside a wind turbine, from blade to generator."
+    "altText": "A three-bladed wind turbine on a tower, with the nacelle opened to show a gearbox and a generator behind the hub.",
+    "brief": "Shows the chain from blades to gearbox to generator inside a wind turbine."
   },
   "sources": [
     {

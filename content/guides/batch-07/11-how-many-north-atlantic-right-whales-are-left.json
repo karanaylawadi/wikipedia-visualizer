@@ -1,0 +1,136 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-many-north-atlantic-right-whales-are-left",
+  "topic": "North Atlantic right whale",
+  "wikipediaTitle": "North Atlantic right whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How many North Atlantic right whales are left?",
+  "seoTitle": "How Many North Atlantic Right Whales Are Left? About 380",
+  "metaDescription": "Only about 380 North Atlantic right whales remain, with about 70 breeding females. Fishing gear and ship strikes are the two leading causes of death.",
+  "primaryQuery": "how many north atlantic right whales are left",
+  "relatedQueries": [
+    "why are they called right whales",
+    "what threatens right whales",
+    "where do right whales give birth",
+    "what are callosities"
+  ],
+  "answer": "Only about 370 North Atlantic right whales are left. The latest NOAA Fisheries estimate, for 2023, is 372 whales, and fewer than 70 of them are females old enough to reproduce.",
+  "body": [
+    "The two leading causes of death are entanglement in fishing gear and collisions with ships. NOAA estimates that more than 85 percent of right whales have been entangled at least once.",
+    "Whalers called them the 'right' whales to hunt because they floated after being killed. The species has been listed as endangered since 1970, and scientists identify each whale by the pattern of rough patches, called callosities, on its head."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "151 whales in trouble",
+      "text": "Since June 2017, scientists have logged 151 right whales dead, seriously injured or sick, more than a fifth of the population.",
+      "source": 1
+    },
+    {
+      "headline": "20 calves in 2024",
+      "text": "Observers counted 20 right whale mothers with calves in 2024.",
+      "source": 1
+    },
+    {
+      "headline": "Lice-white patches",
+      "text": "The white callosities on a right whale's head get their colour from the whale lice that cover them.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where do right whales give birth?",
+      "a": "Pregnant females travel to shallow coastal waters off North Carolina, South Carolina, Georgia and Florida.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Whaling is still the main threat to right whales.\" Today the leading killers are fishing-gear entanglement and ship strikes.",
+  "visual": {
+    "controls": [
+      "Entanglement",
+      "Ship strikes"
+    ],
+    "notes": [
+      "Fishing gear entangles right whales; over 85 percent have been caught at least once.",
+      "Collisions with vessels are the other leading cause of death."
+    ],
+    "spec": {
+      "kind": "cause-effect",
+      "states": [
+        {
+          "cause": "Fishing gear",
+          "causeDetail": "Ropes and lines",
+          "bridge": "Entanglement",
+          "effect": "Injury or death",
+          "effectDetail": "85%+ entangled",
+          "tone": "terracotta"
+        },
+        {
+          "cause": "Ship traffic",
+          "causeDetail": "Busy coasts",
+          "bridge": "Vessel strikes",
+          "effect": "Injury or death",
+          "effectDetail": "Leading cause",
+          "tone": "cobalt"
+        }
+      ]
+    },
+    "altText": "Cause-and-effect diagram of the two leading threats to right whales.",
+    "brief": "Two main threats."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "North Atlantic Right Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "approximately 380 whales",
+        "about 70 reproductively active females",
+        "right whale because floated when killed",
+        "callosities white due to whale lice; identify individuals",
+        "entanglement and vessel strikes leading causes of death",
+        "over 85 percent entangled at least once",
+        "calving off NC, SC, Georgia, Florida",
+        "endangered since 1970"
+      ]
+    },
+    {
+      "url": "https://www.mmc.gov/priority-topics/species-of-concern/north-atlantic-right-whale/",
+      "publisher": "Marine Mammal Commission",
+      "title": "North Atlantic Right Whale",
+      "accessed": "2027-01-01",
+      "supports": [
+        "NMFS estimated 372 individuals for 2023 (95% interval 360-383)",
+        "fewer than 70 reproductive-age females",
+        "entanglement and vessel strikes greatest threat",
+        "Unusual Mortality Event since June 2017: 151 cases by 10 Jan 2025 (41 deaths, 39 serious injuries, 71 morbidity), more than 20% of population",
+        "20 mother/calf pairs in 2024"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-far-do-gray-whales-migrate",
+      "how-big-is-a-blue-whale",
+      "why-do-humpback-whales-migrate"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

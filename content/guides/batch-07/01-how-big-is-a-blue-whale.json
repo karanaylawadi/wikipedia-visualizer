@@ -1,0 +1,215 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-big-is-a-blue-whale",
+  "topic": "Blue whale",
+  "wikipediaTitle": "Blue whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "How big is a blue whale?",
+  "seoTitle": "How Big Is a Blue Whale? The Largest Animal Ever to Live",
+  "metaDescription": "Blue whales are the largest animals ever to live, reaching 110 feet and 330,000 pounds. The biggest can eat up to 6 tons of krill in a single day.",
+  "primaryQuery": "how big is a blue whale",
+  "relatedQueries": [
+    "largest animal ever",
+    "how much does a blue whale eat",
+    "how loud is a blue whale",
+    "how long do blue whales live"
+  ],
+  "answer": "Blue whales are the largest animals ever to live on Earth. They can grow up to 110 feet long and weigh up to 330,000 pounds.",
+  "body": [
+    "At up to 110 feet, a blue whale is almost twice as long as a humpback, which reaches about 60 feet. It can weigh up to 330,000 pounds, about 165 tons, which is more than three times a large male sperm whale.",
+    "That bulk runs on some of the smallest prey in the sea. A blue whale swims at a swarm of krill with its mouth open, then pushes the water out through baleen plates that work like a sieve. The biggest whales may eat up to 6 tons of krill a day.",
+    "Size did not protect them. Commercial whaling in the early 1900s cut their numbers sharply. Populations are now increasing but remain a small fraction of what they were, and the species is listed as endangered."
+  ],
+  "bodySources": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Heard 1,000 miles away",
+      "text": "In the right conditions, other whales may hear a blue whale's calls up to 1,000 miles away.",
+      "source": 0
+    },
+    {
+      "headline": "A lifespan like ours",
+      "text": "Blue whales are estimated to live around 80 to 90 years.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much bigger is a blue whale than a great white shark?",
+      "a": "About five times longer. A blue whale reaches 110 feet, while an adult white shark grows to about 21 feet.",
+      "source": 4
+    }
+  ],
+  "commonMistake": "\"Dinosaurs were bigger than any animal alive today.\" The blue whale is the largest animal ever to have lived.",
+  "visual": {
+    "controls": [
+      "Length",
+      "Weight"
+    ],
+    "notes": [
+      "Maximum lengths from NOAA Fisheries species pages. The blue whale is about five times as long as a white shark.",
+      "Maximum weights in US tons (2,000 lb). A blue whale outweighs a large male sperm whale more than three times over."
+    ],
+    "spec": {
+      "kind": "chart",
+      "chartType": "bar",
+      "scaleMode": "per-state",
+      "states": [
+        {
+          "subtitle": "Maximum length (feet)",
+          "data": [
+            {
+              "label": "Blue whale",
+              "value": 110,
+              "display": "110 ft",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Humpback",
+              "value": 60,
+              "display": "60 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "Sperm whale",
+              "value": 52,
+              "display": "52 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "Orca",
+              "value": 32,
+              "display": "32 ft",
+              "accent": "sage"
+            },
+            {
+              "label": "White shark",
+              "value": 21,
+              "display": "21 ft",
+              "accent": "terracotta"
+            }
+          ]
+        },
+        {
+          "subtitle": "Maximum weight (US tons)",
+          "data": [
+            {
+              "label": "Blue whale",
+              "value": 165,
+              "display": "165 t",
+              "accent": "cobalt"
+            },
+            {
+              "label": "Humpback",
+              "value": 40,
+              "display": "40 t",
+              "accent": "sage"
+            },
+            {
+              "label": "Sperm whale",
+              "value": 45,
+              "display": "45 t",
+              "accent": "sage"
+            },
+            {
+              "label": "Orca",
+              "value": 11,
+              "display": "11 t",
+              "accent": "sage"
+            },
+            {
+              "label": "White shark",
+              "value": 2.25,
+              "display": "2.3 t",
+              "accent": "terracotta"
+            }
+          ]
+        }
+      ]
+    },
+    "altText": "Bar charts comparing the maximum length and weight of a blue whale with a humpback, sperm whale, gray whale, orca and great white shark.",
+    "brief": "Puts the blue whale's size in context against five other well-known ocean giants, using NOAA Fisheries figures."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Blue Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "largest animals ever to live on our planet",
+        "up to 110 feet",
+        "up to 330,000 pounds",
+        "up to 6 tons of krill a day",
+        "among the loudest animals; heard up to 1,000 miles",
+        "lifespan 80 to 90 years",
+        "populations increasing; small fraction of pre-whaling; endangered"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Humpback Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "up to about 60 feet long and about 40 tons"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Sperm Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "males grow to about 52 feet and 45 tons"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/killer-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Killer Whale",
+      "accessed": "2026-12-27",
+      "supports": [
+        "up to 32 feet long and 11 tons"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/white-shark",
+      "publisher": "NOAA Fisheries",
+      "title": "White Shark",
+      "accessed": "2026-12-27",
+      "supports": [
+        "adults up to about 21 feet long and 4,500 pounds"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "why-do-humpback-whales-migrate",
+      "how-deep-do-sperm-whales-dive",
+      "how-far-do-gray-whales-migrate"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-29",
+    "blockers": []
+  }
+}

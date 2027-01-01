@@ -1,0 +1,159 @@
+{
+  "number": 18,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-higgs-boson",
+  "topic": "Higgs boson",
+  "wikipediaTitle": "Higgs boson",
+  "category": "Everyday science",
+  "cluster": "O. Physics and energy (new)",
+  "title": "What is the Higgs boson?",
+  "seoTitle": "What Is the Higgs Boson? The Particle Behind Mass",
+  "metaDescription": "The Higgs boson is the particle tied to the Higgs field, which gives mass to fundamental particles. Predicted in 1964, it was confirmed at CERN in 2012.",
+  "primaryQuery": "what is the higgs boson",
+  "relatedQueries": [
+    "what does the higgs field do",
+    "when was the higgs boson discovered",
+    "who predicted the higgs boson",
+    "why is it called the god particle"
+  ],
+  "answer": "The Higgs boson is the fundamental particle associated with the Higgs field. That field gives mass to other fundamental particles, such as electrons and quarks.",
+  "body": [
+    "Peter Higgs, François Englert and four other theorists proposed the particle in 1964. Confirming it required the Large Hadron Collider at CERN, the largest particle accelerator in the world.",
+    "Nearly 50 years later, in 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider confirmed it. Higgs and Englert shared the 2013 Nobel Prize in Physics.",
+    "No one sees a Higgs boson directly. It decays almost at once, so physicists searched their detector data for traces of its decay products. In March 2013, after analysing two and a half times more data, the teams concluded that some kind of Higgs boson had been found."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "One in a billion",
+      "text": "A Higgs boson appears in only about one in every billion collisions at the Large Hadron Collider.",
+      "source": 2
+    },
+    {
+      "headline": "Why light is massless",
+      "text": "Photons do not interact with the Higgs field, which is why they have no mass.",
+      "source": 2
+    },
+    {
+      "headline": "Announced 4 July 2012",
+      "text": "The ATLAS and CMS teams announced the new particle to a packed auditorium at CERN on 4 July 2012.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "What has been learned since 2012?",
+      "a": "Physicists saw the Higgs boson interact with tau leptons in 2016 and with top and bottom quarks in 2018.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"The Higgs boson gives everything all of its mass.\" The Higgs field gives mass to fundamental particles such as electrons and quarks.",
+  "visual": {
+    "controls": [
+      "Predicted",
+      "Confirmed",
+      "Nobel"
+    ],
+    "notes": [
+      "Higgs, Englert and others propose the particle in 1964.",
+      "ATLAS and CMS at CERN confirm it in 2012.",
+      "Higgs and Englert share the Nobel Prize in 2013."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1964",
+          "title": "Predicted",
+          "detail": "Six theorists",
+          "accent": "cobalt"
+        },
+        {
+          "date": "2012",
+          "title": "Confirmed",
+          "detail": "CERN's LHC",
+          "accent": "sage"
+        },
+        {
+          "date": "2013",
+          "title": "Nobel Prize",
+          "detail": "Higgs, Englert",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of the Higgs boson from prediction to Nobel Prize.",
+    "brief": "The Higgs boson in three dates."
+  },
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsthe-higgs-boson",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...the Higgs Boson",
+      "accessed": "2026-12-27",
+      "supports": [
+        "fundamental particle associated with the Higgs field",
+        "field gives mass to fundamental particles such as electrons and quarks",
+        "proposed 1964 by Higgs, Englert and four others",
+        "confirmed 2012 by ATLAS and CMS at CERN LHC",
+        "2013 Nobel Prize in Physics to Higgs and Englert"
+      ]
+    },
+    {
+      "url": "https://www.energy.gov/science/doe-explainsparticle-accelerators",
+      "publisher": "U.S. Department of Energy",
+      "title": "DOE Explains...Particle Accelerators",
+      "accessed": "2026-12-27",
+      "supports": [
+        "CERN's LHC largest particle accelerator in the world"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/physics/higgs-boson",
+      "publisher": "CERN",
+      "title": "The Higgs boson",
+      "accessed": "2027-01-01",
+      "supports": [
+        "4 July 2012 ATLAS and CMS announced the discovery at CERN",
+        "Higgs boson appears in about one in a billion LHC collisions",
+        "it decays into other particles; detectors record decay products",
+        "photons do not interact with the Higgs field, so have no mass",
+        "only particle with spin zero; March 2013 confirmed some kind of Higgs boson",
+        "interaction with tau leptons 2016; top and bottom quarks 2018"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-particle-accelerators-work",
+      "what-is-antimatter",
+      "what-are-neutrinos"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "Common mistake",
+      "resolution": "Restates DOE's scope ('mass to other fundamental particles'); does not add the composite-mass figure."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

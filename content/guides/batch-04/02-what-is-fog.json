@@ -36,31 +36,26 @@
   ],
   "facts": [
     {
-      "headline": "Super fog",
-      "text": "When wildfire smoke and water vapour combine, they can form super fog, so dense you could not see your hand in front of your face.",
-      "source": 0
-    },
-    {
       "headline": "Thousands of crashes",
       "text": "Thousands of driving accidents happen each year because of fog.",
       "source": 0
     },
     {
-      "headline": "Ice in the air",
-      "text": "Ice fog forms only at extremely cold temperatures and is common in parts of Alaska and Canada.",
-      "source": 0
+      "headline": "Dense means a quarter mile",
+      "text": "Forecasters call fog dense when it cuts visibility to a quarter of a mile or less.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "What is the difference between fog and a cloud?",
-      "a": "Fog is a cloud that touches the ground; both form when water vapour condenses or freezes into tiny droplets or crystals.",
-      "source": 0
+      "q": "Why does fog form on clear nights?",
+      "a": "On clear nights the ground loses heat to space, chilling the air just above it until its water vapour condenses. This is called radiation fog.",
+      "source": 1
     },
     {
-      "q": "What is freezing fog?",
-      "a": "Fog made of supercooled water that forms an icy layer as soon as it touches cold surfaces such as roads.",
-      "source": 0
+      "q": "How should you drive in fog?",
+      "a": "Use low-beam headlights, slow down and leave plenty of room, or wait until the fog clears.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Fog is smoke or mist rising from the ground.\" Ordinary fog is a cloud of tiny water droplets or ice crystals at ground level.",
@@ -131,6 +126,18 @@
         "super fog: wildfire smoke and water vapour; can't see hand",
         "thousands of driving accidents each year"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/mfl/visibility",
+      "publisher": "NOAA National Weather Service, Miami",
+      "title": "About Dense Fog and Smoke",
+      "accessed": "2027-01-01",
+      "supports": [
+        "dense when visibility lowered to a quarter mile or less",
+        "radiation fog: clear nights, ground radiates heat, cools air, vapor condenses",
+        "smoke plus fog can lower visibility to zero",
+        "drive with low beams, reduce speed, leave room"
+      ]
     }
   ],
   "links": {
@@ -146,7 +153,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

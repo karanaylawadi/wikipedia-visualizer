@@ -42,14 +42,14 @@
   ],
   "faq": [
     {
-      "q": "Why are rivers not salty if they flow into the sea?",
-      "a": "Rain keeps replacing river water with fresh water, so rivers don't build up salt. The ocean collects what all the rivers carry.",
-      "source": 1
-    },
-    {
       "q": "How salty is the ocean?",
       "a": "About 35 parts per thousand, or 3.5 percent dissolved salts by weight.",
       "source": 0
+    },
+    {
+      "q": "Is the ocean getting saltier?",
+      "a": "Not by much. NOAA says about the same tonnage of salt probably settles to the seafloor as sediment as rivers bring in, so the input and the loss roughly balance.",
+      "source": 1
     }
   ],
   "commonMistake": "\"The ocean is salty because rivers are salty.\" River water carries only traces of dissolved minerals. They concentrate over a very long time in the sea.",
@@ -117,16 +117,16 @@
       "accessed": "2026-12-26",
       "supports": [
         "rain replenishes rivers so they don't taste salty",
-        "ocean collects salt and minerals from all rivers"
+        "ocean collects salt and minerals from all rivers",
+        "about the same tonnage of salt probably deposited as sediment on ocean bottom, balancing input"
       ]
     }
   ],
   "links": {
-    "live": [
-      "spring-tides-vs-neap-tides",
-      "why-are-clouds-white"
-    ],
+    "live": [],
     "batch": [
+      "what-is-the-water-cycle",
+      "what-are-hydrothermal-vents",
       "what-causes-tides",
       "why-does-ice-float"
     ]

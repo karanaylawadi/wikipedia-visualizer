@@ -1,0 +1,212 @@
+{
+  "number": 1,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "slug": "chinese-new-year-2027",
+  "topic": "Chinese New Year 2027",
+  "wikipediaTitle": "Chinese New Year",
+  "category": "Time",
+  "cluster": "P. Sky calendar 2027 (new)",
+  "title": "When is Chinese New Year 2027?",
+  "seoTitle": "Chinese New Year 2027: Date, Lantern Festival and How It's Set",
+  "metaDescription": "Chinese New Year 2027 falls on Saturday 6 February and the Lantern Festival on 20 February. See how the Moon sets the date and which customs mark the season.",
+  "primaryQuery": "chinese new year 2027",
+  "relatedQueries": [
+    "lunar new year 2027",
+    "when is chinese new year 2027",
+    "lantern festival 2027",
+    "how is the chinese new year date set"
+  ],
+  "answer": "Chinese New Year 2027 falls on Saturday 6 February, the first day of the first lunar month in the Hong Kong Observatory calendar. It starts the Year of the Goat. The festival season closes with the Lantern Festival on the 15th day of the first month, Saturday 20 February.",
+  "body": [
+    "The date moves each year because it follows the Moon. The Hong Kong Observatory defines Lunar New Year's Day as the day of the second new moon after the winter solstice. The solstice falls on 22 December 2026 in Hong Kong, and the next new moon starts a lunar month on 8 January.",
+    "Lunar New Year celebrates the arrival of spring and is China's most important holiday. It is also widely celebrated in South Korea, Vietnam and countries with large overseas Chinese communities. Common customs include cleaning the house, eating symbolic foods and spending time with family.",
+    "The Spring Festival season lasts 15 days and ends on the evening of the Lantern Festival, the 15th day of the first month. The Year of the Goat then runs until 25 January 2028."
+  ],
+  "bodySources": [
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      4
+    ],
+    [
+      4,
+      1,
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Four minutes to midnight",
+      "text": "The new moon that starts the Year of the Goat arrives at 15:56 UTC on 6 February. That is 23:56 in Hong Kong and Beijing, just four minutes before midnight.",
+      "source": 5
+    },
+    {
+      "headline": "Ring of fire on New Year",
+      "text": "The same new moon causes an annular solar eclipse on 6 February, seen from South America and West Africa rather than China.",
+      "source": 6
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which zodiac animal is 2027?",
+      "a": "The Goat, also called the Ram. The Smithsonian describes 2027 as the Year of the Fire Goat; our Chinese zodiac guide explains the 60-year cycle behind the name.",
+      "source": 4
+    },
+    {
+      "q": "When is Chinese New Year 2028?",
+      "a": "Wednesday 26 January 2028, when the Year of the Monkey begins. That makes 25 January 2028 the last day of the Year of the Goat.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"Chinese New Year is the first new moon of the year.\" It is the second new moon after the December solstice, so the 8 January 2027 new moon does not count.",
+  "visual": {
+    "controls": [
+      "22 Dec",
+      "8 Jan",
+      "6 Feb",
+      "20 Feb"
+    ],
+    "notes": [
+      "The winter solstice on 22 December 2026 (Hong Kong time) starts the count.",
+      "The first new moon after the solstice begins the 12th lunar month on 8 January.",
+      "The second new moon after the solstice is Lunar New Year's Day: Saturday 6 February.",
+      "The 15th day of the first month is the Lantern Festival, which closes the season on 20 February."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "22 Dec 2026",
+          "title": "Winter solstice",
+          "accent": "cobalt"
+        },
+        {
+          "date": "8 Jan",
+          "title": "First new moon",
+          "accent": "sage"
+        },
+        {
+          "date": "6 Feb",
+          "title": "New Year's Day",
+          "accent": "terracotta"
+        },
+        {
+          "date": "20 Feb",
+          "title": "Lantern Festival",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline from the 22 December 2026 winter solstice to the first new moon on 8 January, Chinese New Year on 6 February and the Lantern Festival on 20 February 2027.",
+    "brief": "How the solstice and two new moons set the 2027 date."
+  },
+  "sources": [
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2027e.txt",
+      "publisher": "Hong Kong Observatory",
+      "title": "Gregorian-Lunar Calendar Conversion Table of 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 is Ding-wei, year of the Goat",
+        "1st lunar month begins 6 February 2027",
+        "Spring Commences (Lichun) on 4 February 2027",
+        "12th lunar month begins 8 January 2027",
+        "5 February 2027 is the 29th day of the 12th month",
+        "20 February 2027 is the 15th day of the 1st month, a Saturday",
+        "6 February 2027 is a Saturday"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2026e.txt",
+      "publisher": "Hong Kong Observatory",
+      "title": "Gregorian-Lunar Calendar Conversion Table of 2026",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Winter Solstice solar term on 22 December 2026"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/gts/time/calendar/text/files/T2028e.txt",
+      "publisher": "Hong Kong Observatory",
+      "title": "Gregorian-Lunar Calendar Conversion Table of 2028",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2028 is Wu-shen, year of the Monkey",
+        "1st lunar month begins 26 January 2028"
+      ]
+    },
+    {
+      "url": "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00506-what-year-is-it-today.html",
+      "publisher": "Hong Kong Observatory",
+      "title": "What year is it today?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "each heavenly stem is paired with an earthly branch to form the Gan-Zhi sexagenary cycle, repeated every 60 years",
+        "Lunar New Year's Day is the day of the second new moon after the winter solstice",
+        "the Observatory uses the first day of the first month to mark the change of Gan-Zhi"
+      ]
+    },
+    {
+      "url": "https://www.si.edu/es/node/677077",
+      "publisher": "Smithsonian Institution",
+      "title": "Lunar New Year Celebration",
+      "accessed": "2026-12-31",
+      "supports": [
+        "Year of the Fire Goat (or Ram) begins February 6, 2027",
+        "Lunar New Year celebrates the arrival of spring and the start of a new year on the lunisolar calendar",
+        "China's most important holiday, also widely celebrated in South Korea, Vietnam and countries with large overseas Chinese populations",
+        "the Spring Festival season lasts fifteen days and ends on the evening of the Lantern Festival",
+        "common customs include cleaning the house, eating symbolic foods and spending time with family"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/phase/phases2001.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Phases of the Moon: 2001 to 2100",
+      "accessed": "2026-12-31",
+      "supports": [
+        "2027 new moons (UT) include 7 Jan 20:24, 6 Feb 15:56 (annular solar eclipse), 2 Aug 10:05 (total solar eclipse)",
+        "2027 full moons (UT): 22 Jan 12:17, 20 Feb 23:23 (penumbral lunar eclipse), 22 Mar 10:44, 20 Apr 22:27, 20 May 10:59, 19 Jun 00:44, 18 Jul 15:45, 17 Aug 07:29 (penumbral lunar eclipse), 15 Sep 23:04, 15 Oct 13:47, 14 Nov 03:26, 13 Dec 16:09",
+        "times are given in Universal Time"
+      ]
+    },
+    {
+      "url": "https://eclipse.gsfc.nasa.gov/OH/OH2027.html",
+      "publisher": "NASA Goddard Space Flight Center",
+      "title": "Eclipses During 2027",
+      "accessed": "2026-12-31",
+      "supports": [
+        "annular solar eclipse 6 Feb 2027, greatest eclipse 16:00 UT, central duration 7m51s",
+        "penumbral lunar eclipses 20 Feb, 18 Jul and 17 Aug 2027",
+        "18 Jul penumbral magnitude 0.0014",
+        "total solar eclipse 2 Aug 2027, greatest eclipse 10:07 UT, central duration 6m23s",
+        "20 Feb penumbral magnitude 0.9266, umbral magnitude -0.0569, penumbral eclipse 21:12 to 01:13 UT",
+        "18 Jul penumbral eclipse 15:57 to 16:09 UT",
+        "17 Aug penumbral magnitude 0.5456, 05:24 to 09:03 UT",
+        "path width 282 km on 6 Feb and 258 km on 2 Aug"
+      ]
+    }
+  ],
+  "links": {
+    "live": [
+      "why-does-the-moon-change-shape"
+    ],
+    "batch": [
+      "chinese-zodiac-2027-year-of-the-fire-goat",
+      "full-moon-calendar-2027",
+      "solar-eclipse-2027",
+      "solstice-vs-equinox"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}

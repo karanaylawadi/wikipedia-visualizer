@@ -1,0 +1,152 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-smallest-sea-turtle",
+  "topic": "Kemp's ridley sea turtle",
+  "wikipediaTitle": "Kemp's ridley sea turtle",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "What is the smallest sea turtle?",
+  "seoTitle": "What Is the Smallest Sea Turtle? The Kemp's Ridley",
+  "metaDescription": "The Kemp's ridley is the world's smallest sea turtle at about 2 feet and up to 100 pounds. It is the only sea turtle that routinely nests in daytime.",
+  "primaryQuery": "what is the smallest sea turtle",
+  "relatedQueries": [
+    "where do kemp's ridley turtles nest",
+    "why do kemp's ridleys nest during the day",
+    "what do kemp's ridley turtles eat",
+    "are kemp's ridley turtles endangered"
+  ],
+  "answer": "The Kemp's ridley is the smallest sea turtle in the world. Adults are about 2 feet long and weigh 70 to 100 pounds.",
+  "body": [
+    "It is the only sea turtle species that routinely nests during the day. About 95 percent of all nesting happens in the Mexican state of Tamaulipas, with smaller numbers in Veracruz and Texas.",
+    "In 1947, tens of thousands of Kemp's ridleys nested near Rancho Nuevo in a single day. By 1985 the nest count had fallen to a record low of 702.",
+    "Nests then grew about 15 percent a year until 2009, before the rapid increase abruptly ended. The species is endangered, and accidental capture in fishing gear is its greatest threat."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Safety in numbers",
+      "text": "Kemp's ridleys nest together in mass arrivals called arribadas, swamping predators with more eggs than they can eat.",
+      "source": 1
+    },
+    {
+      "headline": "Nearly 20,000 nests",
+      "text": "After years of protection, nesting peaked at nearly 20,000 nests in 2009.",
+      "source": 1
+    },
+    {
+      "headline": "Crab lovers",
+      "text": "Once they move to shallow coastal waters, Kemp's ridleys prefer to eat crabs.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do Kemp's ridleys nest in the United States?",
+      "a": "Yes, in small numbers. About 55 females nest in Texas each year, many at Padre Island National Seashore, where US conservation efforts began in 1978.",
+      "source": 1
+    },
+    {
+      "q": "How long do Kemp's ridley eggs take to hatch?",
+      "a": "Each nest holds about 100 eggs, which hatch after 6 to 8 weeks. Warmer sand produces more females.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Sea turtles only nest at night.\" Kemp's ridleys routinely nest during the day.",
+  "visual": {
+    "controls": [
+      "1947",
+      "1985",
+      "2009"
+    ],
+    "notes": [
+      "Tens of thousands nest near Rancho Nuevo in a single day.",
+      "Nest count falls to a record low of 702.",
+      "After years of 15 percent growth, the rapid increase ends."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "1947",
+          "title": "Mass nesting",
+          "detail": "Tens of thousands",
+          "accent": "sage"
+        },
+        {
+          "date": "1985",
+          "title": "Record low",
+          "detail": "702 nests",
+          "accent": "terracotta"
+        },
+        {
+          "date": "2009",
+          "title": "Growth stalls",
+          "detail": "After ~15%/yr",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline of Kemp's ridley nesting numbers.",
+    "brief": "Collapse and recovery."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/kemps-ridley-turtle",
+      "publisher": "NOAA Fisheries",
+      "title": "Kemp's Ridley Turtle",
+      "accessed": "2026-12-27",
+      "supports": [
+        "smallest sea turtle in the world",
+        "70 to 100 pounds, 2 feet",
+        "only species routinely nesting during the day",
+        "95% of nesting in Tamaulipas, Mexico; Veracruz and Texas smaller",
+        "1947 tens of thousands near Rancho Nuevo in a day",
+        "record low of 702 nests in 1985",
+        "nests increased about 15% per year through 2009; abruptly ended 2010",
+        "crabs preferred food",
+        "endangered; bycatch greatest threat"
+      ]
+    },
+    {
+      "url": "https://www.nps.gov/pais/learn/nature/kridley.htm",
+      "publisher": "National Park Service, Padre Island National Seashore",
+      "title": "Kemp's Ridley Sea Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "about 55 females nest in Texas annually",
+        "peak of nearly 20,000 nests in 2009",
+        "U.S. joined conservation efforts in 1978 to boost nesting at Padre Island",
+        "each nest about 100 eggs, 6-8 weeks to hatch",
+        "warmer temperatures create females, cooler males",
+        "nest in groups called arribadas to overwhelm predators"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-deep-do-leatherback-turtles-dive",
+      "why-are-green-sea-turtles-called-green",
+      "how-did-the-hawksbill-turtle-get-its-name"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

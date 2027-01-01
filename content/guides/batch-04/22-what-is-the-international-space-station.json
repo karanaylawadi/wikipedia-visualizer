@@ -9,7 +9,7 @@
   "cluster": "J. Everyday technology (new)",
   "title": "What is the International Space Station?",
   "seoTitle": "What Is the International Space Station? Facts and Figures",
-  "metaDescription": "The ISS is a crewed lab circling Earth every 90 minutes at five miles a second. International crews have lived aboard continuously since November 2000.",
+  "metaDescription": "The International Space Station is a lab orbiting 250 miles up, home to crews since November 2000. It circles Earth every 90 minutes at five miles a second.",
   "primaryQuery": "what is the international space station",
   "relatedQueries": [
     "how fast does the iss travel",
@@ -17,16 +17,12 @@
     "how big is the iss",
     "how long has the iss been occupied"
   ],
-  "answer": "The International Space Station is a laboratory in orbit around Earth where crews live and work. It is run by five space agencies from 15 countries and has been continuously occupied since November 2000.",
+  "answer": "The International Space Station is a laboratory orbiting about 250 miles above Earth, where crews live and work. Its first piece, the Russian-built Zarya module, launched in 1998, and people have lived on board continuously since November 2000.",
   "body": [
-    "The station travels at about five miles a second and circles Earth about every 90 minutes. In 24 hours it makes 16 orbits, passing through 16 sunrises and sunsets.",
-    "It is huge for a spacecraft. The station is one yard shy of the length of an American football field including the end zones, and its mass is about 420,000 kilograms.",
-    "A crew of seven usually lives on board. Research done there involves scientists from more than 108 countries."
+    "The station travels at about five miles a second and circles Earth roughly every 90 minutes. In 24 hours it makes 16 orbits, so crews see 16 sunrises and sunsets a day.",
+    "It is huge for a spacecraft. The station is one yard shy of the length of an American football field including the end zones, and its mass is about 420,000 kilograms."
   ],
   "bodySources": [
-    [
-      0
-    ],
     [
       0
     ],
@@ -36,73 +32,126 @@
   ],
   "facts": [
     {
-      "headline": "16 sunrises a day",
-      "text": "In 24 hours, the space station makes 16 orbits of Earth, passing through 16 sunrises and sunsets.",
+      "headline": "25 years of company",
+      "text": "On 2 November 2025 the station marked 25 years of continuous human presence on board.",
+      "source": 1
+    },
+    {
+      "headline": "Visitors from 26 countries",
+      "text": "More than 280 people from 26 countries have visited the space station.",
+      "source": 1
+    },
+    {
+      "headline": "Science from 108 countries",
+      "text": "Researchers from more than 108 countries have taken part in work done on the space station.",
       "source": 0
     },
     {
-      "headline": "Almost a football field",
-      "text": "The ISS is one yard shy of the full length of an American football field, including the end zones.",
-      "source": 0
-    },
-    {
-      "headline": "Occupied since 2000",
-      "text": "People have lived on the station continuously since November 2000.",
+      "headline": "Five agencies, one station",
+      "text": "The station is run by five space agencies representing 15 countries, usually with a crew of seven.",
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How fast does the ISS travel?",
-      "a": "About five miles per second, circling Earth about every 90 minutes.",
-      "source": 0
-    },
-    {
-      "q": "Who runs the ISS?",
-      "a": "An international partnership of five space agencies from 15 countries.",
-      "source": 0
-    }
-  ],
-  "commonMistake": "\"Astronauts float because there is no gravity up there.\" The station is in orbit, continually falling around Earth, as explained in our satellite guide.",
+  "faq": [],
+  "commonMistake": "\"The space station is far out in space.\" It orbits only about 250 miles above Earth.",
   "visual": {
     "controls": [
-      "One orbit",
-      "One day"
+      "Solar arrays",
+      "Living modules",
+      "Orbit: 90 minutes"
     ],
     "notes": [
-      "One orbit of Earth takes about 90 minutes.",
-      "In 24 hours, the station makes 16 orbits and sees 16 sunrises."
+      "Wide solar arrays turn sunlight into electricity for the station.",
+      "Pressurised modules hold labs and living space for a crew of about seven.",
+      "The station circles Earth about every 90 minutes, 250 miles up."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "5 miles a second",
-          "causeDetail": "Orbital speed",
-          "bridge": "Circles Earth",
-          "effect": "~90 min per orbit",
-          "effectDetail": "One lap",
-          "tone": "cobalt"
+          "type": "circle",
+          "cx": 215,
+          "cy": 240,
+          "r": 130,
+          "fill": "#2F6FA8"
         },
         {
-          "cause": "24 hours",
-          "causeDetail": "One Earth day",
-          "bridge": "16 laps",
-          "effect": "16 sunrises",
-          "effectDetail": "And 16 sunsets",
-          "tone": "terracotta"
+          "type": "path",
+          "d": "M60 200 A200 120 0 0 1 370 200",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 130,
+          "y": 50,
+          "width": 170,
+          "height": 8,
+          "fill": "#C9C9C9"
+        },
+        {
+          "type": "rect",
+          "x": 190,
+          "y": 40,
+          "width": 50,
+          "height": 28,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "rect",
+          "x": 100,
+          "y": 20,
+          "width": 26,
+          "height": 70,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "rect",
+          "x": 304,
+          "y": 20,
+          "width": 26,
+          "height": 70,
+          "fill": "#F4B860"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 113,
+          "y": 30,
+          "labelX": 60,
+          "labelY": 20,
+          "label": "Solar arrays",
+          "anchor": "middle"
+        },
+        {
+          "x": 215,
+          "y": 54,
+          "labelX": 260,
+          "labelY": 110,
+          "label": "Living modules",
+          "anchor": "start"
+        },
+        {
+          "x": 340,
+          "y": 160,
+          "labelX": 380,
+          "labelY": 140,
+          "label": "Orbit: 90 minutes",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the ISS's speed, orbit time and daily sunrises.",
-    "brief": "Life at five miles a second."
+    "altText": "The space station drawn with a central white module row, a long truss and gold solar arrays at each end, above the curved blue edge of Earth with its orbit path.",
+    "brief": "Labels the main parts of the International Space Station and its orbit."
   },
   "sources": [
     {
       "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
       "publisher": "NASA",
       "title": "Space Station Facts and Figures",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "five miles per second",
         "orbits about every 90 minutes",
@@ -114,6 +163,18 @@
         "crew of seven",
         "researchers in more than 108 countries"
       ]
+    },
+    {
+      "url": "https://www.nasa.gov/international-space-station/",
+      "publisher": "NASA",
+      "title": "International Space Station",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched in 1998; Zarya anniversary",
+        "more than 280 individuals from 26 countries have visited",
+        "orbiting about 250 miles above Earth",
+        "2 November 2025: 25 years of continuous human presence"
+      ]
     }
   ],
   "links": {
@@ -121,7 +182,8 @@
     "batch": [
       "how-do-satellites-stay-in-orbit",
       "how-do-rockets-work",
-      "first-moon-landing"
+      "first-moon-landing",
+      "what-is-the-hubble-space-telescope"
     ]
   },
   "provenance": [
@@ -133,7 +195,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

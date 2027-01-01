@@ -1,0 +1,150 @@
+{
+  "number": 22,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-are-hurricanes-named",
+  "topic": "Tropical cyclone naming",
+  "wikipediaTitle": "Tropical cyclone naming",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "How are hurricanes named?",
+  "seoTitle": "How Are Hurricanes Named? WMO Lists and Retired Names",
+  "metaDescription": "Atlantic hurricane names come from World Meteorological Organization lists used on a six-year rotation. Names of very deadly or costly storms are retired.",
+  "primaryQuery": "how are hurricanes named",
+  "relatedQueries": [
+    "who names hurricanes",
+    "why do hurricanes have names",
+    "are hurricane names reused",
+    "when did hurricanes get male names"
+  ],
+  "answer": "Hurricane names come from lists set by the World Meteorological Organization, not by NOAA's National Hurricane Center. Atlantic storms use lists of male and female names on a six-year rotation.",
+  "body": [
+    "Names are used because short, easy-to-remember names are quicker and cause less confusion in written and spoken warnings. Before that, advisories about one storm were sometimes mistaken for warnings about another.",
+    "A list only changes when a storm is so deadly or costly that reusing its name would be inappropriate, and the name is retired. If a season has more than 21 named storms, a supplemental list is used.",
+    "Until the early 1950s, storms were tracked by year and order. The United States began using female names in 1953, and male names joined the Atlantic lists in 1979."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Six-year cycle",
+      "text": "Atlantic hurricane names are reused on a six-year rotation.",
+      "source": 0
+    },
+    {
+      "headline": "Five letters never used",
+      "text": "Atlantic name lists skip Q, U, X, Y and Z, but the eastern North Pacific list includes names such as Xavier, Yolanda and Zeke.",
+      "source": 1
+    },
+    {
+      "headline": "2026 returns in 2032",
+      "text": "Because the six lists rotate, the names used in the 2026 Atlantic season will come around again in 2032.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who names hurricanes?",
+      "a": "The World Meteorological Organization sets the naming procedure and lists.",
+      "source": 0
+    },
+    {
+      "q": "What happens after 21 named storms?",
+      "a": "In the Atlantic, storms beyond the 21st take names from an alternate list approved by the World Meteorological Organization. The eastern North Pacific switches after 24.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Forecasters pick hurricane names as storms form.\" Names come from WMO lists set in advance.",
+  "visual": {
+    "controls": [
+      "Early 1950s",
+      "1953",
+      "1979"
+    ],
+    "notes": [
+      "Until the early 1950s, storms are tracked by year and order.",
+      "1953: the United States begins using female names.",
+      "1979: male names join the Atlantic lists."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "Early 1950s",
+          "title": "Year and order",
+          "detail": "No names",
+          "accent": "sage"
+        },
+        {
+          "date": "1953",
+          "title": "Female names",
+          "detail": "US begins",
+          "accent": "cobalt"
+        },
+        {
+          "date": "1979",
+          "title": "Male names",
+          "detail": "Atlantic lists",
+          "accent": "terracotta"
+        }
+      ]
+    },
+    "altText": "Timeline of how hurricane naming changed.",
+    "brief": "How storms got their names."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/storm-names.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "Why Do We Name Tropical Storms and Hurricanes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "short names quicker, reduce confusion",
+        "earlier advisories confused between storms",
+        "WMO strict procedure; NHC does not control",
+        "male and female lists on six-year rotation",
+        "retired if so deadly or costly",
+        "supplemental list if more than 21",
+        "until early 1950s tracked by year and order",
+        "female names 1953",
+        "male and female Atlantic 1979"
+      ]
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/aboutnames.shtml",
+      "publisher": "NOAA National Hurricane Center",
+      "title": "Tropical Cyclone Names",
+      "accessed": "2027-01-01",
+      "supports": [
+        "six lists used in rotation and recycled every six years; 2026 list returns in 2032",
+        "names struck if storm so deadly or costly reuse would be inappropriate",
+        "Atlantic beyond 21 storms and eastern North Pacific beyond 24 use an alternate WMO list",
+        "Atlantic lists have no Q, U, X, Y or Z names; eastern North Pacific includes Xavier, Yolanda, Zeke"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-hurricanes-form",
+      "what-is-storm-surge",
+      "what-is-a-flash-flood"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

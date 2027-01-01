@@ -21,7 +21,8 @@
   "body": [
     "The Sun sends out a constant flow of charged particles called the solar wind. Energy from it builds up in Earth's magnetic field. When that energy is released, electrons race down the magnetic field lines toward the north and south magnetic poles.",
     "That is why auroras form in ovals centred on the magnetic poles. In big geomagnetic storms the oval spreads toward the equator, and people far from the Arctic get a show.",
-    "The colour depends on which gas is hit and how high. Oxygen gives the common green and, higher up, red. Nitrogen gives blue and, lower down, pink."
+    "The colour depends on which gas is hit and how high. Oxygen gives the common green and, higher up, red. Nitrogen gives blue and, lower down, pink.",
+    "Aurora glows somewhere on Earth nearly every night of the year, and it is usually brightest around midnight. The biggest displays come when a coronal mass ejection from the Sun reaches Earth and sets off a geomagnetic storm. Solar activity rises and falls on a cycle of about 11 years."
   ],
   "facts": [
     {
@@ -42,14 +43,14 @@
   ],
   "faq": [
     {
-      "q": "Why do auroras happen near the poles?",
-      "a": "Electrons follow Earth's magnetic field lines toward the magnetic poles, so the glow forms in rings around them.",
-      "source": 1
-    },
-    {
       "q": "What makes the aurora green?",
       "a": "Oxygen atoms struck by incoming particles, roughly 100 to 200 kilometres up, give off green light.",
       "source": 0
+    },
+    {
+      "q": "When is the best time to see the northern lights?",
+      "a": "Around midnight, when the aurora is usually most active and brightest. During strong geomagnetic storms, with a Kp index of 7 to 9, the auroral oval moves to lower latitudes.",
+      "source": 1
     }
   ],
   "commonMistake": "\"The northern lights are sunlight reflecting off polar ice.\" The light is emitted by gas in the upper atmosphere.",
@@ -117,7 +118,12 @@
         "electrons follow field lines to magnetic poles",
         "oval centred on magnetic pole",
         "oval moves to lower latitudes at high Kp",
-        "red aurora above 300 km"
+        "red aurora above 300 km",
+        "aurora seen somewhere on Earth nearly every night",
+        "aurora near midnight most active and brightest",
+        "CMEs produce the biggest geomagnetic storms",
+        "solar activity ~11-year cycle",
+        "Kp 7-9 bright aurora, oval moves to lower latitudes"
       ]
     }
   ],
@@ -126,8 +132,9 @@
       "why-is-the-sky-blue"
     ],
     "batch": [
-      "why-is-mars-red",
-      "what-color-is-the-sun"
+      "what-is-a-coronal-mass-ejection",
+      "what-is-a-solar-flare",
+      "what-are-sunspots"
     ]
   },
   "bodySources": [
@@ -140,6 +147,9 @@
     ],
     [
       0
+    ],
+    [
+      1
     ]
   ],
   "provenance": [

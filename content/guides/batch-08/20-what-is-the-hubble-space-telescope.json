@@ -1,0 +1,268 @@
+{
+  "number": 20,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-the-hubble-space-telescope",
+  "topic": "Hubble Space Telescope",
+  "wikipediaTitle": "Hubble Space Telescope",
+  "category": "Technology",
+  "cluster": "J. Everyday technology (new)",
+  "title": "What is the Hubble Space Telescope?",
+  "seoTitle": "What Is the Hubble Space Telescope? Facts Since 1990",
+  "metaDescription": "Hubble is a space telescope launched by shuttle Discovery in 1990. It orbits 300 miles up every 95 minutes and sees from ultraviolet to near-infrared light.",
+  "primaryQuery": "what is the hubble space telescope",
+  "relatedQueries": [
+    "when was hubble launched",
+    "how far can hubble see",
+    "how big is hubble",
+    "hubble vs james webb"
+  ],
+  "answer": "The Hubble Space Telescope is a NASA observatory that orbits about 300 miles (483 kilometres) above Earth. The space shuttle Discovery launched and deployed it in 1990, and it is named after the astronomer Edwin Hubble.",
+  "body": [
+    "Above the blurring atmosphere, Hubble sees from ultraviolet light through visible light and into the near-infrared, wavelengths from 115 to 2,500 nanometres. Its main mirror is 2.4 metres (94.5 inches) across and weighs 828 kilograms.",
+    "It circles Earth about every 95 minutes. Shuttle crews visited it five times to repair and upgrade it, so the telescope weighed about 12,200 kilograms after its last servicing mission, up from 10,800 at launch.",
+    "Its images have shown a comet crashing into Jupiter, new moons around Pluto and supermassive black holes in distant galaxies. More than 23,000 peer-reviewed papers have been published from its data."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "1.7 million looks",
+      "text": "Hubble has made more than 1.7 million observations in its lifetime.",
+      "source": 0
+    },
+    {
+      "headline": "Light 13.4 billion years old",
+      "text": "It has observed places more than 13.4 billion light-years from Earth.",
+      "source": 0
+    },
+    {
+      "headline": "A blurry start",
+      "text": "Hubble's main mirror had a flaw called spherical aberration. Astronauts fitted corrective mirrors, called COSTAR, in 1993 and removed them in 2009.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Did the James Webb telescope replace Hubble?",
+      "a": "No. Webb launched on 25 December 2021 and orbits the Sun about 1.5 million kilometres from Earth, studying infrared light, while Hubble keeps working in Earth orbit.",
+      "source": 1
+    },
+    {
+      "q": "What cameras does Hubble use?",
+      "a": "Its instruments include the Advanced Camera for Surveys and Wide Field Camera 3, plus spectrographs such as the Cosmic Origins Spectrograph.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Hubble is far out in space.\" It orbits only about 300 miles up, low enough for space shuttle crews to reach it five times.",
+  "visual": {
+    "controls": [
+      "Main mirror",
+      "Secondary mirror",
+      "Instruments",
+      "Solar panels"
+    ],
+    "notes": [
+      "Light enters the open end of the tube and travels to the 2.4-metre main mirror at the back.",
+      "The main mirror reflects light forward to a secondary mirror just 30.5 centimetres wide.",
+      "The secondary mirror sends the light back through a hole in the main mirror to the cameras and spectrographs.",
+      "Two solar panel wings power the telescope as it orbits every 95 minutes."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 110,
+          "y": 70,
+          "width": 230,
+          "height": 64,
+          "fill": "#C9CED6"
+        },
+        {
+          "type": "rect",
+          "x": 80,
+          "y": 74,
+          "width": 30,
+          "height": 56,
+          "fill": "#8C939E"
+        },
+        {
+          "type": "rect",
+          "x": 160,
+          "y": 20,
+          "width": 120,
+          "height": 30,
+          "fill": "#2E4A8A",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1
+        },
+        {
+          "type": "rect",
+          "x": 160,
+          "y": 154,
+          "width": 120,
+          "height": 30,
+          "fill": "#2E4A8A",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M220 50 L220 70 M220 134 L220 154",
+          "stroke": "#9BB4E8",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M132 74 Q122 102 132 130",
+          "stroke": "#1C3D82",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 94 L300 110",
+          "stroke": "#1C3D82",
+          "strokeWidth": 5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M420 84 L134 84 L298 100",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M420 120 L134 120 L298 104",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M298 102 L95 102",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 129,
+          "y": 82,
+          "labelX": 60,
+          "labelY": 40,
+          "label": "Main mirror",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 108,
+          "labelX": 320,
+          "labelY": 172,
+          "label": "Secondary mirror",
+          "anchor": "start"
+        },
+        {
+          "x": 95,
+          "y": 102,
+          "labelX": 60,
+          "labelY": 160,
+          "label": "Instruments",
+          "anchor": "middle"
+        },
+        {
+          "x": 220,
+          "y": 35,
+          "labelX": 330,
+          "labelY": 14,
+          "label": "Solar panels",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Side view of Hubble: a silver tube with solar panels above and below. Yellow lines show light entering from the right, bouncing off the main mirror at the back and a small secondary mirror, then passing to the instruments.",
+    "brief": "Shows how light travels through Hubble's mirrors to its instruments."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/",
+      "publisher": "NASA Science",
+      "title": "About Hubble",
+      "accessed": "2027-01-01",
+      "supports": [
+        "named for Edwin Hubble",
+        "launched and deployed by Discovery in 1990",
+        "300 miles (483 km); about 95 minutes",
+        "wavelengths ultraviolet through near-infrared, 115-2500 nm",
+        "primary mirror 94.5 in (2.4 m), 1,825 lb (828 kg)",
+        "24,000 lb (10,800 kg) at launch; 27,000 lb (12,200 kg) after SM4",
+        "43.5 ft (13.2 m) long; 14 ft (4.3 m) widest",
+        "more than 1.7 million observations",
+        "five servicing trips",
+        "over 23,000 papers",
+        "more than 13.4 billion light-years",
+        "instruments ACS, COS, STIS, WFC3, FGS, NICMOS",
+        "discoveries: comet hitting Jupiter, moons of Pluto, supermassive black holes"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/webb/",
+      "publisher": "NASA Science",
+      "title": "James Webb Space Telescope",
+      "accessed": "2027-01-01",
+      "supports": [
+        "launched Dec 25, 2021",
+        "orbits the Sun 1.5 million km from Earth",
+        "infrared"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/observatory/design/optics/",
+      "publisher": "NASA Science",
+      "title": "Hubble Optics",
+      "accessed": "2027-01-01",
+      "supports": [
+        "light reflects to secondary mirror then back through a hole in the primary (Cassegrain design)",
+        "secondary mirror 12 in (30.5 cm)",
+        "light directed into science and guidance instruments",
+        "spherical aberration; COSTAR installed 1993, removed 2009"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-james-webb-space-telescope",
+      "what-is-a-galaxy",
+      "how-old-is-the-universe",
+      "what-is-a-nebula"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Still orbits Earth'",
+      "resolution": "NASA's About Hubble page describes Hubble in the present tense as orbiting 300 miles above Earth."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

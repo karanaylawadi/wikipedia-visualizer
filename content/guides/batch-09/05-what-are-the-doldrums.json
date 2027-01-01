@@ -1,0 +1,235 @@
+{
+  "number": 5,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-are-the-doldrums",
+  "topic": "Intertropical Convergence Zone",
+  "wikipediaTitle": "Intertropical Convergence Zone",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What are the doldrums?",
+  "seoTitle": "What Are the Doldrums? The Calm Belt Near the Equator",
+  "metaDescription": "The doldrums are a belt near the equator where calm winds can strand sailing ships for weeks. Scientists call it the Inter-Tropical Convergence Zone, or ITCZ.",
+  "primaryQuery": "what are the doldrums",
+  "relatedQueries": [
+    "where are the doldrums",
+    "why are there no winds in the doldrums",
+    "what is the itcz",
+    "doldrums vs horse latitudes"
+  ],
+  "answer": "The doldrums are a belt around Earth near the equator where sailing ships sometimes get stuck on windless waters. Scientists call it the Inter-Tropical Convergence Zone, or ITCZ.",
+  "body": [
+    "The belt extends about five degrees north and south of the equator. Intense sunlight heats the surface, pushing warm, moist air upward, where it cools and forms persistent bands of showers and storms.",
+    "Because the air mostly rises, there is often little wind at the surface, and ships could be becalmed for weeks. The ITCZ shifts with the seasons, bringing rainy and dry seasons to the tropics in both hemispheres."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Becalmed for weeks",
+      "text": "The doldrums can leave sailing ships becalmed for weeks.",
+      "source": 0
+    },
+    {
+      "headline": "Pronounced 'itch'",
+      "text": "The doldrums' scientific name, the ITCZ, is pronounced 'itch'.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are the doldrums different from the horse latitudes?",
+      "a": "The doldrums sit near the equator, where air rises; the horse latitudes sit near 30 degrees, under high pressure.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"The doldrums are dry.\" Rising air there forms persistent bands of showers and storms.",
+  "visual": {
+    "controls": [
+      "Heating",
+      "Rising air",
+      "Calm surface"
+    ],
+    "notes": [
+      "Intense sunlight heats the surface near the equator.",
+      "Warm, moist air rises, cools and forms bands of showers and storms.",
+      "Because the air mostly rises, surface winds are often calm and ships can be becalmed."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 168,
+          "width": 430,
+          "height": 36,
+          "fill": "#5B8DB8"
+        },
+        {
+          "type": "circle",
+          "cx": 60,
+          "cy": 30,
+          "r": 14,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 52,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 226,
+          "cy": 44,
+          "r": 22,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 252,
+          "cy": 54,
+          "r": 16,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M226 160 L226 80",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M218 92 L226 78 L234 92",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M20 158 L180 158",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M170 152 L182 158 L170 164",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M410 158 L272 158",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M282 152 L270 158 L282 164",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M206 166 L246 166 L238 175 L214 175 Z",
+          "fill": "#8C6D53"
+        },
+        {
+          "type": "path",
+          "d": "M226 166 L226 146",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 74,
+          "y": 30,
+          "labelX": 90,
+          "labelY": 16,
+          "label": "Strong sun heats the sea",
+          "anchor": "start"
+        },
+        {
+          "x": 226,
+          "y": 110,
+          "labelX": 250,
+          "labelY": 104,
+          "label": "Warm air rises into storms",
+          "anchor": "start"
+        },
+        {
+          "x": 226,
+          "y": 148,
+          "labelX": 200,
+          "labelY": 136,
+          "label": "Calm winds at the surface",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Cross-section of the equator: the Sun heats the sea, warm air rises into storm clouds, and a sailing ship sits on calm water where surface winds meet.",
+    "brief": "Shows why the doldrums are calm: the air near the equator mostly rises instead of blowing across the surface."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/doldrums.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are the Doldrums?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "belt near the equator, sailing ships stuck on windless waters",
+        "ITCZ, pronounced itch",
+        "about five degrees north and south",
+        "solar heating, warm moist air rises, showers and storms",
+        "can becalm sailing ships for weeks",
+        "seasonal shifts bring wet and dry seasons"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Are the Horse Latitudes?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "about 30 degrees north and south",
+        "calm winds, high pressure"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-the-horse-latitudes",
+      "why-is-the-equator-hotter-than-the-poles",
+      "what-causes-wind"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-27",
+    "blockers": []
+  }
+}

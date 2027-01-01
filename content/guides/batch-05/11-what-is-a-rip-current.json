@@ -1,0 +1,227 @@
+{
+  "number": 11,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "what-is-a-rip-current",
+  "topic": "Rip current",
+  "wikipediaTitle": "Rip current",
+  "category": "Ocean",
+  "cluster": "E. Ocean and water",
+  "title": "What is a rip current?",
+  "seoTitle": "What Is a Rip Current? How to Escape One Safely",
+  "metaDescription": "Rip currents are narrow channels of fast water flowing away from shore at up to 8 feet a second. Escape by swimming parallel to the beach, not against it.",
+  "primaryQuery": "what is a rip current",
+  "relatedQueries": [
+    "how to escape a rip current",
+    "rip current vs rip tide",
+    "how fast are rip currents",
+    "how many people die from rip currents"
+  ],
+  "answer": "A rip current is a powerful, narrow channel of fast-moving water flowing away from the shore. Rip currents can move at up to eight feet per second, faster than an Olympic swimmer. They form along ocean coasts and on the shores of the Great Lakes.",
+  "body": [
+    "If you are caught in one, do not fight it. Swim parallel to the shore until you are out of the current, then swim back to land at an angle.",
+    "Swimmers who panic and try to swim straight back to shore can drown from exhaustion. In the United States, lifeguards rescue tens of thousands of people from rip currents each year, and an estimated 100 are killed.",
+    "A rip current is not the same as a rip tide. Rip tides are tidal currents flowing through inlets and the mouths of estuaries."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Faster than an Olympian",
+      "text": "Rip currents can flow at up to eight feet per second, faster than an Olympic swimmer.",
+      "source": 0
+    },
+    {
+      "headline": "Calm days are not safe days",
+      "text": "Rip currents often form on calm, sunny days, when the sea looks inviting.",
+      "source": 1
+    },
+    {
+      "headline": "Great Lakes too",
+      "text": "Rip currents occur on the shores of the Great Lakes as well as on ocean coasts.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are lifeguarded beaches really safer?",
+      "a": "Yes. The US Lifesaving Association puts the chance of drowning at a beach with lifeguards at 1 in 18 million.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Rip currents pull you under.\" They pull you away from shore; the danger comes from exhaustion while fighting them.",
+  "visual": {
+    "controls": [
+      "The rip",
+      "Swim parallel",
+      "Angle back"
+    ],
+    "notes": [
+      "A rip current is a narrow channel of fast water flowing away from shore, at up to eight feet per second.",
+      "Don't fight it. Swim parallel to the shore until you are out of the current.",
+      "Then swim back to land at an angle. Swimmers who try to swim straight back against the current can drown from exhaustion."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 150,
+          "fill": "#A9C8DD"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 150,
+          "width": 430,
+          "height": 54,
+          "fill": "#E8D9B5"
+        },
+        {
+          "type": "path",
+          "d": "M190 150 L240 150 L236 14 L194 14 Z",
+          "fill": "#7FA6C4"
+        },
+        {
+          "type": "path",
+          "d": "M0 100 L185 100 M245 100 L430 100 M0 60 L185 60 M245 60 L430 60",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M215 140 L215 30",
+          "fill": "none",
+          "stroke": "#2F4F7F",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M219 38 L215 30 L211 38",
+          "fill": "none",
+          "stroke": "#2F4F7F",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 222,
+          "cy": 112,
+          "r": 5,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M230 112 L330 112",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M322 116 L330 112 L322 108",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M330 112 L372 146",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M363 144 L372 146 L369 138",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 70,
+          "labelX": 180,
+          "labelY": 36,
+          "label": "Rip flows out to sea",
+          "anchor": "end"
+        },
+        {
+          "x": 270,
+          "y": 112,
+          "labelX": 285,
+          "labelY": 92,
+          "label": "Swim parallel to shore",
+          "anchor": "start"
+        },
+        {
+          "x": 352,
+          "y": 130,
+          "labelX": 340,
+          "labelY": 180,
+          "label": "Then angle back to land",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Top-down view of a beach: a narrow rip channel cuts through the lines of breaking waves and flows out to sea. A swimmer's escape path runs parallel to the shore, then angles back to the sand.",
+    "brief": "Shows the safe way out of a rip current, following NOAA's advice: swim parallel to shore, then angle back."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What Is a Rip Current?",
+      "accessed": "2026-12-27",
+      "supports": [
+        "powerful, narrow channels of fast-moving water",
+        "up to eight feet per second, faster than an Olympic swimmer",
+        "East, Gulf, West coasts and Great Lakes",
+        "don't fight; swim parallel then at an angle",
+        "panicked swimmers swimming straight back risk drowning from fatigue",
+        "tens of thousands rescued yearly; about 100 killed",
+        "rip tides are tidal currents through inlets and estuary mouths"
+      ]
+    },
+    {
+      "url": "https://www.weather.gov/safety/ripcurrent",
+      "publisher": "NOAA National Weather Service",
+      "title": "Rip Current Safety",
+      "accessed": "2027-01-01",
+      "supports": [
+        "chance of drowning at a beach with lifeguards is 1 in 18 million (USLA)",
+        "rip currents often form on calm, sunny days",
+        "check beach forecast; talk to lifeguard; swim at lifeguarded beaches"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-ocean-waves",
+      "what-causes-tides",
+      "what-is-a-king-tide"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

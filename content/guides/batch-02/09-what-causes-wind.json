@@ -36,33 +36,22 @@
   ],
   "facts": [
     {
-      "headline": "It starts with temperature",
-      "text": "NOAA calls temperature the surprising main cause of wind: the Sun heats the air unevenly.",
-      "source": 0
-    },
-    {
-      "headline": "Turning right",
-      "text": "The Coriolis force makes moving air in the Northern Hemisphere turn to the right.",
+      "headline": "Named for where it starts",
+      "text": "Winds are named for the direction they come from, so a west wind blows from the west.",
       "source": 1
     },
     {
-      "headline": "Rough ground, slower wind",
-      "text": "Friction with Earth's rough surface slows the wind near the ground.",
+      "headline": "Tight isobars, strong wind",
+      "text": "On weather maps, closely packed isobars mean pressure changes quickly, and wind speed rises with that gradient.",
       "source": 1
-    }
-  ],
-  "faq": [
-    {
-      "q": "Why does wind blow from high to low pressure?",
-      "a": "Gases move from high-pressure areas to low-pressure areas, and the pressure gradient force pushes air to even out the difference.",
-      "source": 0
     },
     {
-      "q": "What is the Coriolis effect?",
-      "a": "The turning of moving air caused by Earth's rotation. In the Northern Hemisphere it turns air to the right.",
+      "headline": "Circling highs and lows",
+      "text": "In the Northern Hemisphere, wind circles clockwise around high pressure and counter-clockwise around low pressure.",
       "source": 1
     }
   ],
+  "faq": [],
   "commonMistake": "\"Wind blows straight from high to low pressure.\" Earth's rotation and friction bend and slow it along the way.",
   "visual": {
     "controls": [
@@ -151,7 +140,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

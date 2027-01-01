@@ -1,0 +1,136 @@
+{
+  "number": 4,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "how-old-is-the-earth",
+  "topic": "Age of Earth",
+  "wikipediaTitle": "Age of Earth",
+  "category": "Earth",
+  "cluster": "G. Restless Earth",
+  "title": "How old is the Earth?",
+  "seoTitle": "How Old Is the Earth? 4.54 Billion Years, and How We Know",
+  "metaDescription": "Earth is about 4.54 billion years old, within 1 percent. The figure comes from dating meteorites and old lead ores, because the first rocks were recycled.",
+  "primaryQuery": "how old is the earth",
+  "relatedQueries": [
+    "how do scientists know the age of the earth",
+    "oldest rock on earth",
+    "oldest mineral on earth",
+    "what is radiometric dating"
+  ],
+  "answer": "Earth is about 4.54 billion years old, with an uncertainty of less than 1 percent. Scientists worked this out by measuring radioactive decay in meteorites and in Earth's oldest lead ores, because the planet's first rocks have long since been recycled.",
+  "body": [
+    "Plate tectonics has destroyed or reworked Earth's earliest crust, so no rock survives from the planet's birth. Meteorites fill the gap: they formed with the rest of the solar system and date its birth to between 4.53 and 4.58 billion years ago.",
+    "The oldest known Earth rocks are the Acasta Gneisses of northwestern Canada, at about 4.03 billion years. Tiny zircon crystals from the Jack Hills of Western Australia are older still, about 4.4 billion years."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "An early ocean?",
+      "text": "The Jack Hills zircons formed at about 680 °C, the temperature at which wet rock melts, a clue that liquid water existed on the young Earth.",
+      "source": 1
+    },
+    {
+      "headline": "Sediment from the seafloor",
+      "text": "Oxygen in the zircons leans toward the heavy isotope oxygen-18, which fits magma made from sediments on an ancient ocean floor.",
+      "source": 1
+    },
+    {
+      "headline": "Moon rocks agree",
+      "text": "The oldest Moon rocks brought back by the Apollo and Luna missions are 4.4 to 4.5 billion years old.",
+      "source": 0
+    }
+  ],
+  "faq": [],
+  "commonMistake": "\"The age of Earth comes from dating its oldest rock.\" Those rocks are younger than Earth; the 4.54-billion-year figure comes from meteorites and lead ores.",
+  "visual": {
+    "controls": [
+      "Solar system",
+      "Oldest crystals",
+      "Oldest rock"
+    ],
+    "notes": [
+      "Meteorites date the solar system's birth to 4.53–4.58 billion years ago.",
+      "Western Australian zircons are up to 4.3 billion years old.",
+      "Canada's Acasta Gneisses are about 4.03 billion years old."
+    ],
+    "spec": {
+      "kind": "timeline",
+      "background": "light",
+      "events": [
+        {
+          "date": "4.54 bn yrs ago",
+          "title": "Earth forms",
+          "detail": "From meteorites",
+          "accent": "terracotta"
+        },
+        {
+          "date": "4.3 bn yrs ago",
+          "title": "Oldest crystals",
+          "detail": "Zircon, Australia",
+          "accent": "sage"
+        },
+        {
+          "date": "4.03 bn yrs ago",
+          "title": "Oldest rock",
+          "detail": "Acasta, Canada",
+          "accent": "cobalt"
+        }
+      ]
+    },
+    "altText": "Timeline from Earth's formation to its oldest crystals and rocks.",
+    "brief": "Earth's oldest dates."
+  },
+  "sources": [
+    {
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+      "publisher": "USGS",
+      "title": "Age of the Earth",
+      "accessed": "2026-12-27",
+      "supports": [
+        "4.54 billion years, uncertainty less than 1 percent",
+        "from lead isotopes in meteorites and oldest lead ores",
+        "oldest rocks recycled by plate tectonics",
+        "at least 4.3 billion from oldest rocks and crystals",
+        "meteorites 4.53-4.58 billion years",
+        "Moon rocks 4.4-4.5 billion",
+        "Acasta Gneisses 4.03 billion, near Great Slave Lake",
+        "Western Australia zircons up to 4.3 billion, oldest materials",
+        "radiometric dating of long-lived isotopes"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean/",
+      "publisher": "NASA Earth Observatory",
+      "title": "Ancient Crystals Suggest Earlier Ocean",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Jack Hills zircons 4.4 billion years old",
+        "Jack Hills in Western Australia, about 800 km from Perth",
+        "crystals formed about 680 C, temperature at which water-saturated rock melts: points to liquid water",
+        "oxygen isotopes consistent with ancient ocean floor"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-old-is-the-universe",
+      "how-was-the-grand-canyon-formed",
+      "what-is-the-ring-of-fire"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "number": 10,
+  "status": "draft-for-review",
+  "reviewed": "2026-12-27",
+  "slug": "why-are-beluga-whales-white",
+  "topic": "Beluga whale",
+  "wikipediaTitle": "Beluga whale",
+  "category": "Nature",
+  "cluster": "N. Ocean life (new)",
+  "title": "Why are beluga whales white?",
+  "seoTitle": "Why Are Beluga Whales White? The Canaries of the Sea",
+  "metaDescription": "Beluga calves are born dark gray and turn white as they mature. Called canaries of the sea for their chirps and whistles, belugas live in the Arctic.",
+  "primaryQuery": "why are beluga whales white",
+  "relatedQueries": [
+    "are beluga whales born white",
+    "why are belugas called canaries of the sea",
+    "where do beluga whales live",
+    "how long do beluga whales live"
+  ],
+  "answer": "Beluga whales are not born white. Calves are dark gray and gradually lighten with age, becoming white when they reach maturity.",
+  "body": [
+    "Belugas live among the ice floes of the Arctic Ocean and nearby seas, around Alaska, Russia, Canada and Greenland. Blubber and thick skin help them survive the freezing water, and some populations shed their outer skin each summer by rubbing against coarse gravel in shallow water.",
+    "A rounded 'melon' on top of the head focuses and shapes their sounds, including echolocation clicks. Their whistles, squeals, moos, chirps and clicks earned them the nickname 'canaries of the sea'.",
+    "Alaska's Cook Inlet belugas show how quickly a population can fall. They declined from about 1,300 whales in 1979 to an estimated 279 in 2018, and the best current estimate of 331 may mean they are stabilising."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      0
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A nodding whale",
+      "text": "Beluga neck bones are not fused, so they can nod and turn their heads.",
+      "source": 0
+    },
+    {
+      "headline": "Skin on fast-forward",
+      "text": "When belugas moult each summer, their skin grows about 100 times faster than normal.",
+      "source": 1
+    },
+    {
+      "headline": "830 miles upriver",
+      "text": "One beluga was recorded 830 miles up Alaska's Yukon River in the 1980s.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "How big are beluga whales?",
+      "a": "Adults grow up to 16 feet long and average about 3,150 pounds.",
+      "source": 0
+    },
+    {
+      "q": "What do beluga whales eat?",
+      "a": "Fish such as salmon, eulachon, cod, herring, smelt and flatfish, plus octopus, squid, crabs and shrimp.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Belugas are white from birth.\" Calves are dark gray and whiten with age.",
+  "visual": {
+    "controls": [
+      "Melon",
+      "Flexible neck",
+      "White adult",
+      "Gray calf"
+    ],
+    "notes": [
+      "The melon focuses and shapes beluga sounds, including echolocation clicks.",
+      "Unfused neck bones let belugas nod and turn their heads.",
+      "Adults are white once they reach maturity.",
+      "Calves are born dark gray and lighten as they age."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M60 96 Q120 58 262 76 Q320 84 342 96 Q322 114 262 116 Q120 134 60 106 L28 126 L40 98 L24 76 Z",
+          "fill": "#F4F4EF",
+          "stroke": "#B8B2A6",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 326,
+          "cy": 86,
+          "r": 13,
+          "fill": "#F4F4EF",
+          "stroke": "#B8B2A6",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M292 80 Q286 98 294 114",
+          "stroke": "#B8B2A6",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M150 168 Q180 150 240 158 Q262 161 272 168 Q262 176 240 178 Q180 186 150 173 L134 184 L140 168 L132 156 Z",
+          "fill": "#6B7480"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 330,
+          "y": 80,
+          "labelX": 380,
+          "labelY": 36,
+          "label": "Melon",
+          "anchor": "start"
+        },
+        {
+          "x": 290,
+          "y": 98,
+          "labelX": 330,
+          "labelY": 150,
+          "label": "Flexible neck",
+          "anchor": "start"
+        },
+        {
+          "x": 170,
+          "y": 84,
+          "labelX": 120,
+          "labelY": 30,
+          "label": "White adult",
+          "anchor": "middle"
+        },
+        {
+          "x": 210,
+          "y": 170,
+          "labelX": 150,
+          "labelY": 200,
+          "label": "Gray calf",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Side view of a white adult beluga showing its rounded melon and flexible neck, with a smaller dark gray calf below.",
+    "brief": "Shows the colour change from gray calf to white adult and the features that make belugas unusual among whales."
+  },
+  "sources": [
+    {
+      "url": "https://www.fisheries.noaa.gov/species/beluga-whale",
+      "publisher": "NOAA Fisheries",
+      "title": "Beluga Whale",
+      "accessed": "2026-12-30",
+      "supports": [
+        "calves dark gray, lighten with age, white at maturity",
+        "Arctic Ocean among ice floes; Alaska, Russia, Canada, Greenland",
+        "blubber and thick skin; summer molt rubbing on gravel",
+        "melon focuses vocalizations incl. echolocation clicks",
+        "canaries of the sea",
+        "Cook Inlet about 1,300 in 1979 to 279 in 2018; current estimate 331",
+        "neck vertebrae not fused",
+        "up to 90 years; up to 16 feet; average 3,150 pounds",
+        "diet list"
+      ]
+    },
+    {
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beluga.printerfriendly",
+      "publisher": "Alaska Department of Fish and Game",
+      "title": "Beluga Whale Species Profile",
+      "accessed": "2027-01-01",
+      "supports": [
+        "born gray, turn white with age; calves about 5 ft and 90-130 lb",
+        "adults 11-15 ft; 1,000-3,300 lb",
+        "molt each summer by rubbing on the bottom; skin grows about 100 times faster",
+        "wider range of sounds than any other marine mammal; 'sea canary'",
+        "one beluga documented 830 miles up the Yukon River; Bering Sea belugas migrate over 1,500 miles to the Mackenzie delta",
+        "five Alaska stocks; Cook Inlet listed endangered October 2008"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "are-orcas-dolphins",
+      "how-long-do-bottlenose-dolphins-live",
+      "what-is-permafrost"
+    ]
+  },
+  "provenance": [
+    {
+      "date": "2026-12-27",
+      "note": "'Stays with mother'",
+      "resolution": "Removed on re-read: NOAA's beluga page excerpt does not say this. Replaced with a sourced point."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}
