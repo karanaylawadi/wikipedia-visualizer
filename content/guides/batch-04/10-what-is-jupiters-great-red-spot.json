@@ -46,18 +46,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How big is the Great Red Spot?",
-      "a": "About twice as wide as Earth.",
-      "source": 0
-    },
-    {
-      "q": "How deep does the Great Red Spot go?",
-      "a": "Juno's gravity data suggest about 500 kilometres below the cloud tops.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Great Red Spot is a mountain or a feature on Jupiter's surface.\" It is a storm in Jupiter's clouds.",
   "visual": {
     "controls": [

@@ -52,18 +52,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Who was on Apollo 11?",
-      "a": "Neil Armstrong, Buzz Aldrin and Michael Collins.",
-      "source": 0
-    },
-    {
-      "q": "How long did Armstrong and Aldrin spend outside on the Moon?",
-      "a": "About two and a half hours exploring the surface.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"All three Apollo 11 astronauts walked on the Moon.\" Michael Collins stayed in orbit in the command module Columbia.",
   "visual": {
     "controls": [

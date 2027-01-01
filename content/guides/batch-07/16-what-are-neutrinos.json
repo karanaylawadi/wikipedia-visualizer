@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why are neutrinos called ghost particles?",
-      "a": "Once produced, they almost never interact with other matter.",
-      "source": 0
-    },
-    {
-      "q": "How many types of neutrinos are there?",
-      "a": "Three known types: electron, muon and tau neutrinos.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Particles from space would be stopped by our bodies.\" Neutrinos pass straight through you by the trillions every second.",
   "visual": {
     "controls": [

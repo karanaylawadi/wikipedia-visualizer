@@ -57,11 +57,6 @@
       "q": "Why don't satellites fall down?",
       "a": "They do fall, but they move sideways fast enough that they never hit the planet.",
       "source": 0
-    },
-    {
-      "q": "What is a geostationary orbit?",
-      "a": "An orbit about 23,000 miles above the equator that takes exactly 24 hours, so the satellite stays over the same spot.",
-      "source": 0
     }
   ],
   "commonMistake": "\"There is no gravity in orbit.\" Gravity is what keeps a satellite in orbit; without it, the satellite would fly off in a straight line.",

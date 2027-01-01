@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where did mermaid legends come from?",
-      "a": "They appear in maritime cultures worldwide, from Homer's Odyssey to Far Eastern and Aboriginal Australian stories.",
-      "source": 0
-    },
-    {
-      "q": "Has science found any mermaids?",
-      "a": "No. No evidence of aquatic humanoids has ever been found.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Unexplored oceans mean mermaids could be hiding there.\" No evidence of aquatic humanoids has ever been found.",
   "visual": {
     "controls": [

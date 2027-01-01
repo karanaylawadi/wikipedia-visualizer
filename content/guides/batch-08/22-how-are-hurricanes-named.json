@@ -56,11 +56,6 @@
       "q": "Who names hurricanes?",
       "a": "The World Meteorological Organization sets the naming procedure and lists.",
       "source": 0
-    },
-    {
-      "q": "What happens if the list runs out?",
-      "a": "If more than 21 named storms form, a supplemental list is used.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Forecasters pick hurricane names as storms form.\" Names come from WMO lists set in advance.",

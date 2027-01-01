@@ -53,18 +53,7 @@
       "source": 3
     }
   ],
-  "faq": [
-    {
-      "q": "Is Antarctica really a desert?",
-      "a": "Yes. It is considered a desert because it receives very little rain or snowfall.",
-      "source": 1
-    },
-    {
-      "q": "What is the largest hot desert?",
-      "a": "The Sahara, at about 9.4 million square kilometres.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Deserts have to be hot and sandy.\" A desert is defined by low precipitation, so icy Antarctica counts.",
   "visual": {
     "controls": [

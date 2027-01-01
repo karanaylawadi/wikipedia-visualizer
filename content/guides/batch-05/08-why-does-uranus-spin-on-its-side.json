@@ -50,18 +50,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How long is a year on Uranus?",
-      "a": "About 84 Earth years.",
-      "source": 0
-    },
-    {
-      "q": "Why is Uranus blue-green?",
-      "a": "Methane gas in its atmosphere absorbs red light, leaving a blue-green colour.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Uranus spins upright like the other planets.\" Its axis is tilted about 98 degrees, so it rolls around the Sun on its side.",
   "visual": {
     "controls": [

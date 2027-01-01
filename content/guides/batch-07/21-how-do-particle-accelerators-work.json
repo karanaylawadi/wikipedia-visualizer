@@ -46,18 +46,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is the largest particle accelerator?",
-      "a": "CERN's Large Hadron Collider, more than 5 miles across.",
-      "source": 0
-    },
-    {
-      "q": "What is the difference between linear and circular accelerators?",
-      "a": "Linear ones fire particles straight at a target; circular ones send them around a ring, gaining speed each lap.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Accelerators fire particles through open air.\" Beams travel inside a low-pressure pipe called a beamline.",
   "visual": {
     "controls": [

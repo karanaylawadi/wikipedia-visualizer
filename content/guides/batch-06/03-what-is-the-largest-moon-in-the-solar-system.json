@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is Ganymede bigger than Mercury?",
-      "a": "Yes. Ganymede is bigger than the planet Mercury.",
-      "source": 0
-    },
-    {
-      "q": "Which moon has its own magnetic field?",
-      "a": "Ganymede is the only moon known to have one.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Our Moon is one of the biggest because it looks so large.\" Ganymede and Titan are both larger than the planet Mercury.",
   "visual": {
     "controls": [

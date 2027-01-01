@@ -46,18 +46,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How long do great white sharks live?",
-      "a": "Estimates of their maximum lifespan exceed 70 years.",
-      "source": 0
-    },
-    {
-      "q": "How big is a newborn white shark?",
-      "a": "Pups are already about 4 feet long at birth.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Sharks are cold-blooded like other fish.\" White sharks are partially warm-blooded.",
   "visual": {
     "controls": [

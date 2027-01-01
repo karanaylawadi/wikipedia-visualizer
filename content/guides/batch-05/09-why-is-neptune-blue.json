@@ -50,18 +50,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How long is a year on Neptune?",
-      "a": "About 165 Earth years.",
-      "source": 0
-    },
-    {
-      "q": "Who discovered Neptune?",
-      "a": "Johann Galle in 1846, using a position predicted by Urbain Le Verrier.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Neptune is blue because it is covered in water.\" Its colour comes from methane gas in the atmosphere.",
   "visual": {
     "controls": [

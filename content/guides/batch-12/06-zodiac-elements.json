@@ -55,11 +55,6 @@
   ],
   "faq": [
     {
-      "q": "What are the cardinal, fixed and mutable signs?",
-      "a": "Cardinal signs are Aries, Cancer, Libra and Capricorn. Fixed signs are Taurus, Leo, Scorpio and Aquarius, and mutable signs are Gemini, Virgo, Sagittarius and Pisces.",
-      "source": 0
-    },
-    {
       "q": "Did Ptolemy call the signs fire, earth, air and water?",
       "a": "Not in his chapter on the triangles. It describes the four qualities hot, cold, moist and dry instead of naming the four elements.",
       "source": 3

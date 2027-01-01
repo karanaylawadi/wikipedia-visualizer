@@ -43,18 +43,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What did Explorer 1 discover?",
-      "a": "The Van Allen radiation belts, regions of radiation trapped by Earth's magnetic field.",
-      "source": 0
-    },
-    {
-      "q": "How heavy was Explorer 1?",
-      "a": "14 kilograms.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"America's first satellite was just a copy of Sputnik.\" Explorer 1 carried science instruments and discovered the Van Allen belts.",
   "visual": {
     "controls": [

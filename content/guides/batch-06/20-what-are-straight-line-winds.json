@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How fast are straight-line winds?",
-      "a": "Damaging winds exceed 50 to 60 mph and can reach up to 100 mph.",
-      "source": 0
-    },
-    {
-      "q": "Are they more common than tornado damage?",
-      "a": "Yes. Thunderstorm wind damage is more common than tornado damage.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Only tornadoes cause serious wind damage.\" Straight-line winds cause half of all severe weather reports and can top 100 mph.",
   "visual": {
     "controls": [

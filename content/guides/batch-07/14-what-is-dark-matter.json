@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How do we know dark matter exists?",
-      "a": "Its gravity: measured gravity far exceeds what ordinary matter can explain, by about five times.",
-      "source": 0
-    },
-    {
-      "q": "What could dark matter be made of?",
-      "a": "Candidates include WIMPs and axions; it has not yet been identified.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Dark matter is just ordinary matter we can't see, like dust.\" It interacts very weakly or not at all with ordinary matter.",
   "visual": {
     "controls": [

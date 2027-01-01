@@ -52,11 +52,6 @@
       "q": "What is the cosmic microwave background?",
       "a": "A glow left from about 380,000 years after the big bang, when the universe cooled enough for atoms to form. It is the oldest light we can observe.",
       "source": 0
-    },
-    {
-      "q": "Is the universe still expanding?",
-      "a": "Yes, and the expansion is speeding up; scientists suspect dark energy is responsible.",
-      "source": 0
     }
   ],
   "commonMistake": "\"The big bang was an explosion in empty space.\" NASA describes the early universe expanding and cooling everywhere at once, not a blast from one point.",

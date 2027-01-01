@@ -42,18 +42,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is the Gulf Stream's top speed?",
-      "a": "Typically about 5.6 miles per hour (9 km/h).",
-      "source": 0
-    },
-    {
-      "q": "How is the Gulf Stream linked to the deep ocean?",
-      "a": "Its water cools and sinks in the Norwegian Sea, starting the global conveyor belt.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Gulf Stream flows at the same speed everywhere.\" It slows to about one mile per hour as it widens to the north.",
   "visual": {
     "controls": [

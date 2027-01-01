@@ -43,18 +43,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What was Freedom 7?",
-      "a": "The Mercury capsule Alan Shepard flew on America's first human spaceflight.",
-      "source": 0
-    },
-    {
-      "q": "Where did Freedom 7 land?",
-      "a": "In the Atlantic Ocean north of the Bahamas, about 300 miles southeast of Cape Canaveral.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Shepard orbited Earth.\" His flight was suborbital; Gagarin had already made the first orbit.",
   "visual": {
     "controls": [
