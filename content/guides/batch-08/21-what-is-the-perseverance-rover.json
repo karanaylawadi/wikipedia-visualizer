@@ -9,7 +9,7 @@
   "cluster": "J. Everyday technology (new)",
   "title": "What is the Perseverance rover doing on Mars?",
   "seoTitle": "What Is the Perseverance Rover Doing on Mars?",
-  "metaDescription": "NASA's Perseverance rover landed in Mars's Jezero Crater on 18 Feb 2021 to seek signs of ancient life and collect samples. It carried the Ingenuity helicopter.",
+  "metaDescription": "NASA's Perseverance rover searches Jezero Crater on Mars for signs of ancient life and collects samples. Its helicopter, Ingenuity, flew 72 times instead of 5.",
   "primaryQuery": "what is the perseverance rover doing",
   "relatedQueries": [
     "when did perseverance land on mars",
@@ -17,81 +17,198 @@
     "what was ingenuity",
     "what is moxie"
   ],
-  "answer": "NASA's Perseverance rover is searching Mars for signs of ancient life and collecting samples of rock and soil for possible return to Earth. It launched on 30 July 2020 and landed on 18 February 2021 in Jezero Crater.",
+  "answer": "NASA's Perseverance rover is searching Mars for signs of ancient life and collecting rock and soil samples for possible return to Earth. It launched on 30 July 2020 and landed in Jezero Crater on 18 February 2021.",
   "body": [
-    "Jezero Crater is about 45 kilometres (28 miles) wide and sits on the western edge of a basin called Isidis Planitia. The rover explores the crater floor, collecting rock and soil samples as it goes.",
-    "Perseverance brought along Ingenuity, a small helicopter. It completed 72 flights and became the first aircraft to achieve powered, controlled flight on another planet. Another experiment, MOXIE, produced oxygen from the carbon dioxide in Mars's atmosphere."
+    "Jezero Crater is about 45 kilometres (28 miles) wide and sits on the western edge of a basin called Isidis Planitia. The rover explores its floor, sealing samples as it goes.",
+    "Perseverance carried a small helicopter, Ingenuity, under its belly. On 19 April 2021 it made the first powered, controlled flight on another planet. Built for no more than five test flights in 30 days, it flew 72 times over nearly three years before its mission ended in January 2024."
   ],
   "bodySources": [
     [
       0
     ],
     [
+      1,
       0
     ]
   ],
   "facts": [
     {
-      "headline": "Flight on another world",
-      "text": "Ingenuity became the first aircraft to achieve powered, controlled flight on another planet, completing 72 flights.",
-      "source": 0
+      "headline": "Just 1.8 kilograms",
+      "text": "Ingenuity has a mass of just 1.8 kilograms, with rotor blades spanning about 1.2 metres tip to tip.",
+      "source": 1
     },
     {
-      "headline": "Oxygen from Mars air",
-      "text": "Perseverance's MOXIE experiment made oxygen from carbon dioxide in the Martian atmosphere.",
-      "source": 0
-    }
-  ],
-  "faq": [
+      "headline": "128 minutes in the air",
+      "text": "Across all 72 flights, Ingenuity logged about 128.8 minutes aloft and covered about 17 kilometres, climbing as high as 24 metres.",
+      "source": 1
+    },
     {
-      "q": "When did Perseverance land on Mars?",
-      "a": "On 18 February 2021.",
+      "headline": "Making oxygen on Mars",
+      "text": "Perseverance's MOXIE experiment produced oxygen from the carbon dioxide in the Martian atmosphere.",
       "source": 0
     }
   ],
-  "commonMistake": "\"Perseverance has already brought Mars rocks back to Earth.\" It collects samples for possible future return.",
+  "faq": [],
+  "commonMistake": "\"Ingenuity was just a short demo.\" It was planned for five flights in 30 days but flew 72 times over nearly three years.",
   "visual": {
     "controls": [
-      "Launch",
-      "Landing"
+      "Mast cameras",
+      "Robotic arm",
+      "Sample tubes",
+      "Ingenuity"
     ],
     "notes": [
-      "Perseverance launched on 30 July 2020.",
-      "It landed in Jezero Crater on 18 February 2021."
+      "Cameras on the rover's mast scout the terrain and target rocks.",
+      "The robotic arm carries tools that study rocks up close and drill cores.",
+      "Samples are sealed in tubes for possible return to Earth.",
+      "Ingenuity rode under the rover and made 72 flights over Jezero Crater."
     ],
     "spec": {
-      "kind": "timeline",
+      "kind": "labelled-diagram",
       "background": "light",
-      "events": [
+      "shapes": [
         {
-          "date": "30 Jul 2020",
-          "title": "Launch",
-          "detail": "Leaves Earth",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#C8734A"
         },
         {
-          "date": "18 Feb 2021",
-          "title": "Landing",
-          "detail": "Jezero Crater",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 90,
+          "y": 110,
+          "width": 140,
+          "height": 36,
+          "fill": "#E8E2C8",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 105,
+          "cy": 160,
+          "r": 12,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 160,
+          "r": 12,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 160,
+          "r": 12,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "path",
+          "d": "M200 110 L200 70 M192 66 L212 66",
+          "stroke": "#4A5562",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M95 122 L60 110 L48 140",
+          "stroke": "#4A5562",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 120,
+          "y": 120,
+          "width": 30,
+          "height": 10,
+          "fill": "#F4B860"
+        },
+        {
+          "type": "path",
+          "d": "M320 110 L360 110 M340 110 L340 140 M326 146 L354 146",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "rect",
+          "x": 332,
+          "y": 130,
+          "width": 16,
+          "height": 12,
+          "fill": "#8E7A62"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 202,
+          "y": 66,
+          "labelX": 240,
+          "labelY": 36,
+          "label": "Mast cameras",
+          "anchor": "start"
+        },
+        {
+          "x": 54,
+          "y": 124,
+          "labelX": 30,
+          "labelY": 80,
+          "label": "Robotic arm",
+          "anchor": "start"
+        },
+        {
+          "x": 135,
+          "y": 125,
+          "labelX": 150,
+          "labelY": 196,
+          "label": "Sample tubes",
+          "anchor": "middle"
+        },
+        {
+          "x": 340,
+          "y": 124,
+          "labelX": 380,
+          "labelY": 80,
+          "label": "Ingenuity",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Timeline of Perseverance from launch to landing.",
-    "brief": "From Earth to Jezero."
+    "altText": "A simple rover on red Martian ground with its tall camera mast, a robotic arm reaching forward, a yellow sample tube bay and a small two-rotor helicopter hovering to the right.",
+    "brief": "Labels the parts of Perseverance and its helicopter Ingenuity."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
       "publisher": "NASA Science",
       "title": "Mars 2020: Perseverance Rover",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "launch July 30, 2020; landing Feb. 18, 2021",
         "Jezero Crater 28 miles (45 km) wide, western edge of Isidis Planitia",
         "seek signs of ancient life, collect samples for possible Earth return",
         "Ingenuity 72 flights, first powered controlled flight on another planet",
         "MOXIE produced oxygen from CO2"
+      ]
+    },
+    {
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/",
+      "publisher": "NASA Science",
+      "title": "Ingenuity Mars Helicopter",
+      "accessed": "2027-01-01",
+      "supports": [
+        "mass 1.8 kg",
+        "rotor about 4 ft (1.2 m) tip to tip",
+        "first flight 19 April 2021",
+        "designed for no more than five test flights in 30 days",
+        "72 flights over nearly three years",
+        "128.8 minutes flying, 10.5 miles (17.0 km), max altitude 24 m",
+        "last flight 18 Jan 2024; mission completed 25 Jan 2024"
       ]
     }
   ],
@@ -100,13 +217,14 @@
     "batch": [
       "how-big-is-mars",
       "why-is-mars-red",
+      "how-long-does-it-take-to-get-to-mars",
       "how-do-airplanes-fly"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -9,7 +9,7 @@
   "cluster": "O. Physics and energy (new)",
   "title": "What is the difference between bosons and fermions?",
   "seoTitle": "Bosons vs Fermions: What Is the Difference?",
-  "metaDescription": "Every fundamental particle is a boson or a fermion, depending on its spin. Fermions such as electrons can't share a quantum state; bosons such as photons can.",
+  "metaDescription": "Fermions have half-number spin and never share a quantum state; bosons have whole-number spin and can crowd together. See which particles are which.",
   "primaryQuery": "bosons vs fermions",
   "relatedQueries": [
     "what is a boson",
@@ -17,14 +17,19 @@
     "what is particle spin",
     "what is the pauli exclusion principle"
   ],
-  "answer": "All fundamental particles fall into two groups based on spin, a quantum property that behaves like angular momentum. Bosons have whole-number spin (0, 1, 2), while fermions have half-number spin (1/2, 3/2, 5/2).",
+  "answer": "Every fundamental particle is either a boson or a fermion, depending on its spin, a quantum property that behaves like angular momentum. Fermions have half-number spin, such as 1/2, and bosons have whole-number spin, such as 0, 1 or 2.",
   "body": [
-    "Fermions include electrons, neutrinos and quarks, along with protons and neutrons. Bosons include photons, gluons, the W and Z bosons and the Higgs boson.",
-    "The key difference is how they share space. Under the Pauli exclusion principle, no two fermions can occupy the same quantum state, but bosons can pile into the same state and form a Bose-Einstein condensate."
+    "Fermions are the particles of matter. CERN groups them into six quarks and six leptons, such as the electron and neutrinos, arranged in three generations, and quarks build protons and neutrons.",
+    "Bosons carry the forces. The photon carries electromagnetism, the gluon the strong force and the W and Z bosons the weak force, while the Higgs boson, announced at CERN on 4 July 2012, is linked to mass.",
+    "The real difference shows when particles crowd together. Under the Pauli exclusion principle, no two fermions can share the same quantum state, but bosons can pile into one state and form a Bose-Einstein condensate."
   ],
   "bodySources": [
     [
+      1,
       0
+    ],
+    [
+      1
     ],
     [
       0
@@ -32,82 +37,230 @@
   ],
   "facts": [
     {
-      "headline": "Helium is a boson",
-      "text": "A helium nucleus has a total spin of 0, which makes it a boson.",
+      "headline": "Friction-free fluids",
+      "text": "Condensates of bosons can behave as superfluids, with zero viscosity, so they flow without any friction.",
       "source": 0
     },
     {
-      "headline": "No sharing",
-      "text": "No two fermions can occupy the same quantum state.",
+      "headline": "Inside neutron stars",
+      "text": "Scientists think neutron stars may have superfluid cores made of boson condensates.",
+      "source": 0
+    },
+    {
+      "headline": "A missing boson",
+      "text": "Gravity should have its own carrier, the graviton, but it has never been found and gravity is not part of the Standard Model.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a composite particle be a boson?",
+      "a": "Yes. A helium nucleus has a total spin of 0, so it counts as a boson even though it is made of protons and neutrons.",
       "source": 0
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Only fundamental particles can be bosons.\" A helium nucleus, made of several particles, is a boson.",
+  "commonMistake": "\"Only fundamental particles are bosons or fermions.\" Composite particles count too: a helium nucleus, with total spin 0, is a boson.",
   "visual": {
     "controls": [
-      "Fermions",
-      "Bosons"
+      "Fermions: one per state",
+      "Bosons: share a state",
+      "Matter particles",
+      "Force carriers"
     ],
     "notes": [
-      "Fermions have half-number spin and cannot share a quantum state.",
-      "Bosons have whole-number spin and can share one."
+      "Fermions obey the Pauli exclusion principle, so each energy level holds them one at a time.",
+      "Bosons can all drop into the same lowest state, the basis of a Bose-Einstein condensate.",
+      "Quarks and leptons, such as electrons, are fermions: the particles of matter.",
+      "Photons, gluons and the W and Z bosons carry the forces; the Higgs boson is linked to mass."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Fermions",
-          "leftValue": "Spin 1/2, 3/2...",
-          "leftPoints": [
-            "Electrons, quarks",
-            "Protons, neutrons",
-            "Can't share a state"
-          ],
-          "rightTitle": "Bosons",
-          "rightValue": "Spin 0, 1, 2...",
-          "rightPoints": [
-            "Photons, gluons",
-            "Higgs, W, Z",
-            "Can share a state"
-          ],
-          "highlight": "left"
+          "type": "path",
+          "d": "M40 160 L180 160",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
         },
         {
-          "leftTitle": "Fermions",
-          "leftValue": "Spin 1/2, 3/2...",
-          "leftPoints": [
-            "Electrons, quarks",
-            "Protons, neutrons",
-            "Can't share a state"
-          ],
-          "rightTitle": "Bosons",
-          "rightValue": "Spin 0, 1, 2...",
-          "rightPoints": [
-            "Photons, gluons",
-            "Higgs, W, Z",
-            "Can share a state"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M40 125 L180 125",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M40 90 L180 90",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M40 55 L180 55",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 150,
+          "r": 8,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 115,
+          "r": 8,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 80,
+          "r": 8,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 45,
+          "r": 8,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M250 160 L390 160",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 125 L390 125",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 90 L390 90",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M250 55 L390 55",
+          "stroke": "#4A5562",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 275,
+          "cy": 150,
+          "r": 8,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 297,
+          "cy": 150,
+          "r": 8,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 319,
+          "cy": 150,
+          "r": 8,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 341,
+          "cy": 150,
+          "r": 8,
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 363,
+          "cy": 150,
+          "r": 8,
+          "fill": "#C0532F"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 110,
+          "y": 80,
+          "labelX": 70,
+          "labelY": 30,
+          "label": "Fermions: one per state",
+          "anchor": "middle"
+        },
+        {
+          "x": 319,
+          "y": 150,
+          "labelX": 320,
+          "labelY": 195,
+          "label": "Bosons: share a state",
+          "anchor": "middle"
+        },
+        {
+          "x": 110,
+          "y": 150,
+          "labelX": 60,
+          "labelY": 195,
+          "label": "Matter particles",
+          "anchor": "middle"
+        },
+        {
+          "x": 363,
+          "y": 150,
+          "labelX": 380,
+          "labelY": 30,
+          "label": "Force carriers",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Comparison of fermions and bosons.",
-    "brief": "Two families of particles."
+    "altText": "Two ladders of energy levels. On the left, blue fermions sit one per rung. On the right, red bosons all crowd onto the lowest rung.",
+    "brief": "Shows the Pauli exclusion principle: fermions stack one per level, bosons share the lowest level."
   },
   "sources": [
     {
       "url": "https://www.energy.gov/science/doe-explainsbosons-and-fermions",
       "publisher": "U.S. Department of Energy",
       "title": "DOE Explains...Bosons and Fermions",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "all fundamental particles bosons or fermions by spin",
         "spin like angular momentum",
-        "bosons integer spin 0,1,2: photons, gluons, Higgs, W and Z",
-        "fermions half-integer 1/2, 3/2, 5/2: protons, neutrons, electrons, neutrinos, quarks",
+        "bosons integer spin 0,1,2; fermions half-integer 1/2, 3/2, 5/2",
         "helium nucleus total spin 0, boson",
-        "Pauli exclusion: no two fermions same state; bosons can form Bose-Einstein condensate"
+        "Pauli exclusion: no two fermions same state; bosons can form Bose-Einstein condensate",
+        "condensates can be superfluid with zero viscosity",
+        "neutron stars may have superfluid cores of boson condensates"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/physics/standard-model",
+      "publisher": "CERN",
+      "title": "The Standard Model",
+      "accessed": "2027-01-01",
+      "supports": [
+        "matter particles: quarks and leptons, six each, in three generations",
+        "photon carries electromagnetic force, gluon the strong force, W and Z the weak force",
+        "graviton not yet found; gravity not part of the Standard Model",
+        "4 July 2012: ATLAS and CMS observed new particle around 126 GeV consistent with the Higgs boson"
       ]
     }
   ],
@@ -116,13 +269,14 @@
     "batch": [
       "what-is-the-standard-model",
       "what-are-quarks",
-      "what-is-the-higgs-boson"
+      "what-is-the-higgs-boson",
+      "what-are-neutrinos"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

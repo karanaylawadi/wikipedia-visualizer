@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What are microplastics?",
   "seoTitle": "What Are Microplastics? Plastic Smaller Than a Pencil Eraser",
-  "metaDescription": "Microplastics are plastic bits under five millimetres long, about the size of a pencil eraser. They come from broken-down debris, resin pellets and microbeads.",
+  "metaDescription": "Microplastics are plastic pieces or fibres under 5 mm, about a pencil eraser. Many come from larger plastic breaking down; clothing fibres are everywhere.",
   "primaryQuery": "what are microplastics",
   "relatedQueries": [
     "where do microplastics come from",
@@ -17,86 +17,231 @@
     "what are microbeads",
     "are microbeads banned"
   ],
-  "answer": "Microplastics are small plastic pieces less than five millimetres long, about the size of a pencil eraser. Plastic is the most common type of marine debris in the ocean and the Great Lakes.",
+  "answer": "Microplastics are small plastic pieces or fibres less than five millimetres long, about the size of a pencil eraser or smaller. Plastic is the most common type of marine debris in the ocean and the Great Lakes.",
   "body": [
-    "Microplastics come from several sources. Larger plastic debris breaks into smaller and smaller pieces, resin pellets used in plastic manufacturing escape, and tiny microbeads are added to products such as some cleansers and toothpastes.",
-    "Microbeads can pass through water filtration systems and end up in the ocean and Great Lakes. Fish, other aquatic life and birds can mistake microplastics for food. In the United States, the Microbead-Free Waters Act, signed on 28 December 2015, banned plastic microbeads in cosmetics and personal care products."
+    "Scientists sort them into two kinds. Primary microplastics are made small on purpose, like the pellets used to make plastic products and the microbeads once added to cleansers and toothpastes.",
+    "Secondary microplastics come from bigger items breaking apart. Sun, heat, wind and waves crack plastic into smaller and smaller pieces that may never fully go away, and tyres, clothing and fishing nets shed particles and fibres as they wear."
   ],
   "bodySources": [
     [
+      1,
       0
     ],
     [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Pencil-eraser sized",
-      "text": "Microplastics are plastic pieces under five millimetres long, about the size of a pencil eraser.",
-      "source": 0
+      "headline": "Fibres at every beach",
+      "text": "In a study of 37 US National Park beaches, fibres turned up at every site and made up 97 percent of the microplastic found.",
+      "source": 1
     },
     {
-      "headline": "Through the filters",
-      "text": "Microbeads can slip through water filtration systems into the ocean and Great Lakes.",
-      "source": 0
+      "headline": "From polar ice to salt",
+      "text": "Microplastics have been found from tropical waters to Arctic sea ice, in the air, and in tap water, bottled water and sea salt.",
+      "source": 1
     },
     {
       "headline": "Banned in 2015",
-      "text": "The US Microbead-Free Waters Act of 2015 banned plastic microbeads in cosmetics.",
+      "text": "The US Microbead-Free Waters Act, signed on 28 December 2015, banned plastic microbeads in cosmetics and personal care products.",
       "source": 0
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Microplastics only come from bottles and bags.\" They also come from resin pellets and microbeads.",
+  "faq": [
+    {
+      "q": "Do animals eat microplastics?",
+      "a": "Yes. Zooplankton, fish, mussels and whales have all been found with microplastics inside them, and lab studies suggest they can delay development.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Microplastics are mostly microbeads from cosmetics.\" Much of what is found on beaches is fibres, and a lot comes from larger plastic breaking down.",
   "visual": {
     "controls": [
-      "Debris",
-      "Pellets",
-      "Microbeads"
+      "Bottle breaks up",
+      "Clothing fibres",
+      "Tyre wear",
+      "Pellets spill"
     ],
     "notes": [
-      "Large plastic debris breaks into smaller pieces.",
-      "Resin pellets from manufacturing escape.",
-      "Microbeads in products wash down drains."
+      "Sun, heat and waves break bottles and bags into smaller and smaller pieces.",
+      "Washing and wearing synthetic clothes sheds tiny fibres that reach waterways.",
+      "Tyres shed rubbery particles as they wear on roads.",
+      "Plastic pellets can spill during shipping or at factories."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Debris",
-          "sublabel": "Breaks down",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 130,
+          "width": 430,
+          "height": 74,
+          "fill": "#2F6FA8"
         },
         {
-          "label": "Pellets",
-          "sublabel": "From factories",
-          "accent": "sage"
+          "type": "path",
+          "d": "M60 60 L80 60 L82 110 L58 110 Z",
+          "fill": "#8FD0F0",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
         },
         {
-          "label": "Microbeads",
-          "sublabel": "From products",
-          "accent": "cobalt"
+          "type": "circle",
+          "cx": 70,
+          "cy": 140,
+          "r": 3,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "circle",
+          "cx": 80,
+          "cy": 150,
+          "r": 2,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "circle",
+          "cx": 62,
+          "cy": 156,
+          "r": 2,
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M150 70 L170 60 L190 70 L186 110 L154 110 Z",
+          "fill": "#F27A54"
+        },
+        {
+          "type": "path",
+          "d": "M165 140 Q175 136 180 146 M170 160 Q178 152 186 160",
+          "stroke": "#F27A54",
+          "strokeWidth": 1,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 280,
+          "cy": 84,
+          "r": 26,
+          "fill": "#2B2B2B"
+        },
+        {
+          "type": "circle",
+          "cx": 280,
+          "cy": 84,
+          "r": 12,
+          "fill": "#6B6B6B"
+        },
+        {
+          "type": "circle",
+          "cx": 270,
+          "cy": 146,
+          "r": 2,
+          "fill": "#2B2B2B"
+        },
+        {
+          "type": "circle",
+          "cx": 290,
+          "cy": 152,
+          "r": 2,
+          "fill": "#2B2B2B"
+        },
+        {
+          "type": "rect",
+          "x": 350,
+          "y": 80,
+          "width": 40,
+          "height": 26,
+          "fill": "#8E7A62"
+        },
+        {
+          "type": "circle",
+          "cx": 360,
+          "cy": 146,
+          "r": 3,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 372,
+          "cy": 150,
+          "r": 3,
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "circle",
+          "cx": 384,
+          "cy": 144,
+          "r": 3,
+          "fill": "#FFFFFF"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 60,
+          "labelX": 40,
+          "labelY": 30,
+          "label": "Bottle breaks up",
+          "anchor": "start"
+        },
+        {
+          "x": 170,
+          "y": 60,
+          "labelX": 170,
+          "labelY": 30,
+          "label": "Clothing fibres",
+          "anchor": "middle"
+        },
+        {
+          "x": 280,
+          "y": 58,
+          "labelX": 290,
+          "labelY": 30,
+          "label": "Tyre wear",
+          "anchor": "middle"
+        },
+        {
+          "x": 370,
+          "y": 80,
+          "labelX": 400,
+          "labelY": 50,
+          "label": "Pellets spill",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Diagram of three sources of microplastics.",
-    "brief": "Where microplastics come from."
+    "altText": "Four sources of microplastics above the sea: a plastic bottle, a shirt, a car tyre and a shipping crate, each shedding tiny fragments, fibres or pellets into the water below.",
+    "brief": "Shows four common ways microplastics reach the ocean."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/microplastics.html",
-      "publisher": "NOAA National Ocean Service",
-      "title": "What Are Microplastics?",
-      "accessed": "2026-12-27",
+      "publisher": "NOAA Ocean Service",
+      "title": "What are microplastics?",
+      "accessed": "2027-01-01",
       "supports": [
         "less than five millimeters, size of a pencil eraser",
         "plastic most prevalent marine debris in ocean and Great Lakes",
-        "larger debris degrades; resin pellets; microbeads in cleansers and toothpastes",
-        "microbeads pass through water filtration",
-        "aquatic life and birds mistake for food",
+        "microbeads in cleansers and toothpastes",
         "Microbead-Free Waters Act signed December 28, 2015"
+      ]
+    },
+    {
+      "url": "https://marinedebris.noaa.gov/what-marine-debris/microplastics",
+      "publisher": "NOAA Marine Debris Program",
+      "title": "Microplastics",
+      "accessed": "2027-01-01",
+      "supports": [
+        "pieces or fibers smaller than 5 mm",
+        "primary: pellets and microbeads; secondary: breakdown by sun, heat, wind, waves, may never fully go away",
+        "fibers from clothing, furniture, fishing nets; tire particles",
+        "37 National Park beaches: fibers at every site, 97%",
+        "found from tropical waters to polar ice, air, tap and bottled water, sea salt, Arctic sea ice",
+        "eaten by zooplankton, fish, mussels, whales; lab studies show delayed development"
       ]
     }
   ],
@@ -105,13 +250,14 @@
     "batch": [
       "what-is-the-great-pacific-garbage-patch",
       "what-are-plankton",
-      "what-is-marine-snow"
+      "what-is-marine-snow",
+      "what-is-an-ocean-gyre"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

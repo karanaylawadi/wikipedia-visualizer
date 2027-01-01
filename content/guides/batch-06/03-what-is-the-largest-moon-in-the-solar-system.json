@@ -9,7 +9,7 @@
   "cluster": "B. Solar system",
   "title": "What is the largest moon in the solar system?",
   "seoTitle": "What Is the Largest Moon in the Solar System? Ganymede",
-  "metaDescription": "Jupiter's moon Ganymede is the largest moon in the solar system, bigger than Mercury. It is the only moon with its own magnetic field and may hide an ocean.",
+  "metaDescription": "Ganymede, a moon of Jupiter, is the largest moon in the solar system: bigger than Mercury, with its own magnetic field, auroras and a buried saltwater ocean.",
   "primaryQuery": "what is the largest moon in the solar system",
   "relatedQueries": [
     "is ganymede bigger than mercury",
@@ -17,99 +17,147 @@
     "which moon has a magnetic field",
     "second largest moon"
   ],
-  "answer": "Ganymede, a moon of Jupiter, is the largest moon in the solar system. It is even bigger than the planet Mercury.",
+  "answer": "Ganymede, a moon of Jupiter, is the largest moon in the solar system. With a radius of 2,631 kilometres (1,635 miles), it is bigger than the planet Mercury and the dwarf planet Pluto.",
   "body": [
-    "Ganymede is the only moon known to have its own magnetic field. There is also strong evidence that it has an underground saltwater ocean.",
-    "Spacecraft have studied it for decades. Pioneer 10 took the first close-up images in 1973, and NASA's Juno photographed it most recently, in June 2021.",
-    "Saturn's moon Titan is also larger than Mercury. NASA describes Titan as Saturn's giant moon, but Ganymede holds the overall record."
+    "Galileo Galilei discovered Ganymede on 7 January 1610, along with three other large moons of Jupiter. It orbits about 1,070,000 kilometres from the planet and goes around once every seven Earth days.",
+    "It is the only moon known to have its own magnetic field, which the Galileo spacecraft found in 1996. The field makes auroras glow around its north and south poles.",
+    "Those auroras revealed a hidden ocean. Hubble watched them rock back and forth less than expected, the best evidence yet for a saltwater ocean about 100 kilometres deep beneath roughly 150 kilometres of mostly ice crust."
   ],
   "bodySources": [
     [
-      0
-    ],
-    [
-      0
-    ],
-    [
       1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
     ]
   ],
   "facts": [
     {
-      "headline": "Bigger than a planet",
-      "text": "Ganymede, Jupiter's largest moon, is bigger than the planet Mercury.",
-      "source": 0
+      "headline": "Titan is a close second",
+      "text": "Saturn's moon Titan is also larger than Mercury, but Ganymede is bigger by about 2 percent.",
+      "source": 2
     },
     {
-      "headline": "A moon with a magnet",
-      "text": "Ganymede is the only moon known to have its own magnetic field.",
-      "source": 0
+      "headline": "Named for a cupbearer",
+      "text": "Ganymede is named after a boy in Greek myth who was carried to Olympus by Zeus, disguised as an eagle, to serve the gods.",
+      "source": 1
     },
     {
-      "headline": "A hidden ocean",
-      "text": "There is strong evidence that Ganymede has an underground saltwater ocean.",
-      "source": 0
+      "headline": "Salts seen by Juno",
+      "text": "During a flyby on 7 June 2021, NASA's Juno spacecraft collected data on mineral salts and organic compounds on Ganymede's surface.",
+      "source": 1
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "What is Ganymede made of inside?",
+      "a": "A metallic iron core, a rocky mantle and an outer shell made mostly of ice, with the surface at the top of that shell.",
+      "source": 1
+    }
+  ],
   "commonMistake": "\"Our Moon is one of the biggest because it looks so large.\" Ganymede and Titan are both larger than the planet Mercury.",
   "visual": {
     "controls": [
-      "Ganymede",
-      "Mercury"
+      "Ice crust",
+      "Saltwater ocean",
+      "Rocky mantle",
+      "Polar aurora"
     ],
     "notes": [
-      "Ganymede is the largest moon in the solar system.",
-      "Mercury, the smallest planet, is smaller than Ganymede."
+      "The outer shell is mostly ice, about 150 kilometres thick.",
+      "Beneath it lies a saltwater ocean thought to be about 100 kilometres deep.",
+      "Deeper down is a rocky mantle around a metallic iron core.",
+      "Ganymede's own magnetic field lights auroras near its poles. Their motion gave away the ocean."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Ganymede",
-          "leftValue": "Largest moon",
-          "leftPoints": [
-            "Orbits Jupiter",
-            "Own magnetic field",
-            "Likely hidden ocean"
-          ],
-          "rightTitle": "Mercury",
-          "rightValue": "Smallest planet",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Smaller than Ganymede",
-            "No moons"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 215,
+          "cy": 230,
+          "r": 200,
+          "fill": "#D9D4C7"
         },
         {
-          "leftTitle": "Ganymede",
-          "leftValue": "Largest moon",
-          "leftPoints": [
-            "Orbits Jupiter",
-            "Own magnetic field",
-            "Likely hidden ocean"
-          ],
-          "rightTitle": "Mercury",
-          "rightValue": "Smallest planet",
-          "rightPoints": [
-            "Orbits the Sun",
-            "Smaller than Ganymede",
-            "No moons"
-          ],
-          "highlight": "right"
+          "type": "circle",
+          "cx": 215,
+          "cy": 230,
+          "r": 170,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 230,
+          "r": 140,
+          "fill": "#7A6A58"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 230,
+          "r": 70,
+          "fill": "#B8743E"
+        },
+        {
+          "type": "path",
+          "d": "M150 38 Q215 10 280 38",
+          "stroke": "#7FE0A8",
+          "strokeWidth": 4,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 60,
+          "labelX": 60,
+          "labelY": 30,
+          "label": "Ice crust",
+          "anchor": "middle"
+        },
+        {
+          "x": 300,
+          "y": 88,
+          "labelX": 330,
+          "labelY": 60,
+          "label": "Saltwater ocean",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 150,
+          "labelX": 165,
+          "labelY": 130,
+          "label": "Rocky mantle",
+          "anchor": "start"
+        },
+        {
+          "x": 262,
+          "y": 31,
+          "labelX": 320,
+          "labelY": 22,
+          "label": "Polar aurora",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Comparison of Ganymede and Mercury.",
-    "brief": "A moon bigger than a planet."
+    "altText": "Cutaway of Ganymede's upper half: a pale ice crust over a blue ocean layer, a brown rocky mantle and an orange iron core, with a green aurora arc above the pole.",
+    "brief": "Shows the layered inside of Ganymede and the auroras that revealed its ocean."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/jupiter/moons/ganymede/",
       "publisher": "NASA Science",
       "title": "Ganymede",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "largest moon in solar system, bigger than Mercury",
         "only moon known to have its own magnetic field",
@@ -119,22 +167,28 @@
       ]
     },
     {
-      "url": "https://science.nasa.gov/saturn/moons/",
+      "url": "https://science.nasa.gov/jupiter/moons/ganymede/facts/",
       "publisher": "NASA Science",
-      "title": "Saturn Moons",
-      "accessed": "2026-12-27",
+      "title": "Ganymede: Facts",
+      "accessed": "2027-01-01",
       "supports": [
-        "Titan larger than the planet Mercury"
+        "radius 1,635 miles (2,631 km); bigger than Mercury and Pluto",
+        "about 665,000 miles (1,070,000 km) from Jupiter; orbit about 7 days",
+        "discovered by Galileo Jan. 7, 1610",
+        "magnetic field discovered by Galileo spacecraft 1996; auroras at poles",
+        "Hubble aurora rocking: ocean about 60 miles (100 km) thick under about 95 miles (150 km) of mostly ice crust",
+        "iron core, rocky mantle, icy shell",
+        "named for boy carried to Olympus by Zeus as an eagle",
+        "Juno flyby June 7, 2021; JIRAM data on mineral salts and organic compounds"
       ]
     },
     {
-      "url": "https://science.nasa.gov/mercury/facts/",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
       "publisher": "NASA Science",
-      "title": "Mercury: Facts",
-      "accessed": "2026-12-27",
+      "title": "Titan: Facts",
+      "accessed": "2027-01-01",
       "supports": [
-        "smallest planet",
-        "no moons"
+        "second largest moon, bigger than Mercury; Ganymede larger by about 2 percent"
       ]
     }
   ],
@@ -143,13 +197,14 @@
     "batch": [
       "does-europa-have-an-ocean",
       "what-is-titan",
-      "what-is-enceladus"
+      "what-is-io",
+      "how-big-is-jupiter"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
