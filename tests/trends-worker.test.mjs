@@ -80,7 +80,8 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
   const poll1 = await runIngestion(env, {
     nowIso: "2027-01-01T07:00:00.000Z",
     catalog: [],
-    fetchImpl: async (url) => {
+    fetchImpl: async (url, options) => {
+      assert.ok(options.signal instanceof AbortSignal);
       if (url.includes("geo=US")) {
         return new Response(
           makeRss([{ title: "Coronal mass ejection aurora", traffic: "50,000+" }]),
