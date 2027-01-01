@@ -67,33 +67,112 @@
       "On land, water runs off the surface or soaks into the soil."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "cycle",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
+          "type": "path",
+          "d": "M0 160 L180 160 L180 204 L0 204 Z",
+          "fill": "#5B8DB8"
+        },
+        {
+          "type": "path",
+          "d": "M180 160 L260 120 L330 60 L400 110 L430 120 L430 204 L180 204 Z",
+          "fill": "#8BA86A"
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 28,
+          "r": 14,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 230,
+          "cy": 40,
+          "r": 16,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 252,
+          "cy": 32,
+          "r": 20,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 276,
+          "cy": 42,
+          "r": 15,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M80 150 Q90 130 80 110 Q70 90 80 70",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M240 60 L236 90 M255 58 L251 92 M270 60 L266 88",
+          "fill": "none",
+          "stroke": "#2F6DB5",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M330 100 Q260 150 180 168",
+          "fill": "none",
+          "stroke": "#2F6DB5",
+          "strokeWidth": 3
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 110,
+          "labelX": 95,
+          "labelY": 100,
           "label": "Evaporation",
-          "sublabel": "Liquid to vapour",
-          "accent": "terracotta"
+          "anchor": "start"
         },
         {
+          "x": 290,
+          "y": 40,
+          "labelX": 300,
+          "labelY": 30,
           "label": "Condensation",
-          "sublabel": "Vapour to drops",
-          "accent": "cobalt"
+          "anchor": "start"
         },
         {
-          "label": "Rain & snow",
-          "sublabel": "Precipitation",
-          "accent": "sage"
+          "x": 244,
+          "y": 80,
+          "labelX": 232,
+          "labelY": 80,
+          "label": "Precipitation",
+          "anchor": "end"
         },
         {
+          "x": 255,
+          "y": 140,
+          "labelX": 270,
+          "labelY": 176,
           "label": "Runoff",
-          "sublabel": "Flows or soaks",
-          "accent": "cobalt"
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Cycle diagram of evaporation, condensation, precipitation and runoff.",
-    "brief": "The water cycle in four steps."
+    "altText": "Landscape with the sea at left and a mountain at right: vapour rises from the sea, a cloud forms, rain falls on the slope, and a river runs back to the sea.",
+    "brief": "Shows the four main stages of the water cycle in one scene."
   },
   "sources": [
     {

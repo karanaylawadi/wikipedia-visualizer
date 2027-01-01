@@ -57,55 +57,80 @@
   "commonMistake": "\"Venus is hottest because it is closest to the Sun.\" Mercury is closer. Venus's thick atmosphere is what makes the difference.",
   "visual": {
     "controls": [
-      "Temperature",
-      "Pressure"
+      "Atmosphere",
+      "Clouds",
+      "Surface"
     ],
     "notes": [
-      "Venus averages about 467 °C at the surface; Earth about 15 °C.",
-      "Surface pressure on Venus is about 93 times Earth's sea-level pressure."
+      "Venus's thick atmosphere is mostly carbon dioxide, which absorbs heat that would otherwise escape to space.",
+      "Clouds of sulfuric acid hang over the planet.",
+      "The surface averages about 467 °C, with pressure about 93 times Earth's at sea level."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "subtitle": "Average surface temperature (°C)",
-          "data": [
-            {
-              "label": "Earth",
-              "value": 15,
-              "display": "15 °C",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Venus",
-              "value": 467,
-              "display": "467 °C",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "rect",
+          "x": 0,
+          "y": 40,
+          "width": 430,
+          "height": 130,
+          "fill": "#6B4A2E"
         },
         {
-          "subtitle": "Surface pressure (Earth = 1)",
-          "data": [
-            {
-              "label": "Earth",
-              "value": 1,
-              "display": "1",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Venus",
-              "value": 93,
-              "display": "93",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "rect",
+          "x": 0,
+          "y": 40,
+          "width": 430,
+          "height": 24,
+          "fill": "#D8C27A"
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#B5532A"
+        },
+        {
+          "type": "path",
+          "d": "M250 168 L280 80 L310 160 L340 80 L370 168",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 130,
+          "labelX": 70,
+          "labelY": 110,
+          "label": "Thick CO₂ air traps heat",
+          "anchor": "start"
+        },
+        {
+          "x": 200,
+          "y": 52,
+          "labelX": 220,
+          "labelY": 28,
+          "label": "Sulfuric acid clouds",
+          "anchor": "start"
+        },
+        {
+          "x": 100,
+          "y": 172,
+          "labelX": 120,
+          "labelY": 160,
+          "label": "Surface: about 467 °C",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar charts comparing Earth and Venus by surface temperature and surface pressure.",
-    "brief": "Earth and Venus side by side: temperature, then pressure."
+    "altText": "Cross-section of Venus: a red-hot surface under a deep brown carbon dioxide atmosphere topped by yellow sulfuric acid clouds, with a zigzag showing heat trapped below.",
+    "brief": "Shows the layers that make Venus's runaway greenhouse effect."
   },
   "sources": [
     {

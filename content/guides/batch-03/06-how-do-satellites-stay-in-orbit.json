@@ -63,35 +63,85 @@
   "visual": {
     "controls": [
       "Too slow",
+      "Just right",
       "Too fast"
     ],
     "notes": [
       "If forward speed is too low, gravity wins and the object falls back to Earth.",
+      "At the right speed it keeps falling but its sideways motion carries it around the curve of the planet: an orbit.",
       "If forward speed is too high, the object speeds past and does not enter orbit."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "Forward speed low",
-          "causeDetail": "Gravity wins",
-          "bridge": "Path bends down",
-          "effect": "Falls to Earth",
-          "effectDetail": "No orbit",
-          "tone": "terracotta"
+          "type": "circle",
+          "cx": 215,
+          "cy": 150,
+          "r": 85,
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 1.5
         },
         {
-          "cause": "Forward speed high",
-          "causeDetail": "Speed wins",
-          "bridge": "Path escapes",
-          "effect": "Flies off",
-          "effectDetail": "No orbit",
-          "tone": "cobalt"
+          "type": "circle",
+          "cx": 215,
+          "cy": 150,
+          "r": 60,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "path",
+          "d": "M215 65 Q160 70 162 120",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M215 65 Q330 60 420 50",
+          "fill": "none",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 65,
+          "r": 5,
+          "fill": "#FFFFFF"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 164,
+          "y": 112,
+          "labelX": 135,
+          "labelY": 100,
+          "label": "Too slow: falls back",
+          "anchor": "end"
+        },
+        {
+          "x": 300,
+          "y": 150,
+          "labelX": 310,
+          "labelY": 154,
+          "label": "Just right: orbit",
+          "anchor": "start"
+        },
+        {
+          "x": 303,
+          "y": 60,
+          "labelX": 305,
+          "labelY": 20,
+          "label": "Too fast: escapes",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of what happens to a satellite moving too slowly or too fast.",
-    "brief": "The two ways to miss an orbit; the balance in between is an orbit."
+    "altText": "Earth with three paths starting from the same point above it: one curving down to the ground, one circling the planet, and one heading off into space.",
+    "brief": "Shows how sideways speed decides whether an object falls, orbits or escapes."
   },
   "sources": [
     {
