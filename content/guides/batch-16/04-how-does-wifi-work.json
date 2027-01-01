@@ -1,0 +1,315 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 4,
+  "slug": "how-does-wifi-work",
+  "topic": "How does Wi-Fi work",
+  "wikipediaTitle": "Wi-Fi",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How does Wi-Fi work?",
+  "seoTitle": "How Does Wi-Fi Work? Radio Waves, Routers and Taking Turns",
+  "metaDescription": "Wi-Fi carries your data by radio between your device and a router, then by cable to your provider. See how devices share the air and why walls weaken it.",
+  "primaryQuery": "how does wifi work",
+  "relatedQueries": [
+    "how does wi-fi work",
+    "what does wi-fi stand for",
+    "why is my wifi weak in some rooms",
+    "what is the 6 ghz wifi band"
+  ],
+  "answer": "Wi-Fi sends data as radio waves between your device and an access point, usually your home router. The access point is wired to your internet provider's equipment, which carries the data onward. Devices share the same radio channel by listening before they transmit, so they take turns instead of talking over each other.",
+  "body": [
+    "The data is digital, a stream of 0s and 1s carried on the radio signal. From the access point it travels over cables to a gateway run by your broadband provider. The fastest Wi-Fi today reaches several billion bits per second, more than a thousand times the earliest version.",
+    "Radio signals get weaker with distance. Walls, metal shelves and even an aquarium can weaken or block them.",
+    "Wi-Fi runs in unlicensed radio bands, including the band at 2.4 GHz and parts of the 5 GHz band. On 23 April 2020 the US Federal Communications Commission opened the 6 GHz band to unlicensed use. That added 1,200 megahertz, nearly five times the spectrum Wi-Fi had before."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "The name stands for nothing",
+      "text": "The letters in Wi-Fi don't stand for anything. An industry alliance coined the name, while the IEEE publishes the 802.11 standards behind the technology.",
+      "source": 0
+    },
+    {
+      "headline": "Built on 1860s physics",
+      "text": "The science goes back to James Clerk Maxwell's equations of 1864 and Heinrich Hertz's radio-wave experiments of 1887. Wi-Fi itself first appeared in the mid-1990s.",
+      "source": 0
+    },
+    {
+      "headline": "Two power levels at 6 GHz",
+      "text": "The FCC let low-power indoor access points use the whole 6 GHz band. Higher-power access points must work under an automated frequency coordination system that protects existing users.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does Wi-Fi slow down when many devices are connected?",
+      "a": "Each device picks random moments to transmit and waits when it hears another. With more devices nearby, each one speaks less often, so each gets a smaller share of the channel.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Wi-Fi and the internet are the same thing.\" Wi-Fi only links your device to the access point by radio. Past that point the data travels over wired cables through your broadband provider.",
+  "visual": {
+    "controls": [
+      "Access point",
+      "Radio waves",
+      "Wall weakens signal",
+      "Cable to provider"
+    ],
+    "notes": [
+      "The access point, usually your router, turns data into radio signals and back again.",
+      "Data travels through the air as radio waves carrying 0s and 1s. Devices listen first and take turns to transmit.",
+      "Signals fade with distance, and walls, metal shelves or even an aquarium weaken them further.",
+      "From the access point, the data leaves the house by cable to your broadband provider's equipment."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 10,
+          "y": 30,
+          "width": 410,
+          "height": 146,
+          "fill": "#F3F1EC",
+          "stroke": "#8C6D53",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 176,
+          "width": 430,
+          "height": 28,
+          "fill": "#C9C2B2"
+        },
+        {
+          "type": "rect",
+          "x": 270,
+          "y": 30,
+          "width": 12,
+          "height": 146,
+          "fill": "#8C6D53"
+        },
+        {
+          "type": "rect",
+          "x": 60,
+          "y": 146,
+          "width": 50,
+          "height": 14,
+          "fill": "#1C3D82",
+          "rx": 4
+        },
+        {
+          "type": "path",
+          "d": "M68 146 L64 126 M102 146 L106 126",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M122 118 Q134 140 122 162",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M140 106 Q158 140 140 174",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M158 96 Q182 140 158 176",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 176,
+          "y": 126,
+          "width": 44,
+          "height": 32,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "rect",
+          "x": 180,
+          "y": 130,
+          "width": 36,
+          "height": 24,
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "rect",
+          "x": 170,
+          "y": 158,
+          "width": 56,
+          "height": 6,
+          "fill": "#4A5562"
+        },
+        {
+          "type": "path",
+          "d": "M296 100 Q312 136 296 170",
+          "fill": "none",
+          "stroke": "#8FB3E6",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M310 92 Q330 136 310 176",
+          "fill": "none",
+          "stroke": "#8FB3E6",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 350,
+          "y": 134,
+          "width": 18,
+          "height": 32,
+          "fill": "#4A5562",
+          "rx": 3
+        },
+        {
+          "type": "rect",
+          "x": 353,
+          "y": 138,
+          "width": 12,
+          "height": 22,
+          "fill": "#8FB3E6"
+        },
+        {
+          "type": "path",
+          "d": "M85 160 L85 190 L44 190",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 14,
+          "y": 182,
+          "width": 30,
+          "height": 16,
+          "fill": "#A8411B",
+          "rx": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 85,
+          "y": 150,
+          "labelX": 30,
+          "labelY": 18,
+          "label": "Access point",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 110,
+          "labelX": 150,
+          "labelY": 60,
+          "label": "Radio waves",
+          "anchor": "start"
+        },
+        {
+          "x": 276,
+          "y": 70,
+          "labelX": 296,
+          "labelY": 18,
+          "label": "Wall weakens signal",
+          "anchor": "start"
+        },
+        {
+          "x": 60,
+          "y": 190,
+          "labelX": 100,
+          "labelY": 202,
+          "label": "Cable to provider",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cut-away of a house. A router on the left sends radio waves, drawn as blue arcs, to a laptop in the same room. A wall separates a second room, where the arcs are thinner and fainter before reaching a phone. A red cable runs from the router down and out of the house to the provider's box. Not to scale.",
+    "brief": "Radio in the house, cable beyond it, and what a wall does to the signal."
+  },
+  "sources": [
+    {
+      "url": "https://theconversation.com/how-does-wi-fi-work-an-electrical-engineer-explains-148156",
+      "publisher": "The Conversation (Bhaskar Krishnamachari, University of Southern California)",
+      "title": "How does Wi-Fi work? An electrical engineer explains (12 January 2021)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "data is communicated over radio waves to a Wi-Fi access point such as a home router, then travels over wired cables to a gateway operated by your broadband provider",
+        "Wi-Fi communicates information digitally, as the 0s and 1s of binary data",
+        "devices use carrier-sense multiple access: they listen before they talk, pick random times to transmit and speak less often when more devices are nearby",
+        "radio signals get weaker with distance; walls, metal shelves and even an aquarium can weaken or block the signal",
+        "maximum data rate of several billion bits per second, more than a thousand times the earliest version",
+        "Wi-Fi first appeared in the mid-1990s; an industry alliance coined the name and the letters don't stand for anything; the IEEE publishes the 802.11 standards",
+        "the underlying science dates to Maxwell (1864) and Hertz (1887)"
+      ]
+    },
+    {
+      "url": "https://docs.fcc.gov/public/attachments/DOC-363802A1.pdf",
+      "publisher": "US Federal Communications Commission",
+      "title": "Chairman's letters on the 6 GHz proposal (7 April 2020)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the Commission would make 1,200 megahertz of spectrum available for unlicensed use in the 6 GHz band",
+        "effectively increasing the amount of spectrum available for Wi-Fi by nearly a factor of five"
+      ]
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-26/html/2020-11236.htm",
+      "publisher": "Federal Register (FCC rule)",
+      "title": "Unlicensed use of the 6 GHz band (85 FR 31390, 26 May 2020)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Report and Order adopted 23 April 2020",
+        "Wi-Fi is the predominant use of the U-NII bands, including unlicensed portions of the 5 GHz band; rules also reference the 2400-2483.5 MHz band",
+        "standard-power access points operate under the control of an automated frequency coordination system",
+        "the entire 6 GHz band is opened for unlicensed indoor low-power access points"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-does-gps-work",
+      "how-do-undersea-internet-cables-work",
+      "how-does-mri-work"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "including the band at 2.4 GHz and parts of the 5 GHz band",
+      "resolution": "Source 2 names the 2400-2483.5 MHz band and the unlicensed portions of the 5 GHz band, and says Wi-Fi is the predominant use of the U-NII bands."
+    },
+    {
+      "claim": "23 April 2020 ... 1,200 megahertz, nearly five times",
+      "resolution": "Adoption date from source 2; 1,200 MHz and 'nearly a factor of five' from source 1, the FCC Chairman's letters describing the same rules on 7 April 2020."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

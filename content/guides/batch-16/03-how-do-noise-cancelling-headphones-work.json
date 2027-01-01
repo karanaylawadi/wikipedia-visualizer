@@ -1,0 +1,282 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 3,
+  "slug": "how-do-noise-cancelling-headphones-work",
+  "topic": "How do noise-cancelling headphones work",
+  "wikipediaTitle": "Noise-cancelling headphones",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How do noise-cancelling headphones work?",
+  "seoTitle": "How Do Noise-Cancelling Headphones Work? Sound That Cancels Sound",
+  "metaDescription": "Noise-cancelling headphones play a flipped copy of the noise around you so the two waves cancel. See the microphones, the speaker and why voices get through.",
+  "primaryQuery": "how do noise cancelling headphones work",
+  "relatedQueries": [
+    "what is active noise cancellation",
+    "why can i still hear voices with noise cancelling",
+    "passive vs active noise cancelling",
+    "what is destructive interference"
+  ],
+  "answer": "Noise-cancelling headphones use small microphones to measure the noise around you, then play a copy of it shifted by half a wave. When the two sound waves meet at your ear, the peaks of one fill the troughs of the other and they cancel. This works best on low, steady sounds.",
+  "body": [
+    "The effect is called destructive interference. If the copy is as strong as the noise but flipped, the two add up to silence. In practice the match is never perfect, so the noise is reduced rather than erased.",
+    "Many designs put two microphones in each ear cup. The one outside hears the incoming noise, and the one inside checks what actually reaches the ear. The electronics then adjust the level of the cancelling signal to correct any mismatch.",
+    "Steady, low-pitched sounds are the easiest to cancel. Sudden or fast-changing sounds, such as voices, are harder, because the system cannot work out the opposite wave instantly."
+  ],
+  "bodySources": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Feedforward versus feedback",
+      "text": "A feedforward design measures only the noise outside the ear cup, so it cannot check the result at the speaker. A feedback design adds a microphone near the speaker that keeps reporting how well the cancelling works.",
+      "source": 0
+    },
+    {
+      "headline": "Digital models map the room",
+      "text": "Newer digital headphones run sound-mapping software on a signal processor. The listener first hears ordinary noise reduction, then a quieter background once the system has mapped its surroundings.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do noise-cancelling headphones still need thick ear cushions?",
+      "a": "Most models do not try to cancel high-pitched sound electronically. Padding and other passive layers absorb those high frequencies, while the electronics deal with the low ones.",
+      "source": 0
+    }
+  ],
+  "commonMistake": "\"Noise cancelling just means thicker padding.\" Padding blocks high-pitched sound, but the active part adds a new sound: a flipped copy of the noise that cancels it at the ear.",
+  "visual": {
+    "controls": [
+      "Outside microphone",
+      "Cancelling speaker",
+      "Inside microphone",
+      "Waves cancel"
+    ],
+    "notes": [
+      "A small microphone on the outside of the ear cup picks up the noise heading for your ear.",
+      "The speaker plays the noise back flipped, shifted by half a wave, along with your music.",
+      "A second microphone inside the cup hears what actually reaches the ear, so the electronics can correct the level.",
+      "Noise plus its flipped copy adds up to a much quieter signal. The match is never perfect, so some noise remains."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M4 52 Q10 44 16 52 T28 52",
+          "fill": "none",
+          "stroke": "#9AA6B4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M4 76 Q10 68 16 76 T28 76",
+          "fill": "none",
+          "stroke": "#9AA6B4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 24,
+          "width": 100,
+          "height": 156,
+          "fill": "#4A5562",
+          "rx": 40
+        },
+        {
+          "type": "rect",
+          "x": 70,
+          "y": 44,
+          "width": 60,
+          "height": 116,
+          "fill": "#F3F1EC",
+          "rx": 24
+        },
+        {
+          "type": "rect",
+          "x": 128,
+          "y": 36,
+          "width": 22,
+          "height": 132,
+          "fill": "#8C6D53",
+          "rx": 10
+        },
+        {
+          "type": "rect",
+          "x": 152,
+          "y": 70,
+          "width": 20,
+          "height": 64,
+          "fill": "#D9B99B",
+          "rx": 10
+        },
+        {
+          "type": "circle",
+          "cx": 40,
+          "cy": 60,
+          "r": 7,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "rect",
+          "x": 80,
+          "y": 88,
+          "width": 8,
+          "height": 28,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M88 88 L106 76 L106 128 L88 116 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 120,
+          "cy": 142,
+          "r": 5,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "path",
+          "d": "M230 45 Q245 23 260 45 T290 45 T320 45 T350 45 T380 45 T410 45",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M314 74 L326 74 M320 68 L320 80",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M230 102 Q245 124 260 102 T290 102 T320 102 T350 102 T380 102 T410 102",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M313 134 L327 134 M313 140 L327 140",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M230 162 L410 162",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 40,
+          "y": 60,
+          "labelX": 12,
+          "labelY": 16,
+          "label": "Outside microphone",
+          "anchor": "start"
+        },
+        {
+          "x": 100,
+          "y": 118,
+          "labelX": 20,
+          "labelY": 200,
+          "label": "Cancelling speaker",
+          "anchor": "start"
+        },
+        {
+          "x": 120,
+          "y": 142,
+          "labelX": 150,
+          "labelY": 190,
+          "label": "Inside microphone",
+          "anchor": "start"
+        },
+        {
+          "x": 405,
+          "y": 162,
+          "labelX": 410,
+          "labelY": 190,
+          "label": "Waves cancel",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Cross-section of a headphone ear cup with a microphone on the outside, a speaker inside, a second microphone near the ear and a cushion against the head. Beside it, a grey sound wave plus a red wave of the same size but flipped adds up to a nearly flat blue line. Not to scale.",
+    "brief": "Two microphones, one speaker and a flipped wave that cancels the noise."
+  },
+  "sources": [
+    {
+      "url": "https://c3.eecs.umich.edu/techbriefs/tb22.pdf",
+      "publisher": "University of Michigan EECS (textbook companion site)",
+      "title": "Technology Brief 22: Noise-cancellation headphones",
+      "accessed": "2027-01-01",
+      "supports": [
+        "small microphones outside the headphones measure the incoming ambient noise",
+        "the idea is to add a replica of the noise signal shifted in phase by 180 degrees; one waveform added to another to cancel it is called destructive interference",
+        "feedforward: no microphone at the speaker, so no way to measure the output; feedback: microphones continuously report how well the speakers are cancelling",
+        "most commercial noise-cancellation headphones do not attempt to cancel high frequencies; padding and passive layers absorb the high frequencies; the active system removes low-frequency sound",
+        "random or fast-changing noise is hard to cancel because the system cannot compute the interfering signal instantaneously"
+      ]
+    },
+    {
+      "url": "https://ingenia.org.uk/articles/noise-cancelling-headphones",
+      "publisher": "Royal Academy of Engineering, Ingenia",
+      "title": "Noise-cancelling headphones (March 2016)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "each earpiece has two microphones, one outside and one inside",
+        "the outside signal is inverted and its level matched to the noise that leaks in; the inside microphone checks the result and the gain is adjusted",
+        "if perfectly reversed and the same amplitude as the leaking noise, silence results; in practice cancellation is not perfect",
+        "sharp sounds and voices are harder to cancel",
+        "newer digital headphones use a signal processor with sound-mapping software; the listener first hears normal noise reduction, then a quieter ambience once the environment is mapped"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-are-rogue-waves",
+      "why-do-we-see-lightning-before-thunder"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "shifted by half a wave",
+      "resolution": "Plain-English form of source 0's 180-degree phase shift."
+    },
+    {
+      "claim": "Steady, low-pitched sounds are the easiest to cancel.",
+      "resolution": "Source 0 says the active system removes low-frequency sound and that random or fast-changing noise is hard to cancel; 'steady' is the opposite of the second point."
+    },
+    {
+      "claim": "Source 0 identity",
+      "resolution": "A textbook technology brief hosted on a University of Michigan EECS site; the excerpt does not name the book, so it is cited by its brief title. Independent of any headphone maker, as next-20-topics.md required."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}
