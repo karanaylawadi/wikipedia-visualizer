@@ -1,0 +1,370 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 1,
+  "slug": "how-do-touchscreens-work",
+  "topic": "How do touchscreens work",
+  "wikipediaTitle": "Touchscreen",
+  "category": "Technology",
+  "cluster": "E. Technology",
+  "title": "How do touchscreens work?",
+  "seoTitle": "How Do Touchscreens Work? The Physics Under Your Finger",
+  "metaDescription": "Most phone screens sense touch through a grid of electrodes and your own body. See how capacitive screens work and how CERN built one in 1973.",
+  "primaryQuery": "how do touchscreens work",
+  "relatedQueries": [
+    "how does a touch screen work",
+    "how does a capacitive touchscreen work",
+    "why don't touchscreens work with gloves",
+    "who invented the capacitive touchscreen"
+  ],
+  "answer": "Most phone touchscreens are capacitive. A grid of electrodes under the glass carries a tiny alternating current, and your finger, which conducts electricity, changes the charge where it touches. A chip behind each electrode notices that change and reports the spot.",
+  "body": [
+    "A capacitor is two conductors separated by an insulating gap. Direct current cannot cross that gap, but alternating current can push charge back and forth across it. A touchscreen lays a grid of electrodes over the display, so a finger resting on the glass forms a small capacitor with the grid.",
+    "Your body completes the circuit. When you hold a phone, your other hand grounds it through the back of the case, and at a cash machine you are almost always touching ground anyway.",
+    "CERN built one of the first capacitive touchscreens for the control room of its Super Proton Synchrotron. Bent Stumpe proposed it in a handwritten note dated 11 March 1972, and a working screen followed in 1973. Its copper lines were 80 micrometres wide and 80 apart, thin enough to be invisible."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "A finger adds about 10%",
+      "text": "Each button on CERN's 1973 screen had a capacitance of about 200 picofarads. An approaching finger raised that by roughly 10%, which the electronics read as a phase shift against a 120 kHz reference signal.",
+      "source": 1
+    },
+    {
+      "headline": "Resistive screens need a press",
+      "text": "Older resistive screens use two layers coated in a resistive material that touch when you press. They cope better with grime but are less precise than capacitive screens.",
+      "source": 2
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why don't touchscreens work with gloves?",
+      "a": "A capacitive screen needs something conductive, such as a finger or a conductive stylus, to disturb its electric field. Ordinary gloves are not conductive, so the screen cannot sense them.",
+      "source": 2
+    },
+    {
+      "q": "How does a screen find the exact position of a finger?",
+      "a": "Stumpe extended the CERN design into an X-Y screen with two layers of capacitors, one for each coordinate. CERN left that work when he refused a nondisclosure agreement, because CERN publishes its inventions.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A touchscreen feels how hard you press.\" A capacitive screen senses the electrical change made by a conductive finger, which is why a light touch works and a plastic pen does not.",
+  "visual": {
+    "controls": [
+      "Cover glass",
+      "Electrode grid",
+      "Finger",
+      "Sensing chip"
+    ],
+    "notes": [
+      "An insulating layer of glass sits on top, so your finger never touches the electrodes directly.",
+      "A grid of electrodes under the glass carries a small alternating current.",
+      "A conductive finger forms a capacitor with the electrodes below it and changes their charge.",
+      "A microcontroller behind each electrode spots the change and reports where you touched."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 136,
+          "width": 350,
+          "height": 20,
+          "fill": "#2A2F3A"
+        },
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 102,
+          "width": 350,
+          "height": 18,
+          "fill": "#CFE3F0",
+          "stroke": "#8FB3CC",
+          "strokeWidth": 1
+        },
+        {
+          "type": "rect",
+          "x": 50,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 72,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 94,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 116,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 138,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 160,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 182,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 204,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "rect",
+          "x": 226,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "rect",
+          "x": 248,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 270,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 292,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 314,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 336,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 358,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "rect",
+          "x": 380,
+          "y": 122,
+          "width": 12,
+          "height": 10,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M196 14 L196 78 Q196 100 218 100 Q240 100 240 78 L240 14 Z",
+          "fill": "#E2B48F",
+          "stroke": "#B98760",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M204 30 Q218 26 232 30",
+          "fill": "none",
+          "stroke": "#B98760",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M210 122 Q206 110 212 101",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M232 122 Q236 110 228 101",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M221 132 L221 162",
+          "fill": "none",
+          "stroke": "#26604D",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 196,
+          "y": 162,
+          "width": 50,
+          "height": 22,
+          "fill": "#26604D",
+          "rx": 3
+        }
+      ],
+      "callouts": [
+        {
+          "x": 80,
+          "y": 111,
+          "labelX": 20,
+          "labelY": 88,
+          "label": "Cover glass",
+          "anchor": "start"
+        },
+        {
+          "x": 330,
+          "y": 127,
+          "labelX": 300,
+          "labelY": 92,
+          "label": "Electrode grid",
+          "anchor": "start"
+        },
+        {
+          "x": 236,
+          "y": 60,
+          "labelX": 262,
+          "labelY": 46,
+          "label": "Finger changes charge",
+          "anchor": "start"
+        },
+        {
+          "x": 246,
+          "y": 173,
+          "labelX": 262,
+          "labelY": 194,
+          "label": "Sensing chip",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "Cross-section of a touchscreen: a fingertip rests on cover glass above a row of electrodes, the two electrodes under the finger are highlighted with field lines reaching the finger, and a line runs down to a sensing chip below the display. Not to scale.",
+    "brief": "What happens under the glass when a finger touches a capacitive screen."
+  },
+  "sources": [
+    {
+      "url": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
+      "publisher": "MIT School of Engineering (answer by Neil Gershenfeld, Center for Bits and Atoms)",
+      "title": "How do touch-sensitive screens work?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "capacitive electrical screens have proven the most versatile",
+        "a capacitor is two conductive electrodes separated by an insulating gap; direct current cannot cross, alternating current can induce charge to flow",
+        "the screen is covered by a grid of electrodes; a finger forms a capacitive contact and the body completes the circuit",
+        "a handheld device is grounded by the other hand at its back; at an ATM the body almost always touches ground",
+        "the currents are within levels the body naturally conducts",
+        "a microcontroller behind each electrode gives the fast response"
+      ]
+    },
+    {
+      "url": "https://cerncourier.com/a/the-first-capacitative-touch-screens-at-cern/",
+      "publisher": "CERN Courier",
+      "title": "The first capacitative touch screens at CERN",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Bent Stumpe's handwritten proposal dated 11 March 1972; first working device 1973; for central control of the SPS",
+        "copper lines on glass about 80 μm wide and 80 μm apart, invisible, so the screen was transparent; a lacquer coating",
+        "each button about 200 pF, rising about 10% when a finger approached; detection by phase shift against a 120 kHz reference",
+        "replaced thousands of knobs and switches; SPS circumference nearly 7 km; used until the new Control Centre in 2006",
+        "X-Y screen with two capacitor layers; Stumpe refused a nondisclosure agreement because CERN required inventions to be published"
+      ]
+    },
+    {
+      "url": "https://www.designreview.byu.edu/collections/explained-how-touchscreens-work",
+      "publisher": "The BYU Design Review, Brigham Young University",
+      "title": "Explained: How Touchscreens Work",
+      "accessed": "2027-01-01",
+      "supports": [
+        "resistive screens use two layers coated in a resistive substance that touch under pressure; cheaper and more robust against grime but less precise",
+        "capacitive screens need a finger or conductive stylus to manipulate the electric field; non-conductive materials such as gloves do not work"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-do-led-lights-work",
+      "how-do-batteries-work",
+      "how-do-particle-accelerators-work"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "\"a finger resting on the glass forms a small capacitor with the grid\"",
+      "resolution": "Source 0 says a finger forms a capacitive contact with the electrode grid; source 1 says a finger near each electrode increases its capacitance. The glass as insulator is from source 1 (lacquer coating keeps fingers off the capacitors)."
+    },
+    {
+      "claim": "diagram",
+      "resolution": "Schematic drawn for this guide, not to scale. Electrode spacing and chip placement are illustrative."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

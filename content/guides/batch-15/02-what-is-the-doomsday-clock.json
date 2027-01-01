@@ -1,0 +1,671 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 2,
+  "slug": "what-is-the-doomsday-clock",
+  "topic": "What is the Doomsday Clock",
+  "wikipediaTitle": "Doomsday Clock",
+  "category": "Science and society",
+  "cluster": "G. Science and society",
+  "title": "What is the Doomsday Clock?",
+  "seoTitle": "What Is the Doomsday Clock? Its 2026 Time and How It Is Set",
+  "metaDescription": "The Doomsday Clock stood at 85 seconds to midnight in 2026, its closest ever. See who sets it, what moves it, and when the 2027 time is announced.",
+  "primaryQuery": "what is the doomsday clock",
+  "relatedQueries": [
+    "doomsday clock 2027",
+    "doomsday clock current time",
+    "who sets the doomsday clock",
+    "what does midnight mean on the doomsday clock"
+  ],
+  "answer": "The Doomsday Clock is a metaphor for how close humanity is to destroying itself, with midnight standing for global catastrophe. The Bulletin of the Atomic Scientists resets it each year. In January 2026 it moved to 85 seconds to midnight, the closest it has ever been.",
+  "body": [
+    "Albert Einstein, J. Robert Oppenheimer and University of Chicago scientists founded the Bulletin in 1945, and it created the Clock two years later. The artist Martyl Langsdorf drew it, with the hands at seven minutes to midnight. Midnight first meant nuclear war.",
+    "The Bulletin's Science and Security Board, a group of 18 experts, decides the time. It consults a Board of Sponsors that includes eight Nobel laureates. Since 2007 it has weighed climate change alongside nuclear weapons.",
+    "In January 2026 the Clock moved from 89 to 85 seconds. The Bulletin cited nuclear threats, the expiry of the New START treaty, record climate trends, biological risks and AI. In its 79 years, the hands have moved away from midnight only 8 times."
+  ],
+  "bodySources": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Farthest ever: 17 minutes",
+      "text": "In 1991, after the Cold War ended and the United States and Russia made deep cuts to their arsenals, the Bulletin set the Clock at 17 minutes to midnight.",
+      "source": 1
+    },
+    {
+      "headline": "The Soviet bomb moved it first",
+      "text": "The first change came in 1949, when the hands jumped from seven to three minutes to midnight after the Soviet Union tested an atomic bomb.",
+      "source": 1
+    },
+    {
+      "headline": "Counting in seconds since 2020",
+      "text": "After 2 minutes to midnight in 2018, the Clock switched to seconds in 2020 with 100 seconds. The war in Ukraine brought it to 90 seconds in 2023.",
+      "source": 1
+    }
+  ],
+  "faq": [
+    {
+      "q": "When is the 2027 Doomsday Clock announcement?",
+      "a": "The Bulletin will reveal the 2027 time at 10:00 a.m. EST (15:00 GMT) on 26 January 2027, from the Carnegie Endowment for International Peace in Washington, DC, with a live stream on thebulletin.org.",
+      "source": 3
+    }
+  ],
+  "commonMistake": "\"The Doomsday Clock counts down to a predicted date.\" It is a yearly judgment, not a timer, and it can move backwards: the hands have moved away from midnight 8 times.",
+  "visual": {
+    "controls": [
+      "Midnight",
+      "1947: 7 minutes",
+      "1991: 17 minutes",
+      "2026: 85 seconds"
+    ],
+    "notes": [
+      "Midnight stands for global catastrophe. At first that meant a nuclear war; climate change has been weighed since 2007.",
+      "The first Clock, drawn by Martyl Langsdorf in 1947, showed seven minutes to midnight.",
+      "After the Cold War ended, the 1991 setting of 17 minutes was the farthest from midnight ever.",
+      "The January 2026 setting of 85 seconds is the closest ever. The 2027 time is due on 26 January 2027."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 104,
+          "r": 94,
+          "fill": "#2A2F3A"
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 104,
+          "r": 88,
+          "fill": "#F3F1EC"
+        },
+        {
+          "type": "path",
+          "d": "M215 104 L202.0 17.0 A88 88 0 0 1 215 16 Z",
+          "fill": "#F2C9B6"
+        },
+        {
+          "type": "path",
+          "d": "M215.0 18.0 L215.0 28.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M206.0 18.5 L206.4 22.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M197.1 19.9 L198.0 23.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M188.4 22.2 L189.7 26.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M180.0 25.4 L181.6 29.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M172.0 29.5 L177.0 38.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M164.5 34.4 L166.8 37.7",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M157.5 40.1 L160.1 43.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M151.1 46.5 L154.1 49.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M145.4 53.5 L148.7 55.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M140.5 61.0 L149.2 66.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M136.4 69.0 L140.1 70.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M133.2 77.4 L137.0 78.7",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M130.9 86.1 L134.8 87.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M129.5 95.0 L133.4 95.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M129.0 104.0 L139.0 104.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M129.5 113.0 L133.4 112.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M130.9 121.9 L134.8 121.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M133.2 130.6 L137.0 129.3",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M136.4 139.0 L140.1 137.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M140.5 147.0 L149.2 142.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M145.4 154.5 L148.7 152.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M151.1 161.5 L154.1 158.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M157.5 167.9 L160.1 164.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M164.5 173.6 L166.8 170.3",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M172.0 178.5 L177.0 169.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M180.0 182.6 L181.6 178.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M188.4 185.8 L189.7 182.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M197.1 188.1 L198.0 184.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M206.0 189.5 L206.4 185.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M215.0 190.0 L215.0 180.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M224.0 189.5 L223.6 185.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M232.9 188.1 L232.0 184.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M241.6 185.8 L240.3 182.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M250.0 182.6 L248.4 178.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M258.0 178.5 L253.0 169.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M265.5 173.6 L263.2 170.3",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M272.5 167.9 L269.9 164.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M278.9 161.5 L275.9 158.9",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M284.6 154.5 L281.3 152.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M289.5 147.0 L280.8 142.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M293.6 139.0 L289.9 137.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M296.8 130.6 L293.0 129.3",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M299.1 121.9 L295.2 121.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M300.5 113.0 L296.6 112.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M301.0 104.0 L291.0 104.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M300.5 95.0 L296.6 95.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M299.1 86.1 L295.2 87.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M296.8 77.4 L293.0 78.7",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M293.6 69.0 L289.9 70.6",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M289.5 61.0 L280.8 66.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M284.6 53.5 L281.3 55.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M278.9 46.5 L275.9 49.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M272.5 40.1 L269.9 43.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M265.5 34.4 L263.2 37.7",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M258.0 29.5 L253.0 38.2",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M250.0 25.4 L248.4 29.1",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M241.6 22.2 L240.3 26.0",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M232.9 19.9 L232.0 23.8",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M224.0 18.5 L223.6 22.4",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 168.2,
+          "cy": 52.0,
+          "r": 3.5,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "circle",
+          "cx": 146.5,
+          "cy": 118.6,
+          "r": 3.5,
+          "fill": "#26604D"
+        },
+        {
+          "type": "path",
+          "d": "M215 104 L215 54",
+          "fill": "none",
+          "stroke": "#2A2F3A",
+          "strokeWidth": 5
+        },
+        {
+          "type": "path",
+          "d": "M215 104 L204.1 30.8",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 104,
+          "r": 6,
+          "fill": "#2A2F3A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 16,
+          "labelX": 262,
+          "labelY": 16,
+          "label": "Midnight",
+          "anchor": "start"
+        },
+        {
+          "x": 168.2,
+          "y": 52.0,
+          "labelX": 110,
+          "labelY": 44,
+          "label": "1947: 7 minutes",
+          "anchor": "end"
+        },
+        {
+          "x": 146.5,
+          "y": 118.6,
+          "labelX": 116,
+          "labelY": 166,
+          "label": "1991: 17 minutes",
+          "anchor": "end"
+        },
+        {
+          "x": 204.1,
+          "y": 30.8,
+          "labelX": 312,
+          "labelY": 60,
+          "label": "2026: 85 seconds",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A clock face with the minute hand 85 seconds before midnight and a shaded sliver between the hand and 12. Dots mark the 1947 setting of 7 minutes and the 1991 setting of 17 minutes to midnight.",
+    "brief": "Three historic settings of the Doomsday Clock on one face."
+  },
+  "sources": [
+    {
+      "url": "https://thebulletin.org/2026/01/press-release-it-is-85-seconds-to-midnight/",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "title": "Press release: It is 85 seconds to midnight",
+      "accessed": "2027-01-01",
+      "supports": [
+        "set at 85 seconds to midnight in January 2026, the closest ever; previous setting 89 seconds in January 2025",
+        "the Science and Security Board sets the Clock in consultation with its Board of Sponsors, which includes eight Nobel laureates",
+        "reasons include nuclear threats, the expiration of New START, disruptive technologies such as AI, biological security and record climate trends",
+        "founded in 1945 by Albert Einstein, J. Robert Oppenheimer and University of Chicago scientists; the Clock was created two years later"
+      ]
+    },
+    {
+      "url": "https://thebulletin.org/doomsday-clock/timeline/",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "title": "The Doomsday Clock through time",
+      "accessed": "2027-01-01",
+      "supports": [
+        "first set to seven minutes to midnight in 1947",
+        "1949: 3 minutes after the Soviet atomic bomb test",
+        "1991: 17 minutes after the Cold War ended and deep US and Russian arsenal cuts",
+        "2018: 2 minutes; 2020: 100 seconds; 2023: 90 seconds over the war in Ukraine; 2025: 89 seconds; 2026: 85 seconds"
+      ]
+    },
+    {
+      "url": "https://news.uchicago.edu/explainer/what-is-the-doomsday-clock",
+      "publisher": "University of Chicago News",
+      "title": "The Doomsday Clock, explained",
+      "accessed": "2027-01-01",
+      "supports": [
+        "a metaphor that represents how close humanity is to self-destruction",
+        "midnight is the point of catastrophe, originally a nuclear exchange",
+        "illustration by Bulletin member Martyl Langsdorf, with hands at seven minutes to midnight",
+        "an 18-member Science and Security Board",
+        "in 2007 the Bulletin began including climate change in its deliberations",
+        "the position is announced in late January"
+      ]
+    },
+    {
+      "url": "https://thebulletin.org/2026/12/press-release-doomsday-clock-announcement-on-january-26/",
+      "publisher": "Bulletin of the Atomic Scientists",
+      "title": "Press release: Doomsday Clock announcement on January 26",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the 2027 announcement is at 10:00 a.m. EST / 1500 GMT on 26 January 2027 at the Carnegie Endowment for International Peace, Washington, DC, live streamed at thebulletin.org",
+        "the Clock has moved away from midnight 8 times over its 79-year history"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "how-does-a-nuclear-reactor-work",
+      "is-sea-level-rising"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "\"switched to seconds in 2020\"",
+      "resolution": "Source 1 lists every setting up to 2018 in minutes and the 2020 setting as 100 seconds, the first in seconds."
+    },
+    {
+      "claim": "2027 setting",
+      "resolution": "Not known until 26 January 2027. After the announcement, update the answer, body paragraph 3 and the last diagram state from the Bulletin's 2027 statement only."
+    },
+    {
+      "claim": "diagram",
+      "resolution": "Clock positions computed at 6 degrees per minute: 85 seconds = 8.5 degrees, 7 minutes = 42 degrees, 17 minutes = 102 degrees before 12."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

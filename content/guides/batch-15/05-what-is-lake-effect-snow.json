@@ -1,0 +1,337 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 5,
+  "slug": "what-is-lake-effect-snow",
+  "topic": "What is lake-effect snow",
+  "wikipediaTitle": "Lake-effect snow",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is lake-effect snow?",
+  "seoTitle": "What Is Lake-Effect Snow? How a Warm Lake Buries a Town",
+  "metaDescription": "Lake-effect snow forms when frigid air crosses a warmer, unfrozen lake. See why bands dump feet of snow on one suburb and inches on the next one.",
+  "primaryQuery": "what is lake effect snow",
+  "relatedQueries": [
+    "lake effect snow",
+    "how does lake effect snow form",
+    "why does buffalo get so much snow",
+    "when does lake effect snow stop"
+  ],
+  "answer": "Lake-effect snow forms when very cold air crosses a large, unfrozen lake. The warmer water feeds heat and moisture into the air, which rises, cools and drops snow on the downwind shore. The bands can be narrow and fierce: in November 2014, one left 65 inches near Buffalo, New York.",
+  "body": [
+    "The bigger the gap between water and air, the more moisture the air takes up. Forecasters look for air at the 850-millibar level, well above the surface, that is at least 13°C colder than the lake. A wind that crosses more of the lake loads the air with more water.",
+    "Wind direction decides who gets buried. The snow usually lands within about 25 miles of the shore, though it can travel as far as 100 miles. Along Lake Superior, the main target is the southern shore across northern Wisconsin and Upper Michigan, known as the Snowbelt.",
+    "On 17 to 19 November 2014, a band 15 to 20 miles wide sat east of Buffalo for about 48 hours. Lake Erie was around 9°C, while the air at 850 millibars was -15°C. Snow fell at more than 3 inches an hour, and 13 people died."
+  ],
+  "bodySources": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "Inches here, feet there",
+      "text": "During the 2014 storm, Transit Road had only a few inches at Genesee Street but several feet at Walden Avenue, less than 2 miles to the south.",
+      "source": 2
+    },
+    {
+      "headline": "Ice switches it off",
+      "text": "Lake-effect snow usually runs from November to February. It slows once the lakes freeze over, because the air can no longer pick up moisture from open water.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "How can one event drop several feet?",
+      "a": "The conditions can persist for days. The National Weather Service office in Duluth notes that this is how single events produce huge snow totals.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Lake-effect snow covers a whole region evenly.\" In the 2014 storm, Buffalo's airport measured 6.2 inches while places just east of the city got more than 5 feet.",
+  "visual": {
+    "controls": [
+      "Frigid wind",
+      "Warm open lake",
+      "Cloud band builds",
+      "Downwind snow"
+    ],
+    "notes": [
+      "Arctic air, far colder than the water, blows across the lake.",
+      "The unfrozen lake warms the lowest air and adds moisture. In November 2014 Lake Erie was about 9°C while air at 850 millibars was -15°C.",
+      "The warmed, moist air rises and cools, and clouds thicken the farther the wind travels over the water.",
+      "Snow falls hardest on the downwind shore and rising ground, usually within about 25 miles of the lake."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "path",
+          "d": "M0 150 L160 150 L160 204 L0 204 Z",
+          "fill": "#8EC1E0"
+        },
+        {
+          "type": "path",
+          "d": "M160 150 C220 146 260 136 300 126 C340 116 380 112 430 108 L430 204 L160 204 Z",
+          "fill": "#9CC48A"
+        },
+        {
+          "type": "path",
+          "d": "M160 150 C220 146 260 136 300 126 C340 116 380 112 430 108 L430 116 C380 120 340 124 300 134 C260 144 220 152 160 156 Z",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "d": "M50 146 C46 130 58 118 54 102",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M100 146 C96 128 108 114 104 94",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M140 146 C136 126 148 110 144 86",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M40 96 C70 86 110 76 150 72 C190 60 240 50 300 48 C340 46 370 52 380 64 C370 80 320 84 280 88 C230 92 180 98 150 100 C110 104 70 106 40 96 Z",
+          "fill": "#E7ECF2",
+          "stroke": "#9AA6B4",
+          "strokeWidth": 1
+        },
+        {
+          "type": "path",
+          "d": "M200 92 L190 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M214 92 L204 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M228 92 L218 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M242 92 L232 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M256 92 L246 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M270 92 L260 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M284 92 L274 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M298 92 L288 126",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M312 92 L302 112",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M326 92 L316 112",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M340 92 L330 112",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M354 92 L344 112",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M368 92 L358 112",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "path",
+          "d": "M8 60 L62.0 60.0",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M70 60 L62.0 64.5 L62.0 55.5 Z",
+          "fill": "#1C3D82"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 40,
+          "y": 60,
+          "labelX": 20,
+          "labelY": 30,
+          "label": "Frigid wind",
+          "anchor": "start"
+        },
+        {
+          "x": 80,
+          "y": 170,
+          "labelX": 20,
+          "labelY": 196,
+          "label": "Warm open lake",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 50,
+          "labelX": 316,
+          "labelY": 24,
+          "label": "Cloud band builds",
+          "anchor": "start"
+        },
+        {
+          "x": 340,
+          "y": 118,
+          "labelX": 360,
+          "labelY": 196,
+          "label": "Downwind snow",
+          "anchor": "middle"
+        }
+      ]
+    },
+    "altText": "Cross-section from a lake on the left to rising land on the right. A cold wind blows across the lake, white plumes of moist air rise from the water into a cloud band that thickens downwind, and snow falls from the cloud onto the shore and hills. Not to scale.",
+    "brief": "How cold air crossing a warm lake turns into a snow band on the far shore."
+  },
+  "sources": [
+    {
+      "url": "https://scijinks.gov/lake-snow",
+      "publisher": "NOAA SciJinks",
+      "title": "What is lake effect snow?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "forms when cold air passes over the warmer waters of a lake; the air takes in water, rises, cools and drops it as snow",
+        "the greater the temperature difference the more water the air takes in; a wind covering more of the lake adds more water",
+        "moisture usually falls within about 25 miles, but can travel as far as 100 miles",
+        "usually November to February; slows when the lakes freeze"
+      ]
+    },
+    {
+      "url": "https://weather.gov/dlh/lakesnow",
+      "publisher": "National Weather Service, Duluth forecast office",
+      "title": "Lake effect snow",
+      "accessed": "2027-01-01",
+      "supports": [
+        "needs an unfrozen lake, enough moisture and enough wind to carry the snow onshore; wind direction decides where it lands",
+        "the main target is the southern shore of Lake Superior across northern Wisconsin and upper Michigan, the Snowbelt",
+        "conditions can persist for several days, producing huge amounts of snow"
+      ]
+    },
+    {
+      "url": "https://weather.gov/buf/lake1415_stormB.html",
+      "publisher": "National Weather Service, Buffalo forecast office",
+      "title": "Lake effect summary: 17-19 November 2014",
+      "accessed": "2027-01-01",
+      "supports": [
+        "17-19 November 2014; 65 inches at S. Cheektowaga; band 15-20 miles wide; about 48 hours",
+        "lake temperatures around 9C; 850 mb temperature -15C",
+        "rates easily exceeded 3 inches per hour; 13 fatalities",
+        "a few inches at Transit Road and Genesee Street, several feet at Walden Avenue less than 2 miles south",
+        "over 5 feet just east of Buffalo; Buffalo airport total 6.2 inches"
+      ]
+    },
+    {
+      "url": "https://www.atmos.albany.edu/facstaff/landin/f311/Lakesnow.html",
+      "publisher": "University at Albany, Department of Atmospheric and Environmental Sciences",
+      "title": "Lake effect snow (course notes)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "temperature difference between lake water and 850 mb should be 13 C or more",
+        "a longer wind fetch over the lake gives a better chance of lake-effect snow"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-a-blizzard",
+      "what-is-the-polar-vortex",
+      "why-is-snow-white",
+      "what-is-a-cold-wave"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "13°C threshold",
+      "resolution": "From source 3. NWS Duluth (source 1) prints the same rule as \"13 F\", which does not match the usual forecasting rule, so the Duluth page is not cited for the number."
+    },
+    {
+      "claim": "\"65 inches near Buffalo\"",
+      "resolution": "Source 2: 65 inches at South Cheektowaga, a suburb just east of Buffalo."
+    },
+    {
+      "claim": "overlap",
+      "resolution": "Different cause from what-is-a-blizzard (wind and visibility) and from the wind chill draft in PR #68; links to both."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}

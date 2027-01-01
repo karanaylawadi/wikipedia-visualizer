@@ -1,0 +1,325 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2027-01-01",
+  "number": 4,
+  "slug": "what-is-a-cold-wave",
+  "topic": "What is a cold wave",
+  "wikipediaTitle": "Cold wave",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is a cold wave?",
+  "seoTitle": "What Is a Cold Wave? India's Official Rules, Explained",
+  "metaDescription": "In India a cold wave is declared on official numbers, not on feel. See IMD's 10°C, 4°C and 2°C lines, the two-day rule and who is most at risk.",
+  "primaryQuery": "what is a cold wave",
+  "relatedQueries": [
+    "cold wave meaning",
+    "cold wave criteria imd",
+    "severe cold wave definition",
+    "cold wave vs cold day"
+  ],
+  "answer": "In India, a cold wave is a spell of unusually cold nights declared by the India Meteorological Department (IMD). On the plains, the minimum must fall to 10°C or below and sit at least 4.5°C under normal, or drop to 4°C or lower. It must hold at two stations for two days.",
+  "body": [
+    "On the plains, IMD tests a station once its minimum is 10°C or lower. A fall of 4.5°C to 6.4°C below normal is a cold wave, and more than 6.4°C is severe. An actual minimum of 4°C or less also counts, and 2°C or less is severe.",
+    "Hill stations start at 0°C, and coastal stations at 15°C with a 4.5°C departure. The rules must hold at two or more stations in a subdivision for two days in a row, and the cold wave is declared on the second day.",
+    "India's cold wave season runs from November to March and peaks in December and January. Seventeen states and union territories form the Core Cold Wave Zone, from Jammu and Kashmir and Punjab to Bihar, Odisha and Telangana. Jammu and Kashmir has the most cold waves."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "3,639 deaths in five years",
+      "text": "India's National Crime Records Bureau counted 3,639 deaths from cold wave exposure in 2019 to 2023. The National Human Rights Commission cited it in October 2025, urging 19 states and 4 union territories to prepare.",
+      "source": 2
+    },
+    {
+      "headline": "Cold days use daytime highs",
+      "text": "A cold day uses the daytime maximum, not the night. It needs a minimum of 10°C or less on the plains and a maximum 4.5°C to 6.4°C below normal.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who is most at risk in a cold wave?",
+      "a": "India's National Centre for Disease Control lists homeless and elderly people, outdoor workers, farmers, children, pregnant and breastfeeding mothers, and people with disabilities.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"A cold wave means freezing weather.\" On India's plains, IMD can declare a cold wave with a 10°C minimum if that night is at least 4.5°C colder than normal for the place.",
+  "visual": {
+    "controls": [
+      "10°C: test begins",
+      "4°C: cold wave",
+      "2°C: severe",
+      "Coasts and hills"
+    ],
+    "notes": [
+      "On the plains, a station is tested only once its minimum is 10°C or lower; then 4.5°C to 6.4°C below normal is a cold wave.",
+      "An actual minimum of 4°C or less is a cold wave on the plains, whatever the normal.",
+      "An actual minimum of 2°C or less, or more than 6.4°C below normal, is a severe cold wave.",
+      "Coastal stations start at 15°C with a 4.5°C departure; hill stations start at 0°C."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 52,
+          "y": 20,
+          "width": 22,
+          "height": 168,
+          "fill": "#FFFFFF",
+          "rx": 11,
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 63,
+          "cy": 188,
+          "r": 14,
+          "fill": "#A8411B",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 58,
+          "y": 104,
+          "width": 10,
+          "height": 84,
+          "fill": "#A8411B"
+        },
+        {
+          "type": "rect",
+          "x": 90,
+          "y": 84,
+          "width": 190,
+          "height": 60,
+          "fill": "#EEF2FA"
+        },
+        {
+          "type": "rect",
+          "x": 90,
+          "y": 144,
+          "width": 190,
+          "height": 20,
+          "fill": "#C9D6F0"
+        },
+        {
+          "type": "rect",
+          "x": 90,
+          "y": 164,
+          "width": 190,
+          "height": 20,
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M74 184 L84 184",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 164 L84 164",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 144 L84 144",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 124 L84 124",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 104 L84 104",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 84 L84 84",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 64 L84 64",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 44 L84 44",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M74 24 L84 24",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.2
+        },
+        {
+          "type": "path",
+          "d": "M84 34 L280 34",
+          "fill": "none",
+          "stroke": "#26604D",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M84 84 L280 84",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M84 144 L280 144",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M84 164 L280 164",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M84 184 L280 184",
+          "fill": "none",
+          "stroke": "#4A5562",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 280,
+          "y": 84,
+          "labelX": 300,
+          "labelY": 90,
+          "label": "10°C: test begins",
+          "anchor": "start"
+        },
+        {
+          "x": 280,
+          "y": 144,
+          "labelX": 300,
+          "labelY": 150,
+          "label": "4°C: cold wave",
+          "anchor": "start"
+        },
+        {
+          "x": 280,
+          "y": 164,
+          "labelX": 300,
+          "labelY": 178,
+          "label": "2°C: severe",
+          "anchor": "start"
+        },
+        {
+          "x": 280,
+          "y": 34,
+          "labelX": 300,
+          "labelY": 40,
+          "label": "15°C coast, 0°C hills",
+          "anchor": "start"
+        }
+      ]
+    },
+    "altText": "A thermometer scale from 0 to 16°C with lines at 15°C (coastal stations), 10°C (where the plains test begins), 4°C (cold wave), 2°C (severe cold wave) and 0°C (hill stations), with the bands between them shaded darker as it gets colder.",
+    "brief": "IMD's temperature lines for a cold wave on the plains, coasts and hills."
+  },
+  "sources": [
+    {
+      "url": "https://internal.imd.gov.in/section/nhac/dynamic/faq.pdf",
+      "publisher": "India Meteorological Department",
+      "title": "Frequently asked questions (National Hydrometeorological and Agromet Centre)",
+      "accessed": "2027-01-01",
+      "supports": [
+        "cold wave considered when minimum is 10°C or less on plains and 0°C or less in hilly regions",
+        "departure from normal -4.5°C to -6.4°C is a cold wave; below -6.4°C a severe cold wave",
+        "actual minimum of 4°C or less is a cold wave and 2°C or less a severe cold wave (plains only)",
+        "coastal stations: departure of -4.5°C or less with an actual minimum of 15°C or less",
+        "cold day: minimum 10°C or less on plains with a maximum 4.5°C to 6.4°C below normal",
+        "criteria met at no fewer than 2 stations in a meteorological subdivision for at least two consecutive days; declared on the second day"
+      ]
+    },
+    {
+      "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/88873217491672207210.pdf",
+      "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+      "title": "Public health advisory: cold wave/frost",
+      "accessed": "2027-01-01",
+      "supports": [
+        "season November to March, most frequent in December and January",
+        "Core Cold Wave Zone of 17 states and UTs including Punjab, Jammu and Kashmir, Bihar, Odisha and Telangana; Jammu and Kashmir has the most cold waves",
+        "vulnerable groups: homeless, elderly, outdoor workers, farmers, children, pregnant or breastfeeding mothers, people with disabilities"
+      ]
+    },
+    {
+      "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-urges-19-states-and-4-ut-administrations-to-take-preventive-measures-to-protect-homeless-and-vulnerable-people-from-cold-waves-during-the-winter",
+      "publisher": "National Human Rights Commission, India",
+      "title": "NHRC urges 19 states and 4 UT administrations to protect vulnerable people from cold waves",
+      "accessed": "2027-01-01",
+      "supports": [
+        "23 October 2025",
+        "NCRB Accidental Deaths and Suicides in India: 3,639 people died from exposure to cold waves between 2019 and 2023",
+        "urged 19 state governments and 4 UT administrations, citing NDMA guidelines"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-polar-vortex",
+      "what-is-a-blizzard",
+      "how-does-a-heat-pump-work",
+      "what-is-lake-effect-snow"
+    ]
+  },
+  "provenance": [
+    {
+      "claim": "\"more than 6.4°C is a severe cold wave\"",
+      "resolution": "Source 0 gives severe as a departure below -6.4°C. Source 1 prints \"> -6.4°C\", which reads as a typo, so source 0 is used."
+    },
+    {
+      "claim": "overlap",
+      "resolution": "Kept apart from the wind chill draft in PR #68: this guide covers India's measured-temperature definition, not how cold wind feels."
+    }
+  ],
+  "readiness": {
+    "status": "ready",
+    "checked": "2027-01-01",
+    "blockers": []
+  }
+}
