@@ -149,13 +149,14 @@
       "url": "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
       "publisher": "NASA",
       "title": "Kazakhstan joins Artemis Accords as NASA reaches record signing year",
-      "published": "2026-12-13",
+      "published": null,
       "accessed": "2026-12-30",
       "supports": [
         "Kazakhstan signed 13 Dec 2026 in Miami Beach, on the sidelines of the G20 Leaders' Summit",
         "79th signatory",
         "brought 2026 signings to a record 20, the most in a single year"
-      ]
+      ],
+      "note": "The release shows no publication date; 13 December 2026 is the signing date given in its text."
     }
   ],
   "links": {
@@ -180,7 +181,7 @@
   },
   "byline": "Team Visualizer.wiki",
   "published": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "proposedCanonicalPath": "/explained/what-are-the-artemis-accords",
   "provenance": [],
   "readiness": {

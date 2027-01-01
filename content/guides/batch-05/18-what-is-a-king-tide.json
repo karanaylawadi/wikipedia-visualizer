@@ -9,7 +9,7 @@
   "cluster": "E. Ocean and water",
   "title": "What is a king tide?",
   "seoTitle": "What Is a King Tide? Exceptionally High Tides Explained",
-  "metaDescription": "King tide is a non-scientific name for an exceptionally high tide. These tides often come with a new or full moon, or when the Moon is closest to Earth.",
+  "metaDescription": "A king tide is a popular name for an exceptionally high tide, typically at a new or full moon when the Moon is closest to Earth. See why they flood more often.",
   "primaryQuery": "what is a king tide",
   "relatedQueries": [
     "when do king tides happen",
@@ -17,97 +17,166 @@
     "is king tide a scientific term",
     "king tide vs spring tide"
   ],
-  "answer": "'King tide' is a non-scientific term people use for exceptionally high tides. These higher-than-normal tides typically happen around a new or full moon, and when the Moon is at perigee, its closest point to Earth.",
+  "answer": "'King tide' is a popular, non-scientific name for an exceptionally high tide. They typically come around a new or full moon, especially when the Moon is also at perigee, its closest point to Earth.",
   "body": [
-    "Tides are very long waves that move across the ocean as the gravitational pull of the Moon and Sun changes. As the Moon and Earth move through their monthly and yearly orbits, those pulls line up more strongly at some times than others.",
-    "In some parts of the country, especially high tides also come in particular seasons. NOAA publishes a high-tide flooding outlook so coastal communities can see when to expect them."
+    "Twice a month, at new and full moon, the Sun, Moon and Earth line up and their tidal pulls add together. These spring tides, named for the water 'springing forth' rather than the season, push high tides a little higher and low tides a little lower.",
+    "When a spring tide falls while the Moon is also at its closest, the pull is stronger still. In some places, particular seasons bring especially high tides as well.",
+    "About seven days after each spring tide, at the quarter moons, the Sun and Moon pull at right angles. The Sun's pull partly cancels the Moon's, giving the milder neap tides."
   ],
   "bodySources": [
+    [
+      1
+    ],
     [
       0
     ],
     [
-      0
+      1
     ]
   ],
   "facts": [
     {
-      "headline": "Not a science word",
-      "text": "'King tide' is a non-scientific term for exceptionally high tides.",
-      "source": 0
+      "headline": "When the tide floods streets",
+      "text": "NOAA counts high tide flooding when water reaches roughly 1.75 to 2 feet above the usual daily high tide.",
+      "source": 2
     },
     {
-      "headline": "Moon at perigee",
-      "text": "Unusually high tides often come when the Moon is at perigee, its closest point to Earth.",
-      "source": 0
+      "headline": "Flooding days are climbing",
+      "text": "NOAA's 2022 outlook projected about 45 to 70 days of high tide flooding a year on average across US coasts by 2050.",
+      "source": 2
+    },
+    {
+      "headline": "Up to 300 percent more",
+      "text": "Southeast and western Gulf coast communities saw high tide flooding rise by almost 300 percent compared with 2000.",
+      "source": 2
     }
   ],
   "faq": [],
-  "commonMistake": "\"King tides are caused by storms.\" They are astronomical tides, driven by the Moon and Sun; storms can add to them.",
+  "commonMistake": "\"Spring tides only happen in spring.\" The name comes from the tide 'springing forth', and spring tides happen twice every month.",
   "visual": {
     "controls": [
-      "Normal tide",
-      "King tide"
+      "Sun",
+      "New moon at perigee",
+      "Tidal bulges",
+      "King tide on the coast"
     ],
     "notes": [
-      "An ordinary high tide follows the usual monthly pattern.",
-      "Exceptionally high tides come near new or full moon, or when the Moon is closest."
+      "The Sun's pull stretches Earth's oceans a little.",
+      "At new moon the Moon sits on the same side as the Sun. At perigee it is also at its closest, so its pull is strongest.",
+      "The combined pull raises larger tidal bulges on both sides of Earth. The drawing exaggerates them.",
+      "Where a bulge meets the shore, high tide reaches unusually far inland: a king tide."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Normal high tide",
-          "leftValue": "Everyday",
-          "leftPoints": [
-            "Moon and Sun pull",
-            "Usual height",
-            "Monthly pattern"
-          ],
-          "rightTitle": "King tide",
-          "rightValue": "Exceptionally high",
-          "rightPoints": [
-            "New or full moon",
-            "Moon at perigee",
-            "Some seasons"
-          ],
-          "highlight": "left"
+          "type": "circle",
+          "cx": 0,
+          "cy": 102,
+          "r": 40,
+          "fill": "#F4B860"
         },
         {
-          "leftTitle": "Normal high tide",
-          "leftValue": "Everyday",
-          "leftPoints": [
-            "Moon and Sun pull",
-            "Usual height",
-            "Monthly pattern"
-          ],
-          "rightTitle": "King tide",
-          "rightValue": "Exceptionally high",
-          "rightPoints": [
-            "New or full moon",
-            "Moon at perigee",
-            "Some seasons"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M260 102 m-70 0 a70 45 0 1 0 140 0 a70 45 0 1 0 -140 0",
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 102,
+          "r": 38,
+          "fill": "#3D8A5C"
+        },
+        {
+          "type": "circle",
+          "cx": 95,
+          "cy": 102,
+          "r": 12,
+          "fill": "#C9C5BC"
+        },
+        {
+          "type": "path",
+          "d": "M45 102 L80 102",
+          "stroke": "#F4B860",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 25,
+          "y": 102,
+          "labelX": 40,
+          "labelY": 165,
+          "label": "Sun",
+          "anchor": "middle"
+        },
+        {
+          "x": 95,
+          "y": 102,
+          "labelX": 110,
+          "labelY": 60,
+          "label": "New moon at perigee",
+          "anchor": "middle"
+        },
+        {
+          "x": 196,
+          "y": 102,
+          "labelX": 190,
+          "labelY": 175,
+          "label": "Tidal bulges",
+          "anchor": "middle"
+        },
+        {
+          "x": 297,
+          "y": 92,
+          "labelX": 340,
+          "labelY": 40,
+          "label": "King tide on the coast",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Comparison of a normal high tide and a king tide.",
-    "brief": "When high tide goes higher."
+    "altText": "The Sun on the left, the new moon close by in line with it, and Earth on the right with its blue ocean stretched into an oval.",
+    "brief": "Shows the line-up of Sun, new moon and Earth, with the Moon at its closest, that produces a king tide."
   },
   "sources": [
     {
       "url": "https://oceanservice.noaa.gov/facts/kingtide.html",
-      "publisher": "NOAA National Ocean Service",
-      "title": "What Is a King Tide?",
-      "accessed": "2026-12-27",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a king tide?",
+      "accessed": "2027-01-01",
       "supports": [
         "non-scientific term for exceptionally high tides",
         "typically during new or full moon",
         "Moon at perigee",
-        "specific seasons in some places",
-        "tides are long-period waves from Moon and Sun gravity",
-        "monthly and yearly orbits"
+        "specific seasons in some places"
+      ]
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/springtide.html",
+      "publisher": "NOAA Ocean Service",
+      "title": "What is a spring tide?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "not related to the season; from tide 'springing forth'",
+        "twice each lunar month at new and full moon when Sun, Moon and Earth align",
+        "high tides a bit higher, low tides a bit lower",
+        "popularly called king tides",
+        "neap tides seven days later at quarter moons; Sun and Moon at right angles"
+      ]
+    },
+    {
+      "url": "https://tidesandcurrents.noaa.gov/HighTideFlooding_AnnualOutlook.html",
+      "publisher": "NOAA Tides and Currents",
+      "title": "2022 High Tide Flooding Outlook",
+      "accessed": "2027-01-01",
+      "supports": [
+        "HTF typically when tides reach about 1.75 to 2 feet above daily average high tide",
+        "by 2050 about 45-70 days/year nationally",
+        "Southeast almost 300%, West Gulf almost 300% increase vs 2000"
       ]
     }
   ],
@@ -117,14 +186,15 @@
     ],
     "batch": [
       "what-causes-tides",
-      "what-causes-ocean-waves",
-      "supermoon-vs-full-moon"
+      "supermoon-vs-full-moon",
+      "is-sea-level-rising",
+      "what-is-storm-surge"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

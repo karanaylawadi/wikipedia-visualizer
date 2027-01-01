@@ -144,7 +144,7 @@
     "event": "NASA and Boeing began the first part of the Starliner-1 flight readiness review on 16 December 2026; the uncrewed flight targets a launch no earlier than 19 January 2027.",
     "eventDate": "2026-12-16",
     "primarySource": 0,
-    "whyNow": "The launch target is three weeks away.",
+    "whyNow": "NASA's 17 December 2026 update targets the uncrewed launch for no earlier than 19 January 2027.",
     "timeline": [
       {
         "date": "2026-12-16",
@@ -155,7 +155,7 @@
   },
   "byline": "Team Visualizer.wiki",
   "published": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "proposedCanonicalPath": "/explained/why-is-starliner-flying-without-crew",
   "provenance": [],
   "readiness": {
