@@ -61,80 +61,82 @@
   "commonMistake": "\"Killer whales are true whales, not dolphins.\" They are the largest members of the dolphin family.",
   "visual": {
     "controls": [
-      "Southern Residents",
-      "Lifespan"
+      "Orca",
+      "Bottlenose"
     ],
     "notes": [
-      "NOAA census counts of the endangered Southern Resident population, from a 1995 peak of 98 to 74 in July 2025.",
-      "Average and maximum lifespans. Female orcas live about 20 years longer than males on average."
+      "Orcas are the largest members of the dolphin family, growing up to 32 feet long and 11 tons.",
+      "The common bottlenose dolphin, a member of the same family, grows 6 to 13 feet long."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "scaleMode": "per-state",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "subtitle": "Southern Resident orcas counted",
-          "data": [
-            {
-              "label": "1995",
-              "value": 98,
-              "display": "98",
-              "accent": "cobalt"
-            },
-            {
-              "label": "2001",
-              "value": 80,
-              "display": "80",
-              "accent": "cobalt"
-            },
-            {
-              "label": "2020",
-              "value": 72,
-              "display": "72",
-              "accent": "cobalt"
-            },
-            {
-              "label": "2025",
-              "value": 74,
-              "display": "74",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#DCEEF7"
         },
         {
-          "subtitle": "Lifespan in years",
-          "data": [
-            {
-              "label": "Male avg",
-              "value": 30,
-              "display": "30",
-              "accent": "sage"
-            },
-            {
-              "label": "Male max",
-              "value": 60,
-              "display": "60+",
-              "accent": "sage"
-            },
-            {
-              "label": "Female avg",
-              "value": 50,
-              "display": "50",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Female max",
-              "value": 90,
-              "display": "90+",
-              "accent": "cobalt"
-            }
-          ]
+          "type": "path",
+          "d": "M40 70 Q120 40 250 48 Q310 52 340 70 Q310 88 250 90 Q120 96 40 70 Z",
+          "fill": "#17212B"
+        },
+        {
+          "type": "path",
+          "d": "M338 70 L360 54 L355 70 L360 86 Z",
+          "fill": "#17212B"
+        },
+        {
+          "type": "path",
+          "d": "M196 48 L206 14 L222 50 Z",
+          "fill": "#17212B"
+        },
+        {
+          "type": "path",
+          "d": "M70 66 Q82 58 98 63 Q86 70 70 66 Z",
+          "fill": "#FFFFFF"
+        },
+        {
+          "type": "path",
+          "d": "M40 150 Q80 136 125 139 Q148 141 157 150 Q148 159 125 161 Q80 164 40 150 Z",
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "path",
+          "d": "M156 150 L170 142 L167 150 L170 158 Z",
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "path",
+          "d": "M92 138 L100 124 L110 140 Z",
+          "fill": "#8A9BA8"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 300,
+          "y": 56,
+          "labelX": 320,
+          "labelY": 30,
+          "label": "Orca: up to 32 ft",
+          "anchor": "start"
+        },
+        {
+          "x": 160,
+          "y": 150,
+          "labelX": 190,
+          "labelY": 154,
+          "label": "Bottlenose: 6–13 ft",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar charts of Southern Resident orca census counts from 1995 to 2025, and average and maximum lifespans of male and female orcas.",
-    "brief": "Shows the decline of one endangered orca population and the lifespan gap between males and females."
+    "altText": "An orca and a bottlenose dolphin drawn to the same scale: the orca is more than twice as long, with a tall dorsal fin.",
+    "brief": "Shows that orcas are dolphins, just far bigger than the familiar bottlenose. Drawn to scale by length."
   },
   "sources": [
     {
@@ -160,6 +162,15 @@
       "accessed": "2026-12-30",
       "supports": [
         "salmon are the primary prey of Southern Resident killer whales; Chinook availability is a threat to their recovery"
+      ]
+    },
+    {
+      "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin",
+      "publisher": "NOAA Fisheries",
+      "title": "Common Bottlenose Dolphin",
+      "accessed": "2027-01-01",
+      "supports": [
+        "grow 6 to 13 feet long and weigh 300 to 1,400 pounds"
       ]
     }
   ],

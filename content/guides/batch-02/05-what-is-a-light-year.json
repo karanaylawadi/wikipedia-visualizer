@@ -42,17 +42,23 @@
       "source": 1
     },
     {
-      "headline": "24 trillion miles",
-      "text": "The nearest star after the Sun, Proxima Centauri, is about 24 trillion miles away.",
+      "headline": "100,000 light-years across",
+      "text": "The Milky Way is about 100,000 light-years across and probably holds 100 to 400 billion stars.",
       "source": 0
     },
     {
-      "headline": "A time machine",
-      "text": "Looking at distant objects through powerful telescopes means looking back in time.",
-      "source": 1
+      "headline": "3,000 years at light speed",
+      "text": "Even at the speed of light, a trip to the exoplanet Kepler-443 b would take 3,000 years.",
+      "source": 0
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "How many galaxies are there?",
+      "a": "About 2 trillion in the observable universe, based on the deepest images so far. The Andromeda galaxy alone is some 220,000 light-years wide.",
+      "source": 0
+    }
+  ],
   "commonMistake": "\"A light-year is a long time.\" It measures distance, the way a mile does.",
   "visual": {
     "controls": [
@@ -136,7 +142,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

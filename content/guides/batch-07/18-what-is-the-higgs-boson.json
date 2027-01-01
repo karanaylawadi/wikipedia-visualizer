@@ -20,7 +20,8 @@
   "answer": "The Higgs boson is the fundamental particle associated with the Higgs field. That field gives mass to other fundamental particles, such as electrons and quarks.",
   "body": [
     "Peter Higgs, François Englert and four other theorists proposed the particle in 1964. Confirming it required the Large Hadron Collider at CERN, the largest particle accelerator in the world.",
-    "Nearly 50 years later, in 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider confirmed it. Higgs and Englert shared the 2013 Nobel Prize in Physics."
+    "Nearly 50 years later, in 2012, the ATLAS and CMS experiments at CERN's Large Hadron Collider confirmed it. Higgs and Englert shared the 2013 Nobel Prize in Physics.",
+    "No one sees a Higgs boson directly. It decays almost at once, so physicists searched their detector data for traces of its decay products. In March 2013, after analysing two and a half times more data, the teams concluded that some kind of Higgs boson had been found."
   ],
   "bodySources": [
     [
@@ -29,26 +30,35 @@
     ],
     [
       0
+    ],
+    [
+      2
     ]
   ],
   "facts": [
     {
-      "headline": "48 years to find",
-      "text": "The Higgs boson was proposed in 1964 and confirmed at CERN in 2012.",
-      "source": 0
+      "headline": "One in a billion",
+      "text": "A Higgs boson appears in only about one in every billion collisions at the Large Hadron Collider.",
+      "source": 2
     },
     {
-      "headline": "Mass maker",
-      "text": "The Higgs field gives mass to fundamental particles such as electrons and quarks.",
-      "source": 0
+      "headline": "Why light is massless",
+      "text": "Photons do not interact with the Higgs field, which is why they have no mass.",
+      "source": 2
     },
     {
-      "headline": "A Nobel in 2013",
-      "text": "Peter Higgs and François Englert shared the 2013 Nobel Prize in Physics.",
-      "source": 0
+      "headline": "Announced 4 July 2012",
+      "text": "The ATLAS and CMS teams announced the new particle to a packed auditorium at CERN on 4 July 2012.",
+      "source": 2
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "What has been learned since 2012?",
+      "a": "Physicists saw the Higgs boson interact with tau leptons in 2016 and with top and bottom quarks in 2018.",
+      "source": 2
+    }
+  ],
   "commonMistake": "\"The Higgs boson gives everything all of its mass.\" The Higgs field gives mass to fundamental particles such as electrons and quarks.",
   "visual": {
     "controls": [
@@ -110,6 +120,20 @@
       "supports": [
         "CERN's LHC largest particle accelerator in the world"
       ]
+    },
+    {
+      "url": "https://home.cern/science/physics/higgs-boson",
+      "publisher": "CERN",
+      "title": "The Higgs boson",
+      "accessed": "2027-01-01",
+      "supports": [
+        "4 July 2012 ATLAS and CMS announced the discovery at CERN",
+        "Higgs boson appears in about one in a billion LHC collisions",
+        "it decays into other particles; detectors record decay products",
+        "photons do not interact with the Higgs field, so have no mass",
+        "only particle with spin zero; March 2013 confirmed some kind of Higgs boson",
+        "interaction with tau leptons 2016; top and bottom quarks 2018"
+      ]
     }
   ],
   "links": {
@@ -129,7 +153,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

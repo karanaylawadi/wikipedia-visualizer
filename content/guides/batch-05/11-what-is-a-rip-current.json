@@ -61,54 +61,126 @@
   "commonMistake": "\"Rip currents pull you under.\" They pull you away from shore; the danger comes from exhaustion while fighting them.",
   "visual": {
     "controls": [
-      "Fight it",
-      "Swim parallel"
+      "The rip",
+      "Swim parallel",
+      "Angle back"
     ],
     "notes": [
-      "Swimming straight back to shore against the current leads to exhaustion.",
-      "Swimming parallel to the beach takes you out of the narrow channel."
+      "A rip current is a narrow channel of fast water flowing away from shore, at up to eight feet per second.",
+      "Don't fight it. Swim parallel to the shore until you are out of the current.",
+      "Then swim back to land at an angle. Swimmers who try to swim straight back against the current can drown from exhaustion."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "leftTitle": "Fight it",
-          "leftValue": "Straight to shore",
-          "leftPoints": [
-            "Against the current",
-            "Exhaustion",
-            "Risk of drowning"
-          ],
-          "rightTitle": "Swim parallel",
-          "rightValue": "Along the beach",
-          "rightPoints": [
-            "Out of the channel",
-            "Then angle to shore",
-            "Recommended"
-          ],
-          "highlight": "left"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 150,
+          "fill": "#A9C8DD"
         },
         {
-          "leftTitle": "Fight it",
-          "leftValue": "Straight to shore",
-          "leftPoints": [
-            "Against the current",
-            "Exhaustion",
-            "Risk of drowning"
-          ],
-          "rightTitle": "Swim parallel",
-          "rightValue": "Along the beach",
-          "rightPoints": [
-            "Out of the channel",
-            "Then angle to shore",
-            "Recommended"
-          ],
-          "highlight": "right"
+          "type": "rect",
+          "x": 0,
+          "y": 150,
+          "width": 430,
+          "height": 54,
+          "fill": "#E8D9B5"
+        },
+        {
+          "type": "path",
+          "d": "M190 150 L240 150 L236 14 L194 14 Z",
+          "fill": "#7FA6C4"
+        },
+        {
+          "type": "path",
+          "d": "M0 100 L185 100 M245 100 L430 100 M0 60 L185 60 M245 60 L430 60",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M215 140 L215 30",
+          "fill": "none",
+          "stroke": "#2F4F7F",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M219 38 L215 30 L211 38",
+          "fill": "none",
+          "stroke": "#2F4F7F",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 222,
+          "cy": 112,
+          "r": 5,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M230 112 L330 112",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M322 116 L330 112 L322 108",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M330 112 L372 146",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M363 144 L372 146 L369 138",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 215,
+          "y": 70,
+          "labelX": 180,
+          "labelY": 36,
+          "label": "Rip flows out to sea",
+          "anchor": "end"
+        },
+        {
+          "x": 270,
+          "y": 112,
+          "labelX": 285,
+          "labelY": 92,
+          "label": "Swim parallel to shore",
+          "anchor": "start"
+        },
+        {
+          "x": 352,
+          "y": 130,
+          "labelX": 340,
+          "labelY": 180,
+          "label": "Then angle back to land",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Comparison of fighting a rip current and swimming parallel to shore.",
-    "brief": "How to escape a rip current."
+    "altText": "Top-down view of a beach: a narrow rip channel cuts through the lines of breaking waves and flows out to sea. A swimmer's escape path runs parallel to the shore, then angles back to the sand.",
+    "brief": "Shows the safe way out of a rip current, following NOAA's advice: swim parallel to shore, then angle back."
   },
   "sources": [
     {
