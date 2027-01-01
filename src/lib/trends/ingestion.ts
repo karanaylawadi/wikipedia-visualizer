@@ -167,8 +167,10 @@ export function normalizeTopicKey(topic: string): string {
   return topic
     .toLowerCase()
     .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9\s]+/g, " ")
+    // Preserve non-Latin letters and combining marks while keeping Latin accent folding.
+    .replace(/(\p{Script=Latin})\p{M}+/gu, "$1")
+    .normalize("NFC")
+    .replace(/[^\p{L}\p{N}\p{M}\s]+/gu, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
