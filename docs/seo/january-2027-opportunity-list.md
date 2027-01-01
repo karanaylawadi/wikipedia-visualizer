@@ -150,6 +150,8 @@ Yes, with one change of target.
 
 ### Provisional ranking change (India data only)
 
+Superseded by "Final ranking: all locations, with India alongside" below.
+
 | New # | Topic | Was | Why |
 |---|---|---|---|
 | 1 | Encryption (now targeting "what is encryption") | 1 | Three terms at 1K–10K |
@@ -167,3 +169,39 @@ Yes, with one change of target.
 | 13 | Lake-effect snow | 10 | Kept: US seasonal, untested |
 | 14 | Nor'easter | 11 | Kept: US seasonal, untested |
 | 15 | Touchscreens | 6 | 10–100 on both phrasings |
+
+## Final ranking: all locations, with India alongside
+
+Source: Karan's second export of the same 38 terms, downloaded 1 January 2027. It covers December 2025 to November 2026 and has **no location filter** (all locations), priced in INR. Volumes are Google's range buckets, recorded as ranges. This ranking replaces the provisional India-only order above.
+
+Ranking rule, applied mechanically:
+1. Compare each topic's highest bucket.
+2. If tied, compare the next-highest bucket, and so on.
+3. Shopping head terms are left out of the score. These are "heat pump" and "noise cancelling headphones", both 100K–1M.
+
+The buckets are ten times wide, so topics in the same bucket are effectively tied. Their order within a bucket is not a real difference in demand.
+
+| # | Topic | All locations (ranges) | India (ranges, same terms in the same order) | Status |
+|---|---|---|---|---|
+| 1 | Nor'easter | nor easter 100K–1M; what is a nor easter 10K–100K | 100–1K; 10–100 | Not drafted; needs an angle distinct from `what-is-a-bomb-cyclone` and `what-is-a-blizzard`. The head term is storm-news driven (three-month change -90%, YoY +900%) |
+| 2 | Encryption | what is encryption 10K–100K; what is cryptography 10K–100K; how does encryption work 1K–10K; symmetric vs asymmetric encryption 1K–10K; what is aes encryption 1K–10K | 1K–10K; 1K–10K; 10–100; 1K–10K; 100–1K | Drafted in PR #68 (targets "what is encryption") |
+| 3 | Post-quantum cryptography | post quantum cryptography 10K–100K; what is post quantum cryptography 1K–10K; quantum safe encryption 1K–10K; harvest now decrypt later 1K–10K | 1K–10K; 100–1K; 100–1K; 100–1K | Drafted in PR #68 |
+| 4 | Wind chill | wind chill 10K–100K; what is wind chill 1K–10K; how is wind chill calculated 1K–10K | 1K–10K; 100–1K; 10–100 | Drafted in PR #68 |
+| 5 | Drought | what is a drought 10K–100K; what causes drought 1K–10K; flash drought 100–1K | 1K–10K; 100–1K; 10–100 | Drafted in PR #68 |
+| 6 | Lake-effect snow | lake effect snow 10K–100K; what is lake effect snow 1K–10K | 100–1K; 10–100 | Being drafted in the "Write five January search guides" thread |
+| 7 | MRI | how does mri work 10K–100K; how does an mri machine work 1K–10K | 100–1K; 100–1K | Not drafted; link `what-is-superconductivity` |
+| 8 | Doomsday Clock | what is the doomsday clock 10K–100K; doomsday clock 2027 100–1K | 1K–10K; 10–100 | Being drafted in the "Write five January search guides" thread |
+| 9 | Cold wave | cold wave 10K–100K; what is a cold wave 100–1K | 10K–100K; 100–1K | Being drafted in the "Write five January search guides" thread |
+| 10 | Undersea internet cables | undersea internet cables 10K–100K; how do undersea cables work 100–1K | 1K–10K; 10–100 | Not drafted |
+| 11 | Heat pump | how does a heat pump work 10K–100K; heat pump 100K–1M (shopping, not scored) | 100–1K; 10K–100K | Being drafted in the "Write five January search guides" thread |
+| 12 | Noise-cancelling headphones | how do noise cancelling headphones work 10K–100K; noise cancelling headphones 100K–1M (shopping, not scored) | 100–1K; 10K–100K | Held until a non-vendor source is found |
+| 13 | Wi-Fi | how does wifi work 10K–100K | 100–1K | Not drafted |
+| 14 | Groundhog Day | groundhog day 2027 1K–10K; how accurate is punxsutawney phil 1K–10K; does groundhog day predict the weather: no data | 10–100; 10–100; no data | Drafted in PR #68. A 12-month average understates a topic that peaks in one week, so publish by 26 January anyway |
+| 15 | Touchscreens | how do touchscreens work 1K–10K; how does a touch screen work 100–1K | 10–100; 10–100 | Being drafted in the "Write five January search guides" thread |
+
+What the worldwide data changes:
+- **Encryption first still holds.** It has two terms at 10K–100K, against one for post-quantum cryptography. The draft's target, "what is encryption", is one of them.
+- **Nor'easter moves from 14th to 1st**, on the largest informational term in either export. It should be the next topic drafted after the two January batches.
+- **Lake-effect snow** (13th to 6th) and **MRI** (10th to 7th) rise.
+- **Touchscreens and Groundhog Day** sit at the bottom, at 1K–10K.
+- **Advertiser interest:** post-quantum terms still carry the highest competition index among the informational terms (20 to 34). That is a sign of advertiser interest, not a revenue estimate.
