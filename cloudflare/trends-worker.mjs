@@ -4,12 +4,12 @@
  * on a configurable 30-60 minute Cron Trigger.
  *
  * Security & persistence:
- * - Persists a coherent single snapshot (`trends:snapshot:v1`) containing both
- *   cross-poll state and ranked editorial queue in Workers KV (`TRENDS_KV`).
+ * - Uses Cloudflare D1 (`TRENDS_DB`) as the sole authoritative store with atomic
+ *   compare-and-swap (CAS) on a coherent single snapshot (`trends_snapshots` id=1).
+ * - `/health` and all editorial handoff routes read directly from D1 rather than
+ *   isolate-local memory, eliminating stale-mirror and cross-isolate drift.
  * - Deduplicates against all evergreen guides AND all explainers (approved + held drafts)
  *   without exposing held draft contents publicly.
- * - Serializes in-isolate runs and re-merges against latest KV snapshot before writing
- *   to prevent concurrent manual/cron runs from clobbering observations or mismatching state/queue.
  * - Editorial handoff endpoints (/queue, /queue.md, /state, /ingest) require a Bearer token
  *   configured via `TRENDS_HANDOFF_TOKEN` secret and fail closed when unconfigured.
  */
@@ -25,14 +25,11 @@ import {
 import { guides } from "../src/field/guides.ts";
 import { ALL_EXPLAINER_CATALOG } from "../src/lib/trends/explainerCatalog.ts";
 
-export const TRENDS_SNAPSHOT_KEY = "trends:snapshot:v1";
-
 const PRIVATE_HEADERS = {
   "X-Robots-Tag": "noindex, nofollow",
   "Cache-Control": "private, no-store",
 };
 
-let latestSnapshot = null;
 let inFlightChain = Promise.resolve();
 
 export function loadWorkerCatalog() {
@@ -147,7 +144,9 @@ async function executeIngestion(env, options = {}) {
   const nowIso = options.nowIso ?? new Date().toISOString();
   const pollMinutes = clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45));
   const db = env?.TRENDS_DB ?? null;
-  const kv = env?.TRENDS_KV ?? null;
+  if (!db) {
+    throw new Error("TRENDS_DB D1 binding is required");
+  }
 
   const rawItems = [];
   const geosPolled = [];
@@ -220,28 +219,15 @@ async function executeIngestion(env, options = {}) {
     };
   };
 
-  let snapshot;
-  if (db) {
-    if (typeof options.beforeCasWrite === "function") {
-      await options.beforeCasWrite();
-    }
-    snapshot = await commitWithD1Cas(db, buildSnapshotForBase);
-    if (kv) {
-      await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
-    }
-  } else {
-    const previousSnapshot = kv ? await kv.get(TRENDS_SNAPSHOT_KEY, "json") : latestSnapshot;
-    snapshot = buildSnapshotForBase(previousSnapshot);
-    if (kv) {
-      await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
-    }
+  if (typeof options.beforeCasWrite === "function") {
+    await options.beforeCasWrite();
   }
-  latestSnapshot = snapshot;
+  const snapshot = await commitWithD1Cas(db, buildSnapshotForBase);
 
   return {
     ok: true,
     preservedPrevious: false,
-    persisted: Boolean(db || kv),
+    persisted: true,
     version: snapshot.version,
     report: snapshot.queue,
   };
@@ -257,13 +243,8 @@ export function runIngestion(env, options = {}) {
 }
 
 async function readSnapshot(env) {
-  if (env?.TRENDS_DB) {
-    return readD1Snapshot(env.TRENDS_DB);
-  }
-  if (env?.TRENDS_KV) {
-    return env.TRENDS_KV.get(TRENDS_SNAPSHOT_KEY, "json");
-  }
-  return latestSnapshot;
+  if (!env?.TRENDS_DB) return null;
+  return readD1Snapshot(env.TRENDS_DB);
 }
 
 const worker = {
@@ -275,12 +256,12 @@ const worker = {
     const url = new URL(request.url);
 
     if (url.pathname === "/health" && request.method === "GET") {
-      const snapshot = latestSnapshot ?? (await readSnapshot(env));
+      const snapshot = await readSnapshot(env);
       return Response.json(
         {
           ok: true,
           pollIntervalMinutes: clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45)),
-          storageConfigured: Boolean(env?.TRENDS_DB || env?.TRENDS_KV),
+          storageConfigured: Boolean(env?.TRENDS_DB),
           strongConsistencyConfigured: Boolean(env?.TRENDS_DB),
           handoffConfigured: Boolean(env?.TRENDS_HANDOFF_TOKEN),
           snapshotVersion: snapshot?.version ?? 0,
@@ -301,9 +282,9 @@ const worker = {
       const authError = await requireEditorialAuth(request, env);
       if (authError) return authError;
 
-      if (!env?.TRENDS_DB && !env?.TRENDS_KV) {
+      if (!env?.TRENDS_DB) {
         return Response.json(
-          { ok: false, error: "Durable storage not configured" },
+          { ok: false, error: "Durable D1 storage not configured" },
           { status: 503, headers: PRIVATE_HEADERS },
         );
       }
