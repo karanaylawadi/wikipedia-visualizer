@@ -78,28 +78,121 @@
       "Without its algae the coral turns white; it can recover or die."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Healthy",
-          "sublabel": "Algae inside",
-          "accent": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#DCEEF7"
         },
         {
-          "label": "Stressed",
-          "sublabel": "Algae expelled",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 176,
+          "width": 430,
+          "height": 28,
+          "fill": "#C9B48A"
         },
         {
-          "label": "Bleached",
-          "sublabel": "White, at risk",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M70 176 L74 120 L60 95 L66 92 L78 115 L80 80 L86 80 L88 112 L100 90 L106 94 L92 122 L94 176 Z",
+          "fill": "#A5673F"
+        },
+        {
+          "type": "path",
+          "d": "M205 176 L209 120 L195 95 L201 92 L213 115 L215 80 L221 80 L223 112 L235 90 L241 94 L227 122 L229 176 Z",
+          "fill": "#D9A27F"
+        },
+        {
+          "type": "path",
+          "d": "M340 176 L344 120 L330 95 L336 92 L348 115 L350 80 L356 80 L358 112 L370 90 L376 94 L362 122 L364 176 Z",
+          "fill": "#FFFFFF",
+          "stroke": "#B8B2A6",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 78,
+          "cy": 130,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 86,
+          "cy": 100,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 82,
+          "cy": 150,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 95,
+          "cy": 118,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 218,
+          "cy": 66,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 228,
+          "cy": 58,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        },
+        {
+          "type": "circle",
+          "cx": 236,
+          "cy": 74,
+          "r": 2.5,
+          "fill": "#5E8C4A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 76,
+          "y": 92,
+          "labelX": 90,
+          "labelY": 30,
+          "label": "Healthy: algae inside",
+          "anchor": "start"
+        },
+        {
+          "x": 225,
+          "y": 80,
+          "labelX": 240,
+          "labelY": 56,
+          "label": "Stressed: algae leave",
+          "anchor": "start"
+        },
+        {
+          "x": 368,
+          "y": 100,
+          "labelX": 350,
+          "labelY": 80,
+          "label": "Bleached: white",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of coral going from healthy to bleached.",
-    "brief": "How heat stress turns coral white."
+    "altText": "Three branching corals on a reef: a brown healthy coral dotted with green algae, a paler stressed coral with algae drifting away, and a white bleached coral.",
+    "brief": "Shows bleaching as the loss of the algae that give coral its colour and food."
   },
   "sources": [
     {

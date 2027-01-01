@@ -71,28 +71,91 @@
       "That vibration produces heat; thick food cooks inward by conduction."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
+          "type": "rect",
+          "x": 40,
+          "y": 30,
+          "width": 300,
+          "height": 150,
+          "fill": "#E8ECEF"
+        },
+        {
+          "type": "rect",
+          "x": 60,
+          "y": 50,
+          "width": 200,
+          "height": 110,
+          "fill": "#F8F8F6"
+        },
+        {
+          "type": "rect",
+          "x": 270,
+          "y": 50,
+          "width": 50,
+          "height": 110,
+          "fill": "#C8CCD2"
+        },
+        {
+          "type": "rect",
+          "x": 230,
+          "y": 36,
+          "width": 40,
+          "height": 14,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M245 50 L205 90 L250 125 L150 95 L95 125",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 100,
+          "y": 130,
+          "width": 120,
+          "height": 8,
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "path",
+          "d": "M115 130 Q160 100 205 130 Z",
+          "fill": "#E8B83A"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 268,
+          "y": 41,
+          "labelX": 345,
+          "labelY": 30,
           "label": "Magnetron",
-          "sublabel": "Makes microwaves",
-          "accent": "cobalt"
+          "anchor": "start"
         },
         {
-          "label": "Water",
-          "sublabel": "Molecules vibrate",
-          "accent": "sage"
+          "x": 160,
+          "y": 118,
+          "labelX": 180,
+          "labelY": 198,
+          "label": "Water in food vibrates",
+          "anchor": "start"
         },
         {
-          "label": "Heat",
-          "sublabel": "Cooks the food",
-          "accent": "terracotta"
+          "x": 180,
+          "y": 115,
+          "labelX": 170,
+          "labelY": 22,
+          "label": "Heat cooks inward",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of a microwave oven heating food.",
-    "brief": "From magnetron to hot food."
+    "altText": "Cut-away microwave oven: a magnetron at the top sends zigzag waves bouncing around the metal box into a dish of food.",
+    "brief": "Shows where microwaves come from and how they reach the food."
   },
   "sources": [
     {

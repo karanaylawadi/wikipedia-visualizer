@@ -64,28 +64,84 @@
       "Crossing heading east, the calendar goes back one day."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "cause": "Travel west",
-          "causeDetail": "E.g. Hawaii to Japan",
-          "bridge": "Cross the line",
-          "effect": "Date jumps ahead",
-          "effectDetail": "One day later",
-          "tone": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 204,
+          "fill": "#DCEEF7"
         },
         {
-          "cause": "Travel east",
-          "causeDetail": "E.g. Japan to Hawaii",
-          "bridge": "Cross the line",
-          "effect": "Date goes back",
-          "effectDetail": "One day earlier",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M0 0 L180 0 L170 40 L120 60 L0 50 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M250 0 L430 0 L430 60 L300 50 L260 30 Z",
+          "fill": "#C9B48A"
+        },
+        {
+          "type": "path",
+          "d": "M215 0 L215 30 L200 50 L205 80 L215 100 L215 140 L230 160 L215 180 L215 204",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M300 120 L140 120",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M148 116 L140 120 L148 124",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M140 150 L300 150",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M292 154 L300 150 L292 146",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 170,
+          "y": 120,
+          "labelX": 130,
+          "labelY": 108,
+          "label": "Heading west: +1 day",
+          "anchor": "end"
+        },
+        {
+          "x": 280,
+          "y": 150,
+          "labelX": 300,
+          "labelY": 176,
+          "label": "Heading east: −1 day",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the date changing when crossing the International Date Line westward and eastward.",
-    "brief": "Crossing the date line in each direction."
+    "altText": "Map sketch of the Pacific with Siberia at top left and Alaska at top right. A red zigzag date line runs between them; arrows crossing it westward and eastward show the date moving forward or back a day.",
+    "brief": "Shows which way the calendar jumps when you cross the date line."
   },
   "sources": [
     {

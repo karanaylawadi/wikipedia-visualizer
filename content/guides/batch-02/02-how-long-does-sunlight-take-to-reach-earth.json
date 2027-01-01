@@ -58,35 +58,69 @@
   "visual": {
     "controls": [
       "The Sun",
-      "Nearest star"
+      "The trip",
+      "Earth"
     ],
     "notes": [
-      "Light leaves the Sun and arrives about 8 minutes 20 seconds later.",
-      "Light from Proxima Centauri, about 4 light-years away, arrives more than 4 years after it left."
+      "Light leaves the Sun travelling about 186,000 miles every second.",
+      "The Sun is about 93 million miles away, so the trip takes about 500 seconds.",
+      "Sunlight reaches Earth about 8 minutes and 20 seconds after it left, so you see the Sun as it was."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "cause": "Light leaves the Sun",
-          "causeDetail": "186,000 miles a second",
-          "bridge": "93 million miles",
-          "effect": "Arrives in 8 min 20 s",
-          "effectDetail": "Sun seen as it was",
-          "tone": "terracotta"
+          "type": "circle",
+          "cx": 30,
+          "cy": 102,
+          "r": 40,
+          "fill": "#F2C14E"
         },
         {
-          "cause": "Light leaves Proxima",
-          "causeDetail": "Next star over",
-          "bridge": "About 4 light-years",
-          "effect": "Arrives 4+ years later",
-          "effectDetail": "Star seen as it was",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M72 102 L380 102",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 390,
+          "cy": 102,
+          "r": 8,
+          "fill": "#4F7FD0"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 80,
+          "labelX": 80,
+          "labelY": 50,
+          "label": "Light leaves the Sun",
+          "anchor": "start"
+        },
+        {
+          "x": 215,
+          "y": 102,
+          "labelX": 230,
+          "labelY": 136,
+          "label": "93 million miles",
+          "anchor": "start"
+        },
+        {
+          "x": 390,
+          "y": 102,
+          "labelX": 380,
+          "labelY": 70,
+          "label": "Arrives 8 min 20 s later",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of light travel time from the Sun and from the nearest star.",
-    "brief": "Two journeys of light: Sun to Earth, and Proxima Centauri to Earth."
+    "altText": "The Sun at left and Earth at right joined by a beam of light, labelled with the 93-million-mile distance and the 8-minute-20-second travel time.",
+    "brief": "Shows how distance and the speed of light add up to the 8-minute delay."
   },
   "sources": [
     {

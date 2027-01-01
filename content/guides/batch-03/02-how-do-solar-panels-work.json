@@ -87,28 +87,118 @@
       "Electrons flow as direct current; an inverter turns it into AC for the home."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "label": "Sunlight",
-          "sublabel": "Photons arrive",
-          "accent": "terracotta"
+          "type": "circle",
+          "cx": 40,
+          "cy": 24,
+          "r": 14,
+          "fill": "#F2C14E"
         },
         {
-          "label": "Electrons",
-          "sublabel": "Knocked loose",
-          "accent": "cobalt"
+          "type": "path",
+          "d": "M50 36 L110 90",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
         },
         {
-          "label": "Current",
-          "sublabel": "DC, then AC",
-          "accent": "sage"
+          "type": "path",
+          "d": "M56 30 L180 90",
+          "fill": "none",
+          "stroke": "#E8B83A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 60,
+          "y": 90,
+          "width": 240,
+          "height": 40,
+          "fill": "#2F4F7F"
+        },
+        {
+          "type": "path",
+          "d": "M120 90 L120 130 M180 90 L180 130 M240 90 L240 130",
+          "fill": "none",
+          "stroke": "#8FA9C9",
+          "strokeWidth": 1
+        },
+        {
+          "type": "circle",
+          "cx": 140,
+          "cy": 110,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 200,
+          "cy": 104,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 116,
+          "r": 3,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "path",
+          "d": "M300 110 L340 110 L340 60 L370 60",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 370,
+          "y": 45,
+          "width": 44,
+          "height": 30,
+          "fill": "#8A9BA8"
+        },
+        {
+          "type": "path",
+          "d": "M180 130 L180 170 L392 170 L392 75",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        }
+      ],
+      "callouts": [
+        {
+          "x": 70,
+          "y": 40,
+          "labelX": 90,
+          "labelY": 34,
+          "label": "Photons hit the silicon cell",
+          "anchor": "start"
+        },
+        {
+          "x": 200,
+          "y": 108,
+          "labelX": 210,
+          "labelY": 158,
+          "label": "Electrons knocked loose",
+          "anchor": "start"
+        },
+        {
+          "x": 392,
+          "y": 60,
+          "labelX": 380,
+          "labelY": 40,
+          "label": "Inverter: DC to AC",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of a solar cell turning sunlight into electric current.",
-    "brief": "From photon to plug socket in three steps."
+    "altText": "A solar cell in cross-section with sunlight arriving from the Sun, loose electrons inside the cell, and wires carrying current to an inverter box.",
+    "brief": "Shows the path from sunlight to electrons to household current."
   },
   "sources": [
     {
