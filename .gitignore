@@ -44,3 +44,9 @@ next-env.d.ts
 /.open-next/
 /.wrangler/
 .dev.vars*
+
+# Generated editorial queues and ingestion state (local only)
+/.trends-cache/
+/docs/editorial/trends-state.json
+/docs/editorial/trends-queue.json
+/docs/editorial/trends-queue.md

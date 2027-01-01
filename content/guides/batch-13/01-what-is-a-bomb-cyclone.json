@@ -1,0 +1,248 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "number": 1,
+  "slug": "what-is-a-bomb-cyclone",
+  "topic": "What is a bomb cyclone",
+  "wikipediaTitle": "Explosive cyclogenesis",
+  "category": "Weather",
+  "cluster": "F. Weather",
+  "title": "What is a bomb cyclone?",
+  "seoTitle": "What Is a Bomb Cyclone? Bombogenesis Explained Simply",
+  "metaDescription": "A bomb cyclone is a storm whose central pressure plunges within 24 hours. See how warm ocean air and cold land air build one, and where they strike.",
+  "primaryQuery": "what is a bomb cyclone",
+  "relatedQueries": [
+    "bombogenesis meaning",
+    "bomb cyclone vs hurricane",
+    "why is it called a bomb cyclone",
+    "how does a bomb cyclone form"
+  ],
+  "answer": "A bomb cyclone is a mid-latitude storm that strengthens explosively, with its central pressure falling fast within 24 hours. At 60 degrees latitude the drop must be at least 24 millibars; near New York City it is about 17.8. Meteorologists call the process bombogenesis.",
+  "body": [
+    "Meteorologists Fred Sanders and John Gyakum named these storms in a 1980 study. A classic case forms off the US East Coast, where warm, moist air over the Gulf Stream sits beside cold air from the continent. When the cold air moves over the warm water, the lower air turns unstable and rises, cools and condenses into cloud.",
+    "A fast band of wind high above, called a jet streak, can speed this up. Pressure at the centre then falls quickly and the winds strengthen. NOAA describes the trigger more broadly as a cold air mass colliding with a warm one, such as air over warm ocean water.",
+    "These storms are mainly a fall and winter event. A NOAA Ocean Prediction Center study notes that they form most often over the western parts of the North Atlantic and North Pacific."
+  ],
+  "bodySources": [
+    [
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "53 millibars in 21 hours",
+      "text": "The January 2018 storm off the US East Coast deepened by 53 millibars in 21 hours, one of the fastest rates seen in the western Atlantic.",
+      "source": 3
+    },
+    {
+      "headline": "Common at hurricane strength",
+      "text": "Fourteen of 20 hurricane-force wind events in the North Atlantic in January and February 2014 went through bombogenesis, NOAA says.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a bomb cyclone the same as a hurricane?",
+      "a": "No. Bomb cyclones are sometimes called winter hurricanes, but they are a different type of storm, fed by the clash between cold continental air and warm, moist ocean air.",
+      "source": 1
+    },
+    {
+      "q": "Why is it called a bomb cyclone?",
+      "a": "The name comes from meteorological terms for an extreme drop in a storm's central pressure. Penn State's course notes use a flat rule of thumb of 24 millibars in 24 hours.",
+      "source": 3
+    }
+  ],
+  "commonMistake": "\"Every big snowstorm is a bomb cyclone.\" The label applies only when the storm's central pressure falls by the latitude-adjusted amount within 24 hours, at least 24 millibars at 60 degrees.",
+  "visual": {
+    "controls": [
+      "Cold air",
+      "Warm water",
+      "Rising air",
+      "Jet streak"
+    ],
+    "notes": [
+      "Cold, dry air from the continent moves out over the ocean.",
+      "It meets warm, moist air above the Gulf Stream.",
+      "The lower air turns unstable, rises, cools and builds cloud.",
+      "A jet streak aloft speeds the storm up, so pressure at its centre falls fast."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 0,
+          "y": 158,
+          "width": 160,
+          "height": 46,
+          "fill": "#8A9A6A"
+        },
+        {
+          "type": "rect",
+          "x": 160,
+          "y": 158,
+          "width": 270,
+          "height": 46,
+          "fill": "#2D6FA3"
+        },
+        {
+          "type": "rect",
+          "x": 200,
+          "y": 158,
+          "width": 110,
+          "height": 9,
+          "fill": "#E8835A"
+        },
+        {
+          "type": "path",
+          "d": "M30 132 L178 140",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "path",
+          "d": "M176 132 L190 141 L174 148 Z",
+          "fill": "#1C3D82"
+        },
+        {
+          "type": "path",
+          "d": "M255 154 C240 130 270 112 252 86",
+          "fill": "none",
+          "stroke": "#A8411B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M244 92 L252 80 L259 93 Z",
+          "fill": "#A8411B"
+        },
+        {
+          "type": "path",
+          "d": "M190 82 C186 62 214 52 228 62 C238 42 276 44 284 62 C304 56 326 70 318 86 Z",
+          "fill": "#7D8796"
+        },
+        {
+          "type": "path",
+          "d": "M90 18 C180 8 300 28 404 14",
+          "fill": "none",
+          "stroke": "#1C3D82",
+          "strokeWidth": 3,
+          "strokeDasharray": "6 5"
+        },
+        {
+          "type": "path",
+          "d": "M398 8 L410 14 L399 21 Z",
+          "fill": "#1C3D82"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 100,
+          "y": 136,
+          "labelX": 100,
+          "labelY": 118,
+          "label": "Cold continental air",
+          "anchor": "middle"
+        },
+        {
+          "x": 290,
+          "y": 162,
+          "labelX": 320,
+          "labelY": 146,
+          "label": "Warm Gulf Stream",
+          "anchor": "start"
+        },
+        {
+          "x": 262,
+          "y": 120,
+          "labelX": 300,
+          "labelY": 112,
+          "label": "Rising air",
+          "anchor": "start"
+        },
+        {
+          "x": 200,
+          "y": 14,
+          "labelX": 180,
+          "labelY": 44,
+          "label": "Jet streak aloft",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Schematic of a bomb cyclone forming off a coast: cold continental air flows over a warm ocean current, moist air rises into storm cloud, and a jet streak blows high above.",
+    "brief": "How cold land air and warm ocean air build a bomb cyclone."
+  },
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/bombogenesis.html",
+      "publisher": "NOAA National Ocean Service",
+      "title": "What is a bomb cyclone?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "bombogenesis is when a midlatitude cyclone rapidly intensifies over a 24-hour period",
+        "at 60 degrees latitude the drop is at least 24 millibars over 24 hours; at New York City's latitude about 17.8 millibars",
+        "it can happen when a cold air mass collides with a warm air mass, such as air over warm ocean waters",
+        "fourteen of 20 hurricane-force wind events underwent bombogenesis in the North Atlantic during the first two months of 2014"
+      ]
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/what-is-a-bomb-cyclone/",
+      "publisher": "Scientific American (from The Conversation)",
+      "title": "What Is a Bomb Cyclone?",
+      "accessed": "2026-12-31",
+      "supports": [
+        "meteorologists Fred Sanders and John Gyakum named the pattern in a 1980 study",
+        "warm, moist air over the Gulf Stream contrasts with cool continental air; when the cool air moves overhead the lower atmosphere becomes unstable and air rises, cools and condenses",
+        "a strong upper-level jet streak can speed this up, so pressure drops quickly at the centre and winds strengthen",
+        "bomb cyclones are sometimes called winter hurricanes, but they are a different type of storm"
+      ]
+    },
+    {
+      "url": "https://ocean.weather.gov/articles/forecasting_oceanic_cyclones.pdf",
+      "publisher": "NOAA Ocean Prediction Center (Sienkiewicz, Prosise and Crutch)",
+      "title": "Forecasting Oceanic Cyclones at the NOAA Ocean Prediction Center",
+      "accessed": "2026-12-31",
+      "supports": [
+        "meteorological bombs were found to be primarily fall and winter phenomena",
+        "Sanders and Gyakum (1980) documented a high frequency of explosive cyclogenesis across the western portions of the North Atlantic and North Pacific basins"
+      ]
+    },
+    {
+      "url": "https://courses.ems.psu.edu/earth107/book/export/html/1522",
+      "publisher": "Penn State College of Earth and Mineral Sciences (EARTH 107)",
+      "title": "The Historic \"Bomb Cyclone\" of January 2018",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the term bomb cyclone comes from meteorological terms describing an extreme drop in the central pressure of the storm",
+        "threshold of 24 mbar in 24 hours",
+        "the January 2018 storm deepened by 53 mbar in 21 hours, one of the fastest rates observed in the western Atlantic"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-is-the-polar-vortex",
+      "what-is-the-jet-stream",
+      "what-is-a-blizzard",
+      "how-fast-is-the-gulf-stream",
+      "how-do-hurricanes-form"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
