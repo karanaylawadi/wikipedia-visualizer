@@ -50,11 +50,6 @@
       "q": "Can asteroids hit Earth?",
       "a": "Some pass close. NASA calls an asteroid potentially hazardous if it is at least 140 metres wide and comes within 7.5 million kilometres of Earth's orbit.",
       "source": 1
-    },
-    {
-      "q": "Where do shooting stars come from?",
-      "a": "From meteoroids, small pieces that break off asteroids or come from comets.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Asteroids and comets are the same thing.\" Asteroids are rocky; comets are icy and grow tails near the Sun.",

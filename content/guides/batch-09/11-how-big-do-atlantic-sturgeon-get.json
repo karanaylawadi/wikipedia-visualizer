@@ -44,6 +44,16 @@
       "headline": "A genetic head count",
       "text": "NOAA estimates the Hudson River population's effective size at 138 to 176, and the Connecticut River's at just 2 to 3. These are genetic measures, not head counts.",
       "source": 0
+    },
+    {
+      "headline": "120 million years of sturgeon",
+      "text": "Sturgeon have a fossil record going back 120 million years.",
+      "source": 1
+    },
+    {
+      "headline": "Up to 2 million eggs",
+      "text": "A female Atlantic sturgeon lays between 400,000 and 2 million eggs when she spawns.",
+      "source": 1
     }
   ],
   "faq": [
@@ -51,6 +61,11 @@
       "q": "Where do Atlantic sturgeon live?",
       "a": "In rivers and coastal waters of the US East Coast, from Maine to Florida.",
       "source": 0
+    },
+    {
+      "q": "What is the biggest Atlantic sturgeon ever recorded?",
+      "a": "An 811-pound fish caught in coastal waters off Canada.",
+      "source": 1
     }
   ],
   "commonMistake": "\"All fish are covered in scales.\" Atlantic sturgeon carry rows of bony plates called scutes.",
@@ -240,6 +255,18 @@
         "four populations endangered; Gulf of Maine threatened",
         "effective population size Hudson 138-176; Connecticut 2-3; not abundance"
       ]
+    },
+    {
+      "url": "https://www.fws.gov/species/atlantic-sturgeon-acipenser-oxyrinchus-oxyrinchus",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "title": "Atlantic Sturgeon",
+      "accessed": "2027-01-01",
+      "supports": [
+        "fossil record 120 million years; ancestors with dinosaurs about 245 million years ago",
+        "14 feet and more than 800 pounds; largest recorded 811 pounds off Canada",
+        "oldest recorded 60, St. Lawrence River",
+        "females lay 400,000 to 2 million eggs"
+      ]
     }
   ],
   "links": {
@@ -253,7 +280,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

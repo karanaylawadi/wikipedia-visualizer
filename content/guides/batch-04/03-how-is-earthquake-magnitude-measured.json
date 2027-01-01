@@ -41,14 +41,14 @@
       "source": 0
     },
     {
-      "headline": "32 times the energy",
-      "text": "A magnitude 7 earthquake releases about 32 times more energy than a magnitude 6.",
-      "source": 0
+      "headline": "The biggest on record",
+      "text": "The largest earthquake ever recorded was a magnitude 9.5 in Chile on 22 May 1960.",
+      "source": 1
     },
     {
-      "headline": "Many intensities, one magnitude",
-      "text": "One earthquake has a single magnitude but many intensity values, which vary with distance from the fault.",
-      "source": 0
+      "headline": "Half a million a year",
+      "text": "About 500,000 detectable earthquakes happen each year. Roughly 100,000 can be felt and about 100 cause damage.",
+      "source": 1
     }
   ],
   "faq": [
@@ -138,6 +138,18 @@
         "Richter scale not commonly used anymore",
         "original definition only for California earthquakes"
       ]
+    },
+    {
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+      "publisher": "U.S. Geological Survey",
+      "title": "Cool Earthquake Facts",
+      "accessed": "2027-01-01",
+      "supports": [
+        "largest recorded: M9.5 Chile, 22 May 1960",
+        "largest US: M9.2 Prince William Sound, Alaska, 28 March 1964",
+        "about 500,000 detectable earthquakes a year; 100,000 felt; about 100 cause damage",
+        "Alaska: M7 almost every year, M8+ every 14 years on average"
+      ]
     }
   ],
   "links": {
@@ -157,7 +169,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -37,17 +37,23 @@
       "source": 0
     },
     {
-      "headline": "Named in 1742",
-      "text": "The species is named for naturalist Georg Wilhelm Steller, who described it in 1742.",
-      "source": 0
+      "headline": "A crash in the west",
+      "text": "Western Alaska's Steller sea lions fell from about 140,000 in the late 1950s to about 30,500 by 1990.",
+      "source": 1
     },
     {
-      "headline": "Night hunters",
-      "text": "Steller sea lions forage mostly at night.",
-      "source": 0
+      "headline": "Roars and bleats",
+      "text": "A sea lion haulout echoes with the low roars of adults and the lamb-like calls of pups.",
+      "source": 1
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "How big is a newborn Steller sea lion?",
+      "a": "Pups are born in June weighing about 51 pounds, and they may nurse for one to three years.",
+      "source": 1
+    }
+  ],
   "commonMistake": "\"Male and female sea lions are about the same size.\" Male Stellers can weigh three times as much as females.",
   "visual": {
     "controls": [
@@ -115,6 +121,21 @@
         "over a hundred fish species, squid, octopus; forage at night",
         "western DPS endangered; eastern delisted 2013"
       ]
+    },
+    {
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=stellersealion.main",
+      "publisher": "Alaska Department of Fish and Game",
+      "title": "Steller Sea Lion Species Profile",
+      "accessed": "2027-01-01",
+      "supports": [
+        "western Alaska population fell from about 140,000 (1956-60) to 30,525 by 1990",
+        "declines of 15% per year in late 1980s",
+        "eastern stock increased over 3% per year since 1970s",
+        "over 300 haulouts and rookeries",
+        "single pups born each June, about 51 lb",
+        "males live up to 20 years, females up to 30",
+        "low-pitched roars of adults; lamb-like pup calls"
+      ]
     }
   ],
   "links": {
@@ -128,7 +149,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

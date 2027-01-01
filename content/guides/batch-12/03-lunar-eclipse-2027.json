@@ -53,11 +53,6 @@
       "q": "Can I see the February 2027 lunar eclipse from Dubai?",
       "a": "Yes, weather permitting. NASA lists Asia among the viewing regions, and in Dubai (UTC+4) it runs from about 01:12 to 05:13 on 21 February.",
       "source": 0
-    },
-    {
-      "q": "When is the next partial lunar eclipse?",
-      "a": "12 January 2028, visible from the Americas, Europe and Africa. A second partial eclipse follows on 6 July 2028.",
-      "source": 1
     }
   ],
   "commonMistake": "\"A lunar eclipse can happen at any phase.\" Lunar eclipses occur only at full moon: all three 2027 eclipses fall on full-moon dates in NASA's phase table.",

@@ -32,19 +32,19 @@
   ],
   "facts": [
     {
-      "headline": "A sensing saw",
-      "text": "A sawfish's toothed snout can detect weak electric fields from other animals.",
-      "source": 0
+      "headline": "Saws in a sheath",
+      "text": "Sawfish pups are born with their saws fully formed but covered in a sheath, so they don't injure their mother.",
+      "source": 1
     },
     {
-      "headline": "First marine fish protected",
-      "text": "In 2003 the US smalltooth sawfish became the first marine fish listed under the Endangered Species Act.",
-      "source": 0
+      "headline": "Mangrove nurseries",
+      "text": "Young sawfish grow up in shallow estuaries along mangrove shorelines before moving to deeper water.",
+      "source": 1
     },
     {
-      "headline": "Up to 29 teeth a side",
-      "text": "The smalltooth sawfish's rostrum has 22 to 29 teeth on each side.",
-      "source": 0
+      "headline": "Once New York to Brazil",
+      "text": "Smalltooth sawfish once ranged from New York to Brazil, but they have vanished from most of that range.",
+      "source": 1
     }
   ],
   "faq": [
@@ -120,6 +120,20 @@
         "historically North Carolina to Texas; now generally Florida, mostly southwest",
         "2003 first marine fish with ESA protection"
       ]
+    },
+    {
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/smalltooth-sawfish/",
+      "publisher": "Florida Museum of Natural History",
+      "title": "Smalltooth Sawfish",
+      "accessed": "2027-01-01",
+      "supports": [
+        "maximum 18 ft including saw; historic reports up to 25 ft",
+        "saw 21-30% of body length",
+        "pups' saws sheathed at birth to protect the mother; 15-20 embryos",
+        "juveniles use shallow estuaries and mangrove shorelines",
+        "ranged New York to Brazil and Gibraltar to southwest Africa; extirpated from most of range",
+        "IUCN Critically Endangered 2006; Florida ban 1992"
+      ]
     }
   ],
   "links": {
@@ -133,7 +147,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -41,14 +41,14 @@
       "source": 0
     },
     {
-      "headline": "Bottom feeders",
-      "text": "Gray whales feed mainly on invertebrates scooped from the seafloor.",
-      "source": 0
+      "headline": "About 10 mph",
+      "text": "Migrating whales cruise at around 10 miles per hour, covering thousands of miles over several months.",
+      "source": 1
     },
     {
-      "headline": "A comeback",
-      "text": "Eastern North Pacific gray whales recovered enough to be delisted from the Endangered Species Act in 1994.",
-      "source": 0
+      "headline": "Two blowholes",
+      "text": "Like all baleen whales, gray whales have two blowholes, while toothed whales have one.",
+      "source": 1
     }
   ],
   "faq": [
@@ -108,6 +108,18 @@
         "about 49 feet, 90,000 pounds",
         "eastern stock delisted 1994; western endangered, fewer than 300"
       ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/marine-mammals/whales",
+      "publisher": "Smithsonian Ocean",
+      "title": "Whales and Dolphins",
+      "accessed": "2027-01-01",
+      "supports": [
+        "migrating whales swim thousands of miles over several months at around ten miles per hour",
+        "gray whales feed close to the seafloor",
+        "Laguna San Ignacio calving lagoon",
+        "baleen whales: 14 living species; two blowholes"
+      ]
     }
   ],
   "links": {
@@ -121,7 +133,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -41,14 +41,19 @@
       "source": 0
     },
     {
-      "headline": "Ice next to the Sun",
-      "text": "The planet closest to the Sun may hold water ice in permanently shadowed craters at its poles.",
-      "source": 0
+      "headline": "Four years in orbit",
+      "text": "NASA's MESSENGER flew past Mercury three times, then orbited it for four years before crashing onto its surface.",
+      "source": 1
     },
     {
       "headline": "610-degree swing",
       "text": "Mercury's days reach 430°C and its nights drop to -180°C.",
       "source": 0
+    },
+    {
+      "headline": "First visitor",
+      "text": "Mariner 10 was the first spacecraft to visit Mercury.",
+      "source": 1
     }
   ],
   "faq": [],
@@ -121,6 +126,18 @@
         "no moons",
         "water ice in permanently shadowed polar craters"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/mercury/",
+      "publisher": "NASA Science",
+      "title": "Mercury",
+      "accessed": "2027-01-01",
+      "supports": [
+        "circles the Sun every 88 Earth days",
+        "smallest planet, slightly larger than the Moon",
+        "Mariner 10 first spacecraft to visit",
+        "MESSENGER flew by three times, orbited four years, then crashed on the surface"
+      ]
     }
   ],
   "links": {
@@ -141,7 +158,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

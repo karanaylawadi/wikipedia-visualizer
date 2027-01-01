@@ -57,9 +57,9 @@
       "source": 0
     },
     {
-      "q": "Can humans cause sinkholes?",
-      "a": "Yes. Leaky pipes, old construction pits and heavy groundwater pumping can all trigger them.",
-      "source": 0
+      "q": "How fast can a sinkhole form?",
+      "a": "Cover-collapse sinkholes can open within hours where clay-rich soil covers the rock. Under sandy soil, cover-subsidence sinkholes sink gradually instead.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Sinkholes appear out of nowhere.\" The hollow usually grows underground for a long time before the surface finally gives way.",
@@ -117,6 +117,18 @@
         "Winter Park 1981 house and pool",
         "Dover, Florida, Jan 2010, more than 110 sinkholes, groundwater pumped for freeze protection"
       ]
+    },
+    {
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/sinkholes",
+      "publisher": "U.S. Geological Survey",
+      "title": "Sinkholes",
+      "accessed": "2027-01-01",
+      "supports": [
+        "most damage in Florida, Texas, Alabama, Missouri, Kentucky, Tennessee, Pennsylvania",
+        "dissolution, cover-subsidence and cover-collapse types",
+        "cover-collapse can develop over hours where cover has clay",
+        "evaporite rocks underlie about 35-40% of the US"
+      ]
     }
   ],
   "links": {
@@ -130,7 +142,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

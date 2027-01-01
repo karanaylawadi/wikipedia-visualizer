@@ -41,9 +41,14 @@
       "source": 0
     },
     {
-      "headline": "Up to 90 years",
-      "text": "Belugas can live up to about 90 years.",
-      "source": 0
+      "headline": "Skin on fast-forward",
+      "text": "When belugas moult each summer, their skin grows about 100 times faster than normal.",
+      "source": 1
+    },
+    {
+      "headline": "830 miles upriver",
+      "text": "One beluga was recorded 830 miles up Alaska's Yukon River in the 1980s.",
+      "source": 1
     }
   ],
   "faq": [
@@ -160,6 +165,20 @@
         "up to 90 years; up to 16 feet; average 3,150 pounds",
         "diet list"
       ]
+    },
+    {
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=beluga.printerfriendly",
+      "publisher": "Alaska Department of Fish and Game",
+      "title": "Beluga Whale Species Profile",
+      "accessed": "2027-01-01",
+      "supports": [
+        "born gray, turn white with age; calves about 5 ft and 90-130 lb",
+        "adults 11-15 ft; 1,000-3,300 lb",
+        "molt each summer by rubbing on the bottom; skin grows about 100 times faster",
+        "wider range of sounds than any other marine mammal; 'sea canary'",
+        "one beluga documented 830 miles up the Yukon River; Bering Sea belugas migrate over 1,500 miles to the Mackenzie delta",
+        "five Alaska stocks; Cook Inlet listed endangered October 2008"
+      ]
     }
   ],
   "links": {
@@ -179,7 +198,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

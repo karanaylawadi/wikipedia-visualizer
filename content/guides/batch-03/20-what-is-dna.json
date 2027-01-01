@@ -52,13 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How many chromosomes do humans have?",
-      "a": "46, in 23 pairs.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Most of our DNA is genes.\" Genes make up only about 1 percent of the human DNA sequence.",
   "visual": {
     "controls": [

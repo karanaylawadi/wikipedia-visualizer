@@ -37,9 +37,14 @@
       "source": 0
     },
     {
-      "headline": "Timing with the Moon",
-      "text": "The highest storm tides are often seen when a storm coincides with a new or full moon.",
-      "source": 0
+      "headline": "Katrina's 28 feet",
+      "text": "Hurricane Katrina in 2005 pushed surge flooding 25 to 28 feet above normal tide levels.",
+      "source": 1
+    },
+    {
+      "headline": "Heavy water",
+      "text": "Seawater weighs about 1,700 pounds per cubic yard.",
+      "source": 1
     }
   ],
   "faq": [
@@ -47,6 +52,16 @@
       "q": "What makes storm surge higher?",
       "a": "A stronger, larger or faster storm, the angle it hits the coast, and the local seafloor shape.",
       "source": 0
+    },
+    {
+      "q": "Why is surge worse on some coasts?",
+      "a": "A shallow, gently sloping seafloor lets water pile up. The same Category 4 storm might bring a 20-foot surge to Louisiana but 8 or 9 feet to Miami Beach, where the shelf drops off quickly.",
+      "source": 1
+    },
+    {
+      "q": "How far inland can storm surge reach?",
+      "a": "Hurricane Audrey's surge in 1957, more than 12 feet high, reached as far as 25 miles inland in parts of southwestern Louisiana.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Wind is the deadliest part of a hurricane.\" The greatest threat to life comes from storm surge.",
@@ -115,6 +130,19 @@
         "tides greatest at new and full moons; highest storm tides then",
         "greatest threat to life comes from water, storm surge"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/phi/stormsurge",
+      "publisher": "NOAA National Weather Service, Mount Holly",
+      "title": "Storm Surge Overview",
+      "accessed": "2027-01-01",
+      "supports": [
+        "abnormal rise of water over and above predicted tides",
+        "Katrina: surge flooding 25 to 28 feet above normal tide; at least 1,500 deaths",
+        "water weighs about 1,700 pounds per cubic yard",
+        "Audrey 1957: surge over 12 feet reached 25 miles inland",
+        "Category 4: 20-foot surge in Louisiana vs 8-9 feet at Miami Beach due to shelf"
+      ]
     }
   ],
   "links": {
@@ -129,7 +157,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

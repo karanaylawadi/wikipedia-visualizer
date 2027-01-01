@@ -51,13 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Which planet has the most moons?",
-      "a": "Saturn, with 274 confirmed moons as of March 2025.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Jupiter has the most moons.\" Saturn's 274 confirmed moons are the most of any planet.",
   "visual": {
     "controls": [

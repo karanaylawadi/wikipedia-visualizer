@@ -36,14 +36,19 @@
   ],
   "facts": [
     {
-      "headline": "Thirty years is rare",
-      "text": "Monk seals can live more than 30 years, but few live that long.",
-      "source": 0
+      "headline": "Cats are a danger",
+      "text": "On the main islands, monk seals can catch toxoplasmosis, a disease spread by the hundreds of thousands of outdoor cats there.",
+      "source": 1
     },
     {
       "headline": "Many threats",
       "text": "Threats include food shortages, shark predation, entanglement, aggressive males, habitat loss and disease.",
       "source": 0
+    },
+    {
+      "headline": "Helped by people",
+      "text": "Between 17 and 24 percent of monk seals alive in 2012 had benefited directly from conservation work, or descended from seals that had.",
+      "source": 1
     }
   ],
   "faq": [
@@ -125,6 +130,20 @@
         "threats list",
         "400 to 600 pounds; 6 to 7 feet"
       ]
+    },
+    {
+      "url": "https://www.mmc.gov/priority-topics/species-of-concern/hawaiian-monk-seal/",
+      "publisher": "Marine Mammal Commission",
+      "title": "Hawaiian Monk Seal",
+      "accessed": "2027-01-01",
+      "supports": [
+        "population fell to 70% below late-1950s level; increasing since 2013",
+        "main Hawaiian Islands now a quarter of the population",
+        "NWHI threats: marine debris entanglement, starvation, sharks, aggressive males, loss of beaches to rising seas",
+        "MHI threats: fishery interactions, toxoplasmosis from cats, intentional killing",
+        "17-24% of seals alive in 2012 benefited from interventions",
+        "most dives 60 m or less; some below 500 m"
+      ]
     }
   ],
   "links": {
@@ -138,7 +157,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

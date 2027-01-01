@@ -37,14 +37,14 @@
       "source": 0
     },
     {
-      "headline": "9.8 feet",
-      "text": "A narwhal tusk can reach 9.8 feet long and weigh over 20 pounds.",
-      "source": 0
+      "headline": "Bendy ivory",
+      "text": "Thanks to its spiral, a narwhal tusk can flex up to 12 degrees in any direction without snapping.",
+      "source": 1
     },
     {
-      "headline": "Deep divers",
-      "text": "Narwhals can dive to 3,937 feet to feed near the seafloor.",
-      "source": 0
+      "headline": "Some females too",
+      "text": "About 15 percent of female narwhals also grow a tusk.",
+      "source": 1
     }
   ],
   "faq": [
@@ -52,6 +52,11 @@
       "q": "What do narwhals eat?",
       "a": "Arctic fish such as Arctic cod and turbot, plus squid and shrimp.",
       "source": 0
+    },
+    {
+      "q": "What is a narwhal tusk used for?",
+      "a": "Scientists are still working it out. Research suggests the tusk may sense the water's temperature and saltiness, and may help narwhals find and catch prey.",
+      "source": 1
     }
   ],
   "commonMistake": "\"A narwhal's tusk is a horn.\" It is a tooth that grows through the upper lip.",
@@ -126,6 +131,20 @@
         "Arctic Ocean, Atlantic sector, central Canada to Greenland to eastern Russia",
         "Arctic cod, polar cod, turbot, squid, shrimp; feed near bottom; dive to 3,937 feet"
       ]
+    },
+    {
+      "url": "https://www.si.edu/stories/meet-worlds-weirdest-whale",
+      "publisher": "Smithsonian",
+      "title": "Meet the World's Weirdest Whale",
+      "accessed": "2027-01-01",
+      "supports": [
+        "tusk six to nine feet, up to 22 pounds, spirals counterclockwise",
+        "erupts on the left side; other tooth usually stays embedded",
+        "usually only males; about 15% of females grow one",
+        "bends up to 12 degrees in any direction",
+        "may sense temperature and salinity; may help sense surroundings and catch prey",
+        "surfaces in gaps in sea ice to breathe"
+      ]
     }
   ],
   "links": {
@@ -139,7 +158,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

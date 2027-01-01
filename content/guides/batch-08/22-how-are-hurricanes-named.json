@@ -41,14 +41,14 @@
       "source": 0
     },
     {
-      "headline": "Retired names",
-      "text": "Names of storms so deadly or costly that reuse would be inappropriate are retired.",
-      "source": 0
+      "headline": "Five letters never used",
+      "text": "Atlantic name lists skip Q, U, X, Y and Z, but the eastern North Pacific list includes names such as Xavier, Yolanda and Zeke.",
+      "source": 1
     },
     {
-      "headline": "Men since 1979",
-      "text": "Male names were added to Atlantic storm lists in 1979; female names had been used since 1953.",
-      "source": 0
+      "headline": "2026 returns in 2032",
+      "text": "Because the six lists rotate, the names used in the 2026 Atlantic season will come around again in 2032.",
+      "source": 1
     }
   ],
   "faq": [
@@ -56,6 +56,11 @@
       "q": "Who names hurricanes?",
       "a": "The World Meteorological Organization sets the naming procedure and lists.",
       "source": 0
+    },
+    {
+      "q": "What happens after 21 named storms?",
+      "a": "In the Atlantic, storms beyond the 21st take names from an alternate list approved by the World Meteorological Organization. The eastern North Pacific switches after 24.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Forecasters pick hurricane names as storms form.\" Names come from WMO lists set in advance.",
@@ -114,6 +119,18 @@
         "female names 1953",
         "male and female Atlantic 1979"
       ]
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/aboutnames.shtml",
+      "publisher": "NOAA National Hurricane Center",
+      "title": "Tropical Cyclone Names",
+      "accessed": "2027-01-01",
+      "supports": [
+        "six lists used in rotation and recycled every six years; 2026 list returns in 2032",
+        "names struck if storm so deadly or costly reuse would be inappropriate",
+        "Atlantic beyond 21 storms and eastern North Pacific beyond 24 use an alternate WMO list",
+        "Atlantic lists have no Q, U, X, Y or Z names; eastern North Pacific includes Xavier, Yolanda, Zeke"
+      ]
     }
   ],
   "links": {
@@ -127,7 +144,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -41,14 +41,19 @@
       "source": 0
     },
     {
-      "headline": "15 hours to Earth",
-      "text": "The fastest Earth-directed CMEs can arrive in as little as 15 to 18 hours.",
-      "source": 0
+      "headline": "Currents in power lines",
+      "text": "Geomagnetic storms driven by CMEs can push harmful electric currents into power grids and pipelines.",
+      "source": 1
     },
     {
       "headline": "Early warning",
       "text": "The DSCOVR satellite often detects an incoming CME shock 15 to 60 minutes before it reaches Earth.",
       "source": 0
+    },
+    {
+      "headline": "GPS and satellite drag",
+      "text": "The same storms heat the upper atmosphere, causing GPS errors and extra drag on satellites in low orbit.",
+      "source": 1
     }
   ],
   "faq": [
@@ -126,6 +131,21 @@
         "stronger storms with prolonged southward field; five-level NOAA scale",
         "magnetic reconnection; solar flare accompanies launch"
       ]
+    },
+    {
+      "url": "https://www.spaceweather.gov/phenomena/geomagnetic-storms",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Geomagnetic Storms",
+      "accessed": "2027-01-01",
+      "supports": [
+        "largest storms from CMEs: a billion tons or so of plasma",
+        "CMEs usually take several days; most intense as short as 18 hours",
+        "G-scale based on planetary Kp index",
+        "geomagnetic induced currents in power grids and pipelines",
+        "ionospheric heating causes GPS errors",
+        "extra drag on low-Earth-orbit satellites",
+        "storms create aurora"
+      ]
     }
   ],
   "links": {
@@ -145,7 +165,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

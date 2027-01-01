@@ -58,32 +58,139 @@
     ],
     "notes": [
       "Intense sunlight heats the surface near the equator.",
-      "Warm, moist air rises and forms storms.",
-      "Surface winds are often calm."
+      "Warm, moist air rises, cools and forms bands of showers and storms.",
+      "Because the air mostly rises, surface winds are often calm and ships can be becalmed."
     ],
     "spec": {
-      "kind": "process",
-      "layout": "linear",
-      "steps": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "label": "Heating",
-          "sublabel": "Strong sun",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 0,
+          "y": 168,
+          "width": 430,
+          "height": 36,
+          "fill": "#5B8DB8"
         },
         {
-          "label": "Rising air",
-          "sublabel": "Showers, storms",
-          "accent": "cobalt"
+          "type": "circle",
+          "cx": 60,
+          "cy": 30,
+          "r": 14,
+          "fill": "#F2C14E"
         },
         {
-          "label": "Calm surface",
-          "sublabel": "Little wind",
-          "accent": "sage"
+          "type": "circle",
+          "cx": 200,
+          "cy": 52,
+          "r": 18,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 226,
+          "cy": 44,
+          "r": 22,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "circle",
+          "cx": 252,
+          "cy": 54,
+          "r": 16,
+          "fill": "#FFFFFF",
+          "stroke": "#9AA7B4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M226 160 L226 80",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M218 92 L226 78 L234 92",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M20 158 L180 158",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M170 152 L182 158 L170 164",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M410 158 L272 158",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M282 152 L270 158 L282 164",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M206 166 L246 166 L238 175 L214 175 Z",
+          "fill": "#8C6D53"
+        },
+        {
+          "type": "path",
+          "d": "M226 166 L226 146",
+          "fill": "none",
+          "stroke": "#17212B",
+          "strokeWidth": 1.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 74,
+          "y": 30,
+          "labelX": 90,
+          "labelY": 16,
+          "label": "Strong sun heats the sea",
+          "anchor": "start"
+        },
+        {
+          "x": 226,
+          "y": 110,
+          "labelX": 250,
+          "labelY": 104,
+          "label": "Warm air rises into storms",
+          "anchor": "start"
+        },
+        {
+          "x": 226,
+          "y": 148,
+          "labelX": 200,
+          "labelY": 136,
+          "label": "Calm winds at the surface",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Three-step diagram of why the doldrums are calm.",
-    "brief": "Why the doldrums are still."
+    "altText": "Cross-section of the equator: the Sun heats the sea, warm air rises into storm clouds, and a sailing ship sits on calm water where surface winds meet.",
+    "brief": "Shows why the doldrums are calm: the air near the equator mostly rises instead of blowing across the surface."
   },
   "sources": [
     {

@@ -40,21 +40,21 @@
       "source": 0
     },
     {
-      "headline": "Windiest world",
-      "text": "Neptune's winds exceed 1,200 mph (2,000 km/h), the strongest in the solar system.",
-      "source": 0
+      "headline": "One degree off",
+      "text": "Galle found Neptune on the night of 23–24 September 1846, only 1 degree from where Le Verrier had calculated it would be.",
+      "source": 1
     },
     {
-      "headline": "Backward moon",
-      "text": "Triton orbits opposite to Neptune's rotation, suggesting it was captured.",
-      "source": 0
+      "headline": "Galileo saw it first",
+      "text": "Galileo observed Neptune in 1612, more than two centuries before its discovery as a planet.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "How long is a year on Neptune?",
-      "a": "About 165 Earth years (60,190 Earth days).",
-      "source": 0
+      "q": "Did anyone else predict Neptune?",
+      "a": "Yes. John Couch Adams in Cambridge worked out the planet's position independently of Le Verrier in Paris by 1845.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Neptune was found by chance through a telescope.\" Its position was predicted by mathematics first.",
@@ -108,6 +108,18 @@
         "165 Earth years",
         "windiest, more than 1,200 mph (2,000 km/h), three times Jupiter"
       ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
+      "publisher": "NASA History",
+      "title": "175 Years Ago: Astronomers Discover Neptune, the Eighth Planet",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Le Verrier in Paris and John Couch Adams in Cambridge independently calculated the position by 1845",
+        "Galle used the Fraunhofer telescope at the Berlin Observatory on the night of 23-24 Sept 1846",
+        "found only 1 degree from the calculated position",
+        "observed earlier by others, starting with Galileo in 1612"
+      ]
     }
   ],
   "links": {
@@ -121,7 +133,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

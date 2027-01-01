@@ -41,28 +41,17 @@
       "source": 0
     },
     {
-      "headline": "Shortest day",
-      "text": "A day on Jupiter lasts about 9.9 hours, the shortest in the solar system.",
-      "source": 0
+      "headline": "Twice everything else",
+      "text": "Jupiter is more than twice as massive as all the other planets combined.",
+      "source": 1
     },
     {
-      "headline": "Hidden rings",
-      "text": "Jupiter's faint rings were discovered by Voyager 1 in 1979.",
-      "source": 0
+      "headline": "On its way to Europa",
+      "text": "NASA's Europa Clipper launched on 14 October 2024 to study Jupiter's icy moon Europa, while Juno studies the planet from orbit.",
+      "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "How many moons does Jupiter have?",
-      "a": "The International Astronomical Union officially recognises 115.",
-      "source": 0
-    },
-    {
-      "q": "How long is a year on Jupiter?",
-      "a": "About 12 Earth years (4,333 Earth days).",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Only Saturn has rings.\" Jupiter has faint rings too, found by Voyager 1 in 1979.",
   "visual": {
     "controls": [
@@ -132,6 +121,20 @@
         "mostly hydrogen and helium",
         "rings discovered by Voyager 1 in 1979, small dark particles"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/jupiter/",
+      "publisher": "NASA Science",
+      "title": "Jupiter",
+      "accessed": "2027-01-01",
+      "supports": [
+        "more than twice as massive as the other planets combined",
+        "1,000 Earths could fit inside",
+        "more than 100 moons officially recognised",
+        "thousands of small objects in its orbit",
+        "Juno studying from orbit",
+        "Europa Clipper launched Oct. 14, 2024"
+      ]
     }
   ],
   "links": {
@@ -145,7 +148,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

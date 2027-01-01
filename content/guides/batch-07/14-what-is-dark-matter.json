@@ -37,14 +37,19 @@
       "source": 0
     },
     {
-      "headline": "Five times the gravity",
-      "text": "Measured gravity in the universe is about five times what ordinary matter can explain.",
-      "source": 0
+      "headline": "Only 5 percent normal",
+      "text": "Ordinary matter makes up only about 5 percent of the universe; dark matter is about 27 percent and dark energy about 68 percent.",
+      "source": 1
     },
     {
-      "headline": "Vera Rubin's galaxies",
-      "text": "In the 1970s, Vera Rubin found evidence for dark matter by studying galaxy rotation.",
-      "source": 0
+      "headline": "Maps from bent light",
+      "text": "Dark matter's gravity bends light from distant galaxies, so astronomers can map where it is by measuring how background galaxies are distorted.",
+      "source": 1
+    },
+    {
+      "headline": "The Bullet Cluster",
+      "text": "Observations of the Bullet Cluster, about 3.8 billion light-years away, in 2006 became a key piece of evidence for dark matter.",
+      "source": 1
     }
   ],
   "faq": [],
@@ -115,6 +120,20 @@
         "WIMPs 1 to 1,000 times proton mass",
         "axions ten-trillionth of electron mass"
       ]
+    },
+    {
+      "url": "https://science.nasa.gov/universe/dark-matter-dark-energy/",
+      "publisher": "NASA Science",
+      "title": "Dark Matter & Dark Energy",
+      "accessed": "2027-01-01",
+      "supports": [
+        "ordinary matter about 5%, dark matter about 27%, dark energy 68%",
+        "dark matter makes up most of the mass in galaxies and clusters",
+        "Vera Rubin studied stars at the edges of spiral galaxies in the 1970s",
+        "gravity bends light; Abell 209 lensing maps mass; 2.8 billion light-years",
+        "Bullet Cluster observed 2006, about 3.8 billion light-years away",
+        "Nancy Grace Roman Space Telescope will map dark matter"
+      ]
     }
   ],
   "links": {
@@ -134,7 +153,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
