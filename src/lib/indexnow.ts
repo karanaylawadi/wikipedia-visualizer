@@ -8,6 +8,7 @@ export interface IndexNowCatalog {
   guideSlugs: Set<string>;
   approvedExplainerSlugs: Set<string>;
   hubPaths: string[];
+  pilotImageSlugs?: Set<string>;
 }
 
 export interface IndexNowPayload {
@@ -17,11 +18,44 @@ export interface IndexNowPayload {
   urlList: string[];
 }
 
+export function buildAllowedUrls(catalog: IndexNowCatalog): Set<string> {
+  const allowed = new Set<string>([
+    `${INDEXNOW_ORIGIN}/`,
+    `${INDEXNOW_ORIGIN}/featured`,
+    `${INDEXNOW_ORIGIN}/about`,
+    `${INDEXNOW_ORIGIN}/privacy`,
+  ]);
+  if (catalog.approvedExplainerSlugs.size > 0) {
+    allowed.add(`${INDEXNOW_ORIGIN}/explained`);
+    for (const slug of catalog.approvedExplainerSlugs) {
+      allowed.add(`${INDEXNOW_ORIGIN}/explained/${slug}`);
+    }
+  }
+  for (const hubPath of catalog.hubPaths) {
+    allowed.add(`${INDEXNOW_ORIGIN}${hubPath}`);
+  }
+  for (const slug of catalog.guideSlugs) {
+    allowed.add(`${INDEXNOW_ORIGIN}/guide/${slug}`);
+  }
+  return allowed;
+}
+
 export function mapChangedFilesToUrls(
   changedFiles: string[],
   catalog: IndexNowCatalog,
+  options: { changedLinkSlugs?: Set<string> } = {},
 ): string[] {
   const urls = new Set<string>();
+  const addAllGuides = () => {
+    for (const slug of catalog.guideSlugs) {
+      urls.add(`${INDEXNOW_ORIGIN}/guide/${slug}`);
+    }
+  };
+  const addAllHubs = () => {
+    for (const hubPath of catalog.hubPaths) {
+      urls.add(`${INDEXNOW_ORIGIN}${hubPath}`);
+    }
+  };
 
   for (const rawFile of changedFiles) {
     const file = rawFile.replaceAll("\\", "/").trim();
@@ -47,16 +81,77 @@ export function mapChangedFilesToUrls(
       continue;
     }
 
-    if (file === "content/hubs/topic-hubs.json") {
-      for (const hubPath of catalog.hubPaths) {
-        urls.add(`${INDEXNOW_ORIGIN}${hubPath}`);
+    // Topic hub definitions and hub template
+    if (file === "content/hubs/topic-hubs.json" || file === "src/app/topics/[hub]/page.tsx") {
+      addAllHubs();
+      urls.add(`${INDEXNOW_ORIGIN}/featured`);
+      urls.add(`${INDEXNOW_ORIGIN}/`);
+      continue;
+    }
+
+    // Related or contextual link maps: only affected guide slugs when computed, else all guides
+    if (file === "content/hubs/related-links.json" || file === "content/hubs/contextual-links.json") {
+      if (options.changedLinkSlugs && options.changedLinkSlugs.size > 0) {
+        for (const slug of options.changedLinkSlugs) {
+          if (catalog.guideSlugs.has(slug)) {
+            urls.add(`${INDEXNOW_ORIGIN}/guide/${slug}`);
+          }
+        }
+      } else {
+        addAllGuides();
+      }
+      continue;
+    }
+
+    // Shared guide templates / registry
+    if (
+      file === "src/app/guide/[slug]/page.tsx" ||
+      file === "src/field/ArticleSections.tsx" ||
+      file === "src/field/Cards.tsx" ||
+      file === "src/field/guides.ts" ||
+      file === "src/field/hubs.ts"
+    ) {
+      addAllGuides();
+      continue;
+    }
+
+    // Pilot diagram images
+    const pilotSvgMatch = file.match(/^public\/images\/guides\/(.+)-diagram\.svg$/);
+    if (pilotSvgMatch) {
+      const slug = pilotSvgMatch[1];
+      if (catalog.guideSlugs.has(slug)) {
+        urls.add(`${INDEXNOW_ORIGIN}/guide/${slug}`);
+      }
+      continue;
+    }
+    if (file === "src/field/pilotImages.ts" && catalog.pilotImageSlugs) {
+      for (const slug of catalog.pilotImageSlugs) {
+        if (catalog.guideSlugs.has(slug)) {
+          urls.add(`${INDEXNOW_ORIGIN}/guide/${slug}`);
+        }
+      }
+      continue;
+    }
+
+    // Shared explainer templates
+    if (
+      file === "src/app/explained/page.tsx" ||
+      file === "src/app/explained/[slug]/page.tsx" ||
+      file === "src/field/explainers.ts" ||
+      file === "src/field/approvedExplainers.json"
+    ) {
+      if (catalog.approvedExplainerSlugs.size > 0) {
+        urls.add(`${INDEXNOW_ORIGIN}/explained`);
+        for (const slug of catalog.approvedExplainerSlugs) {
+          urls.add(`${INDEXNOW_ORIGIN}/explained/${slug}`);
+        }
       }
       continue;
     }
 
     if (file === "src/app/page.tsx") {
       urls.add(`${INDEXNOW_ORIGIN}/`);
-    } else if (file === "src/app/featured/page.tsx") {
+    } else if (file === "src/app/featured/page.tsx" || file === "src/field/Directory.tsx") {
       urls.add(`${INDEXNOW_ORIGIN}/featured`);
     } else if (file === "src/app/about/page.tsx") {
       urls.add(`${INDEXNOW_ORIGIN}/about`);
@@ -70,37 +165,51 @@ export function mapChangedFilesToUrls(
 
 export function buildIndexNowPayload(
   urls: string[],
+  allowedUrls: Set<string>,
   key: string = INDEXNOW_KEY,
 ): IndexNowPayload {
-  const clean = [
-    ...new Set(
-      urls.filter((u) => {
-        try {
-          const parsed = new URL(u);
-          return parsed.protocol === "https:" && parsed.host === INDEXNOW_HOST;
-        } catch {
-          return false;
-        }
-      }),
-    ),
-  ].slice(0, 10000);
+  const clean: string[] = [];
+  const seen = new Set<string>();
+
+  for (const raw of urls) {
+    let parsed: URL;
+    try {
+      parsed = new URL(raw);
+    } catch {
+      throw new Error(`Invalid IndexNow URL: ${raw}`);
+    }
+    if (parsed.protocol !== "https:" || parsed.host !== INDEXNOW_HOST) {
+      throw new Error(`Off-origin IndexNow URL rejected: ${raw}`);
+    }
+    if (parsed.search || parsed.hash) {
+      throw new Error(`Query/hash IndexNow URL rejected: ${raw}`);
+    }
+    const canonical = parsed.toString();
+    if (!allowedUrls.has(canonical)) {
+      throw new Error(`Non-canonical or disallowed IndexNow URL rejected: ${canonical}`);
+    }
+    if (!seen.has(canonical)) {
+      seen.add(canonical);
+      clean.push(canonical);
+    }
+  }
 
   return {
     host: INDEXNOW_HOST,
     key,
     keyLocation: `${INDEXNOW_ORIGIN}/${key}.txt`,
-    urlList: clean,
+    urlList: clean.slice(0, 10000),
   };
 }
 
 export async function submitIndexNow(
   urls: string[],
   options: {
+    allowedUrls: Set<string>;
     fetchFn?: typeof fetch;
     dryRun?: boolean;
-    verifyLive?: boolean;
     key?: string;
-  } = {},
+  },
 ): Promise<{
   ok: boolean;
   skipped?: boolean;
@@ -110,7 +219,7 @@ export async function submitIndexNow(
   payload?: IndexNowPayload;
 }> {
   const fetchFn = options.fetchFn ?? fetch;
-  const payload = buildIndexNowPayload(urls, options.key ?? INDEXNOW_KEY);
+  const payload = buildIndexNowPayload(urls, options.allowedUrls, options.key ?? INDEXNOW_KEY);
 
   if (payload.urlList.length === 0) {
     return { ok: true, skipped: true, reason: "no_urls", urlCount: 0 };
@@ -120,20 +229,22 @@ export async function submitIndexNow(
     return { ok: true, skipped: true, reason: "dry_run", urlCount: payload.urlList.length, payload };
   }
 
-  if (options.verifyLive !== false) {
-    const keyRes = await fetchFn(payload.keyLocation);
-    if (keyRes.status !== 200) {
-      throw new Error(`IndexNow key file check failed: ${payload.keyLocation} -> ${keyRes.status}`);
+  const keyRes = await fetchFn(payload.keyLocation, { redirect: "manual" });
+  if (keyRes.status !== 200) {
+    throw new Error(`IndexNow key file check failed: ${payload.keyLocation} -> ${keyRes.status}`);
+  }
+  const keyText = (await keyRes.text()).trim();
+  if (keyText !== payload.key) {
+    throw new Error(`IndexNow key file mismatch at ${payload.keyLocation}`);
+  }
+
+  for (const url of payload.urlList) {
+    const r = await fetchFn(url, { redirect: "manual" });
+    if (r.status !== 200) {
+      throw new Error(`Refusing IndexNow submission for non-200 or redirect URL: ${url} -> ${r.status}`);
     }
-    const keyText = (await keyRes.text()).trim();
-    if (keyText !== payload.key) {
-      throw new Error(`IndexNow key file mismatch at ${payload.keyLocation}`);
-    }
-    for (const url of payload.urlList) {
-      const r = await fetchFn(url);
-      if (r.status !== 200) {
-        throw new Error(`Refusing IndexNow submission for non-200 URL: ${url} -> ${r.status}`);
-      }
+    if (r.url && r.url !== url) {
+      throw new Error(`Refusing IndexNow submission for redirected URL: ${url} -> ${r.url}`);
     }
   }
 

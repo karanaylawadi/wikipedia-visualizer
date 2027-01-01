@@ -5,6 +5,9 @@
 // every draft for review; preview pages are noindex and stay out of the sitemap.
 import type { GuideWithVisual, VisualSpec } from "./visuals/types";
 import { guides } from "./guides";
+import approvedSlugsData from "./approvedExplainers.json" with { type: "json" };
+
+export const APPROVED_EXPLAINER_SLUGS = new Set<string>(approvedSlugsData);
 import coverData from "../../content/explained/2026-12/covers/covers.json" with { type: "json" };
 import ex0 from "../../content/explained/2026-12/01-why-was-the-2026-atlantic-hurricane-season-so-quiet.json" with { type: "json" };
 import ex1 from "../../content/explained/2026-12/02-how-does-the-space-station-stay-cool.json" with { type: "json" };
@@ -90,21 +93,7 @@ export interface Explainer extends GuideWithVisual {
 
 // Add a slug here only after lead acceptance, together with its release date
 // in the content file's "published" field and readiness "ready".
-export const APPROVED_EXPLAINER_SLUGS = new Set<string>([
-  "how-does-the-space-station-stay-cool",
-  "how-does-the-x-59-quiet-the-sonic-boom",
-  "why-is-artemis-iii-not-landing-on-the-moon",
-  "why-does-kilauea-erupt-in-episodes",
-  "how-does-bepicolombo-put-two-spacecraft-around-mercury",
-  "what-does-a-month-above-2c-mean",
-  "how-does-icecube-catch-neutrinos",
-  "how-will-skyfall-drop-helicopters-on-mars",
-  "why-launch-science-balloons-from-antarctica",
-  "what-are-the-artemis-accords",
-  "which-mars-mission-has-lasted-longest",
-  "why-is-starliner-flying-without-crew",
-  "what-do-romans-first-images-show",
-]);
+
 
 export const EXPLAINERS_PREVIEW = process.env.EXPLAINERS_PREVIEW === "1";
 
