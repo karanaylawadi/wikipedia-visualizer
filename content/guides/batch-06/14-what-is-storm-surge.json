@@ -44,11 +44,6 @@
   ],
   "faq": [
     {
-      "q": "What is the difference between storm surge and storm tide?",
-      "a": "Storm surge is the rise caused only by the storm; storm tide is the total water level, surge plus normal tide.",
-      "source": 0
-    },
-    {
       "q": "What makes storm surge higher?",
       "a": "A stronger, larger or faster storm, the angle it hits the coast, and the local seafloor shape.",
       "source": 0

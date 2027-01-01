@@ -40,18 +40,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What does a halo around the Moon mean?",
-      "a": "The same thing as one around the Sun: high cirrus clouds full of ice crystals are bending the light.",
-      "source": 0
-    },
-    {
-      "q": "What are sun dogs?",
-      "a": "Bright, often coloured spots about 22 degrees to one or both sides of the Sun, made by sunlight refracting through ice crystals in cirrus cloud.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"A halo is made by the Sun itself.\" It is made by ice crystals in high cirrus cloud bending the light.",
   "visual": {
     "controls": [

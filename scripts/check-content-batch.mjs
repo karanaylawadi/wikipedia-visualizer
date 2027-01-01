@@ -162,6 +162,16 @@ function checkVisual(v, at) {
 }
 
 const words = (s) => s.trim().split(/\s+/).length;
+const contentWords = (s) =>
+  new Set(s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 3));
+// Share of the smaller text's content words that also appear in the other.
+const overlap = (a, b) => {
+  const A = contentWords(a);
+  const B = contentWords(b);
+  let shared = 0;
+  for (const w of A) if (B.has(w)) shared++;
+  return shared / Math.max(1, Math.min(A.size, B.size));
+};
 const sentences = (s) => s.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/).length;
 
 // Slugs and topics in sibling batches (content/guides/batch-*), so a new
@@ -258,10 +268,16 @@ for (const { file, g } of guides) {
     assert(words(f.text) <= 60, at("fact over 60 words"));
     cites(f, "fact");
   }
-  assert(g.faq.length >= 1, at("needs an FAQ"));
+  // FAQs are optional: an FAQ that only restates the answer or body is a
+  // low-value signal, so it is better to have none than a repeated one.
+  assert(Array.isArray(g.faq), at("faq must be an array"));
+  const prose = [g.answer, ...g.body].join(" ");
   for (const q of g.faq) {
     assert(q.q.endsWith("?"), at("FAQ question must end with ?"));
     cites(q, "FAQ");
+    if (overlap(q.a, prose) >= 0.6) {
+      warnings.push(`${g.slug}: FAQ "${q.q}" restates the answer or body`);
+    }
   }
 
   // Body provenance: each paragraph lists the sources that support it.

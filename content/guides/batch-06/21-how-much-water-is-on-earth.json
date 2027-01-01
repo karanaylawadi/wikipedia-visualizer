@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How much of Earth's water is in the oceans?",
-      "a": "About 96.5 percent.",
-      "source": 0
-    },
-    {
-      "q": "How much water is there in total?",
-      "a": "About 332.5 million cubic miles.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Rivers and lakes hold a big share of Earth's water.\" Together they hold a tiny fraction; groundwater holds far more.",
   "visual": {
     "controls": [

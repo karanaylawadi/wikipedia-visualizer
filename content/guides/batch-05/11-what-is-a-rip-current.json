@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How do you escape a rip current?",
-      "a": "Don't fight it. Swim parallel to the shore, then swim back to land at an angle.",
-      "source": 0
-    },
-    {
-      "q": "Is a rip current the same as a rip tide?",
-      "a": "No. Rip tides are tidal currents through inlets and estuary mouths.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Rip currents pull you under.\" They pull you away from shore; the danger comes from exhaustion while fighting them.",
   "visual": {
     "controls": [

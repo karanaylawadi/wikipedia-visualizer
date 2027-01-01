@@ -47,18 +47,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Where is the Oort Cloud?",
-      "a": "Far beyond Pluto and the outer edges of the Kuiper Belt, surrounding the whole solar system.",
-      "source": 0
-    },
-    {
-      "q": "Has anyone seen the Oort Cloud?",
-      "a": "No. It is too far away for direct images.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Oort Cloud and the Kuiper Belt are the same thing.\" The Kuiper Belt is a doughnut beyond Neptune; the Oort Cloud is a far more distant shell.",
   "visual": {
     "controls": [

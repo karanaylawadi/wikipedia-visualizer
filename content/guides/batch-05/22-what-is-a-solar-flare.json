@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is an X-class flare?",
-      "a": "The strongest class of solar flare, ten times stronger than an M-class flare.",
-      "source": 0
-    },
-    {
-      "q": "How do solar flares affect Earth?",
-      "a": "They can degrade or block high-frequency radio on the sunlit side of Earth, called a radio blackout.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Solar flares and sunspots are the same thing.\" Flares are bursts of radiation; sunspot regions are where they most often start.",
   "visual": {
     "controls": [

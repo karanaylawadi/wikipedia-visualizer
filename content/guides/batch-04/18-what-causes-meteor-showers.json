@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "When is the Perseid meteor shower?",
-      "a": "It peaks in August every year.",
-      "source": 0
-    },
-    {
-      "q": "How many meteors can you see on a normal night?",
-      "a": "Usually several per hour; during a shower the number increases dramatically.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Meteor showers are stars falling.\" They are bits of comet or asteroid debris burning up in our atmosphere.",
   "visual": {
     "controls": [

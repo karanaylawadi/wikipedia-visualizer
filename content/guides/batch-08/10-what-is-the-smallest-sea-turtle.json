@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where do Kemp's ridley turtles nest?",
-      "a": "About 95 percent nest in Tamaulipas, Mexico; smaller numbers nest in Veracruz and Texas.",
-      "source": 0
-    },
-    {
-      "q": "What is the biggest threat to Kemp's ridleys?",
-      "a": "Bycatch, accidental capture in fishing gear.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Sea turtles only nest at night.\" Kemp's ridleys routinely nest during the day.",
   "visual": {
     "controls": [

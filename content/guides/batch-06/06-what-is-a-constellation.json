@@ -42,18 +42,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why do constellations change with the seasons?",
-      "a": "As Earth orbits the Sun, the night sky faces different directions, so some constellations are hidden in the Sun's glare.",
-      "source": 0
-    },
-    {
-      "q": "How many constellations are there?",
-      "a": "88 are officially recognised.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Stars in a constellation are close to each other.\" They only line up from our point of view.",
   "visual": {
     "controls": [

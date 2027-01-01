@@ -56,11 +56,6 @@
       "q": "What time of year do tornadoes happen?",
       "a": "Mostly in spring and summer, usually in the late afternoon and early evening.",
       "source": 2
-    },
-    {
-      "q": "What is wind shear?",
-      "a": "Winds at different altitudes blowing in different directions or at different speeds.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Every big thunderstorm makes a tornado.\" As few as 20 percent of supercells produce one.",

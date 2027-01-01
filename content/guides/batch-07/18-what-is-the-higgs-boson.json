@@ -48,18 +48,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where was the Higgs boson discovered?",
-      "a": "At CERN's Large Hadron Collider, through the ATLAS and CMS experiments, in 2012.",
-      "source": 0
-    },
-    {
-      "q": "What does the Higgs field do?",
-      "a": "It gives mass to fundamental particles such as electrons and quarks.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Higgs boson gives everything all of its mass.\" The Higgs field gives mass to fundamental particles such as electrons and quarks.",
   "visual": {
     "controls": [

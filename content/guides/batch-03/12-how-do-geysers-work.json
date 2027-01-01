@@ -58,11 +58,6 @@
       "q": "How high does Old Faithful erupt?",
       "a": "Between 106 and 184 feet, with an average near 130 feet.",
       "source": 1
-    },
-    {
-      "q": "What is the difference between a geyser and a hot spring?",
-      "a": "Geysers are hot springs with constrictions in their plumbing, usually near the surface.",
-      "source": 1
     }
   ],
   "commonMistake": "\"Old Faithful erupts exactly every hour.\" Its interval averages about 90 minutes and varies from 50 to 127.",

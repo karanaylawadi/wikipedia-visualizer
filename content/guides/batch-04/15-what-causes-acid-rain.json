@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is the pH of acid rain?",
-      "a": "Usually between 4.2 and 4.4, compared with about 5.6 for normal rain.",
-      "source": 0
-    },
-    {
-      "q": "Can acid rain travel?",
-      "a": "Yes. Winds can blow sulfur dioxide and nitrogen oxides over long distances and across borders.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Acid rain only falls as rain.\" The acids can fall with snow, fog or hail, or settle as dry particles.",
   "visual": {
     "controls": [

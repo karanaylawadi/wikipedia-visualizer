@@ -54,18 +54,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What are the three rules for being a planet?",
-      "a": "It must orbit the Sun, be round from its own gravity, and have cleared the neighbourhood around its orbit.",
-      "source": 1
-    },
-    {
-      "q": "When did Pluto stop being a planet?",
-      "a": "In 2006, when the International Astronomical Union reclassified it as a dwarf planet.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Pluto was demoted because it is too small.\" The deciding test is whether it has cleared its orbit, not its size alone.",
   "visual": {
     "controls": [

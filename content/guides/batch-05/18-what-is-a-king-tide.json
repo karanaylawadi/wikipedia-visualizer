@@ -42,18 +42,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "When do king tides happen?",
-      "a": "Typically around a new or full moon, when the Moon is at perigee, or in certain seasons in some places.",
-      "source": 0
-    },
-    {
-      "q": "Is king tide a scientific term?",
-      "a": "No. It is a popular name for exceptionally high tides.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"King tides are caused by storms.\" They are astronomical tides, driven by the Moon and Sun; storms can add to them.",
   "visual": {
     "controls": [

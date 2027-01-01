@@ -56,11 +56,6 @@
       "q": "What is the dew point?",
       "a": "The temperature at which water vapour in the air starts to turn into liquid droplets.",
       "source": 1
-    },
-    {
-      "q": "What is the difference between dew and frost?",
-      "a": "Dew is liquid water that condenses on a surface. Frost forms when vapour turns straight to ice because the dew point is below freezing.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Dew falls from the sky like light rain.\" It forms on the spot, from water vapour in the air right next to a cold surface.",

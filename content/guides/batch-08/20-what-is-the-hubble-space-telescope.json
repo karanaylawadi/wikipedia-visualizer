@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "When was Hubble launched?",
-      "a": "In 1990, by the space shuttle Discovery.",
-      "source": 0
-    },
-    {
-      "q": "How high does Hubble orbit?",
-      "a": "About 300 miles (483 km) above Earth's surface.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Webb replaced Hubble.\" Webb orbits the Sun 1.5 million km away and studies infrared light; Hubble still orbits Earth.",
   "visual": {
     "controls": [

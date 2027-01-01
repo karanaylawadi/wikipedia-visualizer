@@ -46,18 +46,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is the Ring of Fire really a ring?",
-      "a": "No. It is shaped more like a horseshoe, running around the edges of the Pacific from South America to New Zealand.",
-      "source": 0
-    },
-    {
-      "q": "Why does the Ring of Fire have so many earthquakes?",
-      "a": "At subduction zones the plates scrape against each other, and the sinking plate bends. Both movements cause earthquakes.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Ring of Fire is a full circle.\" It is a horseshoe around the Pacific's edges.",
   "visual": {
     "controls": [

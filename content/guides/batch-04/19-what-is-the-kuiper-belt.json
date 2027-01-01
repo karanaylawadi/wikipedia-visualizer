@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where is the Kuiper Belt?",
-      "a": "Beyond the orbit of Neptune.",
-      "source": 0
-    },
-    {
-      "q": "Is Pluto in the Kuiper Belt?",
-      "a": "Yes. The Kuiper Belt is home to Pluto and most of the known dwarf planets.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Kuiper Belt is the same as the asteroid belt.\" The asteroid belt is rocky and lies between Mars and Jupiter; the Kuiper Belt is icy and lies beyond Neptune.",
   "visual": {
     "controls": [

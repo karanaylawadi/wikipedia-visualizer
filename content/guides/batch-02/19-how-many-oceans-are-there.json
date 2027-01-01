@@ -52,18 +52,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Is it five oceans or one?",
-      "a": "Both. There is one connected global ocean, divided into five named oceans.",
-      "source": 0
-    },
-    {
-      "q": "Which ocean is the largest?",
-      "a": "The Pacific, with about 45 percent of the ocean's surface area.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"There are only four oceans.\" That was the historical count, but most countries, including the United States, now recognise the Southern Ocean as the fifth.",
   "visual": {
     "controls": [

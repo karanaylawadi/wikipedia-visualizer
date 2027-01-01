@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is a rogue planet?",
-      "a": "An exoplanet with no star, wandering through the galaxy in permanent darkness.",
-      "source": 0
-    },
-    {
-      "q": "How big are exoplanets?",
-      "a": "They range from gas giants larger than Jupiter to rocky planets about the size of Earth or Mars.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Planets are rare in the galaxy.\" NASA estimates the Milky Way's planets likely number in the trillions.",
   "visual": {
     "controls": [

@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why do some leaves turn red and others yellow?",
-      "a": "Yellow comes from carotenoids present all summer. Red comes from anthocyanins, which many trees make only in autumn.",
-      "source": 0
-    },
-    {
-      "q": "What weather makes the best autumn colours?",
-      "a": "Warm, sunny days followed by cool, crisp but not freezing nights.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Cold weather paints the leaves.\" Night length mainly sets the timing. Yellows were in the leaf all along.",
   "visual": {
     "controls": [

@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is the garbage patch an island?",
-      "a": "No. It is an area of concentrated debris, much of it small plastic pieces.",
-      "source": 0
-    },
-    {
-      "q": "How big is the garbage patch?",
-      "a": "Its exact size is hard to predict because currents and winds keep changing its borders.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The garbage patch is a floating island you could walk on.\" It is scattered debris, much of it small bits of plastic.",
   "visual": {
     "controls": [

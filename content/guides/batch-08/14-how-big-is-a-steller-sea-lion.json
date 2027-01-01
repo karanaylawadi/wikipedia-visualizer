@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where do Steller sea lions live?",
-      "a": "Around the North Pacific rim, from northern Japan and the Aleutians to Alaska and central California.",
-      "source": 0
-    },
-    {
-      "q": "Are Steller sea lions endangered?",
-      "a": "The western population is endangered; the eastern population recovered and was delisted in 2013.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Male and female sea lions are about the same size.\" Male Stellers can weigh three times as much as females.",
   "visual": {
     "controls": [

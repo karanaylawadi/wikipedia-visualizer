@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What do loggerhead turtles eat?",
-      "a": "Mostly bottom-dwelling animals such as molluscs, crustaceans and horseshoe crabs.",
-      "source": 0
-    },
-    {
-      "q": "How many eggs do loggerheads lay?",
-      "a": "About 100 eggs per nest, with three to five nests per season.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Sea turtles all eat seagrass.\" Loggerheads are carnivores that crush shellfish.",
   "visual": {
     "controls": [

@@ -47,13 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why are Chinook called king salmon?",
-      "a": "Because they are the largest of the Pacific salmon.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Salmon spawn many times.\" Every Chinook dies after spawning.",
   "visual": {
     "controls": [

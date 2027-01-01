@@ -52,11 +52,6 @@
       "q": "How do rockets work in space with no air?",
       "a": "They carry their own oxidizer, so they can burn fuel and make thrust in a vacuum.",
       "source": 0
-    },
-    {
-      "q": "What is thrust?",
-      "a": "The force that moves the rocket, produced by pushing exhaust out of the nozzle.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Rockets push against the air.\" They push against their own exhaust, which is why they work in a vacuum.",

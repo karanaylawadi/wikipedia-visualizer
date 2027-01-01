@@ -53,18 +53,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why is Venus hotter than Mercury?",
-      "a": "Venus's thick carbon dioxide atmosphere traps heat in a runaway greenhouse effect. Mercury has no such blanket.",
-      "source": 0
-    },
-    {
-      "q": "What is Venus's atmosphere made of?",
-      "a": "Mostly carbon dioxide, with dense clouds of sulfuric acid.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Venus is hottest because it is closest to the Sun.\" Mercury is closer. Venus's thick atmosphere is what makes the difference.",
   "visual": {
     "controls": [

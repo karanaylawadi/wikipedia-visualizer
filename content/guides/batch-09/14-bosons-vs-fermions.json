@@ -42,18 +42,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is the Higgs a boson or a fermion?",
-      "a": "A boson.",
-      "source": 0
-    },
-    {
-      "q": "Are electrons bosons or fermions?",
-      "a": "Fermions.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Only fundamental particles can be bosons.\" A helium nucleus, made of several particles, is a boson.",
   "visual": {
     "controls": [

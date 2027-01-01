@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How did Uranus get its name?",
-      "a": "Johann Bode suggested naming it after Uranus, the Greek god of the sky.",
-      "source": 0
-    },
-    {
-      "q": "How many moons does Uranus have?",
-      "a": "28 known moons.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"All the planets were known to ancient astronomers.\" Uranus was found by telescope in 1781.",
   "visual": {
     "controls": [

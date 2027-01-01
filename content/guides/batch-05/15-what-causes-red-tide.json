@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is red tide dangerous to people?",
-      "a": "Illnesses are rare, but they can be debilitating or even fatal.",
-      "source": 0
-    },
-    {
-      "q": "Where does red tide happen?",
-      "a": "One of the best-known blooms recurs nearly every summer on Florida's Gulf Coast; harmful blooms occur in every US coastal state.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Red tide is caused by tides.\" It is a bloom of microscopic algae; the name comes from the water's colour.",
   "visual": {
     "controls": [
