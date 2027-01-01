@@ -376,6 +376,7 @@ const DOMAIN_RULES: Array<{ domain: string; keywords: string[]; weight: number }
     weight: 14,
     keywords: [
       "quantum",
+      "cryptography",
       "nuclear fusion",
       "fusion",
       "superconductor",
@@ -524,6 +525,7 @@ export function findCatalogMatch(
 export function scoreTrendRelevance(
   topic: MergedTrendTopic,
 ): { relevanceScore: number; matchedDomain: string | null; filterReason: string | null } {
+  const topicText = topic.topic.toLowerCase();
   const combinedText = [
     topic.topic,
     ...topic.newsItems.slice(0, 3).map((n) => n.title),
@@ -536,11 +538,15 @@ export function scoreTrendRelevance(
 
   for (const rule of DOMAIN_RULES) {
     let hits = 0;
+    let topicHits = 0;
     for (const kw of rule.keywords) {
       const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      if (new RegExp(`\\b${escaped}\\b`, "i").test(combinedText)) hits++;
+      const matcher = new RegExp(`\\b${escaped}\\b`, "i");
+      if (matcher.test(topicText)) topicHits++;
+      if (matcher.test(combinedText)) hits++;
     }
-    if (hits > 0) {
+    // Headlines may corroborate the query, but cannot establish its subject alone.
+    if (topicHits > 0) {
       const score = Math.min(40, rule.weight + (hits - 1) * 8);
       if (score > bestScore) {
         bestScore = score;
