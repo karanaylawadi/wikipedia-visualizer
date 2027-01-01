@@ -15,6 +15,13 @@
       "id": "a2a7244bc5e94b38a2bc325f9dca3dfa"
     }
   ],
+  "d1_databases": [
+    {
+      "binding": "TRENDS_DB",
+      "database_name": "visualizer-trends-db",
+      "database_id": "c19669ae-1255-4765-b10f-c5e8b7c7ceff"
+    }
+  ],
   "triggers": {
     "crons": ["0 * * * *"]
   },

@@ -193,3 +193,110 @@ test("trends-worker persists coherent KV snapshot, preserves on total failure, a
   assert.equal(stateJson.version, 3);
   assert.equal(stateJson.topics.length, 2);
 });
+
+function createMemoryD1() {
+  let row = null;
+  return {
+    getRow() {
+      return row;
+    },
+    prepare(sql) {
+      let args = [];
+      return {
+        bind(...params) {
+          args = params;
+          return this;
+        },
+        async run() {
+          if (sql.startsWith("CREATE TABLE")) {
+            return { success: true, meta: { changes: 0 } };
+          }
+          if (sql.startsWith("INSERT INTO trends_snapshots")) {
+            if (row !== null) return { success: true, meta: { changes: 0 } };
+            row = { id: 1, version: args[0], updated_at: args[1], payload: args[2] };
+            return { success: true, meta: { changes: 1 } };
+          }
+          if (sql.startsWith("UPDATE trends_snapshots")) {
+            const [nextVer, updatedAt, payload, expectedVer] = args;
+            if (!row || row.version !== expectedVer) {
+              return { success: true, meta: { changes: 0 } };
+            }
+            row = { id: 1, version: nextVer, updated_at: updatedAt, payload };
+            return { success: true, meta: { changes: 1 } };
+          }
+          throw new Error(`Unexpected SQL: ${sql}`);
+        },
+        async first() {
+          if (sql.startsWith("SELECT version, payload")) {
+            return row ? { version: row.version, payload: row.payload } : null;
+          }
+          throw new Error(`Unexpected SQL: ${sql}`);
+        },
+      };
+    },
+  };
+}
+
+test("trends-worker resolves cross-isolate D1 CAS conflicts without losing observations", async () => {
+  const db = createMemoryD1();
+  const kv = createMemoryKv();
+  const env = {
+    TRENDS_DB: db,
+    TRENDS_KV: kv,
+    TRENDS_HANDOFF_TOKEN: "secret-handoff-token",
+    TRENDS_POLL_MINUTES: "45",
+  };
+
+  // Isolate A starts first, pauses before CAS write while Isolate B commits version 1,
+  // simulating two separate Worker isolates racing across the edge.
+  let releaseIsolateA;
+  const isolateAReadyToCommit = new Promise((resolve) => {
+    releaseIsolateA = resolve;
+  });
+
+  const isolateAPromise = runIngestion(env, {
+    bypassQueue: true,
+    nowIso: "2027-01-01T09:00:00.000Z",
+    catalog: [],
+    fetchImpl: async (url) => {
+      if (url.includes("geo=US")) {
+        return new Response(
+          makeRss([{ title: "Coronal mass ejection aurora", traffic: "50,000+" }]),
+          { status: 200 },
+        );
+      }
+      return new Response("upstream error", { status: 503 });
+    },
+    beforeCasWrite: async () => {
+      await isolateAReadyToCommit;
+    },
+  });
+
+  const isolateB = await runIngestion(env, {
+    bypassQueue: true,
+    nowIso: "2027-01-01T09:00:02.000Z",
+    catalog: [],
+    fetchImpl: async (url) => {
+      if (url.includes("geo=GB")) {
+        return new Response(
+          makeRss([{ title: "Total solar eclipse 2027", traffic: "100,000+" }]),
+          { status: 200 },
+        );
+      }
+      return new Response("upstream error", { status: 503 });
+    },
+  });
+  assert.equal(isolateB.version, 1);
+  releaseIsolateA();
+
+  const isolateA = await isolateAPromise;
+  assert.equal(isolateA.version, 2);
+
+  const authHeaders = { Authorization: "Bearer secret-handoff-token" };
+  const queueRes = await worker.fetch(new Request("https://internal/queue", { headers: authHeaders }), env);
+  assert.equal(queueRes.status, 200);
+  const queueJson = await queueRes.json();
+  assert.equal(queueJson.snapshotVersion, 2);
+  assert.equal(queueJson.queuedCount, 2);
+});
+

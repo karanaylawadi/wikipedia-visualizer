@@ -97,10 +97,56 @@ async function requireEditorialAuth(request, env) {
   return null;
 }
 
+async function ensureD1Schema(db) {
+  await db
+    .prepare(
+      "CREATE TABLE IF NOT EXISTS trends_snapshots (id INTEGER PRIMARY KEY CHECK (id = 1), version INTEGER NOT NULL, updated_at TEXT NOT NULL, payload TEXT NOT NULL)",
+    )
+    .run();
+}
+
+async function readD1Snapshot(db) {
+  await ensureD1Schema(db);
+  const row = await db
+    .prepare("SELECT version, payload FROM trends_snapshots WHERE id = 1")
+    .first();
+  if (!row || typeof row.payload !== "string") return null;
+  const parsed = JSON.parse(row.payload);
+  return { ...parsed, version: Number(row.version ?? parsed.version ?? 0) };
+}
+
+async function commitWithD1Cas(db, buildSnapshotForBase, maxAttempts = 5) {
+  await ensureD1Schema(db);
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const current = await readD1Snapshot(db);
+    const snapshot = buildSnapshotForBase(current);
+    const payload = JSON.stringify(snapshot);
+    if (!current) {
+      const res = await db
+        .prepare(
+          "INSERT INTO trends_snapshots (id, version, updated_at, payload) VALUES (1, ?, ?, ?) ON CONFLICT(id) DO NOTHING",
+        )
+        .bind(snapshot.version, snapshot.updatedAt, payload)
+        .run();
+      if (Number(res?.meta?.changes ?? 0) === 1) return snapshot;
+    } else {
+      const res = await db
+        .prepare(
+          "UPDATE trends_snapshots SET version = ?, updated_at = ?, payload = ? WHERE id = 1 AND version = ?",
+        )
+        .bind(snapshot.version, snapshot.updatedAt, payload, current.version)
+        .run();
+      if (Number(res?.meta?.changes ?? 0) === 1) return snapshot;
+    }
+  }
+  throw new Error("Cross-isolate CAS conflict exceeded max retries");
+}
+
 async function executeIngestion(env, options = {}) {
   const fetchImpl = options.fetchImpl ?? fetch;
   const nowIso = options.nowIso ?? new Date().toISOString();
   const pollMinutes = clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45));
+  const db = env?.TRENDS_DB ?? null;
   const kv = env?.TRENDS_KV ?? null;
 
   const rawItems = [];
@@ -140,53 +186,64 @@ async function executeIngestion(env, options = {}) {
     };
   }
 
-  // Re-read the coherent KV snapshot immediately before merging & committing
-  // so overlapping runs never drop another run's observations or mismatch state/queue.
-  const previousSnapshot = kv ? await kv.get(TRENDS_SNAPSHOT_KEY, "json") : latestSnapshot;
-  const previousRecords = Array.isArray(previousSnapshot?.state?.topics)
-    ? previousSnapshot.state.topics
-    : [];
-  const nextVersion = Number(previousSnapshot?.version ?? 0) + 1;
-
-  const cutoff = Date.parse(nowIso) - 72 * 60 * 60 * 1000;
-  const merged = mergeTrendObservations(rawItems, previousRecords).filter(
-    (topic) => Date.parse(topic.lastSeenAt) >= cutoff,
-  );
   const catalog = options.catalog ?? loadWorkerCatalog();
-  const baseReport = buildEditorialQueue(merged, catalog, {
-    nowIso,
-    pollIntervalMinutes: pollMinutes,
-    geosPolled,
-    totalRawItems: rawItems.length,
-  });
+  const cutoff = Date.parse(nowIso) - 72 * 60 * 60 * 1000;
   const status = { failedGeos, degraded: failedGeos.length > 0 };
-  const report = { ...baseReport, ...status, snapshotVersion: nextVersion };
 
-  const snapshot = {
-    version: nextVersion,
-    updatedAt: nowIso,
-    state: {
-      version: nextVersion,
-      updatedAt: nowIso,
+  const buildSnapshotForBase = (previousSnapshot) => {
+    const previousRecords = Array.isArray(previousSnapshot?.state?.topics)
+      ? previousSnapshot.state.topics
+      : [];
+    const nextVersion = Number(previousSnapshot?.version ?? 0) + 1;
+    const merged = mergeTrendObservations(rawItems, previousRecords).filter(
+      (topic) => Date.parse(topic.lastSeenAt) >= cutoff,
+    );
+    const baseReport = buildEditorialQueue(merged, catalog, {
+      nowIso,
       pollIntervalMinutes: pollMinutes,
       geosPolled,
-      ...status,
-      topics: merged,
-    },
-    queue: report,
+      totalRawItems: rawItems.length,
+    });
+    const report = { ...baseReport, ...status, snapshotVersion: nextVersion };
+    return {
+      version: nextVersion,
+      updatedAt: nowIso,
+      state: {
+        version: nextVersion,
+        updatedAt: nowIso,
+        pollIntervalMinutes: pollMinutes,
+        geosPolled,
+        ...status,
+        topics: merged,
+      },
+      queue: report,
+    };
   };
 
-  if (kv) {
-    await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
+  let snapshot;
+  if (db) {
+    if (typeof options.beforeCasWrite === "function") {
+      await options.beforeCasWrite();
+    }
+    snapshot = await commitWithD1Cas(db, buildSnapshotForBase);
+    if (kv) {
+      await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
+    }
+  } else {
+    const previousSnapshot = kv ? await kv.get(TRENDS_SNAPSHOT_KEY, "json") : latestSnapshot;
+    snapshot = buildSnapshotForBase(previousSnapshot);
+    if (kv) {
+      await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
+    }
   }
   latestSnapshot = snapshot;
 
   return {
     ok: true,
     preservedPrevious: false,
-    persisted: Boolean(kv),
-    version: nextVersion,
-    report,
+    persisted: Boolean(db || kv),
+    version: snapshot.version,
+    report: snapshot.queue,
   };
 }
 
@@ -200,6 +257,9 @@ export function runIngestion(env, options = {}) {
 }
 
 async function readSnapshot(env) {
+  if (env?.TRENDS_DB) {
+    return readD1Snapshot(env.TRENDS_DB);
+  }
   if (env?.TRENDS_KV) {
     return env.TRENDS_KV.get(TRENDS_SNAPSHOT_KEY, "json");
   }
@@ -220,7 +280,8 @@ const worker = {
         {
           ok: true,
           pollIntervalMinutes: clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45)),
-          storageConfigured: Boolean(env?.TRENDS_KV),
+          storageConfigured: Boolean(env?.TRENDS_DB || env?.TRENDS_KV),
+          strongConsistencyConfigured: Boolean(env?.TRENDS_DB),
           handoffConfigured: Boolean(env?.TRENDS_HANDOFF_TOKEN),
           snapshotVersion: snapshot?.version ?? 0,
           lastGeneratedAt: snapshot?.queue?.generatedAt ?? null,
@@ -240,9 +301,9 @@ const worker = {
       const authError = await requireEditorialAuth(request, env);
       if (authError) return authError;
 
-      if (!env?.TRENDS_KV) {
+      if (!env?.TRENDS_DB && !env?.TRENDS_KV) {
         return Response.json(
-          { ok: false, error: "Durable KV storage not configured" },
+          { ok: false, error: "Durable storage not configured" },
           { status: 503, headers: PRIVATE_HEADERS },
         );
       }
