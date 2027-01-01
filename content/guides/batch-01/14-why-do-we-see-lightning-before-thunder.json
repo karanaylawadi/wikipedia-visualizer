@@ -50,11 +50,6 @@
       "q": "How far away is lightning if I count to 10?",
       "a": "About 2 miles, or a little over 3 kilometres.",
       "source": 0
-    },
-    {
-      "q": "How long should I wait after thunder?",
-      "a": "Stay indoors until 30 minutes after the last thunder.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Lightning happens first and thunder follows.\" They happen together. Sound just takes longer to reach you.",

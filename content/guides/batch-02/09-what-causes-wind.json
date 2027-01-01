@@ -56,11 +56,6 @@
       "q": "Why does wind blow from high to low pressure?",
       "a": "Gases move from high-pressure areas to low-pressure areas, and the pressure gradient force pushes air to even out the difference.",
       "source": 0
-    },
-    {
-      "q": "What is the Coriolis effect?",
-      "a": "The turning of moving air caused by Earth's rotation. In the Northern Hemisphere it turns air to the right.",
-      "source": 1
     }
   ],
   "commonMistake": "\"Wind blows straight from high to low pressure.\" Earth's rotation and friction bend and slow it along the way.",

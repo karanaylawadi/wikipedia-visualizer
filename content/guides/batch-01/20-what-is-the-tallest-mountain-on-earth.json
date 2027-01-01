@@ -40,18 +40,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Is Mauna Kea taller than Everest?",
-      "a": "From base to peak, yes: more than 10,210 metres against Everest's 8,848 metres above sea level.",
-      "source": 1
-    },
-    {
-      "q": "What is the highest point from Earth's centre?",
-      "a": "The summit of Chimborazo in Ecuador, thanks to the bulge of Earth's equator.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Everest is the tallest mountain by every measure.\" It is the highest above sea level, but not the tallest from base to summit.",
   "visual": {
     "controls": [

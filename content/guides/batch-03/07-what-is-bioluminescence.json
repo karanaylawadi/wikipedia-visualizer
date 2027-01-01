@@ -54,11 +54,6 @@
   ],
   "faq": [
     {
-      "q": "Why is bioluminescence usually blue?",
-      "a": "Blue light travels best through water, so most marine bioluminescence is blue.",
-      "source": 0
-    },
-    {
       "q": "What is the difference between bioluminescence and fluorescence?",
       "a": "Bioluminescence comes from a chemical reaction. Fluorescence absorbs light and re-emits it as a different colour.",
       "source": 1

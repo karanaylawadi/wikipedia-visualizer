@@ -51,11 +51,6 @@
   ],
   "faq": [
     {
-      "q": "What is aphelion?",
-      "a": "The point in Earth's orbit farthest from the Sun, reached in early July at about 152 million km.",
-      "source": 0
-    },
-    {
       "q": "Why isn't January the warmest month in the north?",
       "a": "Earth's tilt matters far more than distance: in January the Northern Hemisphere leans away from the Sun, so it gets lower sunlight and shorter days.",
       "source": 1

@@ -56,11 +56,6 @@
       "q": "Is the Richter scale still used?",
       "a": "Rarely. The USGS says it is not commonly used anymore; moment magnitude is used instead.",
       "source": 0
-    },
-    {
-      "q": "What is the difference between magnitude and intensity?",
-      "a": "Magnitude describes the size of the earthquake; intensity describes how strongly the shaking is felt at a particular place.",
-      "source": 0
     }
   ],
   "commonMistake": "\"A magnitude 6 is just a bit stronger than a magnitude 5.\" Each whole step means about 32 times more energy released.",

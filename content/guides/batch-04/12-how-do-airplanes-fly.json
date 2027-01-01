@@ -48,11 +48,6 @@
   ],
   "faq": [
     {
-      "q": "What does drag depend on?",
-      "a": "The plane's shape, the stickiness of the air and the plane's speed.",
-      "source": 0
-    },
-    {
       "q": "Which way does lift point?",
       "a": "At right angles to the direction of flight. It acts through a point called the centre of pressure.",
       "source": 0

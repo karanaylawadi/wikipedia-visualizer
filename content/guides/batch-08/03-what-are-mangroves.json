@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where do mangroves grow?",
-      "a": "Only at tropical and subtropical latitudes near the equator.",
-      "source": 0
-    },
-    {
-      "q": "Why are mangroves important?",
-      "a": "They stabilise coastlines against storm surge and erosion and shelter fish and other animals.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Mangroves are a single kind of tree.\" There are about 80 mangrove species.",
   "visual": {
     "controls": [

@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why are sunspots dark?",
-      "a": "Strong magnetic fields make them cooler and less dense than the surrounding surface, so they look darker.",
-      "source": 0
-    },
-    {
-      "q": "What is solar maximum?",
-      "a": "The peak of sunspot activity in the roughly 11-year solar cycle.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Sunspots are holes or cold spots on the Sun.\" They are still around 7,000 °F, just cooler than their surroundings.",
   "visual": {
     "controls": [

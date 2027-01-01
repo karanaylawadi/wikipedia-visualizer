@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where do muons come from?",
-      "a": "From cosmic rays colliding with particles in Earth's atmosphere.",
-      "source": 0
-    },
-    {
-      "q": "How heavy is a muon?",
-      "a": "More than 207 times as heavy as an electron.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Particle physics only happens in labs.\" Muons from cosmic rays pass through us all the time.",
   "visual": {
     "controls": [

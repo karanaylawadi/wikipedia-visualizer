@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What is an aquifer?",
-      "a": "An underground layer of rock or sediment that holds usable amounts of groundwater.",
-      "source": 0
-    },
-    {
-      "q": "What is the water table?",
-      "a": "The top of the saturated zone, below which water fills the pores in soil and rock.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Groundwater flows in underground rivers.\" Most of it fills tiny pores in soil and rock and moves slowly.",
   "visual": {
     "controls": [

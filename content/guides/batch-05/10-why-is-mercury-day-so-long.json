@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How long is a year on Mercury?",
-      "a": "88 Earth days.",
-      "source": 0
-    },
-    {
-      "q": "Does Mercury have any moons?",
-      "a": "No. Mercury has no moons.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Mercury is the hottest planet because it is closest to the Sun.\" Its nights plunge to -180°C; Venus is hotter, as our Venus guide explains.",
   "visual": {
     "controls": [

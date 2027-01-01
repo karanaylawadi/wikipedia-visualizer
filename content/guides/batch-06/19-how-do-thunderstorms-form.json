@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Can lightning strike after the rain stops?",
-      "a": "Yes. Lightning remains a danger in the dissipating stage, when the rain is weakening.",
-      "source": 0
-    },
-    {
-      "q": "What makes the air start rising?",
-      "a": "Hills and mountains can push air upward, and so can places where warm and cold or wet and dry air meet.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Thunderstorms are rare events.\" About 2,000 are happening somewhere on Earth at any moment.",
   "visual": {
     "controls": [

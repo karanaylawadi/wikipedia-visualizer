@@ -47,11 +47,6 @@
       "q": "Is kelp a plant?",
       "a": "Kelp is a large brown alga, not a land plant.",
       "source": 0
-    },
-    {
-      "q": "How deep do kelp forests grow?",
-      "a": "They are rarely found deeper than 15 to 40 metres.",
-      "source": 0
     }
   ],
   "commonMistake": "\"Kelp forests grow in warm tropical seas.\" They grow in cold, nutrient-rich water.",

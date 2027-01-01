@@ -52,18 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Does the Moon rotate?",
-      "a": "Yes. It spins once about every 27 days, the same time it takes to orbit Earth.",
-      "source": 0
-    },
-    {
-      "q": "Can we ever see the far side of the Moon from Earth?",
-      "a": "No. The same hemisphere faces Earth all the time.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Moon doesn't spin.\" It does, once per orbit. That is exactly why one face always points at us.",
   "visual": {
     "controls": [

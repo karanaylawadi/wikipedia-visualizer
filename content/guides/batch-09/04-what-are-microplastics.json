@@ -47,18 +47,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Where do microplastics come from?",
-      "a": "From larger debris breaking down, manufacturing resin pellets and microbeads in personal care products.",
-      "source": 0
-    },
-    {
-      "q": "Why are microplastics a problem?",
-      "a": "Aquatic life and birds can mistake them for food.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Microplastics only come from bottles and bags.\" They also come from resin pellets and microbeads.",
   "visual": {
     "controls": [

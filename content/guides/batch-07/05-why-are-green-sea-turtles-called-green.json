@@ -51,18 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What do green sea turtles eat?",
-      "a": "Mostly algae and seagrasses.",
-      "source": 0
-    },
-    {
-      "q": "How long do green sea turtles live?",
-      "a": "They may live 70 years or more.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Green sea turtles have green shells.\" The name refers to the colour of their fat.",
   "visual": {
     "controls": [

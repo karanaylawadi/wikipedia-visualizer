@@ -54,11 +54,6 @@
   ],
   "faq": [
     {
-      "q": "How does a wind turbine generate electricity?",
-      "a": "Lift from the wind turns the blades, which are connected to a drive shaft that turns an electric generator.",
-      "source": 1
-    },
-    {
       "q": "Do all wind turbines face into the wind?",
       "a": "No. Vertical-axis designs, such as the eggbeater-style Darrieus turbine, work whichever way the wind blows.",
       "source": 0

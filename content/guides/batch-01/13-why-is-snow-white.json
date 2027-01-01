@@ -40,18 +40,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why does deep snow look blue?",
-      "a": "Ice absorbs a little more red light than blue. Light that has travelled about a metre through snow comes back mostly blue.",
-      "source": 0
-    },
-    {
-      "q": "Why are glaciers blue?",
-      "a": "Dense glacier ice absorbs other colours more than blue. Bubble-free ice looks bluest.",
-      "source": 2
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Snow is white because it is frozen water with white in it.\" Snow is tiny ice grains surrounded by air, and the grains scatter light back.",
   "visual": {
     "controls": [

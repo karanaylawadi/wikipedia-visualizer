@@ -51,18 +51,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "What is the largest object in the asteroid belt?",
-      "a": "Ceres, now classified as a dwarf planet.",
-      "source": 1
-    },
-    {
-      "q": "How big are asteroids?",
-      "a": "From about 530 kilometres across (Vesta) to less than 10 metres.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The asteroid belt is packed with rocks, like in films.\" All the asteroids together weigh less than our Moon, spread over a vast region.",
   "visual": {
     "controls": [

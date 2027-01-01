@@ -42,18 +42,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Is the Sun at the centre of the Milky Way?",
-      "a": "No. It lies about 26,000 light-years from the centre, on the Orion Arm.",
-      "source": 1
-    },
-    {
-      "q": "What holds a galaxy together?",
-      "a": "Gravity. It keeps the galaxy's stars, gas and dust bound together.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Milky Way is the whole universe.\" It is one galaxy among possibly a hundred billion.",
   "visual": {
     "controls": [

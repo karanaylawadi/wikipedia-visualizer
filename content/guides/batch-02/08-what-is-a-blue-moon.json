@@ -54,18 +54,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "How often is there a blue moon?",
-      "a": "A monthly blue moon happens every two to three years.",
-      "source": 0
-    },
-    {
-      "q": "Is a blue moon actually blue?",
-      "a": "No. It is just the name for an extra full moon.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"A blue moon is a blue-coloured Moon.\" It is a calendar term for an extra full moon.",
   "visual": {
     "controls": [
