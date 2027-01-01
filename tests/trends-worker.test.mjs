@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker, {
-  TRENDS_QUEUE_KEY,
-  TRENDS_STATE_KEY,
+  TRENDS_SNAPSHOT_KEY,
+  loadWorkerCatalog,
   runIngestion,
 } from "../cloudflare/trends-worker.mjs";
 
@@ -40,6 +40,14 @@ function makeRss(items) {
   return `<?xml version="1.0" encoding="UTF-8"?><rss xmlns:ht="https://trends.google.com/trending/rss" version="2.0"><channel>${body}</channel></rss>`;
 }
 
+test("loadWorkerCatalog includes all guides and all explainers (approved + held)", () => {
+  const catalog = loadWorkerCatalog();
+  const guideCount = catalog.filter((c) => c.kind === "guide").length;
+  const explainerCount = catalog.filter((c) => c.kind === "explainer").length;
+  assert.equal(guideCount, 225);
+  assert.equal(explainerCount, 21);
+});
+
 test("trends-worker fails closed when TRENDS_HANDOFF_TOKEN is unset or invalid", async () => {
   const kv = createMemoryKv();
 
@@ -69,7 +77,7 @@ test("trends-worker fails closed when TRENDS_HANDOFF_TOKEN is unset or invalid",
   assert.equal("queue" in healthJson, false);
 });
 
-test("trends-worker persists cross-poll KV state, preserves on total failure, and serves authenticated handoff", async () => {
+test("trends-worker persists coherent KV snapshot, preserves on total failure, and serves authenticated handoff", async () => {
   const kv = createMemoryKv();
   const env = {
     TRENDS_KV: kv,
@@ -77,11 +85,12 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
     TRENDS_POLL_MINUTES: "45",
   };
 
+  let capturedSignal = null;
   const poll1 = await runIngestion(env, {
     nowIso: "2027-01-01T07:00:00.000Z",
     catalog: [],
-    fetchImpl: async (url, options) => {
-      assert.ok(options.signal instanceof AbortSignal);
+    fetchImpl: async (url, init) => {
+      capturedSignal = init?.signal;
       if (url.includes("geo=US")) {
         return new Response(
           makeRss([{ title: "Coronal mass ejection aurora", traffic: "50,000+" }]),
@@ -91,34 +100,62 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
       return new Response("upstream error", { status: 503 });
     },
   });
+  assert.equal(capturedSignal instanceof AbortSignal, true);
   assert.equal(poll1.ok, true);
   assert.equal(poll1.persisted, true);
+  assert.equal(poll1.version, 1);
   assert.equal(poll1.report.degraded, true);
   assert.deepEqual(poll1.report.failedGeos, ["IN", "GB", "AE", "CA"]);
 
-  const state1 = await kv.get(TRENDS_STATE_KEY, "json");
-  assert.equal(state1.topics.length, 1);
-  const firstDetected = state1.topics[0].firstDetectedAt;
+  const snap1 = await kv.get(TRENDS_SNAPSHOT_KEY, "json");
+  assert.equal(snap1.state.topics.length, 1);
+  assert.equal(snap1.state.version, snap1.queue.snapshotVersion);
+  const firstDetected = snap1.state.topics[0].firstDetectedAt;
 
-  const poll2 = await runIngestion(env, {
-    nowIso: "2027-01-01T07:45:00.000Z",
-    catalog: [],
-    fetchImpl: async (url) => {
-      if (url.includes("geo=GB")) {
-        return new Response(
-          makeRss([{ title: "coronal mass ejection aurora", traffic: "20,000+" }]),
-          { status: 200 },
-        );
-      }
-      return new Response("upstream error", { status: 503 });
-    },
-  });
-  assert.equal(poll2.ok, true);
-  const state2 = await kv.get(TRENDS_STATE_KEY, "json");
-  assert.equal(state2.topics[0].firstDetectedAt, firstDetected);
-  assert.deepEqual(state2.topics[0].geos.sort(), ["GB", "US"]);
+  // Concurrent overlapping runs (e.g. manual + cron) must not lose observations or mismatch state/queue
+  const [concurrentA, concurrentB] = await Promise.all([
+    runIngestion(env, {
+      nowIso: "2027-01-01T07:45:00.000Z",
+      catalog: [],
+      fetchImpl: async (url) => {
+        if (url.includes("geo=GB")) {
+          return new Response(
+            makeRss([{ title: "coronal mass ejection aurora", traffic: "20,000+" }]),
+            { status: 200 },
+          );
+        }
+        return new Response("upstream error", { status: 503 });
+      },
+    }),
+    runIngestion(env, {
+      nowIso: "2027-01-01T07:45:05.000Z",
+      catalog: [],
+      fetchImpl: async (url) => {
+        if (url.includes("geo=AE")) {
+          return new Response(
+            makeRss([{ title: "Total solar eclipse 2027", traffic: "100,000+" }]),
+            { status: 200 },
+          );
+        }
+        return new Response("upstream error", { status: 503 });
+      },
+    }),
+  ]);
+  assert.equal(concurrentA.ok, true);
+  assert.equal(concurrentB.ok, true);
 
-  const queueSnapshotBeforeFailure = await kv.get(TRENDS_QUEUE_KEY, "text");
+  const snapAfterConcurrent = await kv.get(TRENDS_SNAPSHOT_KEY, "json");
+  assert.equal(snapAfterConcurrent.version, 3);
+  assert.equal(snapAfterConcurrent.state.version, 3);
+  assert.equal(snapAfterConcurrent.queue.snapshotVersion, 3);
+  assert.equal(snapAfterConcurrent.state.topics.length, 2);
+  const cme = snapAfterConcurrent.state.topics.find((t) =>
+    t.topic.toLowerCase().includes("coronal mass ejection"),
+  );
+  assert.equal(cme.firstDetectedAt, firstDetected);
+  assert.deepEqual(cme.geos.sort(), ["GB", "US"]);
+
+  const snapshotBeforeFailure = await kv.get(TRENDS_SNAPSHOT_KEY, "text");
 
   const totalFailure = await runIngestion(env, {
     nowIso: "2027-01-01T08:30:00.000Z",
@@ -127,7 +164,7 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
   });
   assert.equal(totalFailure.ok, false);
   assert.equal(totalFailure.preservedPrevious, true);
-  assert.equal(await kv.get(TRENDS_QUEUE_KEY, "text"), queueSnapshotBeforeFailure);
+  assert.equal(await kv.get(TRENDS_SNAPSHOT_KEY, "text"), snapshotBeforeFailure);
 
   const authHeaders = { Authorization: "Bearer secret-handoff-token" };
   const queueRes = await worker.fetch(
@@ -137,8 +174,8 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
   assert.equal(queueRes.status, 200);
   assert.equal(queueRes.headers.get("Cache-Control"), "private, no-store");
   const queueJson = await queueRes.json();
-  assert.equal(queueJson.queuedCount, 1);
-  assert.equal(queueJson.queue[0].topic, "Coronal mass ejection aurora");
+  assert.equal(queueJson.snapshotVersion, 3);
+  assert.equal(queueJson.queuedCount, 2);
 
   const mdRes = await worker.fetch(
     new Request("https://internal/queue.md", { headers: authHeaders }),
@@ -153,5 +190,6 @@ test("trends-worker persists cross-poll KV state, preserves on total failure, an
   );
   assert.equal(stateRes.status, 200);
   const stateJson = await stateRes.json();
-  assert.equal(stateJson.topics.length, 1);
+  assert.equal(stateJson.version, 3);
+  assert.equal(stateJson.topics.length, 2);
 });

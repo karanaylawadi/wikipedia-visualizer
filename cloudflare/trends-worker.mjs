@@ -4,10 +4,14 @@
  * on a configurable 30-60 minute Cron Trigger.
  *
  * Security & persistence:
- * - Persists cross-poll state and the ranked editorial queue privately in Workers KV (`TRENDS_KV`).
+ * - Persists a coherent single snapshot (`trends:snapshot:v1`) containing both
+ *   cross-poll state and ranked editorial queue in Workers KV (`TRENDS_KV`).
+ * - Deduplicates against all evergreen guides AND all explainers (approved + held drafts)
+ *   without exposing held draft contents publicly.
+ * - Serializes in-isolate runs and re-merges against latest KV snapshot before writing
+ *   to prevent concurrent manual/cron runs from clobbering observations or mismatching state/queue.
  * - Editorial handoff endpoints (/queue, /queue.md, /state, /ingest) require a Bearer token
  *   configured via `TRENDS_HANDOFF_TOKEN` secret and fail closed when unconfigured.
- * - Never auto-publishes articles or exposes queue contents unauthenticated.
  */
 import {
   TREND_GEOS,
@@ -19,25 +23,29 @@ import {
   parseTrendsRss,
 } from "../src/lib/trends/ingestion.ts";
 import { guides } from "../src/field/guides.ts";
+import { ALL_EXPLAINER_CATALOG } from "../src/lib/trends/explainerCatalog.ts";
 
-export const TRENDS_STATE_KEY = "trends:state:v1";
-export const TRENDS_QUEUE_KEY = "trends:queue:v1";
+export const TRENDS_SNAPSHOT_KEY = "trends:snapshot:v1";
 
 const PRIVATE_HEADERS = {
   "X-Robots-Tag": "noindex, nofollow",
   "Cache-Control": "private, no-store",
 };
 
-let latestReport = null;
+let latestSnapshot = null;
+let inFlightChain = Promise.resolve();
 
-function loadWorkerCatalog() {
-  return guides.map((g) => ({
-    kind: "guide",
-    slug: g.slug,
-    title: g.title,
-    topic: g.topic,
-    category: g.category,
-  }));
+export function loadWorkerCatalog() {
+  return [
+    ...guides.map((g) => ({
+      kind: "guide",
+      slug: g.slug,
+      title: g.title,
+      topic: g.topic,
+      category: g.category,
+    })),
+    ...ALL_EXPLAINER_CATALOG,
+  ];
 }
 
 async function constantTimeBearerMatch(authHeader, expectedToken) {
@@ -89,14 +97,11 @@ async function requireEditorialAuth(request, env) {
   return null;
 }
 
-export async function runIngestion(env, options = {}) {
+async function executeIngestion(env, options = {}) {
   const fetchImpl = options.fetchImpl ?? fetch;
   const nowIso = options.nowIso ?? new Date().toISOString();
   const pollMinutes = clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45));
   const kv = env?.TRENDS_KV ?? null;
-
-  const previousState = kv ? await kv.get(TRENDS_STATE_KEY, "json") : null;
-  const previousRecords = Array.isArray(previousState?.topics) ? previousState.topics : [];
 
   const rawItems = [];
   const geosPolled = [];
@@ -135,6 +140,14 @@ export async function runIngestion(env, options = {}) {
     };
   }
 
+  // Re-read the coherent KV snapshot immediately before merging & committing
+  // so overlapping runs never drop another run's observations or mismatch state/queue.
+  const previousSnapshot = kv ? await kv.get(TRENDS_SNAPSHOT_KEY, "json") : latestSnapshot;
+  const previousRecords = Array.isArray(previousSnapshot?.state?.topics)
+    ? previousSnapshot.state.topics
+    : [];
+  const nextVersion = Number(previousSnapshot?.version ?? 0) + 1;
+
   const cutoff = Date.parse(nowIso) - 72 * 60 * 60 * 1000;
   const merged = mergeTrendObservations(rawItems, previousRecords).filter(
     (topic) => Date.parse(topic.lastSeenAt) >= cutoff,
@@ -147,30 +160,50 @@ export async function runIngestion(env, options = {}) {
     totalRawItems: rawItems.length,
   });
   const status = { failedGeos, degraded: failedGeos.length > 0 };
-  const report = { ...baseReport, ...status };
+  const report = { ...baseReport, ...status, snapshotVersion: nextVersion };
 
-  const nextState = {
+  const snapshot = {
+    version: nextVersion,
     updatedAt: nowIso,
-    pollIntervalMinutes: pollMinutes,
-    geosPolled,
-    ...status,
-    topics: merged,
+    state: {
+      version: nextVersion,
+      updatedAt: nowIso,
+      pollIntervalMinutes: pollMinutes,
+      geosPolled,
+      ...status,
+      topics: merged,
+    },
+    queue: report,
   };
 
   if (kv) {
-    await Promise.all([
-      kv.put(TRENDS_STATE_KEY, JSON.stringify(nextState)),
-      kv.put(TRENDS_QUEUE_KEY, JSON.stringify(report)),
-    ]);
+    await kv.put(TRENDS_SNAPSHOT_KEY, JSON.stringify(snapshot));
   }
-  latestReport = report;
+  latestSnapshot = snapshot;
 
   return {
     ok: true,
     preservedPrevious: false,
     persisted: Boolean(kv),
+    version: nextVersion,
     report,
   };
+}
+
+export function runIngestion(env, options = {}) {
+  if (options.bypassQueue) {
+    return executeIngestion(env, options);
+  }
+  const next = inFlightChain.then(() => executeIngestion(env, options));
+  inFlightChain = next.catch(() => {});
+  return next;
+}
+
+async function readSnapshot(env) {
+  if (env?.TRENDS_KV) {
+    return env.TRENDS_KV.get(TRENDS_SNAPSHOT_KEY, "json");
+  }
+  return latestSnapshot;
 }
 
 const worker = {
@@ -182,17 +215,17 @@ const worker = {
     const url = new URL(request.url);
 
     if (url.pathname === "/health" && request.method === "GET") {
-      const storedQueue =
-        latestReport ?? (env?.TRENDS_KV ? await env.TRENDS_KV.get(TRENDS_QUEUE_KEY, "json") : null);
+      const snapshot = latestSnapshot ?? (await readSnapshot(env));
       return Response.json(
         {
           ok: true,
           pollIntervalMinutes: clampPollIntervalMinutes(Number(env?.TRENDS_POLL_MINUTES ?? 45)),
           storageConfigured: Boolean(env?.TRENDS_KV),
           handoffConfigured: Boolean(env?.TRENDS_HANDOFF_TOKEN),
-          lastGeneratedAt: storedQueue?.generatedAt ?? null,
-          queuedCount: storedQueue?.queuedCount ?? 0,
-          degraded: Boolean(storedQueue?.degraded),
+          snapshotVersion: snapshot?.version ?? 0,
+          lastGeneratedAt: snapshot?.queue?.generatedAt ?? null,
+          queuedCount: snapshot?.queue?.queuedCount ?? 0,
+          degraded: Boolean(snapshot?.queue?.degraded),
         },
         { headers: PRIVATE_HEADERS },
       );
@@ -229,6 +262,7 @@ const worker = {
           {
             ok: true,
             persisted: result.persisted,
+            snapshotVersion: result.version,
             generatedAt: result.report.generatedAt,
             queuedCount: result.report.queuedCount,
             degraded: result.report.degraded,
@@ -245,27 +279,20 @@ const worker = {
         );
       }
 
-      if (url.pathname === "/state") {
-        const state = await env.TRENDS_KV.get(TRENDS_STATE_KEY, "json");
-        if (!state) {
-          return Response.json(
-            { ok: false, error: "No trends state persisted yet" },
-            { status: 404, headers: PRIVATE_HEADERS },
-          );
-        }
-        return Response.json(state, { headers: PRIVATE_HEADERS });
-      }
-
-      const queue = await env.TRENDS_KV.get(TRENDS_QUEUE_KEY, "json");
-      if (!queue) {
+      const snapshot = await readSnapshot(env);
+      if (!snapshot) {
         return Response.json(
-          { ok: false, error: "No editorial queue persisted yet" },
+          { ok: false, error: "No trends snapshot persisted yet" },
           { status: 404, headers: PRIVATE_HEADERS },
         );
       }
 
+      if (url.pathname === "/state") {
+        return Response.json(snapshot.state, { headers: PRIVATE_HEADERS });
+      }
+
       if (url.pathname === "/queue.md") {
-        return new Response(formatEditorialQueueMarkdown(queue), {
+        return new Response(formatEditorialQueueMarkdown(snapshot.queue), {
           status: 200,
           headers: {
             ...PRIVATE_HEADERS,
@@ -274,7 +301,7 @@ const worker = {
         });
       }
 
-      return Response.json(queue, { headers: PRIVATE_HEADERS });
+      return Response.json(snapshot.queue, { headers: PRIVATE_HEADERS });
     }
 
     return new Response("Not Found", {
