@@ -9,7 +9,7 @@
   "cluster": "N. Ocean life (new)",
   "title": "Why are loggerhead turtles called loggerheads?",
   "seoTitle": "Why Are Loggerhead Turtles Called Loggerheads?",
-  "metaDescription": "Loggerheads are named for their large heads, which anchor jaws strong enough to crush whelks and conch. Some hatchlings migrate nearly 8,000 miles to feed.",
+  "metaDescription": "Loggerhead turtles are named for their large heads, which anchor jaw muscles strong enough to crush whelks and conch. They are the most common US sea turtle.",
   "primaryQuery": "why are loggerhead turtles called loggerheads",
   "relatedQueries": [
     "what do loggerhead turtles eat",
@@ -20,78 +20,142 @@
   "answer": "Loggerhead sea turtles are named for their large heads, which support powerful jaw muscles. Those jaws let them crush hard-shelled prey such as whelks and conch.",
   "body": [
     "Loggerheads are carnivores that only occasionally eat plants. Coastal juveniles and adults mostly eat bottom-dwelling animals such as molluscs, crustaceans and horseshoe crabs.",
-    "Adults weigh about 200 to 350 pounds and migrate hundreds to thousands of miles between feeding grounds and nesting beaches. Pacific hatchlings from Japan and Australia have been tracked travelling nearly 8,000 miles to feed off the Americas.",
-    "Females mature at about 35 years and lay three to five nests per season, each holding about 100 eggs. Of nine recognised populations, five are listed as endangered and four as threatened."
+    "They are the most common sea turtle in the United States and the only species that nests outside the tropics. Females mature at about 35 years and lay three to five nests a season, each holding about 100 eggs."
   ],
   "bodySources": [
     [
       0
     ],
     [
-      0
-    ],
-    [
+      1,
       0
     ]
   ],
   "facts": [
     {
-      "headline": "Nearly 8,000 miles",
-      "text": "Loggerhead hatchlings from Japan and Australia have been tracked migrating nearly 8,000 miles to feed off the Americas.",
+      "headline": "An 8,000-mile commute",
+      "text": "Loggerhead hatchlings from Japan and Australia have been tracked travelling nearly 8,000 miles to feed off the Americas.",
       "source": 0
     },
     {
-      "headline": "35 years to grow up",
-      "text": "Female loggerheads mature at about 35 years old.",
+      "headline": "Heavyweights",
+      "text": "Adult loggerheads weigh about 200 to 350 pounds and migrate hundreds to thousands of miles between feeding and nesting areas.",
       "source": 0
     },
     {
-      "headline": "Shell crushers",
-      "text": "A loggerhead's big head anchors jaw muscles strong enough to crush whelks and conch.",
+      "headline": "Nine populations",
+      "text": "Of nine recognised loggerhead populations, five are listed as endangered and four as threatened.",
       "source": 0
     }
   ],
-  "faq": [],
-  "commonMistake": "\"Sea turtles all eat seagrass.\" Loggerheads are carnivores that crush shellfish.",
+  "faq": [
+    {
+      "q": "How do loggerheads differ from green turtles?",
+      "a": "Loggerheads are carnivores with heavy crushing jaws, while adult green turtles graze on seagrass and algae with serrated jaws.",
+      "source": 1
+    }
+  ],
+  "commonMistake": "\"Loggerhead means the turtle is slow or stubborn.\" The name refers to its large head and jaw muscles.",
   "visual": {
     "controls": [
       "Big head",
-      "Strong jaws"
+      "Jaw muscles",
+      "Crushed shell"
     ],
     "notes": [
-      "A large head supports powerful jaw muscles.",
-      "The jaws crush hard-shelled prey like whelks and conch."
+      "A loggerhead's head is wide and heavy compared with other sea turtles.",
+      "Inside it, large muscles power a crushing bite.",
+      "That bite cracks whelks, conch and crabs on the seafloor."
     ],
     "spec": {
-      "kind": "cause-effect",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "sky",
+      "shapes": [
         {
-          "cause": "Large head",
-          "causeDetail": "Room for muscle",
-          "bridge": "Powerful jaws",
-          "effect": "Crushes shells",
-          "effectDetail": "Whelks, conch",
-          "tone": "sage"
+          "type": "rect",
+          "x": 0,
+          "y": 170,
+          "width": 430,
+          "height": 34,
+          "fill": "#D9C9A8"
         },
         {
-          "cause": "Long migrations",
-          "causeDetail": "Hundreds to thousands of miles",
-          "bridge": "Feeding to nesting",
-          "effect": "Hatchlings travel",
-          "effectDetail": "Nearly 8,000 miles",
-          "tone": "cobalt"
+          "type": "path",
+          "d": "M80 110 Q160 50 250 110 Q160 150 80 110 Z",
+          "fill": "#8A5A2A",
+          "stroke": "#5A3A1A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 285,
+          "cy": 104,
+          "r": 30,
+          "fill": "#A8763A"
+        },
+        {
+          "type": "path",
+          "d": "M268 100 Q285 88 302 100",
+          "stroke": "#C0532F",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M300 116 L316 114",
+          "stroke": "#2B2B2B",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M340 170 L360 146 L378 170 Z",
+          "fill": "#E8E2C8"
+        },
+        {
+          "type": "path",
+          "d": "M352 158 L364 164",
+          "stroke": "#4A5562",
+          "strokeWidth": 1.5,
+          "fill": "none"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 285,
+          "y": 78,
+          "labelX": 285,
+          "labelY": 36,
+          "label": "Big head",
+          "anchor": "middle"
+        },
+        {
+          "x": 285,
+          "y": 96,
+          "labelX": 220,
+          "labelY": 60,
+          "label": "Jaw muscles",
+          "anchor": "end"
+        },
+        {
+          "x": 360,
+          "y": 160,
+          "labelX": 380,
+          "labelY": 130,
+          "label": "Crushed shell",
+          "anchor": "middle"
         }
       ]
     },
-    "altText": "Cause-and-effect diagram of the loggerhead's head, jaws and migrations.",
-    "brief": "Named for the head."
+    "altText": "Side view of a loggerhead turtle with a reddish-brown shell and an oversized head, a band showing its jaw muscles, and a cracked conch shell on the sandy seafloor in front of it.",
+    "brief": "Shows the large head and jaw muscles behind the loggerhead's name."
   },
   "sources": [
     {
       "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle",
       "publisher": "NOAA Fisheries",
       "title": "Loggerhead Turtle",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
         "named for large head supporting powerful jaw muscles",
         "hard-shelled prey like whelks and conch",
@@ -102,20 +166,33 @@
         "mature at about 35; 3-5 nests per season; about 100 eggs",
         "nine DPSs: five endangered, four threatened"
       ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/reptiles/sea-turtles",
+      "publisher": "Smithsonian Ocean",
+      "title": "Sea Turtles",
+      "accessed": "2027-01-01",
+      "supports": [
+        "loggerheads most common sea turtle in the United States",
+        "only sea turtle species to nest outside the tropics",
+        "large heads, strong jaws for crushing shellfish",
+        "green turtles herbivorous with serrated jaws"
+      ]
     }
   ],
   "links": {
     "live": [],
     "batch": [
-      "what-is-the-smallest-sea-turtle",
+      "why-are-green-sea-turtles-called-green",
       "how-did-the-hawksbill-turtle-get-its-name",
+      "what-is-the-smallest-sea-turtle",
       "what-is-the-sargasso-sea"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

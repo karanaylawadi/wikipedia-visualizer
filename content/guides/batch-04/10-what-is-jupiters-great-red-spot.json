@@ -9,110 +9,153 @@
   "cluster": "B. Solar system",
   "title": "What is Jupiter's Great Red Spot?",
   "seoTitle": "What Is Jupiter's Great Red Spot? A Storm Bigger Than Earth",
-  "metaDescription": "Jupiter's Great Red Spot is a giant storm twice as wide as Earth. It has been observed for more than 300 years and reaches about 500 km below the cloud tops.",
+  "metaDescription": "Jupiter's Great Red Spot is a storm wider than Earth, watched for over 300 years. NASA's Juno found roots hundreds of kilometres deep, and it is shrinking.",
   "primaryQuery": "what is the great red spot",
   "relatedQueries": [
     "how big is the great red spot",
     "how old is jupiter's great red spot",
     "how deep is the great red spot"
   ],
-  "answer": "The Great Red Spot is a giant storm on Jupiter, a swirling oval of clouds twice as wide as Earth. It has been raging for hundreds of years, and astronomers have watched it for more than 300.",
+  "answer": "The Great Red Spot is a giant storm on Jupiter, a swirling oval of crimson clouds in the planet's southern hemisphere. It is wider than Earth and has been watched by astronomers for more than 300 years.",
   "body": [
-    "Gravity measurements from NASA's Juno spacecraft suggest the storm extends to about 500 kilometres (300 miles) below Jupiter's cloud tops. Elsewhere on the planet, winds reach up to 539 kilometres per hour at the equator.",
-    "The planet hosting it is enormous. If Jupiter were a hollow shell, 1,000 Earths could fit inside, yet one Jovian day lasts only 9.9 hours."
+    "The storm is shrinking. In the 1800s it was more than two Earths wide, and when Voyager flew past in 1979 it was still twice Earth's diameter. On 3 April 2017 it measured about 16,000 kilometres (10,000 miles) across, roughly 1.3 Earths.",
+    "It is also deep. In July 2017 NASA's Juno spacecraft flew directly over the spot, and its microwave instrument found roots about 300 kilometres (200 miles) below the cloud tops. Later Juno gravity measurements suggest the storm may reach about 500 kilometres down."
   ],
   "bodySources": [
     [
-      0
+      1
     ],
     [
+      1,
       0
     ]
   ],
   "facts": [
     {
-      "headline": "Twice Earth's width",
-      "text": "The Great Red Spot is a swirling oval of clouds twice as wide as Earth.",
-      "source": 0
+      "headline": "Shorter and narrower",
+      "text": "Since the Voyager flybys, the Great Red Spot has lost about a third of its width and an eighth of its height.",
+      "source": 1
     },
     {
-      "headline": "Watched for 300 years",
-      "text": "The storm has been observed on Jupiter for more than 300 years.",
-      "source": 0
-    },
-    {
-      "headline": "A 9.9-hour day",
-      "text": "Jupiter spins so fast that one day there lasts just 9.9 hours.",
+      "headline": "Fast winds, short days",
+      "text": "Winds on Jupiter reach up to 539 kilometres per hour at the equator, on a planet whose day lasts just 9.9 hours.",
       "source": 0
     }
   ],
   "faq": [],
-  "commonMistake": "\"The Great Red Spot is a mountain or a feature on Jupiter's surface.\" It is a storm in Jupiter's clouds.",
+  "commonMistake": "\"The Great Red Spot never changes.\" It has been shrinking for more than a century and is now about 1.3 times Earth's width.",
   "visual": {
     "controls": [
-      "Great Red Spot",
-      "Jupiter"
+      "1800s: over two Earths",
+      "1979: two Earths",
+      "2017: 1.3 Earths"
     ],
     "notes": [
-      "The Great Red Spot is a storm twice as wide as Earth, watched for more than 300 years.",
-      "Jupiter itself could hold 1,000 Earths, and spins once every 9.9 hours."
+      "In the 1800s the storm was more than two Earths wide.",
+      "When Voyager passed in 1979 it was about twice Earth's diameter.",
+      "Juno measured it at about 16,000 kilometres, or 1.3 Earths, in April 2017."
     ],
     "spec": {
-      "kind": "comparison",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "leftTitle": "Great Red Spot",
-          "leftValue": "2× Earth's width",
-          "leftPoints": [
-            "Giant storm",
-            "Seen for 300+ years",
-            "~500 km deep"
-          ],
-          "rightTitle": "Jupiter",
-          "rightValue": "1,000 Earths inside",
-          "rightPoints": [
-            "Gas giant",
-            "9.9-hour day",
-            "Hosts the storm"
-          ],
-          "highlight": "left"
+          "type": "path",
+          "d": "M20 102 A90 46 0 1 0 200 102 A90 46 0 1 0 20 102 Z",
+          "fill": "#C0532F",
+          "stroke": "#F27A54",
+          "strokeWidth": 1.5
         },
         {
-          "leftTitle": "Great Red Spot",
-          "leftValue": "2× Earth's width",
-          "leftPoints": [
-            "Giant storm",
-            "Seen for 300+ years",
-            "~500 km deep"
-          ],
-          "rightTitle": "Jupiter",
-          "rightValue": "1,000 Earths inside",
-          "rightPoints": [
-            "Gas giant",
-            "9.9-hour day",
-            "Hosts the storm"
-          ],
-          "highlight": "right"
+          "type": "path",
+          "d": "M230 102 A70 36 0 1 0 370 102 A70 36 0 1 0 230 102 Z",
+          "fill": "#C0532F",
+          "stroke": "#F27A54",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M385 102 A22 14 0 1 0 429 102 A22 14 0 1 0 385 102 Z",
+          "fill": "#C0532F"
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 170,
+          "r": 17,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 170,
+          "r": 17,
+          "fill": "#2F6FA8"
+        },
+        {
+          "type": "circle",
+          "cx": 407,
+          "cy": 170,
+          "r": 17,
+          "fill": "#2F6FA8"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 60,
+          "y": 70,
+          "labelX": 40,
+          "labelY": 40,
+          "label": "1800s: over two Earths",
+          "anchor": "start"
+        },
+        {
+          "x": 300,
+          "y": 70,
+          "labelX": 300,
+          "labelY": 40,
+          "label": "1979: two Earths",
+          "anchor": "middle"
+        },
+        {
+          "x": 407,
+          "y": 90,
+          "labelX": 425,
+          "labelY": 60,
+          "label": "2017: 1.3 Earths",
+          "anchor": "end"
         }
       ]
     },
-    "altText": "Comparison of the Great Red Spot and Jupiter.",
-    "brief": "A storm bigger than Earth on a planet bigger still."
+    "altText": "Three red ovals shrinking from left to right, each with a blue Earth circle underneath for scale: more than two Earths wide in the 1800s, two Earths in 1979, and 1.3 Earths in 2017.",
+    "brief": "Shows how the Great Red Spot has shrunk compared with Earth's size."
   },
   "sources": [
     {
       "url": "https://science.nasa.gov/jupiter/facts/",
       "publisher": "NASA Science",
       "title": "Jupiter: Facts",
-      "accessed": "2026-12-27",
+      "accessed": "2027-01-01",
       "supports": [
-        "prevailing winds up to 335 mph (539 km/h) at the equator",
         "giant storm bigger than Earth, raged for hundreds of years",
-        "swirling oval twice as wide as Earth",
         "observed for more than 300 years",
         "Juno: about 300 miles (500 km) below cloud tops",
-        "1,000 Earths could fit inside",
+        "prevailing winds up to 335 mph (539 km/h) at the equator",
         "day 9.9 hours"
+      ]
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/nasas-juno-probes-the-depths-of-jupiters-great-red-spot",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "title": "NASA's Juno Probes the Depths of Jupiter's Great Red Spot",
+      "accessed": "2027-01-01",
+      "supports": [
+        "crimson-coloured clouds in the southern hemisphere",
+        "roots about 200 miles (300 km) deep from microwave radiometer",
+        "10,000 miles (16,000 km) wide on 3 April 2017, 1.3 Earths",
+        "over two Earths wide in the 1800s; twice Earth's diameter in 1979",
+        "shrunk by one-third in width and one-eighth in height since Voyager",
+        "Juno flew over the spot in July 2017"
       ]
     }
   ],
@@ -121,14 +164,14 @@
     "batch": [
       "how-big-is-jupiter",
       "how-do-hurricanes-form",
-      "why-does-saturn-have-rings",
-      "what-is-the-kuiper-belt"
+      "what-is-the-largest-moon-in-the-solar-system",
+      "why-does-saturn-have-rings"
     ]
   },
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
