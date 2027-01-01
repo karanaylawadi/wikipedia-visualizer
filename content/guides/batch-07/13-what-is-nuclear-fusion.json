@@ -51,13 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "What fuel do fusion experiments use?",
-      "a": "Mostly deuterium and tritium, which fuse at lower temperatures than other elements.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Fusion and fission are the same thing.\" Fusion joins light nuclei; fission splits heavy atoms, as in today's nuclear reactors.",
   "visual": {
     "controls": [

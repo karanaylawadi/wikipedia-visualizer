@@ -46,67 +46,68 @@
   "commonMistake": "\"The Gulf Stream flows at the same speed everywhere.\" It slows to about one mile per hour as it widens to the north.",
   "visual": {
     "controls": [
-      "Miles per hour",
-      "Kilometres per hour"
+      "Narrow and fast",
+      "Average",
+      "Wider and slower"
     ],
     "notes": [
-      "Gulf Stream speeds in miles per hour.",
-      "Gulf Stream speeds in kilometres per hour."
+      "The current is narrower and faster before it heads north. Its top speed is typically about 5.6 mph (9 km/h).",
+      "On average the Gulf Stream moves at about 4 mph (6.4 km/h).",
+      "Farther north it widens and slows to about 1 mph (1.6 km/h)."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
         {
-          "subtitle": "Speed (miles per hour)",
-          "data": [
-            {
-              "label": "Northern",
-              "value": 1,
-              "display": "~1",
-              "accent": "sage"
-            },
-            {
-              "label": "Average",
-              "value": 4,
-              "display": "~4",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Top",
-              "value": 5.6,
-              "display": "~5.6",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "path",
+          "d": "M0 0 L70 0 Q92 60 62 110 Q48 150 82 204 L0 204 Z",
+          "fill": "#D9CBA8"
         },
         {
-          "subtitle": "Speed (km per hour)",
-          "data": [
-            {
-              "label": "Northern",
-              "value": 1.6,
-              "display": "~1.6",
-              "accent": "sage"
-            },
-            {
-              "label": "Average",
-              "value": 6.4,
-              "display": "~6.4",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Top",
-              "value": 9,
-              "display": "~9",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "path",
+          "d": "M96 198 Q104 130 170 92",
+          "fill": "none",
+          "stroke": "#2F6DB5",
+          "strokeWidth": 6
+        },
+        {
+          "type": "path",
+          "d": "M170 92 Q250 52 420 40",
+          "fill": "none",
+          "stroke": "#2F6DB5",
+          "strokeWidth": 14
+        }
+      ],
+      "callouts": [
+        {
+          "x": 100,
+          "y": 170,
+          "labelX": 120,
+          "labelY": 180,
+          "label": "Narrow stream, faster",
+          "anchor": "start"
+        },
+        {
+          "x": 170,
+          "y": 92,
+          "labelX": 190,
+          "labelY": 132,
+          "label": "Average about 4 mph",
+          "anchor": "start"
+        },
+        {
+          "x": 290,
+          "y": 58,
+          "labelX": 305,
+          "labelY": 88,
+          "label": "Slower: about 1 mph",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar chart of Gulf Stream speeds.",
-    "brief": "How fast the Gulf Stream runs."
+    "altText": "Map sketch of the Gulf Stream leaving the coast as a narrow blue current and widening as it flows north-east across the Atlantic.",
+    "brief": "Shows how the Gulf Stream widens and slows as it flows north."
   },
   "sources": [
     {

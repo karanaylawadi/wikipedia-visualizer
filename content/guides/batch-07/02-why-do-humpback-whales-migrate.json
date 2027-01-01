@@ -44,6 +44,11 @@
       "headline": "Bubble nets",
       "text": "Humpbacks blow curtains of bubbles to herd prey into a tight group, then lunge up through them to feed.",
       "source": 0
+    },
+    {
+      "headline": "Songs in eight parts",
+      "text": "A humpback's song can have up to eight themes, each made of repeated phrases, and a whale may sing for hours at a time.",
+      "source": 1
     }
   ],
   "faq": [
@@ -175,6 +180,18 @@
         "Megaptera big-winged; bubble-net feeding",
         "up to about 60 feet, 40 tons; 80 to 90 years"
       ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/marine-mammals/whales",
+      "publisher": "Smithsonian Ocean",
+      "title": "Whales and Dolphins",
+      "accessed": "2027-01-01",
+      "supports": [
+        "humpback songs divided into up to eight themes, split into phrases",
+        "humpbacks sometimes sing for hours at a time",
+        "migrating whales swim thousands of miles at around ten miles per hour",
+        "baleen whales have two blowholes"
+      ]
     }
   ],
   "links": {
@@ -194,7 +211,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

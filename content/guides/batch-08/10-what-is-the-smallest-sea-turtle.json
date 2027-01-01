@@ -36,14 +36,14 @@
   ],
   "facts": [
     {
-      "headline": "Daytime nesters",
-      "text": "The Kemp's ridley is the only sea turtle species that routinely nests during the day.",
-      "source": 0
+      "headline": "Safety in numbers",
+      "text": "Kemp's ridleys nest together in mass arrivals called arribadas, swamping predators with more eggs than they can eat.",
+      "source": 1
     },
     {
-      "headline": "From thousands to 702",
-      "text": "Tens of thousands of Kemp's ridleys nested near Rancho Nuevo in one day in 1947; by 1985 there were just 702 nests.",
-      "source": 0
+      "headline": "Nearly 20,000 nests",
+      "text": "After years of protection, nesting peaked at nearly 20,000 nests in 2009.",
+      "source": 1
     },
     {
       "headline": "Crab lovers",
@@ -51,7 +51,18 @@
       "source": 0
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "Do Kemp's ridleys nest in the United States?",
+      "a": "Yes, in small numbers. About 55 females nest in Texas each year, many at Padre Island National Seashore, where US conservation efforts began in 1978.",
+      "source": 1
+    },
+    {
+      "q": "How long do Kemp's ridley eggs take to hatch?",
+      "a": "Each nest holds about 100 eggs, which hatch after 6 to 8 weeks. Warmer sand produces more females.",
+      "source": 1
+    }
+  ],
   "commonMistake": "\"Sea turtles only nest at night.\" Kemp's ridleys routinely nest during the day.",
   "visual": {
     "controls": [
@@ -108,6 +119,20 @@
         "crabs preferred food",
         "endangered; bycatch greatest threat"
       ]
+    },
+    {
+      "url": "https://www.nps.gov/pais/learn/nature/kridley.htm",
+      "publisher": "National Park Service, Padre Island National Seashore",
+      "title": "Kemp's Ridley Sea Turtle",
+      "accessed": "2027-01-01",
+      "supports": [
+        "about 55 females nest in Texas annually",
+        "peak of nearly 20,000 nests in 2009",
+        "U.S. joined conservation efforts in 1978 to boost nesting at Padre Island",
+        "each nest about 100 eggs, 6-8 weeks to hatch",
+        "warmer temperatures create females, cooler males",
+        "nest in groups called arribadas to overwhelm predators"
+      ]
     }
   ],
   "links": {
@@ -121,7 +146,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

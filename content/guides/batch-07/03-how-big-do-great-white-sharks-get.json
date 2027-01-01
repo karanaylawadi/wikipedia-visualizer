@@ -44,9 +44,20 @@
       "headline": "Not at risk in the Pacific",
       "text": "The northeast Pacific white shark population appears to be increasing and is not at risk of becoming endangered in US waters.",
       "source": 0
+    },
+    {
+      "headline": "Females are bigger",
+      "text": "Female white sharks average 15 to 16 feet long, while males usually reach 11 to 13 feet.",
+      "source": 1
     }
   ],
-  "faq": [],
+  "faq": [
+    {
+      "q": "How big is an average great white shark?",
+      "a": "Most are well short of the record. An average female is 15 to 16 feet long, roughly an adult person tripled in size.",
+      "source": 1
+    }
+  ],
   "commonMistake": "\"Sharks are cold-blooded like other fish.\" White sharks are partially warm-blooded.",
   "visual": {
     "controls": [
@@ -122,6 +133,18 @@
         "northwest Atlantic increasing since 1990s regulations",
         "northeast Pacific increasing, not at risk"
       ]
+    },
+    {
+      "url": "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+      "publisher": "Smithsonian Ocean",
+      "title": "How Big are Great White Sharks?",
+      "accessed": "2027-01-01",
+      "supports": [
+        "biggest can reach up to 20 feet, but most are smaller",
+        "average female 15-16 feet",
+        "males reach 11-13 feet",
+        "an adult person tripled in size approximates a great white"
+      ]
     }
   ],
   "links": {
@@ -135,7 +158,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

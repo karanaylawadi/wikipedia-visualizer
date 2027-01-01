@@ -40,18 +40,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "Why do lakes freeze from the top down?",
-      "a": "Water at about 4 °C is denser than water at 0 °C and sinks below it, so the colder water reaching freezing is the water nearer the surface.",
-      "source": 0
-    },
-    {
-      "q": "How dense is ice compared with water?",
-      "a": "About 90 percent as dense as liquid water.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Solids always sink in their own liquid.\" For most substances the solid is denser, but ice is less dense than liquid water.",
   "visual": {
     "controls": [

@@ -40,13 +40,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Is the equinox really equal day and night?",
-      "a": "Not quite. Refraction of sunlight keeps them only nearly equal: at the equator, equinox daylight lasts about 12 hours 6½ minutes.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The solstice is when Earth is closest to the Sun.\" Solstices are about tilt. Earth's closest approach comes in early January.",
   "visual": {
     "controls": [

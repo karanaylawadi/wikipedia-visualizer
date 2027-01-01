@@ -41,23 +41,17 @@
       "source": 0
     },
     {
-      "headline": "A teardrop shield",
-      "text": "The solar wind distorts Earth's magnetic field into a teardrop shape.",
-      "source": 0
+      "headline": "A million-mile portrait",
+      "text": "A NASA camera on the DSCOVR satellite photographs Earth's whole sunlit side from about one million miles away.",
+      "source": 1
     },
     {
-      "headline": "Only surface water",
-      "text": "Earth is the only planet in our solar system with liquid water on its surface.",
-      "source": 0
+      "headline": "Third rock, one moon",
+      "text": "Earth is the third planet from the Sun and has just one moon.",
+      "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "How far is Earth from the Sun?",
-      "a": "About 150 million kilometres (93 million miles) on average, one astronomical unit.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Earth is the biggest rocky world, so it must be the biggest planet.\" Four planets are larger; Earth is fifth.",
   "visual": {
     "controls": [
@@ -136,6 +130,18 @@
         "inner core, outer core, mantle, crust",
         "magnetic field from rotation and molten nickel-iron core; solar wind teardrop"
       ]
+    },
+    {
+      "url": "https://spaceplace.nasa.gov/all-about-earth/en/",
+      "publisher": "NASA Space Place",
+      "title": "All About Earth",
+      "accessed": "2027-01-01",
+      "supports": [
+        "rocky, terrestrial planet",
+        "third planet from the Sun; one Moon",
+        "day a little under 24 hours; year 365.25 days",
+        "DSCOVR photographed the sunlit side of Earth from one million miles away"
+      ]
     }
   ],
   "links": {
@@ -157,7 +163,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

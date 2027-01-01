@@ -32,27 +32,27 @@
   ],
   "facts": [
     {
-      "headline": "Smallest range",
-      "text": "The vaquita has the smallest range of any marine mammal, in the northern Gulf of California.",
-      "source": 0
+      "headline": "A 98.6 percent crash",
+      "text": "The vaquita population fell by about 98.6 percent between 2011 and 2018.",
+      "source": 1
     },
     {
-      "headline": "One known threat",
-      "text": "The only known threat to vaquitas is getting caught in fishing gear, especially gillnets.",
-      "source": 0
+      "headline": "A small refuge",
+      "text": "In the 2022–2023 season, gillnetting inside the vaquita's 225-square-kilometre Zero Tolerance Area dropped by 90 percent.",
+      "source": 1
     },
     {
       "headline": "Most endangered",
       "text": "The vaquita is the most endangered of the world's marine mammals.",
       "source": 0
+    },
+    {
+      "headline": "Smallest whale relative",
+      "text": "The vaquita is the smallest cetacean in the world, the group that includes whales, dolphins and porpoises.",
+      "source": 1
     }
   ],
   "faq": [
-    {
-      "q": "Where do vaquitas live?",
-      "a": "Only in the northern Gulf of California, Mexico, mostly east of San Felipe.",
-      "source": 0
-    },
     {
       "q": "Is the vaquita protected?",
       "a": "Yes. It has been listed as endangered under the US Endangered Species Act since 1985.",
@@ -109,6 +109,20 @@
         "member of the porpoise family",
         "most endangered of the world's marine mammals"
       ]
+    },
+    {
+      "url": "https://www.mmc.gov/priority-topics/species-of-concern/vaquita/",
+      "publisher": "Marine Mammal Commission",
+      "title": "Vaquita",
+      "accessed": "2027-01-01",
+      "supports": [
+        "approximately 10 remaining in 2023",
+        "average annual decline 33%; 98.6% decline 2011-2018",
+        "11 dead vaquitas 2016-2020; gillnets caused 8",
+        "illegal totoaba fishery supplies swim bladders to China",
+        "range about 4,000 km2; Zero Tolerance Area 225 km2; gillnetting there fell 90% in 2022-2023",
+        "world's smallest cetacean"
+      ]
     }
   ],
   "links": {
@@ -128,7 +142,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

@@ -36,14 +36,19 @@
   ],
   "facts": [
     {
-      "headline": "As small as a footprint",
-      "text": "A watershed can be as small as a footprint or big enough to hold many smaller watersheds.",
-      "source": 0
+      "headline": "33 states, one river",
+      "text": "The Mississippi River's watershed covers all or parts of 33 US states.",
+      "source": 1
     },
     {
-      "headline": "Upstream affects downstream",
-      "text": "The flow and water quality of a river are affected by what happens upslope in its watershed.",
-      "source": 0
+      "headline": "Nature's water filter",
+      "text": "A healthy watershed filters pollution, which can make treating drinking water cheaper.",
+      "source": 1
+    },
+    {
+      "headline": "Everyone lives in one",
+      "text": "Every inch of the United States lies in some watershed.",
+      "source": 1
     }
   ],
   "faq": [
@@ -103,6 +108,18 @@
         "Chesapeake Bay watershed",
         "streamflow and water quality affected by things upslope"
       ]
+    },
+    {
+      "url": "https://www.epa.gov/hwp/basic-information-and-answers-frequent-questions",
+      "publisher": "U.S. Environmental Protection Agency",
+      "title": "Healthy Watersheds: Basic Information",
+      "accessed": "2027-01-01",
+      "supports": [
+        "every inch of the US is part of a watershed",
+        "catchments average about one square mile; HUC watersheds about 35 square miles",
+        "Mississippi River watershed covers all or parts of 33 states",
+        "healthy watersheds: clean drinking water, fisheries, recreation; cheaper water treatment"
+      ]
     }
   ],
   "links": {
@@ -116,7 +133,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

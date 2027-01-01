@@ -51,13 +51,7 @@
       "source": 1
     }
   ],
-  "faq": [
-    {
-      "q": "Why does wind blow from high to low pressure?",
-      "a": "Gases move from high-pressure areas to low-pressure areas, and the pressure gradient force pushes air to even out the difference.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Wind blows straight from high to low pressure.\" Earth's rotation and friction bend and slow it along the way.",
   "visual": {
     "controls": [

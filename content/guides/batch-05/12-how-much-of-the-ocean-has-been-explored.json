@@ -45,9 +45,14 @@
       "source": 0
     },
     {
-      "headline": "Two thirds unknown",
-      "text": "About two thirds of ocean species have not yet been discovered or formally described.",
-      "source": 0
+      "headline": "A submarine hit a seamount",
+      "text": "In 2005 the submarine USS San Francisco struck an undersea mountain that was missing from its charts.",
+      "source": 1
+    },
+    {
+      "headline": "A 1,000-year job",
+      "text": "Mapping the whole ocean floor in detail with a single ship would take nearly 1,000 years.",
+      "source": 1
     }
   ],
   "faq": [
@@ -55,6 +60,11 @@
       "q": "How much of the ocean is deep ocean?",
       "a": "More than 90 percent, meaning deeper than 200 metres (656 feet).",
       "source": 0
+    },
+    {
+      "q": "How is the seafloor mapped?",
+      "a": "Mostly with multibeam sonar: ships send a fan of sound beams down and time the echoes to work out the depth.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Satellites have already mapped the whole seafloor.\" Satellite data give only a general picture; high-resolution maps cover under a third.",
@@ -107,6 +117,21 @@
         "satellites give a general picture; seamounts and shipwrecks unseen",
         "map before exploring; where to deploy ROVs"
       ]
+    },
+    {
+      "url": "https://oceanexplorer.noaa.gov/explainers/mapping/",
+      "publisher": "NOAA Ocean Exploration",
+      "title": "Seafloor Mapping",
+      "accessed": "2027-01-01",
+      "supports": [
+        "multibeam sonar uses many beams of sound in a fan; developed in the 1960s",
+        "depth from the time between sound and echo",
+        "satellite altimetry detects seamounts over 1.5 km but is blurry",
+        "average seafloor depth about 3.5 km",
+        "one ship would need nearly 1,000 years to map the whole ocean",
+        "2005 USS San Francisco hit an uncharted seamount",
+        "Seabed 2030 aims for a full high-resolution map by 2030"
+      ]
     }
   ],
   "links": {
@@ -122,7 +147,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

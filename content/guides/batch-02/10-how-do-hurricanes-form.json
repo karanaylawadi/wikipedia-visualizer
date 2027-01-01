@@ -62,11 +62,6 @@
       "q": "What wind speed makes a storm a hurricane?",
       "a": "74 miles per hour (about 119 km/h). Below that, a spinning tropical system is not yet classed as a hurricane.",
       "source": 0
-    },
-    {
-      "q": "Why do hurricanes weaken over land?",
-      "a": "Over land the storm loses its supply of warm, moist ocean air, which is its fuel, so its winds begin to die down.",
-      "source": 1
     }
   ],
   "commonMistake": "\"Any big storm over the sea can become a hurricane.\" It also needs very warm water, thunderstorms and low wind shear.",

@@ -44,6 +44,16 @@
       "headline": "Most volcanoes are underwater",
       "text": "Most of the active volcanoes on Earth are located underwater, along the Ring of Fire in the Pacific Ocean.",
       "source": 0
+    },
+    {
+      "headline": "Two thirds of eruptions",
+      "text": "Since 1960, 68 percent of the world's recorded volcanic eruptions have happened around the Pacific Ring of Fire.",
+      "source": 1
+    },
+    {
+      "headline": "Not a scientific term",
+      "text": "The Smithsonian notes that the Ring of Fire is a popular description, not a formal scientific name.",
+      "source": 1
     }
   ],
   "faq": [],
@@ -160,6 +170,19 @@
         "subduction zones, convergent plate boundaries",
         "deepest trenches and deep earthquakes at subduction zones"
       ]
+    },
+    {
+      "url": "https://volcano.si.edu/faq/Pacific_Ring_of_Fire.cfm",
+      "publisher": "Smithsonian Global Volcanism Program",
+      "title": "Pacific Ring of Fire",
+      "accessed": "2027-01-01",
+      "supports": [
+        "not a scientific term; popular description",
+        "682 Holocene volcanoes, 57% of 1,206 worldwide",
+        "1,562 eruptions since 1960, 68% of global total",
+        "33 of 44 subduction zones worldwide (75%)",
+        "Central America Volcanic Arc: 56 volcanoes, 443 eruptions since 1800"
+      ]
     }
   ],
   "links": {
@@ -173,7 +196,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-29",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

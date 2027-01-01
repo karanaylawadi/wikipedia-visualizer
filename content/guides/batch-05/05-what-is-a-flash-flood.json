@@ -41,9 +41,9 @@
       "source": 0
     },
     {
-      "headline": "6 inches to 10 feet",
-      "text": "A creek only six inches deep can swell to a ten-foot river in less than an hour.",
-      "source": 0
+      "headline": "Six inches can knock you down",
+      "text": "Just 6 inches of fast-moving floodwater can knock over an adult, and 12 inches can carry away most cars.",
+      "source": 1
     },
     {
       "headline": "Johnstown, 1889",
@@ -56,6 +56,11 @@
       "q": "Where do floods happen?",
       "a": "In every US state and territory, especially cities, low spots such as underpasses, areas near rivers and steep mountain terrain.",
       "source": 0
+    },
+    {
+      "q": "How much water does it take to float a truck?",
+      "a": "About 2 feet of rushing water can carry away SUVs and pickup trucks.",
+      "source": 1
     }
   ],
   "commonMistake": "\"A few inches of water on the road is safe to drive through.\" Damaging floods can happen with only a few inches of water, and most flash-flood deaths involve vehicles.",
@@ -112,6 +117,18 @@
         "every state and territory",
         "most fatalities from vehicles; turn around don't drown"
       ]
+    },
+    {
+      "url": "https://www.weather.gov/safety/flood-turn-around-dont-drown",
+      "publisher": "NOAA National Weather Service",
+      "title": "Turn Around Don't Drown",
+      "accessed": "2027-01-01",
+      "supports": [
+        "6 inches of fast-moving water can knock over an adult",
+        "12 inches of rushing water can carry away most cars",
+        "2 feet can carry away SUVs and trucks",
+        "over half of flood-related drownings: vehicle driven into flood water (CDC)"
+      ]
     }
   ],
   "links": {
@@ -126,7 +143,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

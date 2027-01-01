@@ -51,13 +51,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How much of the ocean floor has been mapped?",
-      "a": "About 26 percent in high resolution, as of June 2024.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"Most of the ocean is as deep as the Mariana Trench.\" The average is about 3,682 metres, roughly a third of Challenger Deep.",
   "visual": {
     "controls": [

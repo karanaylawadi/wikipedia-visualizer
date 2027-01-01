@@ -52,13 +52,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How fast is the jet stream?",
-      "a": "About 110 mph on average, and more than 275 mph at its strongest.",
-      "source": 1
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The jet stream is a single steady river of air.\" There are several, and they meander, split and shift with the seasons.",
   "visual": {
     "controls": [

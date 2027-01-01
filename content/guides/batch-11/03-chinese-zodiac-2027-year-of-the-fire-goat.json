@@ -56,13 +56,7 @@
       "source": 6
     }
   ],
-  "faq": [
-    {
-      "q": "What day of the week is Chinese New Year 2027?",
-      "a": "Saturday, 6 February 2027, the first day of the first lunar month in the Hong Kong Observatory calendar.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"The Year of the Goat starts on 1 January.\" It starts with Lunar New Year, so anyone born between 1 January and 5 February 2027 belongs to the Horse year before.",
   "visual": {
     "controls": [

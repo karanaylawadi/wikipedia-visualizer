@@ -37,9 +37,14 @@
       "source": 0
     },
     {
-      "headline": "A wavy jet stream",
-      "text": "When the polar vortex weakens, the jet stream becomes wavy and can let Arctic air dip south.",
-      "source": 0
+      "headline": "High above the weather",
+      "text": "The polar vortex winds circle 10 to 30 miles above the North Pole, far higher than the jet stream at 5 to 9 miles.",
+      "source": 1
+    },
+    {
+      "headline": "Texas, 2021",
+      "text": "The February 2021 cold outbreak in the south-central US followed a sudden warming that disrupted the polar vortex in January.",
+      "source": 1
     }
   ],
   "faq": [
@@ -47,6 +52,11 @@
       "q": "Is the polar vortex new?",
       "a": "No. It normally sits over the poles; only unusual conditions let its cold air move far south.",
       "source": 0
+    },
+    {
+      "q": "Does a weak polar vortex always mean a cold snap?",
+      "a": "No. A disrupted vortex can make the jet stream wavier for weeks, but some disruptions have little effect at the surface.",
+      "source": 1
     }
   ],
   "commonMistake": "\"A polar vortex is a storm that sweeps across the country.\" It is a persistent area of cold air over the poles; pieces of its air are what reach us.",
@@ -114,6 +124,19 @@
         "jet stream reliably strong wind keeps cold north and warm south",
         "weakened vortex: jet stream loses force, wavy"
       ]
+    },
+    {
+      "url": "https://www.climate.gov/news-features/understanding-climate/understanding-arctic-polar-vortex",
+      "publisher": "NOAA Climate.gov",
+      "title": "Understanding the Arctic polar vortex",
+      "accessed": "2027-01-01",
+      "supports": [
+        "stratospheric vortex: westerly winds 10 to 30 miles above the North Pole in winter",
+        "jet stream 5 to 9 miles up drives most winter weather",
+        "sudden stratospheric warmings about every other year",
+        "disruption can bring cold outbreaks for weeks, but not always",
+        "February 2021 south-central US cold followed a January warming"
+      ]
     }
   ],
   "links": {
@@ -128,7 +151,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

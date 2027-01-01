@@ -46,13 +46,7 @@
       "source": 0
     }
   ],
-  "faq": [
-    {
-      "q": "How did Yuri Gagarin die?",
-      "a": "In a MiG-15UTI crash during a training flight on 27 March 1968; he was 34.",
-      "source": 0
-    }
-  ],
+  "faq": [],
   "commonMistake": "\"An American was the first person in space.\" Yuri Gagarin of the Soviet Union flew first, on 12 April 1961.",
   "visual": {
     "controls": [

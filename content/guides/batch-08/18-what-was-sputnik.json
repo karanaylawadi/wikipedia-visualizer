@@ -36,26 +36,26 @@
   ],
   "facts": [
     {
-      "headline": "184 pounds",
-      "text": "Sputnik, the first artificial satellite, weighed 184 pounds.",
-      "source": 0
+      "headline": "Beach-ball sized",
+      "text": "Sputnik was about the size of a beach ball, 58 centimetres across.",
+      "source": 1
     },
     {
-      "headline": "Laika's flight",
-      "text": "On 3 November 1957, a dog named Laika became the first animal to orbit Earth, aboard Sputnik 2.",
-      "source": 0
+      "headline": "Vanguard blew up",
+      "text": "The first US attempt to answer, Vanguard TV-3, exploded on the launch pad on 6 December 1957.",
+      "source": 1
     },
     {
-      "headline": "NASA's birth",
-      "text": "NASA opened for business on 1 October 1958, less than a year after Sputnik.",
-      "source": 0
+      "headline": "Fear of missiles",
+      "text": "Americans worried that a rocket able to launch Sputnik could also carry nuclear weapons.",
+      "source": 1
     }
   ],
   "faq": [
     {
-      "q": "How long was Sputnik in orbit?",
-      "a": "From 4 October 1957 until it re-entered the atmosphere on 4 January 1958.",
-      "source": 0
+      "q": "Why was Sputnik launched in 1957?",
+      "a": "The Soviet Union launched it during the International Geophysical Year, a worldwide science program that ran from July 1957 to December 1958.",
+      "source": 1
     }
   ],
   "commonMistake": "\"Sputnik was a scientific laboratory.\" It carried no scientific instruments; its beeping radio was its main feature.",
@@ -113,6 +113,18 @@
         "Explorer 1 Jan. 31, 1958",
         "NASA opened Oct. 1, 1958"
       ]
+    },
+    {
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/",
+      "publisher": "NASA History",
+      "title": "Dawn of the Space Age",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Sputnik about the size of a beach ball, 58 cm diameter, 83.6 kg",
+        "caught the American public off guard; fears of nuclear-armed missiles",
+        "International Geophysical Year July 1957 - December 1958",
+        "Vanguard TV-3 exploded on the pad 6 Dec 1957; Vanguard 1 reached orbit 17 March 1958"
+      ]
     }
   ],
   "links": {
@@ -126,7 +138,7 @@
   "provenance": [],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }
