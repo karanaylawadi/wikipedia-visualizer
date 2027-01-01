@@ -1,0 +1,268 @@
+{
+  "status": "draft-for-review",
+  "reviewed": "2026-12-31",
+  "number": 3,
+  "slug": "what-is-aqi",
+  "topic": "What is AQI",
+  "wikipediaTitle": "Air quality index",
+  "category": "Everyday science",
+  "cluster": "H. Air and climate",
+  "title": "What is AQI?",
+  "seoTitle": "What Is AQI? Air Quality Index Levels Explained",
+  "metaDescription": "AQI turns air pollution into one number from 0 to 500. See what each level means in India and the US, which pollutants count and why Canada uses AQHI.",
+  "primaryQuery": "what is aqi",
+  "relatedQueries": [
+    "aqi meaning",
+    "aqi levels",
+    "what is a good aqi",
+    "how is aqi calculated",
+    "india aqi categories"
+  ],
+  "answer": "AQI, the air quality index, turns pollution readings into one number from 0 to 500, where higher means dirtier air. On India's scale 0 to 50 is good and 401 to 500 is severe. On the US scale, anything over 300 is hazardous.",
+  "body": [
+    "India's National Air Quality Index launched on 17 October 2014. It can track eight pollutants: PM10, PM2.5, nitrogen dioxide, sulphur dioxide, ozone, carbon monoxide, ammonia and lead. Each gets a sub-index from its concentration, and the worst sub-index becomes the overall AQI.",
+    "A station needs data for at least three pollutants, one of them PM2.5 or PM10, before it reports an overall AQI. Most pollutants are averaged over 24 hours, while ozone and carbon monoxide use 8 hours.",
+    "The US scale covers five major pollutants and uses six coloured bands, from green for good to maroon for hazardous. A value of 100 generally matches the short-term national health standard for each pollutant. Above 100, air becomes unhealthy, first for sensitive groups and then for everyone."
+  ],
+  "bodySources": [
+    [
+      0
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ]
+  ],
+  "facts": [
+    {
+      "headline": "From micrograms to a score",
+      "text": "In India, PM2.5 at 45 micrograms per cubic metre gives a sub-index of 75, inside the satisfactory band of 51 to 100.",
+      "source": 0
+    },
+    {
+      "headline": "Severe hits healthy people too",
+      "text": "India's severe band, 401 to 500, can affect breathing even in healthy people and seriously affect those with lung or heart disease, possibly during light activity.",
+      "source": 0
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a good AQI?",
+      "a": "0 to 50 is good on both the Indian and US scales. The US calls 51 to 100 moderate: acceptable, with some risk for unusually sensitive people.",
+      "source": 1
+    },
+    {
+      "q": "Does Canada use AQI?",
+      "a": "Not since 24 June 2007. Canada uses the Air Quality Health Index, a 1 to 10+ scale that combines ozone, particles and nitrogen dioxide by their health risk. Low risk is 1 to 3; 10+ is very high.",
+      "source": 2
+    }
+  ],
+  "commonMistake": "\"AQI levels mean the same everywhere.\" India and the US share the 0 to 500 range, but their bands differ: 150 is moderately polluted in India and unhealthy for sensitive groups in the US.",
+  "visual": {
+    "controls": [
+      "Good on both",
+      "India moderate",
+      "US unhealthy",
+      "India severe"
+    ],
+    "notes": [
+      "Top bar: India's six bands. Bottom bar: the six US bands. Both call 0 to 50 good.",
+      "India's moderately polluted band is wide, running from 101 to 200.",
+      "On the US scale, 151 to 200 is unhealthy for the general public.",
+      "India's top band, severe, runs from 401 to 500; the US calls 301 and above hazardous."
+    ],
+    "spec": {
+      "kind": "labelled-diagram",
+      "background": "light",
+      "shapes": [
+        {
+          "type": "rect",
+          "x": 20.0,
+          "y": 52,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#3F8F4E"
+        },
+        {
+          "type": "rect",
+          "x": 59.0,
+          "y": 52,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#9CC46B"
+        },
+        {
+          "type": "rect",
+          "x": 98.0,
+          "y": 52,
+          "width": 78.0,
+          "height": 24,
+          "fill": "#E6C84A"
+        },
+        {
+          "type": "rect",
+          "x": 176.0,
+          "y": 52,
+          "width": 78.0,
+          "height": 24,
+          "fill": "#E58A3A"
+        },
+        {
+          "type": "rect",
+          "x": 254.0,
+          "y": 52,
+          "width": 78.0,
+          "height": 24,
+          "fill": "#C8462C"
+        },
+        {
+          "type": "rect",
+          "x": 332.0,
+          "y": 52,
+          "width": 78.0,
+          "height": 24,
+          "fill": "#7A1F2B"
+        },
+        {
+          "type": "rect",
+          "x": 20.0,
+          "y": 128,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#4CAF50"
+        },
+        {
+          "type": "rect",
+          "x": 59.0,
+          "y": 128,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#F2D43D"
+        },
+        {
+          "type": "rect",
+          "x": 98.0,
+          "y": 128,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#F28C28"
+        },
+        {
+          "type": "rect",
+          "x": 137.0,
+          "y": 128,
+          "width": 39.0,
+          "height": 24,
+          "fill": "#D63A2F"
+        },
+        {
+          "type": "rect",
+          "x": 176.0,
+          "y": 128,
+          "width": 78.0,
+          "height": 24,
+          "fill": "#7E3F98"
+        },
+        {
+          "type": "rect",
+          "x": 254.0,
+          "y": 128,
+          "width": 156.0,
+          "height": 24,
+          "fill": "#7A1F2B"
+        }
+      ],
+      "callouts": [
+        {
+          "x": 40,
+          "y": 128,
+          "labelX": 60,
+          "labelY": 112,
+          "label": "Good: 0 to 50",
+          "anchor": "start"
+        },
+        {
+          "x": 137,
+          "y": 76,
+          "labelX": 170,
+          "labelY": 98,
+          "label": "India moderate: 101 to 200",
+          "anchor": "start"
+        },
+        {
+          "x": 157,
+          "y": 152,
+          "labelX": 190,
+          "labelY": 184,
+          "label": "US unhealthy: 151 to 200",
+          "anchor": "start"
+        },
+        {
+          "x": 371,
+          "y": 52,
+          "labelX": 360,
+          "labelY": 36,
+          "label": "India severe: 401 to 500",
+          "anchor": "end"
+        }
+      ]
+    },
+    "altText": "Two 0 to 500 colour scales. India's bands: good, satisfactory, moderately polluted (101 to 200), poor, very poor, severe. US bands: good, moderate, unhealthy for sensitive groups, unhealthy, very unhealthy, hazardous (301 and up). Shades are illustrative.",
+    "brief": "India's and the US AQI bands on the same 0 to 500 scale."
+  },
+  "sources": [
+    {
+      "url": "https://ies.gov.in/arthapedia/concept/national-air-quality-index",
+      "publisher": "Indian Economic Service, Arthapedia",
+      "title": "National Air Quality Index",
+      "accessed": "2026-12-31",
+      "supports": [
+        "India's National AQI launched on 17 October 2014 (CPCB, IIT Kanpur expert group)",
+        "categories: good 0-50, satisfactory 51-100, moderately polluted 101-200, poor 201-300, very poor 301-400, severe 401-500, with health impacts",
+        "eight pollutants PM10, PM2.5, NO2, O3, CO, SO2, NH3, Pb; 24-hour averages except O3 and CO (8-hour)",
+        "the worst sub-index reflects overall AQI; at least three pollutants needed, one of them PM2.5 or PM10",
+        "PM2.5 at 45 ug/m3 gives a sub-index of 75",
+        "severe: respiratory effects even on healthy people, serious health impacts on people with lung or heart disease, possibly during light physical activity"
+      ]
+    },
+    {
+      "url": "https://www.airnow.gov/aqi/aqi-basics/",
+      "publisher": "AirNow (US EPA and partners)",
+      "title": "AQI Basics",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the US AQI runs from 0 to 500; over 300 is hazardous",
+        "bands: good 0-50 green, moderate 51-100 yellow, unhealthy for sensitive groups 101-150 orange, unhealthy 151-200 red, very unhealthy 201-300 purple, hazardous 301+ maroon",
+        "five major pollutants: ground-level ozone, particle pollution, carbon monoxide, sulfur dioxide, nitrogen dioxide",
+        "an AQI of 100 generally corresponds to the short-term national ambient air quality standard; above 100 is unhealthy, first for sensitive groups"
+      ]
+    },
+    {
+      "url": "https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index/about.html",
+      "publisher": "Environment and Climate Change Canada",
+      "title": "About the Air Quality Health Index",
+      "accessed": "2026-12-31",
+      "supports": [
+        "the AQHI is a scale from 1 to 10+; low risk 1-3, moderate 4-6, high 7-10, very high 10+",
+        "it combines ground-level ozone, particulate matter and nitrogen dioxide",
+        "the AQHI replaced the AQI in Canada starting 24 June 2007; the AQI is based on individual pollutant levels rather than health impacts"
+      ]
+    }
+  ],
+  "links": {
+    "live": [],
+    "batch": [
+      "what-causes-acid-rain",
+      "what-is-a-dust-storm",
+      "what-is-the-ozone-layer"
+    ]
+  },
+  "provenance": [],
+  "readiness": {
+    "status": "ready",
+    "checked": "2026-12-31",
+    "blockers": []
+  }
+}
