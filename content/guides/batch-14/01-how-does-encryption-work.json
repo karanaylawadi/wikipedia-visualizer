@@ -7,15 +7,15 @@
   "wikipediaTitle": "Encryption",
   "category": "Technology",
   "cluster": "J. Everyday technology (new)",
-  "title": "How does encryption work?",
-  "seoTitle": "How Does Encryption Work? Secret Keys and Public Keys Explained",
+  "title": "What is encryption, and how does it work?",
+  "seoTitle": "What Is Encryption? How Secret Keys and Public Keys Work",
   "metaDescription": "Encryption scrambles data with a key so only the right key can unlock it. See how AES secret keys and public-key pairs work together to protect web traffic.",
-  "primaryQuery": "how does encryption work",
+  "primaryQuery": "what is encryption",
   "relatedQueries": [
-    "what is encryption",
+    "how does encryption work",
+    "what is cryptography",
     "symmetric vs asymmetric encryption",
-    "what is aes encryption",
-    "what is public key cryptography"
+    "what is aes encryption"
   ],
   "answer": "Encryption runs readable data through an algorithm with a key, producing scrambled text that is useless without the matching key. Symmetric systems such as AES use one secret key to lock and unlock. Public-key systems use a pair: a public key anyone can use and a private key kept secret.",
   "body": [
