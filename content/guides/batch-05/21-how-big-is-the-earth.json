@@ -55,62 +55,91 @@
   "commonMistake": "\"Earth is the biggest rocky world, so it must be the biggest planet.\" Four planets are larger; Earth is fifth.",
   "visual": {
     "controls": [
-      "Air",
-      "Surface"
+      "Crust",
+      "Diameter",
+      "Core"
     ],
     "notes": [
-      "Earth's air is 78% nitrogen, 21% oxygen and 1% other gases.",
-      "About 71% of the surface is ocean."
+      "The crust is the outermost of Earth's four main layers. About 71 percent of the surface is covered by ocean.",
+      "Earth is 12,756 km (7,926 miles) across at the equator, the fifth-largest planet in the solar system.",
+      "At the centre are the inner and outer core. Earth's fast spin and molten nickel-iron core produce its magnetic field."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "subtitle": "Air near the surface (%)",
-          "data": [
-            {
-              "label": "Nitrogen",
-              "value": 78,
-              "display": "78%",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Oxygen",
-              "value": 21,
-              "display": "21%",
-              "accent": "sage"
-            },
-            {
-              "label": "Other",
-              "value": 1,
-              "display": "1%",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "circle",
+          "cx": 150,
+          "cy": 102,
+          "r": 92,
+          "fill": "#8C6D53"
         },
         {
-          "subtitle": "Earth's surface (%)",
-          "data": [
-            {
-              "label": "Ocean",
-              "value": 71,
-              "display": "71%",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Land",
-              "value": 29,
-              "display": "29%",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "circle",
+          "cx": 150,
+          "cy": 102,
+          "r": 88,
+          "fill": "#C1502E"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 102,
+          "r": 52,
+          "fill": "#E8893A"
+        },
+        {
+          "type": "circle",
+          "cx": 150,
+          "cy": 102,
+          "r": 26,
+          "fill": "#F2C14E"
+        },
+        {
+          "type": "path",
+          "d": "M58 102 L242 102",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "path",
+          "d": "M58 96 L58 108 M242 96 L242 108",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 1.5
         }
       ],
-      "unit": "%"
+      "callouts": [
+        {
+          "x": 214,
+          "y": 38,
+          "labelX": 270,
+          "labelY": 40,
+          "label": "Crust, the outer layer",
+          "anchor": "start"
+        },
+        {
+          "x": 240,
+          "y": 102,
+          "labelX": 270,
+          "labelY": 106,
+          "label": "12,756 km across",
+          "anchor": "start"
+        },
+        {
+          "x": 150,
+          "y": 102,
+          "labelX": 270,
+          "labelY": 150,
+          "label": "Nickel-iron core",
+          "anchor": "start"
+        }
+      ]
     },
-    "altText": "Bar charts of Earth's air composition and ocean coverage.",
-    "brief": "Earth by the numbers."
+    "altText": "Cut-away of Earth showing the crust, mantle, outer core and inner core, with a line across the middle marking its 12,756-kilometre diameter.",
+    "brief": "Shows Earth's width and its four main layers. Layer thicknesses are not to scale."
   },
   "sources": [
     {

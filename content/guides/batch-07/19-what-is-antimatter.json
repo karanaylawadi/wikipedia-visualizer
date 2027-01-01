@@ -21,7 +21,8 @@
   "body": [
     "The antimatter twin of the electron is the positron. A banana gives off about one positron every 75 minutes, from the natural radioactivity of its potassium.",
     "Our universe is made mostly of matter, which is a puzzle. Physicists think there was one extra matter particle for every billion matter-antimatter pairs, more than the Standard Model of physics can explain.",
-    "Scientists can make and study antimatter in the lab. At Brookhaven's Relativistic Heavy Ion Collider, researchers discovered the antimatter version of a helium nucleus."
+    "Scientists can make and study antimatter in the lab. At Brookhaven's Relativistic Heavy Ion Collider, researchers discovered the antimatter version of a helium nucleus.",
+    "CERN studies antimatter at its Antiproton Decelerator, which slows antiprotons so they can be measured with very high precision. Experiments there have measured the properties of antihydrogen to 12 significant digits."
   ],
   "bodySources": [
     [
@@ -33,23 +34,26 @@
     ],
     [
       0
+    ],
+    [
+      2
     ]
   ],
   "facts": [
     {
-      "headline": "Banana antimatter",
-      "text": "A banana releases about one positron, the antimatter electron, every 75 minutes.",
-      "source": 0
+      "headline": "Predicted on paper",
+      "text": "Paul Dirac's 1928 equation predicted antimatter, and Carl Anderson found the positron in 1932.",
+      "source": 2
     },
     {
-      "headline": "One in a billion",
-      "text": "Physicists believe there was one extra matter particle for every billion matter-antimatter pairs.",
-      "source": 0
+      "headline": "100 hours in a trap",
+      "text": "CERN's ALPHA experiment can hold antihydrogen atoms in a magnetic trap for up to 100 hours.",
+      "source": 2
     },
     {
-      "headline": "Anti-helium",
-      "text": "Researchers at Brookhaven's RHIC discovered the antimatter equivalent of helium.",
-      "source": 0
+      "headline": "Antimatter by lorry",
+      "text": "In November 2025 CERN drove trapped antiprotons around by lorry, inside 600 kg of superconducting magnets.",
+      "source": 2
     }
   ],
   "faq": [],
@@ -109,6 +113,20 @@
       "supports": [
         "banana emits from its potassium"
       ]
+    },
+    {
+      "url": "https://home.cern/science/physics/antimatter",
+      "publisher": "CERN",
+      "title": "Antimatter",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Dirac's 1928 equation combined quantum theory and special relativity",
+        "Carl Anderson discovered the positron in 1932",
+        "Antiproton Decelerator slows antiprotons for high-precision study",
+        "ALPHA antihydrogen stored for up to 100 hours",
+        "BASE antiprotons stored for more than a year",
+        "November 2025 trapped antiprotons moved by lorry with 600 kg of superconducting magnets"
+      ]
     }
   ],
   "links": {
@@ -128,7 +146,7 @@
   ],
   "readiness": {
     "status": "ready",
-    "checked": "2026-12-27",
+    "checked": "2027-01-01",
     "blockers": []
   }
 }

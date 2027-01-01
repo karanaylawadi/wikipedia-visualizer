@@ -54,67 +54,98 @@
   "commonMistake": "\"Neptune is blue because it is covered in water.\" Its colour comes from methane gas in the atmosphere.",
   "visual": {
     "controls": [
-      "Neptune winds",
-      "Compared"
+      "Sunlight",
+      "Methane",
+      "Blue light"
     ],
     "notes": [
-      "Neptune's winds top 2,000 km/h.",
-      "That is about three times Jupiter's strongest winds and nine times Earth's."
+      "Sunlight shines into Neptune's atmosphere.",
+      "Methane in the atmosphere absorbs the other colours of sunlight.",
+      "Blue light is reflected back into space, so Neptune looks blue. Voyager 2's 1989 images were processed to look a deeper blue."
     ],
     "spec": {
-      "kind": "chart",
-      "chartType": "bar",
-      "states": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "subtitle": "Wind strength (Earth = 1)",
-          "data": [
-            {
-              "label": "Earth",
-              "value": 1,
-              "display": "1×",
-              "accent": "sage"
-            },
-            {
-              "label": "Jupiter",
-              "value": 3,
-              "display": "~3×",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Neptune",
-              "value": 9,
-              "display": "~9×",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "circle",
+          "cx": 480,
+          "cy": 102,
+          "r": 180,
+          "fill": "#3F6FB5"
         },
         {
-          "subtitle": "Wind strength (Earth = 1)",
-          "data": [
-            {
-              "label": "Earth",
-              "value": 1,
-              "display": "1×",
-              "accent": "sage"
-            },
-            {
-              "label": "Jupiter",
-              "value": 3,
-              "display": "~3×",
-              "accent": "cobalt"
-            },
-            {
-              "label": "Neptune",
-              "value": 9,
-              "display": "~9×",
-              "accent": "terracotta"
-            }
-          ]
+          "type": "circle",
+          "cx": 480,
+          "cy": 102,
+          "r": 160,
+          "fill": "#2E5C9E"
+        },
+        {
+          "type": "path",
+          "d": "M20 62 L292 92",
+          "fill": "none",
+          "stroke": "#FFFFFF",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 96,
+          "r": 5,
+          "fill": "#D35A2A"
+        },
+        {
+          "type": "path",
+          "d": "M292 92 L326 96",
+          "fill": "none",
+          "stroke": "#D35A2A",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M292 100 L40 150",
+          "fill": "none",
+          "stroke": "#7FB2F0",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M50 141 L40 150 L53 152",
+          "fill": "none",
+          "stroke": "#7FB2F0",
+          "strokeWidth": 2.5
+        }
+      ],
+      "callouts": [
+        {
+          "x": 120,
+          "y": 73,
+          "labelX": 140,
+          "labelY": 60,
+          "label": "Sunlight goes in",
+          "anchor": "start"
+        },
+        {
+          "x": 330,
+          "y": 96,
+          "labelX": 310,
+          "labelY": 40,
+          "label": "Methane absorbs other colours",
+          "anchor": "end"
+        },
+        {
+          "x": 120,
+          "y": 134,
+          "labelX": 140,
+          "labelY": 168,
+          "label": "Blue reflected back",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Bar chart comparing wind strength on Earth, Jupiter and Neptune.",
-    "brief": "The windiest planet."
+    "altText": "Sunlight enters Neptune's atmosphere at right; the other colours are absorbed by methane and a blue ray bounces back out to space.",
+    "brief": "Shows how methane in Neptune's atmosphere leaves mostly blue light to reflect."
   },
   "sources": [
     {

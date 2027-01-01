@@ -36,9 +36,9 @@
   ],
   "facts": [
     {
-      "headline": "Zero loss",
-      "text": "Superconductors carry direct current with no energy lost to resistance.",
-      "source": 0
+      "headline": "A 120-kilometre alternative",
+      "text": "Without superconducting magnets, CERN says the LHC would have to be 120 kilometres long to reach the same energy.",
+      "source": 2
     },
     {
       "headline": "4.2 kelvin",
@@ -49,6 +49,11 @@
       "headline": "'High' means -193 °C",
       "text": "So-called high-temperature superconductors still work only at around 80 kelvin (-193 °C) and above.",
       "source": 1
+    },
+    {
+      "headline": "1,232 giant magnets",
+      "text": "The LHC has 1,232 main superconducting dipole magnets, each 15 metres long and weighing 35 tonnes, carrying 11,080 amperes.",
+      "source": 2
     }
   ],
   "faq": [
@@ -61,33 +66,76 @@
   "commonMistake": "\"Superconductors only work at absolute zero.\" Some high-temperature superconductors work above -321°F, the temperature of liquid nitrogen.",
   "visual": {
     "controls": [
-      "1911",
-      "1986"
+      "1911: mercury",
+      "1986: copper oxides"
     ],
     "notes": [
-      "Mercury superconducts when cooled with liquid helium, near -452°F.",
-      "Copper-oxide materials superconduct at much warmer temperatures, some above -321°F."
+      "In 1911 Heike Kamerlingh Onnes found that mercury loses all resistance below 4.2 K (−269 °C), just a few degrees above absolute zero.",
+      "In 1986 scientists found copper-oxide materials that superconduct far warmer, at around 80 K (−193 °C) and above."
     ],
     "spec": {
-      "kind": "timeline",
-      "background": "light",
-      "events": [
+      "kind": "labelled-diagram",
+      "background": "dark",
+      "shapes": [
         {
-          "date": "1911",
-          "title": "Discovered",
-          "detail": "Mercury, -452°F",
-          "accent": "cobalt"
+          "type": "rect",
+          "x": 200,
+          "y": 20,
+          "width": 30,
+          "height": 170,
+          "fill": "#2E3A55"
         },
         {
-          "date": "1986",
-          "title": "Warmer materials",
-          "detail": "Copper oxides",
-          "accent": "terracotta"
+          "type": "rect",
+          "x": 200,
+          "y": 120,
+          "width": 30,
+          "height": 70,
+          "fill": "#4F7FD0"
+        },
+        {
+          "type": "path",
+          "d": "M196 183 L234 183",
+          "fill": "none",
+          "stroke": "#F2C14E",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M196 54 L234 54",
+          "fill": "none",
+          "stroke": "#E8893A",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M236 20 L236 190",
+          "fill": "none",
+          "stroke": "#8A9BA8",
+          "strokeWidth": 1
+        }
+      ],
+      "callouts": [
+        {
+          "x": 230,
+          "y": 183,
+          "labelX": 250,
+          "labelY": 186,
+          "label": "Mercury: below 4.2 K",
+          "anchor": "start"
+        },
+        {
+          "x": 230,
+          "y": 54,
+          "labelX": 250,
+          "labelY": 58,
+          "label": "Copper oxides: ~80 K",
+          "anchor": "start"
         }
       ]
     },
-    "altText": "Timeline of superconductivity from 1911 to 1986.",
-    "brief": "Superconductors get warmer."
+    "altText": "A vertical temperature scale from absolute zero upward, marking where mercury becomes superconducting (4.2 K) and where copper-oxide superconductors work (about 80 K).",
+    "brief": "Shows how cold superconductors must be, and how the 1986 materials raised that temperature. Scale runs from 0 to about 100 kelvin."
   },
   "sources": [
     {
@@ -116,6 +164,18 @@
         "superconductors offer no resistance to current",
         "high-temperature superconductors around 80 K (-193 C) and above",
         "type-II superconductors enabled accelerator magnets"
+      ]
+    },
+    {
+      "url": "https://home.cern/science/engineering/pulling-together-superconducting-electromagnets",
+      "publisher": "CERN",
+      "title": "Pulling together: Superconducting electromagnets",
+      "accessed": "2027-01-01",
+      "supports": [
+        "electromagnets use a current of 11,080 amperes",
+        "superconducting coil lets high currents flow without losing energy to resistance",
+        "1232 main dipoles, each 15 m long and 35 tonnes",
+        "with normal magnets the accelerator would have to be 120 km long for the same energy"
       ]
     }
   ],

@@ -61,11 +61,13 @@
   "visual": {
     "controls": [
       "1930",
-      "Detected"
+      "1956",
+      "2010"
     ],
     "notes": [
       "Theorists predicted the neutrino in 1930.",
-      "Experimenters found it 26 years later."
+      "Experimenters detected one 26 years later, in 1956.",
+      "On 18 December 2010 the last of IceCube's 86 sensor strings was frozen into the South Pole ice."
     ],
     "spec": {
       "kind": "timeline",
@@ -78,15 +80,21 @@
           "accent": "cobalt"
         },
         {
-          "date": "26 years later",
+          "date": "1956",
           "title": "Detected",
-          "detail": "In experiments",
+          "detail": "26 years later",
+          "accent": "sage"
+        },
+        {
+          "date": "2010",
+          "title": "IceCube done",
+          "detail": "86th string in ice",
           "accent": "terracotta"
         }
       ]
     },
-    "altText": "Timeline from the prediction to the detection of neutrinos.",
-    "brief": "From theory to detection."
+    "altText": "Timeline: neutrino predicted in 1930, detected in 1956, and IceCube's detector completed in 2010.",
+    "brief": "From prediction to detection to a detector made of ice."
   },
   "sources": [
     {
