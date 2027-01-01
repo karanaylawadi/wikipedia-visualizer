@@ -2,7 +2,7 @@
 
 The last five of the 15 topics in `docs/seo/january-2027-opportunity-list.md`: nor'easters, MRI, noise-cancelling headphones, Wi-Fi and undersea internet cables. This batch edits no guide from batches 14 or 15.
 
-These drafts are not imported by the app. A guide goes live only after the lead approves it, and then needs an entry in `src/field/guides.ts` and its cover from `covers/covers.json`.
+After the lead's decision on PR #70, the five guides are integrated: they are imported in `src/field/guides.ts`, listed in `PUBLISHED_BATCH_SLUGS`, have covers in `src/field/guideCovers.ts` and dates in `content/guides/updated-dates.json`. They go live only when PR #70 is merged and deployed.
 
 ## Demand evidence
 
@@ -34,13 +34,13 @@ Checked against all 235 guides on `main` (including batch 15) by slug, topic and
 | # | Slug | Sources | Readiness | Visual | Notes |
 |---|---|---|---|---|---|
 | 1 | what-is-a-noreaster | NWS Nor'easters, NOAA NESIS release (Jan 2016), NWS Louisville pressure basics | ready | Map-style diagram: coast, Gulf Stream, low with counterclockwise flow, northeast wind, storm track | The wind-direction geometry is derived from two NWS statements (see provenance) |
-| 2 | how-does-mri-work | NIST (May 2025), National MagLab, FDA benefits and risks | ready | Three rings (magnet, gradient coils, RF coil) around a patient | NIBIB pages block automated fetching, so NIST and MagLab are the explainers |
+| 2 | how-does-mri-work | NIST (May 2025), National MagLab, FDA benefits and risks | ready | Three rings (magnet, gradient coils, RF coil) around a patient | Educational explanation of how the scanner works, not clinical advice. The one safety FAQ is quoted from the FDA. NIBIB pages block automated fetching, so NIST and MagLab are the explainers |
 | 3 | how-do-noise-cancelling-headphones-work | University of Michigan EECS Technology Brief 22, Royal Academy of Engineering (Ingenia) | ready | Ear cup cross-section with two microphones, plus noise + flipped wave = flat line | Both sources are independent of headphone makers, which `next-20-topics.md` required. No history claims, as none could be checked on a primary source |
 | 4 | how-does-wifi-work | The Conversation (USC electrical engineering professor), FCC Chairman's letters (Apr 2020), Federal Register 85 FR 31390 | ready | House cut-away: router, radio arcs, wall, cable to provider | Targets the how-it-works query, not the network-finding head term |
 | 5 | how-do-undersea-internet-cables-work | ITU (Apr 2026), ICPC/UNEP-WCMC report (2009), NOAA Submarine cables | ready | Cable cross-section: fibres, strength wires, copper, polyethylene | 2025 repair count is from the ITU, citing the ICPC |
 
 ## Links
 
-Internal links point only to guides already on `main`. Wi-Fi links to MRI and undersea cables. The nor'easter and noise-cancelling guides have no inbound link from this batch; `what-is-a-bomb-cyclone` and `what-are-rogue-waves` are the natural places for one.
+Internal links point only to guides already on `main`. Wi-Fi links to MRI and undersea cables. Each new guide also has an inbound link from an existing guide, placed first in its list so it survives the four-link display cap: `what-is-a-bomb-cyclone` → nor'easter, `what-is-superconductivity` → MRI, `what-are-rogue-waves` → noise cancelling, `how-does-gps-work` → Wi-Fi, `how-much-of-the-ocean-has-been-explored` → undersea cables. Those five guides keep their existing updated dates, because only a link was added.
 
 Check: `node scripts/check-content-batch.mjs content/guides/batch-16`

@@ -940,5 +940,25 @@ export const guideCovers: Record<string, { bg: string; body: string }> = {
   "what-is-lake-effect-snow": {
     "bg": "#cfe0ef",
     "body": "<rect width=\"320\" height=\"164\" fill=\"#cfe0ef\"/><rect y=\"120\" width=\"130\" height=\"44\" fill=\"#4f8fc0\"/><path d=\"M130 120C190 116 250 100 320 94V164H130Z\" fill=\"#7fa86c\"/><path d=\"M40 64C100 48 180 34 250 36C286 38 300 50 290 62C250 72 160 76 40 64Z\" fill=\"#fff\" stroke=\"#9aa6b4\" stroke-width=\"2\"/><path d=\"M160 74l-8 30\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M174 74l-8 30\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M188 74l-8 30\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M202 74l-8 30\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M216 74l-8 30\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M230 74l-8 20\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M244 74l-8 20\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M258 74l-8 20\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M272 74l-8 20\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M286 74l-8 20\" stroke=\"#fff\" stroke-width=\"2.5\"/><path d=\"M10 30H80\" stroke=\"#1c3d82\" stroke-width=\"4\"/><path d=\"M80 30l-10-6v12z\" fill=\"#1c3d82\"/>"
+  },
+  "what-is-a-noreaster": {
+    "bg": "#cfe0ef",
+    "body": "<rect width=\"320\" height=\"164\" fill=\"#cfe0ef\"/><path d=\"M0 0H220L170 50L110 100L40 164H0Z\" fill=\"#c9d6b4\"/><path d=\"M90 164C130 130 160 110 200 98C240 86 280 76 320 70\" fill=\"none\" stroke=\"#e8835a\" stroke-width=\"8\"/><circle cx=\"190\" cy=\"100\" r=\"30\" fill=\"none\" stroke=\"#1c3d82\" stroke-width=\"4\"/><circle cx=\"190\" cy=\"100\" r=\"9\" fill=\"#1c3d82\"/><path d=\"M196 48L160 74\" stroke=\"#a8411b\" stroke-width=\"5\"/><path d=\"M152 80L158 66L168 77Z\" fill=\"#a8411b\"/>"
+  },
+  "how-does-mri-work": {
+    "bg": "#f3f1ec",
+    "body": "<rect width=\"320\" height=\"164\" fill=\"#f3f1ec\"/><circle cx=\"160\" cy=\"82\" r=\"66\" fill=\"none\" stroke=\"#4a5562\" stroke-width=\"14\"/><circle cx=\"160\" cy=\"82\" r=\"50\" fill=\"none\" stroke=\"#a8411b\" stroke-width=\"5\"/><circle cx=\"160\" cy=\"82\" r=\"41\" fill=\"none\" stroke=\"#1c3d82\" stroke-width=\"4\"/><rect x=\"128\" y=\"70\" width=\"64\" height=\"22\" rx=\"11\" fill=\"#d9b99b\"/><rect x=\"118\" y=\"92\" width=\"84\" height=\"7\" fill=\"#8c6d53\"/>"
+  },
+  "how-do-noise-cancelling-headphones-work": {
+    "bg": "#eceff3",
+    "body": "<rect width=\"320\" height=\"164\" fill=\"#eceff3\"/><path d=\"M40 40Q55 14 70 40T100 40T130 40T160 40T190 40\" fill=\"none\" stroke=\"#4a5562\" stroke-width=\"4\"/><path d=\"M40 82Q55 108 70 82T100 82T130 82T160 82T190 82\" fill=\"none\" stroke=\"#a8411b\" stroke-width=\"4\"/><path d=\"M40 130H190\" stroke=\"#1c3d82\" stroke-width=\"4\"/><rect x=\"226\" y=\"30\" width=\"62\" height=\"104\" rx=\"28\" fill=\"#4a5562\"/><rect x=\"282\" y=\"40\" width=\"16\" height=\"84\" rx=\"8\" fill=\"#8c6d53\"/><circle cx=\"226\" cy=\"56\" r=\"6\" fill=\"#e8835a\"/>"
+  },
+  "how-does-wifi-work": {
+    "bg": "#dbe6f4",
+    "body": "<rect width=\"320\" height=\"164\" fill=\"#dbe6f4\"/><rect x=\"120\" y=\"118\" width=\"80\" height=\"20\" rx=\"5\" fill=\"#1c3d82\"/><path d=\"M134 118L128 92M186 118L192 92\" stroke=\"#1c3d82\" stroke-width=\"4\"/><path d=\"M120 70Q160 40 200 70\" fill=\"none\" stroke=\"#1c3d82\" stroke-width=\"5\"/><path d=\"M100 50Q160 8 220 50\" fill=\"none\" stroke=\"#1c3d82\" stroke-width=\"5\"/><path d=\"M140 88Q160 74 180 88\" fill=\"none\" stroke=\"#1c3d82\" stroke-width=\"5\"/>"
+  },
+  "how-do-undersea-internet-cables-work": {
+    "bg": "#1f3b5a",
+    "body": "<rect width=\"320\" height=\"164\" fill=\"#1f3b5a\"/><path d=\"M0 130C60 120 120 140 180 128C240 116 280 132 320 124V164H0Z\" fill=\"#8c6d53\"/><path d=\"M0 122C60 112 120 132 180 120C240 108 280 124 320 116\" fill=\"none\" stroke=\"#e8835a\" stroke-width=\"4\"/><circle cx=\"160\" cy=\"62\" r=\"38\" fill=\"#2a2a2a\"/><circle cx=\"160\" cy=\"62\" r=\"28\" fill=\"#c57b3a\"/><circle cx=\"160\" cy=\"62\" r=\"23\" fill=\"#9aa6b4\"/><circle cx=\"160\" cy=\"62\" r=\"13\" fill=\"#f3f1ec\"/><circle cx=\"160\" cy=\"58\" r=\"3\" fill=\"#1c3d82\"/><circle cx=\"155\" cy=\"66\" r=\"3\" fill=\"#1c3d82\"/><circle cx=\"165\" cy=\"66\" r=\"3\" fill=\"#1c3d82\"/>"
   }
 };
