@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "visualizer-trends-staging",
+  "main": "cloudflare/trends-worker.mjs",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "TRENDS_POLL_MINUTES": "60"
+  },
+  "d1_databases": [
+    {
+      "binding": "TRENDS_DB",
+      "database_name": "visualizer-trends-staging-db",
+      "database_id": "6c6db377-944d-48bb-a8e9-807f2031d24a"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}
