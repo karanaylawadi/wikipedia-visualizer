@@ -61,12 +61,57 @@ The order is priority for January. "Verified volume" is empty for every row on p
 |---|---|---|---|
 | `how-does-encryption-work` | NIST CSRC glossary (two entries), FIPS 197, NIST IR 8547 (final) | Labelled diagram: one shared key versus a public and private pair | ready |
 | `what-is-post-quantum-cryptography` | NIST release of 13 Aug 2024, NIST HQC release of 11 Mar 2025, NIST IR 8547 (final) | Timeline, 2016 to after 2035 | ready |
-| `what-is-wind-chill` | NWS "Understanding Wind Chill", NWS Amarillo "Wind Chill" | Bar chart worked out from the NWS formula (shown in provenance) | checked: both sources are NWS; add Environment and Climate Change Canada |
+| `what-is-wind-chill` | NWS "Understanding Wind Chill", NWS Amarillo "Wind Chill", Environment and Climate Change Canada "Wind chill and the Wind Chill Index" | Bar chart worked out from the NWS formula (shown in provenance) | ready |
 | `what-is-a-drought` | Drought.gov basics, US Drought Monitor classification, Drought.gov flash drought | Labelled landscape of the drought types | ready |
-| `does-groundhog-day-predict-the-weather` | NOAA "Grading the groundhogs" (2026 update), NCEI Groundhog Day article (updated 30 Jan 2026) | Bar chart of NOAA's accuracy figures, with a coin toss for scale | checked: both sources are NOAA; add an independent record of Phil's calls |
+| `does-groundhog-day-predict-the-weather` | NOAA "Grading the groundhogs" (2026 update), NCEI Groundhog Day article (updated 30 Jan 2026), Stormfax Groundhog Day History | Bar chart of NOAA's accuracy figures, with a coin toss for scale | ready |
 
 All five pass `node scripts/check-content-batch.mjs content/guides/batch-14`. Each stays within the 250-word cap that `tests/field.test.mjs` enforces on published guides. None has a cover yet. Covers and the `src/field/guides.ts` entries are added only when the lead approves a guide for publication.
 
 ## Indexing gate
 
 On 1 January, URL Inspection of all 243 sitemap URLs found 82 indexed, 71 of them among 225 guide URLs (32%), up from 8 on 30 December. The roadmap's 18 January gate needs at least 25% of live guides indexed, and that level is already reached. New guides should still ship in small batches, so that indexing keeps pace.
+
+## Keyword Planner list (paste-ready)
+
+These are 38 terms, covering two or three per topic in the order of the table above. Paste them into Keyword Planner under "Get search volume and forecasts". It is free and needs no API. Keep the location as "All locations" so the ranges match the earlier export.
+
+```text
+how does encryption work
+what is encryption
+symmetric vs asymmetric encryption
+what is aes encryption
+what is cryptography
+what is post-quantum cryptography
+post-quantum cryptography
+quantum-safe encryption
+harvest now decrypt later
+what is wind chill
+wind chill
+how is wind chill calculated
+what is a drought
+what causes drought
+flash drought
+does groundhog day predict the weather
+how accurate is punxsutawney phil
+groundhog day 2027
+how do touchscreens work
+how does a touch screen work
+what is the doomsday clock
+doomsday clock 2027
+how does a heat pump work
+heat pump
+what is a cold wave
+cold wave
+what is lake effect snow
+lake effect snow
+what is a nor'easter
+nor'easter
+how does an mri machine work
+how does mri work
+how do noise cancelling headphones work
+noise cancelling headphones
+how does wifi work
+how does wi-fi work
+how do undersea cables work
+undersea internet cables
+```

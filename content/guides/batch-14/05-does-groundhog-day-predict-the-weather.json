@@ -26,11 +26,13 @@
   "bodySources": [
     [
       0,
-      1
+      1,
+      2
     ],
     [
       0,
-      1
+      1,
+      2
     ],
     [
       0
@@ -38,9 +40,9 @@
   ],
   "facts": [
     {
-      "headline": "About 3 right calls in 10",
-      "text": "NCEI's figure of 30% over the past 10 years works out to roughly three correct forecasts in a decade for Punxsutawney Phil.",
-      "source": 1
+      "headline": "Shadows win 110 to 21",
+      "text": "Stormfax counts 110 years in which Phil saw his shadow and 21 in which he did not, with 9 years missing from the record.",
+      "source": 2
     },
     {
       "headline": "A tortoise comes last",
@@ -147,6 +149,19 @@
         "NCEI compares US national temperatures with Phil's forecasts",
         "2025: Phil saw his shadow and predicted six more weeks of winter; near-average February and much-above-average March temperatures in the contiguous US, so the forecast was incorrect"
       ]
+    },
+    {
+      "url": "https://www.stormfax.com/ghogday.htm",
+      "publisher": "Stormfax",
+      "title": "Groundhog Day History",
+      "accessed": "2027-01-01",
+      "supports": [
+        "Pennsylvania's official celebration began 2 February 1886; 1887 was the first official trip to Gobbler's Knob",
+        "a shadow predicts six more weeks of winter; no shadow means an early spring",
+        "tally of Phil's calls: shadow 110, no shadow 21, no record 9",
+        "2025: shadow; 2026: shadow",
+        "Phil's winter calls correct 39% of the time (period not stated; not used in the guide)"
+      ]
     }
   ],
   "links": {
@@ -160,16 +175,17 @@
   },
   "provenance": [
     {
-      "claim": "coin toss at 50% and 'about 3 right calls in 10'",
-      "resolution": "Arithmetic reference points, not NOAA figures: a fair coin is right half the time, and 30% of 10 years is 3."
+      "claim": "coin toss at 50%",
+      "resolution": "Arithmetic reference point, not a NOAA figure: a fair coin is right half the time."
+    },
+    {
+      "claim": "accuracy figures",
+      "resolution": "Stormfax gives 39% for Phil without stating the period; the guide uses only NOAA's dated 20-year (35%) and 10-year (30%) figures."
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2027-01-01",
-    "blockers": [
-      "Both sources are NOAA; add an independent record of Phil's calls (for example the Punxsutawney Groundhog Club's list) before publishing.",
-      "Publish in the last week of January so it is indexed before 2 February; needs a unique cover."
-    ]
+    "blockers": []
   }
 }

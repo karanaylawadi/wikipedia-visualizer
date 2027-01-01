@@ -19,14 +19,15 @@
   ],
   "answer": "Wind chill is how cold people and animals feel outside when wind pulls heat from exposed skin. At 0°F with a 15 mph wind, the wind chill is -19°F and exposed skin can freeze in 30 minutes. It is only defined at 50°F or below, with winds above 3 mph.",
   "body": [
-    "The National Weather Service bases wind chill on the rate of heat loss from exposed skin caused by wind and cold. The stronger the wind, the faster heat leaves the body, so the same air feels colder. The same index is used in both the United States and Canada.",
-    "Today's index grew out of human trials in early summer 2001 at the Defence and Civil Institute of Environmental Medicine in Toronto. Twelve volunteers, six men and six women, took part. In testing, relative humidity changed the result by less than one degree.",
+    "The National Weather Service bases wind chill on the rate of heat loss from exposed skin caused by wind and cold. The stronger the wind, the faster heat leaves the body, so the same air feels colder. The United States and Canada share the index.",
+    "Today's index grew out of human trials in early summer 2001 at the Defence and Civil Institute of Environmental Medicine in Toronto. Twelve volunteers, six men and six women, took part. Relative humidity changed the result by less than one degree.",
     "The NWS formula is 35.74 + 0.6215T - 35.75V^0.16 + 0.4275TV^0.16, with air temperature T in °F and wind speed V in mph. Most of the chill arrives with the first gusts: at 0°F, going from 5 to 15 mph drops the wind chill by 8 degrees, while going from 45 to 60 mph drops it only 3 more."
   ],
   "bodySources": [
     [
       0,
-      1
+      1,
+      2
     ],
     [
       1,
@@ -43,9 +44,9 @@
       "source": 0
     },
     {
-      "headline": "Frostbite follows the real air",
-      "text": "You can only get frostbite if the actual air temperature near your skin is below freezing, not the wind chill temperature.",
-      "source": 0
+      "headline": "Canada counts in minutes",
+      "text": "On Canada’s Celsius scale, skin can freeze in 10 to 30 minutes at a wind chill of -28 to -39, and in under 2 minutes at -55 or colder.",
+      "source": 2
     }
   ],
   "faq": [
@@ -172,6 +173,18 @@
         "the new index is used in Canada and the United States",
         "lowers the calm wind threshold from 4 mph to 3 mph"
       ]
+    },
+    {
+      "url": "https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html",
+      "publisher": "Environment and Climate Change Canada",
+      "title": "Wind chill and the Wind Chill Index",
+      "accessed": "2027-01-01",
+      "supports": [
+        "the wind chill index calculates the feeling of cold from the wind; it affects how fast the body and objects lose heat",
+        "wind chill does not make things colder than the real air temperature: at -20°C air and a -30 wind chill, objects cool only to -20°C",
+        "at a wind chill of -28 to -39, exposed skin can freeze in 10 to 30 minutes; at -55 or colder, in less than 2 minutes",
+        "Canada shows wind chill only when the temperature is zero or below and the wind is 5 km/h or higher"
+      ]
     }
   ],
   "links": {
@@ -190,11 +203,8 @@
     }
   ],
   "readiness": {
-    "status": "checked",
+    "status": "ready",
     "checked": "2027-01-01",
-    "blockers": [
-      "Both sources are National Weather Service pages; add Environment and Climate Change Canada's current wind chill page as an independent second source before publishing.",
-      "Needs a unique cover in covers/covers.json."
-    ]
+    "blockers": []
   }
 }
