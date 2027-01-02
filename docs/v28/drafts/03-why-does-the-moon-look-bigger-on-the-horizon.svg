@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Georgia, serif" role="img"><title>Concept: the horizon Moon and the overhead Moon are the same width</title>
+<rect width="800" height="450" fill="#18223a"/>
+<text x="40" y="44" font-size="22" fill="#f3efe6">Why does the Moon look bigger near the horizon?</text>
+<text x="40" y="70" font-size="14" fill="#a9b0c0">Concept sketch · "Measure it" state</text>
+<rect x="40" y="100" width="340" height="300" fill="#22305a"/>
+<rect x="420" y="100" width="340" height="300" fill="#22305a"/>
+<path d="M40 400 L40 340 L80 340 L80 320 L120 320 L120 350 L170 350 L170 300 L200 300 L200 345 L260 345 L260 330 L300 330 L300 360 L380 360 L380 400 Z" fill="#0b1020"/>
+<circle cx="230" cy="290" r="26" fill="#f1c27d"/>
+<circle cx="590" cy="160" r="26" fill="#f4f1e8"/>
+<circle cx="230" cy="290" r="30" fill="none" stroke="#9fe3c1" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="590" cy="160" r="30" fill="none" stroke="#9fe3c1" stroke-width="2" stroke-dasharray="4 4"/>
+<g font-size="13" fill="#e8e4da"><text x="60" y="125">Rising Moon</text><text x="440" y="125">Hours later, overhead</text><text x="150" y="240">fingernail at arm's length</text></g>
+<text x="40" y="430" font-size="14" fill="#e8e4da">Measured with the same fingernail or the same zoom, both Moons are the same width.</text>
+</svg>

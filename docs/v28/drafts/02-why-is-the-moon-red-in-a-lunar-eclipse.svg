@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Georgia, serif" role="img"><title>Concept: Earth's atmosphere bends red light into its shadow</title>
+<rect width="800" height="450" fill="#0e1424"/>
+<text x="40" y="44" font-size="22" fill="#f3efe6">Why does the Moon turn red in a lunar eclipse?</text>
+<text x="40" y="70" font-size="14" fill="#a9b0c0">Concept sketch · not to scale</text>
+<circle cx="60" cy="250" r="70" fill="#ffd25a"/>
+<polygon points="330,190 720,235 720,265 330,310" fill="#000" opacity="0.6"/>
+<polygon points="330,170 720,190 720,310 330,330" fill="#000" opacity="0.25"/>
+<circle cx="330" cy="250" r="64" fill="#2c6fb5"/>
+<circle cx="330" cy="250" r="70" fill="none" stroke="#f08a4b" stroke-width="5" opacity="0.8"/>
+<path d="M130 182 L330 180 Q520 210 700 245" stroke="#e2603a" stroke-width="2.5" fill="none"/>
+<path d="M130 318 L330 320 Q520 290 700 255" stroke="#e2603a" stroke-width="2.5" fill="none"/>
+<path d="M130 182 L330 180 L520 140" stroke="#7aa7ff" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+<circle cx="700" cy="250" r="28" fill="#b2452b"/>
+<g font-size="13" fill="#e8e4da"><text x="255" y="355">Earth + thin atmosphere</text><text x="650" y="300">Moon in umbra</text><text x="480" y="132">blue scattered away</text><text x="560" y="182">penumbra</text></g>
+<text x="40" y="425" font-size="14" fill="#e8e4da">Air removes blue and bends red sunlight into Earth's shadow.</text>
+</svg>
